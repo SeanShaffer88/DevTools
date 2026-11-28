@@ -3037,6 +3037,564 @@
       "origin": "Original DevTools content, 2026-11-28",
       "license": "MIT; development/LICENSE",
       "officialSources": []
+    },
+    {
+      "id": "dependency-source-bundler",
+      "title": "Deterministic Source Kit Exporter",
+      "domains": [
+        "dependencies",
+        "windows",
+        "wow-addons"
+      ],
+      "kind": "reference",
+      "path": "development/tools/resource_bundle.py",
+      "summary": "Bounded, hash-verified license-preserving local ZIP source export; no download, install or code execution.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "dependency-source-bundler"
+      ],
+      "status": "original",
+      "verification": "Seven focused tests including ADS, device aliases, traversal, tampering, deterministic output and independent ZIP extraction; symlink case may require host privilege.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "offline-native-kit",
+      "title": "Offline Native Dependency Kit",
+      "domains": [
+        "windows",
+        "pc-games",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "guide",
+      "path": "development/samples/native-dependencies/README.md",
+      "summary": "Independent packed-source C/C++17 consumer for doctest, cJSON, uthash, QOI and nlohmann/json.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "offline-native-kit"
+      ],
+      "status": "original",
+      "verification": "Real saved-tool Windows x64 AppContainer build/run and intentional-failure detection; no arbitrary-input security or other-architecture certification.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "offline-native-kit-project",
+      "title": "Native Dependency Kit CMake Project",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "template",
+      "path": "development/samples/native-dependencies/CMakeLists.txt",
+      "summary": "Small explicit offline consumer project; expects already reviewed/extracted source kit.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "offline-native-kit-project"
+      ],
+      "status": "original",
+      "verification": "Saved Zig consumer build verified separately; CMake configuration is a distinct gate, not inferred from this file.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "offline-native-kit-example",
+      "title": "Native Serialization Hash And Image Tests",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "example",
+      "path": "development/samples/native-dependencies/consumer.cpp",
+      "summary": "C/C++ API consumer with JSON interoperability, hash-table operations, lossless QOI roundtrip and explicit intentional-failure mode.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "offline-native-kit-example"
+      ],
+      "status": "original",
+      "verification": "Doctest four cases/17 assertions with real compiled executable; selected fixture only, not third-party upstream conformance or fuzz certification.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "offline-lua-kit",
+      "title": "Offline Lua Dependency Kit",
+      "domains": [
+        "wow-addons",
+        "dependencies"
+      ],
+      "kind": "guide",
+      "path": "development/samples/lua-dependencies/README.md",
+      "summary": "Standalone LuaUnit/LibSerialize/LibDeflate packed-source consumption and license-preserving reproduction.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "offline-lua-kit"
+      ],
+      "status": "original",
+      "verification": "Saved Lua 5.1.5 four-case execution and intentional-failure detection; live WoW addon/API/taint behavior unverified.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "offline-lua-kit-example",
+      "title": "Lua Serialization Compression And Testing",
+      "domains": [
+        "wow-addons",
+        "dependencies"
+      ],
+      "kind": "example",
+      "path": "development/samples/lua-dependencies/consumer.lua",
+      "summary": "Original Lua consumer for retained serialization/compression/test libraries.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "offline-lua-kit-example"
+      ],
+      "status": "original",
+      "verification": "Standalone interpreter checks only; does not emulate WoW addon channels or certify hostile-input decompression limits.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "offline-kits-build",
+      "title": "Build Packed Dependency Consumers Offline",
+      "domains": [
+        "windows",
+        "pc-games",
+        "wow-addons",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/samples/Build-DependencyKits.ps1",
+      "summary": "Explicit new-root saved-tool preparation and network-denied Windows AppContainer source-kit build/consumption.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "offline-kits-build"
+      ],
+      "status": "original",
+      "verification": "Actual compile/run evidence retained outside repo; Windows and declared bootstrap prerequisites required.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "starter-assets-guide",
+      "title": "Original Procedural Starter Media",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "portableapps"
+      ],
+      "kind": "guide",
+      "path": "development/starter-assets/README.md",
+      "summary": "Reusable SVG icons, PNG maps, embedded glTF models, PCM WAV cues and palette.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "starter-assets-guide"
+      ],
+      "status": "original",
+      "verification": "Structural media checks and real Godot import/consumer assertions; final artwork, audio audition and accessibility not certified.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "starter-assets-generator",
+      "title": "Generate Original Starter Media",
+      "domains": [
+        "windows",
+        "android-games",
+        "websites",
+        "pc-games",
+        "portableapps"
+      ],
+      "kind": "reference",
+      "path": "development/starter-assets/generate.py",
+      "summary": "Standard-library procedural generator into a new explicit directory with license, provenance and exact content identities.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "starter-assets-generator"
+      ],
+      "status": "original",
+      "verification": "Actual regeneration and negative-fixture tests; generation does not install/play/import media implicitly.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "starter-assets-manifest",
+      "title": "Starter Media Hash And Attribution Inventory",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "portableapps"
+      ],
+      "kind": "reference",
+      "path": "development/starter-assets/assets/manifest.json",
+      "summary": "Exact local asset dimensions/formats/hashes and original MIT provenance.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "starter-assets-manifest"
+      ],
+      "status": "original",
+      "verification": "All listed assets verified; manifests do not substitute for target rendering or rights review of later modifications.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "starter-assets-contact-sheet",
+      "title": "Local Starter Media Contact Sheet",
+      "domains": [
+        "websites",
+        "pc-games",
+        "windows",
+        "portableapps"
+      ],
+      "kind": "example",
+      "path": "development/starter-assets/assets/index.html",
+      "summary": "Local visual asset inventory and opt-in audio controls; no autoplay or external artwork.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "starter-assets-contact-sheet"
+      ],
+      "status": "original",
+      "verification": "Structural/file checks; per-browser rendering and actual audio playback remain separate.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "starter-assets-godot-import",
+      "title": "Godot Asset Import And Consumption Fixture",
+      "domains": [
+        "android-games",
+        "pc-games"
+      ],
+      "kind": "guide",
+      "path": "development/samples/asset-import/README.md",
+      "summary": "Saved Godot 4.7.2 import and runtime consumption of original textures, models and sounds.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "starter-assets-godot-import"
+      ],
+      "status": "original",
+      "verification": "35 imported media resources and 75 runtime assertions with zero network capabilities; graphical rendering/audio audition and devices not certified.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "accessible-web-guide",
+      "title": "Accessible Local Web And Translation Reference",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles",
+        "windows",
+        "android-apps"
+      ],
+      "kind": "guide",
+      "path": "development/examples/accessible-web/README.md",
+      "summary": "File-openable local tab/dialog UI, four dictionaries, explicit host adapter and simple string formatting.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "accessible-web-guide"
+      ],
+      "status": "original",
+      "verification": "Real isolated-profile Chrome DOM/render and Node five logic/host-fixture tests; physical keyboard, screen-reader and broad browser matrix remain unverified.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "accessible-web-example",
+      "title": "Semantic Local Tab And Dialog Markup",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles"
+      ],
+      "kind": "example",
+      "path": "development/examples/accessible-web/index.html",
+      "summary": "Labelled native controls, tab roles, modal dialog and local script/style references.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "accessible-web-example"
+      ],
+      "status": "original",
+      "verification": "Actual Chrome DOM initialization/render observed; source/example is not WCAG certification.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "accessible-web-logic",
+      "title": "Explicit Host UI And Message Adapter",
+      "domains": [
+        "websites",
+        "userscripts",
+        "android-apps"
+      ],
+      "kind": "example",
+      "path": "development/examples/accessible-web/app.js",
+      "summary": "Own-property locale lookup, textContent rendering, keyboard state and disposable event wiring.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "accessible-web-logic"
+      ],
+      "status": "original",
+      "verification": "Five built-in Node tests and real browser initialization; bounded fake host tests are not native keyboard proof.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "accessible-web-styles",
+      "title": "Focus High Contrast And Responsive Styles",
+      "domains": [
+        "websites",
+        "userstyles"
+      ],
+      "kind": "example",
+      "path": "development/examples/accessible-web/style.css",
+      "summary": "Local system-font styling, visible focus, narrow-layout rules and user preference media queries.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "accessible-web-styles"
+      ],
+      "status": "original",
+      "verification": "Chrome screenshot reviewed separately; no universal contrast/zoom/assistive-technology certification.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "localization-validator",
+      "title": "Bounded Local Translation Validator",
+      "domains": [
+        "websites",
+        "android-apps",
+        "windows",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/tools/localization.py",
+      "summary": "Nested JSON message/placeholder parity with explicit fallback reports and duplicate/path/link/byte/depth limits.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "localization-validator"
+      ],
+      "status": "original",
+      "verification": "Nine focused tests (one local symlink-privilege skip) and real four-locale validation; simple {name} only, unsupported ICU rejected.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "oci-image-guide",
+      "title": "Original Minimal Linux OCI Image",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "guide",
+      "path": "development/container-images/README.md",
+      "summary": "Actual small Linux amd64 OCI layout with original freestanding hello program and MIT notices; no distribution or Windows base image.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "oci-image-guide"
+      ],
+      "status": "original",
+      "verification": "Saved compiler build, layout/hash/tar/ELF checks; Docker rootfs import/run gate is separate and does not certify direct OCI layout import.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "oci-image-tool",
+      "title": "OCI Layout Structural Verifier And Exporter",
+      "domains": [
+        "dependencies",
+        "websites"
+      ],
+      "kind": "reference",
+      "path": "development/container-images/oci_fixture.py",
+      "summary": "Bounded standard-library OCI identity/structure and explicit new rootfs export; no implicit daemon/device/network operations.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "oci-image-tool"
+      ],
+      "status": "original",
+      "verification": "Six focused tests and rebuilt layout verification; structural checks are not a full JSON Schema validator or general runtime certification.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "oci-image-index",
+      "title": "Original OCI Image Layout Index",
+      "domains": [
+        "dependencies",
+        "websites"
+      ],
+      "kind": "example",
+      "path": "development/container-images/layout/index.json",
+      "summary": "Real content-addressed Linux amd64 image entrypoint metadata pointing to saved original image blobs.",
+      "tags": [
+        "offline",
+        "original",
+        "practical",
+        "oci-image-index"
+      ],
+      "status": "original",
+      "verification": "Blob identities and selected OCI structures checked; image runtime and host compatibility remain separately recorded.",
+      "origin": "Original DevTools resource expansion, 2026-11-28",
+      "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
+      "officialSources": []
+    },
+    {
+      "id": "accessible-web-locale-en",
+      "title": "Local Web Example en Messages",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps"
+      ],
+      "kind": "example",
+      "path": "development/examples/accessible-web/locales/en.json",
+      "summary": "Original matching nested message dictionary with simple {name} placeholders.",
+      "tags": [
+        "offline",
+        "localization",
+        "en"
+      ],
+      "status": "original",
+      "verification": "Real key/placeholder parity against en; not professional translation quality or full locale/ICU data.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "accessible-web-locale-de",
+      "title": "Local Web Example de Messages",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps"
+      ],
+      "kind": "example",
+      "path": "development/examples/accessible-web/locales/de.json",
+      "summary": "Original matching nested message dictionary with simple {name} placeholders.",
+      "tags": [
+        "offline",
+        "localization",
+        "de"
+      ],
+      "status": "original",
+      "verification": "Real key/placeholder parity against en; not professional translation quality or full locale/ICU data.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "accessible-web-locale-es",
+      "title": "Local Web Example es Messages",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps"
+      ],
+      "kind": "example",
+      "path": "development/examples/accessible-web/locales/es.json",
+      "summary": "Original matching nested message dictionary with simple {name} placeholders.",
+      "tags": [
+        "offline",
+        "localization",
+        "es"
+      ],
+      "status": "original",
+      "verification": "Real key/placeholder parity against en; not professional translation quality or full locale/ICU data.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "accessible-web-locale-fr",
+      "title": "Local Web Example fr Messages",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps"
+      ],
+      "kind": "example",
+      "path": "development/examples/accessible-web/locales/fr.json",
+      "summary": "Original matching nested message dictionary with simple {name} placeholders.",
+      "tags": [
+        "offline",
+        "localization",
+        "fr"
+      ],
+      "status": "original",
+      "verification": "Real key/placeholder parity against en; not professional translation quality or full locale/ICU data.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
     }
   ]
 }

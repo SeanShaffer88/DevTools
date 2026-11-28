@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offline Reference Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="messages.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="bootstrap.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="app.skip">Skip To Content</a>
+  <main id="main" class="sheet">
+    <header>
+      <p class="eyebrow" data-i18n="app.eyebrow">DevTools / Local Reference</p>
+      <h1 data-i18n="app.title">Offline Reference Lab</h1>
+      <p class="lede" data-i18n="app.subtitle">A Small Keyboard And Translation Reference</p>
+    </header>
+    <div class="toolbar">
+      <label for="language" data-i18n="app.language">Language</label>
+      <select id="language">
+        <option value="en" lang="en">English</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="es" lang="es">Español</option>
+        <option value="fr" lang="fr">Français</option>
+      </select>
+    </div>
+    <div role="tablist" aria-label="Reference Sections" data-i18n-aria-label="tabs.label">
+      <button id="tab-overview" role="tab" aria-selected="true" aria-controls="overview" data-i18n="tabs.overview">Overview</button>
+      <button id="tab-checklist" role="tab" aria-selected="false" aria-controls="checklist" tabindex="-1" data-i18n="tabs.checklist">Checklist</button>
+    </div>
+    <section id="overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0" class="panel">
+      <h2 data-i18n="overview.title">Everything Stays Local</h2>
+      <p data-i18n="overview.body">No downloads, account, or server are needed. This example stores nothing.</p>
+      <div class="field"><label for="name" data-i18n="overview.name">Display Name</label><input id="name" maxlength="80" autocomplete="off" value=""></div>
+      <p id="status" role="status" aria-live="polite">Hello, Developer!</p>
+      <button id="open-note" class="primary" data-i18n="dialog.open">Open Project Note</button>
+    </section>
+    <section id="checklist" role="tabpanel" aria-labelledby="tab-checklist" tabindex="0" class="panel" hidden>
+      <h2 data-i18n="checklist.title">Check The Real Target</h2>
+      <ul><li data-i18n="checklist.keyboard">Use Tab, Arrow Keys, Home, End, And Escape.</li><li data-i18n="checklist.reader">Check Names, Roles, And Focus With A Screen Reader.</li><li data-i18n="checklist.zoom">Check Zoom, High Contrast, And Narrow Screens.</li></ul>
+      <p data-i18n="checklist.limit">This example is a starting point, not accessibility certification.</p>
+    </section>
+    <footer><strong data-i18n="footer.title">Keyboard Reference</strong><p data-i18n="footer.body">Arrow keys change tabs. Escape closes the project note. Focus returns to its opener.</p></footer>
+  </main>
+  <dialog id="project-note" aria-labelledby="dialog-title" aria-describedby="dialog-text">
+    <h2 id="dialog-title" data-i18n="dialog.title">Project Note</h2>
+    <p id="dialog-text" data-i18n="dialog.body">The browser supplies modal focus containment. No remote service is contacted.</p>
+    <form method="dialog"><button id="close-note" class="primary" autofocus data-i18n="dialog.close">Close Note</button></form>
+  </dialog>
+</body>
+</html>

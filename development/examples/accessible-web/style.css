@@ -1,0 +1,27 @@
+:root { color-scheme: light dark; font: 1rem/1.6 system-ui, sans-serif; --paper:#fffef9; --ink:#18352a; --muted:#42564b; --wash:#e7ece4; --focus:#993600; }
+* { box-sizing: border-box; }
+body { margin:0; padding:clamp(1rem,5vw,3rem); background:#f5f2e9; color:var(--ink); }
+.sheet { max-width:58rem; margin:auto; padding:clamp(1rem,4vw,2.5rem); border:1px solid var(--muted); border-radius:.5rem; background:var(--paper); }
+h1 { margin:.2rem 0; font-size:clamp(1.8rem,4vw,2.5rem); line-height:1.2; }
+h2 { line-height:1.3; }
+.eyebrow { letter-spacing:.08em; font-size:.8rem; font-weight:700; }
+.lede, footer p { color:var(--muted); }
+.toolbar, .field { display:flex; flex-wrap:wrap; align-items:center; gap:.7rem; margin:1.5rem 0; }
+input, select, button { font:inherit; min-height:2.8rem; border:1px solid var(--muted); border-radius:.2rem; padding:.5rem .9rem; background:var(--paper); color:var(--ink); }
+input { max-width:100%; }
+button { cursor:pointer; }
+[role="tablist"] { display:flex; border-bottom:2px solid var(--ink); }
+[role="tab"] { border-radius:0; border-bottom:0; background:var(--wash); }
+[role="tab"][aria-selected="true"], .primary { color:var(--paper); background:var(--ink); }
+.panel { min-height:17rem; padding:1rem 0; }
+[hidden] { display:none !important; }
+footer { margin-top:1rem; padding:1rem 1.25rem; background:var(--wash); }
+footer p { margin:.3rem 0; }
+:focus-visible { outline:3px solid var(--focus); outline-offset:4px; }
+.skip { position:fixed; left:1rem; top:-5rem; padding:.6rem; background:var(--paper); color:var(--ink); z-index:2; }
+.skip:focus { top:1rem; }
+dialog { max-width:min(34rem,calc(100% - 2rem)); padding:2rem; color:var(--ink); background:var(--paper); border:2px solid var(--ink); border-radius:.4rem; }
+dialog::backdrop { background:rgb(0 0 0 / .55); }
+@media (prefers-color-scheme:dark) { :root { --paper:#16231e; --ink:#e4efe8; --muted:#b9cbbf; --wash:#253a30; --focus:#ffbd8c; } body { background:#0e1712; } }
+@media (forced-colors:active) { :focus-visible { outline-color:Highlight; } [role="tab"][aria-selected="true"] { border:2px solid Highlight; } }
+@media (prefers-reduced-motion:reduce) { *, *::before, *::after { scroll-behavior:auto; } }

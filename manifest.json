@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-11-22",
+  "generated": "2026-11-28",
   "purpose": "Offline AI development workflows, canonical domain libraries, and the local developer toolkit",
   "startHere": [
     "INDEX.md",
@@ -9108,6 +9108,126 @@
       "bytes": 33,
       "summary": "Preserve the physics guide byte identity across Windows checkouts",
       "domain": "godot"
+    },
+    {
+      "path": "development/tools/resource_bundle.py",
+      "domain": "development",
+      "summary": "Deterministic Source Kit Exporter",
+      "bytes": 7030
+    },
+    {
+      "path": "development/samples/native-dependencies/README.md",
+      "domain": "development",
+      "summary": "Offline Native Dependency Kit",
+      "bytes": 3140
+    },
+    {
+      "path": "development/samples/native-dependencies/CMakeLists.txt",
+      "domain": "development",
+      "summary": "Native Dependency Kit CMake Project",
+      "bytes": 954
+    },
+    {
+      "path": "development/samples/native-dependencies/consumer.cpp",
+      "domain": "development",
+      "summary": "Native Serialization Hash And Image Tests",
+      "bytes": 2736
+    },
+    {
+      "path": "development/samples/lua-dependencies/README.md",
+      "domain": "development",
+      "summary": "Offline Lua Dependency Kit",
+      "bytes": 1441
+    },
+    {
+      "path": "development/samples/lua-dependencies/consumer.lua",
+      "domain": "development",
+      "summary": "Lua Serialization Compression And Testing",
+      "bytes": 1792
+    },
+    {
+      "path": "development/samples/Build-DependencyKits.ps1",
+      "domain": "development",
+      "summary": "Build Packed Dependency Consumers Offline",
+      "bytes": 3827
+    },
+    {
+      "path": "development/starter-assets/README.md",
+      "domain": "development",
+      "summary": "Original Procedural Starter Media",
+      "bytes": 4356
+    },
+    {
+      "path": "development/starter-assets/generate.py",
+      "domain": "development",
+      "summary": "Generate Original Starter Media",
+      "bytes": 13622
+    },
+    {
+      "path": "development/starter-assets/assets/manifest.json",
+      "domain": "development",
+      "summary": "Starter Media Hash And Attribution Inventory",
+      "bytes": 10244
+    },
+    {
+      "path": "development/starter-assets/assets/index.html",
+      "domain": "development",
+      "summary": "Local Starter Media Contact Sheet",
+      "bytes": 5352
+    },
+    {
+      "path": "development/samples/asset-import/README.md",
+      "domain": "development",
+      "summary": "Godot Asset Import And Consumption Fixture",
+      "bytes": 2164
+    },
+    {
+      "path": "development/examples/accessible-web/README.md",
+      "domain": "development",
+      "summary": "Accessible Local Web And Translation Reference",
+      "bytes": 3843
+    },
+    {
+      "path": "development/examples/accessible-web/index.html",
+      "domain": "development",
+      "summary": "Semantic Local Tab And Dialog Markup",
+      "bytes": 3329
+    },
+    {
+      "path": "development/examples/accessible-web/app.js",
+      "domain": "development",
+      "summary": "Explicit Host UI And Message Adapter",
+      "bytes": 4680
+    },
+    {
+      "path": "development/examples/accessible-web/style.css",
+      "domain": "development",
+      "summary": "Focus High Contrast And Responsive Styles",
+      "bytes": 2202
+    },
+    {
+      "path": "development/tools/localization.py",
+      "domain": "development",
+      "summary": "Bounded Local Translation Validator",
+      "bytes": 6213
+    },
+    {
+      "path": "development/container-images/README.md",
+      "domain": "development",
+      "summary": "Original Minimal Linux OCI Image",
+      "bytes": 5083
+    },
+    {
+      "path": "development/container-images/oci_fixture.py",
+      "domain": "development",
+      "summary": "OCI Layout Structural Verifier And Exporter",
+      "bytes": 13798
+    },
+    {
+      "path": "development/container-images/layout/index.json",
+      "domain": "development",
+      "summary": "Original OCI Image Layout Index",
+      "bytes": 369
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "app": {
+    "title": "Laboratoire De Référence Local",
+    "subtitle": "Une Référence De Clavier Et De Traduction",
+    "language": "Langue",
+    "greeting": "Bonjour, {name} !",
+    "defaultName": "Développeur",
+    "skip": "Aller Au Contenu",
+    "eyebrow": "DevTools / Référence Locale"
+  },
+  "tabs": {
+    "label": "Sections De Référence",
+    "overview": "Présentation",
+    "checklist": "Vérifications"
+  },
+  "overview": {
+    "title": "Tout Reste Local",
+    "body": "Aucun téléchargement, compte ou serveur nécessaire. Cet exemple ne conserve rien.",
+    "name": "Nom Affiché"
+  },
+  "checklist": {
+    "title": "Vérifier La Cible Réelle",
+    "keyboard": "Utiliser Tab, Flèches, Début, Fin Et Échap.",
+    "reader": "Vérifier Noms, Rôles Et Focus Avec Un Lecteur D’Écran.",
+    "zoom": "Vérifier Zoom, Contraste Élevé Et Écrans Étroits.",
+    "limit": "Cet exemple est un point de départ, pas une certification d’accessibilité."
+  },
+  "dialog": {
+    "open": "Ouvrir La Note Du Projet",
+    "title": "Note Du Projet",
+    "body": "Le navigateur contient le focus modal. Aucun service distant n’est contacté.",
+    "close": "Fermer La Note",
+    "unsupported": "Ce Navigateur Ne Prend Pas En Charge Les Dialogues Natifs."
+  },
+  "footer": {
+    "title": "Référence De Clavier",
+    "body": "Les flèches changent de section. Échap ferme la note. Le focus revient au bouton qui l’a ouverte."
+  }
+}

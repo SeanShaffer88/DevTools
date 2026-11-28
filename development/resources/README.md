@@ -16,3 +16,13 @@ configuration, design, compatibility, localization, accessibility, governance an
 maintenance. Replace project-specific fields, review side effects and run actual
 target checks before adopting them. Existing third-party resources retain their
 own licenses; this original pack uses [MIT](../LICENSE).
+
+## Beyond Templates
+
+Actual consumable [native/Lua source kits](../samples/native-dependencies/README.md),
+[original media](../starter-assets/README.md), an
+[accessible local web example](../examples/accessible-web/README.md), and a
+[real minimal OCI image](../container-images/README.md) supplement this template
+pack. [Pinned upstream sources](../vendor/README.md) keep their own licenses,
+versions and dependency limits. Successful fixture checks are specific to the
+recorded target and do not turn partial SDKs into complete offline toolchains.

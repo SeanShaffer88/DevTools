@@ -7,7 +7,10 @@
       "title": "Documentation and references",
       "paths": [
         "godot/docs/physics-resources.md",
-        "development/README.md"
+        "development/README.md",
+        "development/vendor/README.md",
+        "development/vendor/openapi-spec/versions/3.2.0.md",
+        "development/vendor/json-schema-2020-12/README.md"
       ],
       "status": "partial",
       "gaps": [
@@ -24,7 +27,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -33,7 +36,9 @@
       "paths": [
         "development/acquisitions/recipes/android-sdk.md",
         "development/acquisitions/recipes/windows-sdk.md",
-        "resources/quality/v1/contracts/ipc.schema.json"
+        "resources/quality/v1/contracts/ipc.schema.json",
+        "development/vendor/openxr-headers/include/openxr/openxr.h",
+        "development/vendor/android-architecture-data/README.md"
       ],
       "status": "restricted",
       "gaps": [
@@ -50,7 +55,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -58,7 +63,8 @@
       "title": "Compilers and toolchains",
       "paths": [
         "development/acquisitions/inventory.json",
-        "development/samples/README.md"
+        "development/samples/README.md",
+        "development/samples/Build-DependencyKits.ps1"
       ],
       "status": "partial",
       "gaps": [
@@ -75,7 +81,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -108,7 +114,10 @@
       "title": "Packages and dependencies",
       "paths": [
         "development/guides/dependencies.md",
-        "Get-DependencyAudit.ps1"
+        "Get-DependencyAudit.ps1",
+        "development/samples/native-dependencies/README.md",
+        "development/samples/lua-dependencies/README.md",
+        "development/tools/resource_bundle.py"
       ],
       "status": "partial",
       "gaps": [
@@ -125,7 +134,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -133,7 +142,9 @@
       "title": "Build and project scaffolding",
       "paths": [
         "New-DevProject.ps1",
-        "development/samples/README.md"
+        "development/samples/README.md",
+        "development/samples/native-dependencies/CMakeLists.txt",
+        "development/examples/accessible-web/README.md"
       ],
       "status": "available",
       "gaps": [
@@ -150,7 +161,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -159,7 +170,10 @@
       "paths": [
         "Invoke-DevBuild.ps1",
         "development/samples/Build-OfflineSamples.ps1",
-        "workflow_tools/README.md"
+        "workflow_tools/README.md",
+        "development/tools/resource_bundle.py",
+        "development/tools/localization.py",
+        "development/starter-assets/generate.py"
       ],
       "status": "available",
       "gaps": [
@@ -176,7 +190,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -184,7 +198,8 @@
       "title": "Environment setup",
       "paths": [
         "development/resources/templates/environment/bootstrap.ps1",
-        "development/resources/templates/environment/toolchain-lock.json"
+        "development/resources/templates/environment/toolchain-lock.json",
+        "development/samples/native-dependencies/README.md"
       ],
       "status": "available",
       "gaps": [
@@ -201,7 +216,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -209,11 +224,14 @@
       "title": "Containers and images",
       "paths": [
         "development/resources/templates/containers/Dockerfile",
-        "development/resources/templates/containers/compose.yaml"
+        "development/resources/templates/containers/compose.yaml",
+        "development/container-images/README.md",
+        "development/vendor/oci-image-spec/config.md",
+        "development/container-images/layout/index.json"
       ],
-      "status": "reference-only",
+      "status": "partial",
       "gaps": [
-        "Original static templates only; no runtime/image bundled or container execution verified."
+        "Original real Linux/amd64 smoke image only; no Windows/distribution base images, container daemon or general runtime compatibility. Docker rootfs execution is a distinct CI gate, not direct OCI-layout import proof."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -226,7 +244,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -235,11 +253,14 @@
       "paths": [
         "development/resources/templates/testing/test-plan.md",
         "development/resources/templates/testing/fixture.json",
-        "tests/Test-DevTools.ps1"
+        "tests/Test-DevTools.ps1",
+        "development/vendor/doctest/doctest/doctest.h",
+        "development/vendor/luaunit/luaunit.lua",
+        "development/examples/accessible-web/test.cjs"
       ],
       "status": "available",
       "gaps": [
-        "Fixtures need consuming-project assertions; runtime evidence is scoped."
+        "Selected native/Lua/media/browser/fixture checks only; not full upstream test suites, arbitrary-library security certification or all target runtimes."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -252,7 +273,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -262,7 +283,9 @@
         "Find-PrivateData.ps1",
         "Get-DependencyAudit.ps1",
         "development/resources/templates/security/threat-model.md",
-        "development/resources/templates/security/offline-policy.md"
+        "development/resources/templates/security/offline-policy.md",
+        "development/tools/localization.py",
+        "development/tools/resource_bundle.py"
       ],
       "status": "partial",
       "gaps": [
@@ -279,7 +302,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -313,7 +336,10 @@
       "paths": [
         "resources/quality/v1/media-attribution.md",
         "development/acquisitions/recipes/media-assets.md",
-        "development/vendor/gltf-schema/specification/2.0/schema/glTF.schema.json"
+        "development/vendor/gltf-schema/specification/2.0/schema/glTF.schema.json",
+        "development/starter-assets/README.md",
+        "development/starter-assets/assets/manifest.json",
+        "development/samples/asset-import/README.md"
       ],
       "status": "partial",
       "gaps": [
@@ -330,7 +356,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -340,7 +366,10 @@
         "godot/README.md",
         "godot/docs/physics-resources.md",
         "development/samples/godot-game/project.godot",
-        "development/samples/godot-physics/README.md"
+        "development/samples/godot-physics/README.md",
+        "development/starter-assets/README.md",
+        "development/vendor/directxmath/README.md",
+        "development/vendor/qoi/README.md"
       ],
       "status": "partial",
       "gaps": [
@@ -357,7 +386,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -366,7 +395,10 @@
       "paths": [
         "wow-addons/README.md",
         "Test-WowAddon.ps1",
-        "Test-WowLua.ps1"
+        "Test-WowLua.ps1",
+        "development/samples/lua-dependencies/README.md",
+        "development/vendor/libserialize/README.md",
+        "development/vendor/libdeflate/README.md"
       ],
       "status": "available",
       "gaps": [
@@ -383,7 +415,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -391,7 +423,9 @@
       "title": "PortableApps.com resources",
       "paths": [
         "portableapps/README.md",
-        "development/samples/README.md"
+        "development/samples/README.md",
+        "development/starter-assets/README.md",
+        "development/tools/resource_bundle.py"
       ],
       "status": "available",
       "gaps": [
@@ -408,7 +442,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -417,7 +451,10 @@
       "paths": [
         "development/resources/templates/data/record.schema.json",
         "development/resources/templates/data/001-up.sql",
-        "development/resources/templates/data/001-down.sql"
+        "development/resources/templates/data/001-down.sql",
+        "development/vendor/json-schema-2020-12/schema.json",
+        "development/vendor/openapi-spec/versions/3.1.1.md",
+        "development/vendor/cjson/README.md"
       ],
       "status": "available",
       "gaps": [
@@ -434,7 +471,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -443,7 +480,9 @@
       "paths": [
         "development/resources/templates/config/.editorconfig",
         "development/resources/templates/config/launch.json",
-        "development/vendor/editorconfig-spec/index.rst"
+        "development/vendor/editorconfig-spec/index.rst",
+        "development/vendor/design-tokens/schemas/src/2025.10/format.json",
+        "development/vendor/android-architecture-data/gradle/libs.versions.toml"
       ],
       "status": "available",
       "gaps": [
@@ -460,7 +499,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -468,7 +507,10 @@
       "title": "Design and planning materials",
       "paths": [
         "development/resources/templates/design/0001-offline-boundaries.md",
-        "development/resources/templates/design/architecture.md"
+        "development/resources/templates/design/architecture.md",
+        "development/examples/accessible-web/mockup.svg",
+        "development/starter-assets/mockup.svg",
+        "development/vendor/design-tokens/README.md"
       ],
       "status": "available",
       "gaps": [
@@ -485,7 +527,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -493,7 +535,9 @@
       "title": "Compatibility resources",
       "paths": [
         "development/resources/templates/compatibility/matrix.json",
-        "development/resources/templates/compatibility/feature-detection.js"
+        "development/resources/templates/compatibility/feature-detection.js",
+        "development/vendor/openxr-headers/README.md",
+        "development/samples/native-dependencies/README.md"
       ],
       "status": "partial",
       "gaps": [
@@ -510,7 +554,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -519,11 +563,14 @@
       "paths": [
         "development/resources/templates/localization/en.json",
         "development/resources/templates/localization/de.json",
-        "development/resources/templates/accessibility/checklist.md"
+        "development/resources/templates/accessibility/checklist.md",
+        "development/examples/accessible-web/README.md",
+        "development/tools/localization.py",
+        "development/vendor/wai-aria-patterns/content/patterns/tabs/tabs-pattern.html"
       ],
       "status": "partial",
       "gaps": [
-        "Key parity checked; translation review, screen reader and live input remain unverified."
+        "Four example dictionaries and simple placeholders, not comprehensive language data/ICU or professional translation review. Physical keyboard, screen-reader and full browser/device matrix remain unverified."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -536,7 +583,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -544,7 +591,11 @@
       "title": "Examples and demonstrations",
       "paths": [
         "development/samples/README.md",
-        "development/resources/templates/data/record.json"
+        "development/resources/templates/data/record.json",
+        "development/samples/native-dependencies/README.md",
+        "development/samples/lua-dependencies/README.md",
+        "development/examples/accessible-web/README.md",
+        "development/container-images/README.md"
       ],
       "status": "available",
       "gaps": [
@@ -561,7 +612,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -569,7 +620,9 @@
       "title": "Distribution and packaging",
       "paths": [
         "Test-Package.ps1",
-        "development/resources/templates/release/artifact-manifest.json"
+        "development/resources/templates/release/artifact-manifest.json",
+        "development/tools/resource_bundle.py",
+        "development/container-images/README.md"
       ],
       "status": "available",
       "gaps": [
@@ -586,7 +639,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -624,7 +677,10 @@
         "development/LICENSE",
         "development/vendor/SOURCES.json",
         "development/acquisitions/inventory.json",
-        "development/vendor/spdx-schema/schemas/spdx-schema.json"
+        "development/vendor/spdx-schema/schemas/spdx-schema.json",
+        "development/vendor/README.md",
+        "development/starter-assets/assets/LICENSE",
+        "development/container-images/LICENSE"
       ],
       "status": "available",
       "gaps": [
@@ -641,7 +697,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -650,7 +706,9 @@
       "paths": [
         "INDEX.md",
         "development/catalog.seed.json",
-        "development/tools/library.py"
+        "development/tools/library.py",
+        "development/vendor/README.md",
+        "development/resources/README.md"
       ],
       "status": "available",
       "gaps": [
@@ -667,7 +725,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {
@@ -676,7 +734,8 @@
       "paths": [
         "development/resources/maintenance.schema.json",
         "development/resources/templates/maintenance/record.json",
-        "development/resources/templates/maintenance/update-checklist.md"
+        "development/resources/templates/maintenance/update-checklist.md",
+        "development/vendor/SOURCES.json"
       ],
       "status": "available",
       "gaps": [
@@ -693,7 +752,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     }
   ],

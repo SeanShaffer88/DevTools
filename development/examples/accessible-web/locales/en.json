@@ -1,0 +1,39 @@
+{
+  "app": {
+    "title": "Offline Reference Lab",
+    "subtitle": "A Small Keyboard And Translation Reference",
+    "language": "Language",
+    "greeting": "Hello, {name}!",
+    "defaultName": "Developer",
+    "skip": "Skip To Content",
+    "eyebrow": "DevTools / Local Reference"
+  },
+  "tabs": {
+    "label": "Reference Sections",
+    "overview": "Overview",
+    "checklist": "Checklist"
+  },
+  "overview": {
+    "title": "Everything Stays Local",
+    "body": "No downloads, account, or server are needed. This example stores nothing.",
+    "name": "Display Name"
+  },
+  "checklist": {
+    "title": "Check The Real Target",
+    "keyboard": "Use Tab, Arrow Keys, Home, End, And Escape.",
+    "reader": "Check Names, Roles, And Focus With A Screen Reader.",
+    "zoom": "Check Zoom, High Contrast, And Narrow Screens.",
+    "limit": "This example is a starting point, not accessibility certification."
+  },
+  "dialog": {
+    "open": "Open Project Note",
+    "title": "Project Note",
+    "body": "The browser supplies modal focus containment. No remote service is contacted.",
+    "close": "Close Note",
+    "unsupported": "Native Dialog Is Unsupported In This Browser."
+  },
+  "footer": {
+    "title": "Keyboard Reference",
+    "body": "Arrow keys change tabs. Escape closes the project note. Focus returns to its opener."
+  }
+}

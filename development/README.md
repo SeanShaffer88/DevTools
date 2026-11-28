@@ -70,3 +70,21 @@ python -m unittest discover -s development/acquisitions/tests -v
 
 No SDK installation, third-party execution, device/browser check or arbitrary
 project offline build is implied.
+
+## Consumable Libraries, Media And Local Examples
+
+The [vendor map](vendor/README.md) records exact licensed source subsets, including
+C/C++ and Lua dependencies, API/schema standards and accessibility patterns.
+[Packed native/Lua consumers](samples/native-dependencies/README.md) build from
+exported and independently extracted source ZIPs; no package restore is used.
+The [source-kit exporter](tools/resource_bundle.py) preserves identities/notices
+and refuses overwrite, links and Windows path aliases.
+
+Use the [original media](starter-assets/README.md) for blockouts/UI and its
+[Godot consumer](samples/asset-import/README.md) for actual import assertions.
+The [file-openable web example](examples/accessible-web/README.md) and
+[localization checker](tools/localization.py) demonstrate four local dictionaries,
+safe text and simple placeholder parity. The [minimal OCI layout](container-images/README.md)
+contains original Linux/amd64 code, not a Windows or distribution base image;
+its runtime validation has a separate explicit gate. Read each resource's actual
+limits before adapting it.

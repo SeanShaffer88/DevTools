@@ -764,6 +764,1264 @@
           "sizeBytes": 16814
         }
       ]
+    },
+    {
+      "id": "doctest",
+      "repository": "https://github.com/doctest/doctest",
+      "revision": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+      "versionScope": "2.5.0 header macros; pinned source",
+      "capturedUtc": "2026-11-28T21:39:58.091657+00:00",
+      "license": "MIT",
+      "attribution": "doctest/doctest contributors; retain embedded copyright and license notices",
+      "modified": false,
+      "verification": "Exact upstream bytes, sizes and SHA-256 retained; no source code executed during acquisition. Header-only C++ test framework; compile consumer explicitly; no compiler or SDK included.",
+      "files": [
+        {
+          "path": "development/vendor/doctest/LICENSE.txt",
+          "upstreamPath": "LICENSE.txt",
+          "url": "https://raw.githubusercontent.com/doctest/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/LICENSE.txt",
+          "sha256": "0fe0b331fa1513dcce8604ff1fa925f32d1cea17d8aeb1c2471fad40d291adc5",
+          "sizeBytes": 1086
+        },
+        {
+          "path": "development/vendor/doctest/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/doctest/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/README.md",
+          "sha256": "61e28aed422b343ebbae519af18c4a0da67fda850a463b3801cc83ae8cd77982",
+          "sizeBytes": 9315
+        },
+        {
+          "path": "development/vendor/doctest/doc/markdown/tutorial.md",
+          "upstreamPath": "doc/markdown/tutorial.md",
+          "url": "https://raw.githubusercontent.com/doctest/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/doc/markdown/tutorial.md",
+          "sha256": "1614609f639e023d4013becd0160de5acc269c35855b6d910aa2f8f5cad1b400",
+          "sizeBytes": 11486
+        },
+        {
+          "path": "development/vendor/doctest/doctest/doctest.h",
+          "upstreamPath": "doctest/doctest.h",
+          "url": "https://raw.githubusercontent.com/doctest/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/doctest/doctest.h",
+          "sha256": "a58efc9446d70ddd5dd3b7724ebb8742882860f36f46da64d62993b02911fb6f",
+          "sizeBytes": 363071
+        }
+      ]
+    },
+    {
+      "id": "cjson",
+      "repository": "https://github.com/DaveGamble/cJSON",
+      "revision": "6d9f2443ab071f86e5d9b43025a40929ec41c46c",
+      "versionScope": "1.7.19 header macros; pinned commit may include later fixes",
+      "capturedUtc": "2026-11-28T21:39:58.091657+00:00",
+      "license": "MIT",
+      "attribution": "DaveGamble/cJSON contributors; retain embedded copyright and license notices",
+      "modified": false,
+      "verification": "Exact upstream bytes, sizes and SHA-256 retained; no source code executed during acquisition. Complete cJSON core C source/header; external build systems and upstream test dependencies not mirrored.",
+      "files": [
+        {
+          "path": "development/vendor/cjson/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/DaveGamble/cJSON/6d9f2443ab071f86e5d9b43025a40929ec41c46c/LICENSE",
+          "sha256": "a36dda207c36db5818729c54e7ad4e8b0c6fba847491ba64f372c1a2037b6d5c",
+          "sizeBytes": 1084
+        },
+        {
+          "path": "development/vendor/cjson/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/DaveGamble/cJSON/6d9f2443ab071f86e5d9b43025a40929ec41c46c/README.md",
+          "sha256": "a3947fea0e24b4069f93a5379e2fb3103b48c339c1dd4368f714469fa8da4904",
+          "sizeBytes": 27630
+        },
+        {
+          "path": "development/vendor/cjson/cJSON.c",
+          "upstreamPath": "cJSON.c",
+          "url": "https://raw.githubusercontent.com/DaveGamble/cJSON/6d9f2443ab071f86e5d9b43025a40929ec41c46c/cJSON.c",
+          "sha256": "607e756460fa0de37d20a7a9181f2de29c97bfb7ce5a0e6c2f548243836cd852",
+          "sizeBytes": 80692
+        },
+        {
+          "path": "development/vendor/cjson/cJSON.h",
+          "upstreamPath": "cJSON.h",
+          "url": "https://raw.githubusercontent.com/DaveGamble/cJSON/6d9f2443ab071f86e5d9b43025a40929ec41c46c/cJSON.h",
+          "sha256": "25b0145150d500498e4d209cec69c18c42cf818bffcc54690be3b895a2a16dee",
+          "sizeBytes": 16394
+        }
+      ]
+    },
+    {
+      "id": "uthash",
+      "repository": "https://github.com/troydhanson/uthash",
+      "revision": "a49bed0b4abb7dff16c73906dcdc8a9718d582d2",
+      "versionScope": "2.4.0 header macro",
+      "capturedUtc": "2026-11-28T21:39:58.091657+00:00",
+      "license": "BSD-1-Clause",
+      "attribution": "troydhanson/uthash contributors; retain embedded copyright and license notices",
+      "modified": false,
+      "verification": "Exact upstream bytes, sizes and SHA-256 retained; no source code executed during acquisition. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "files": [
+        {
+          "path": "development/vendor/uthash/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/LICENSE",
+          "sha256": "40f48f89e1d0095bf1c5fb4d00affd74959c3ff77463b672cf7fac547d1d6465",
+          "sizeBytes": 1139
+        },
+        {
+          "path": "development/vendor/uthash/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/README.md",
+          "sha256": "1d1d80836b3789e2f165b39b541bd28fc14b6624ad388af23840b710bc23cac0",
+          "sizeBytes": 375
+        },
+        {
+          "path": "development/vendor/uthash/doc/userguide.txt",
+          "upstreamPath": "doc/userguide.txt",
+          "url": "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/doc/userguide.txt",
+          "sha256": "a605a5bef028b76274ef34a22ed4dbfaa2057a1f79b08b1b8e074115eebbd2a0",
+          "sizeBytes": 75092
+        },
+        {
+          "path": "development/vendor/uthash/src/utarray.h",
+          "upstreamPath": "src/utarray.h",
+          "url": "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/src/utarray.h",
+          "sha256": "36a1f209ca75fa210b5ef8eeca66f656a1d6981c9d3c64cd61141baedb9e3c94",
+          "sizeBytes": 13793
+        },
+        {
+          "path": "development/vendor/uthash/src/uthash.h",
+          "upstreamPath": "src/uthash.h",
+          "url": "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/src/uthash.h",
+          "sha256": "1636295b3b97fe8b7b76677bba2de782b0daef5d5f0fa26c471d39967c505d3b",
+          "sizeBytes": 73749
+        },
+        {
+          "path": "development/vendor/uthash/src/utlist.h",
+          "upstreamPath": "src/utlist.h",
+          "url": "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/src/utlist.h",
+          "sha256": "6aa27f17f55e1126ce2fe2fff58eef48993cff98ffc88871f2394e9fe36aabdb",
+          "sizeBytes": 92255
+        },
+        {
+          "path": "development/vendor/uthash/src/utstring.h",
+          "upstreamPath": "src/utstring.h",
+          "url": "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/src/utstring.h",
+          "sha256": "bfb85b00cc7042d5ecffc82409347b205768f3e8376ea6506c6b85c16421a4a5",
+          "sizeBytes": 12248
+        }
+      ]
+    },
+    {
+      "id": "qoi",
+      "repository": "https://github.com/phoboslab/qoi",
+      "revision": "ffb2d2cb74a1de60819b21b939f7209aa53e91c1",
+      "versionScope": "QOI format/codec pinned source",
+      "capturedUtc": "2026-11-28T21:39:58.091657+00:00",
+      "license": "MIT",
+      "attribution": "phoboslab/qoi contributors; retain embedded copyright and license notices",
+      "modified": false,
+      "verification": "Exact upstream bytes, sizes and SHA-256 retained; no source code executed during acquisition. Complete QOI single-header codec; implement QOI_IMPLEMENTATION in one translation unit; no media dataset mirrored.",
+      "files": [
+        {
+          "path": "development/vendor/qoi/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/phoboslab/qoi/ffb2d2cb74a1de60819b21b939f7209aa53e91c1/LICENSE",
+          "sha256": "0caf25d92ae0e7e12107e144a86782ccaad37ddaa3ee51e86e193c7db9ed1487",
+          "sizeBytes": 1075
+        },
+        {
+          "path": "development/vendor/qoi/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/phoboslab/qoi/ffb2d2cb74a1de60819b21b939f7209aa53e91c1/README.md",
+          "sha256": "69530d6c634c6bef6f8b774dfabe2e0fc4dc99e6cc6c6f902ba4acbd536c5bd8",
+          "sizeBytes": 14700
+        },
+        {
+          "path": "development/vendor/qoi/qoi.h",
+          "upstreamPath": "qoi.h",
+          "url": "https://raw.githubusercontent.com/phoboslab/qoi/ffb2d2cb74a1de60819b21b939f7209aa53e91c1/qoi.h",
+          "sha256": "7de6fca1a285b1c20d38f2723dec8b774eb9f144edb9710800a95feeea09375a",
+          "sizeBytes": 18326
+        }
+      ]
+    },
+    {
+      "id": "luaunit",
+      "repository": "https://github.com/bluebird75/luaunit",
+      "revision": "cd1311c20046a37cba76491d26bc7f748590ea17",
+      "versionScope": "3.5 module version",
+      "capturedUtc": "2026-11-28T21:39:58.091657+00:00",
+      "license": "BSD-2-Clause",
+      "attribution": "bluebird75/luaunit contributors; retain embedded copyright and license notices",
+      "modified": false,
+      "verification": "Exact upstream bytes, sizes and SHA-256 retained; no source code executed during acquisition. Standalone LuaUnit module; selected interpreter/version and actual test execution remain explicit prerequisites.",
+      "files": [
+        {
+          "path": "development/vendor/luaunit/LICENSE.txt",
+          "upstreamPath": "LICENSE.txt",
+          "url": "https://raw.githubusercontent.com/bluebird75/luaunit/cd1311c20046a37cba76491d26bc7f748590ea17/LICENSE.txt",
+          "sha256": "9a32cabfba5e46a9c3a55cdb4961afc83206d14345e537756f83362664c82265",
+          "sizeBytes": 1375
+        },
+        {
+          "path": "development/vendor/luaunit/README.rst",
+          "upstreamPath": "README.rst",
+          "url": "https://raw.githubusercontent.com/bluebird75/luaunit/cd1311c20046a37cba76491d26bc7f748590ea17/README.rst",
+          "sha256": "5d003b19c2e73495185f37e17b5086bf28e25309cb29d42a58324288924d33af",
+          "sizeBytes": 15329
+        },
+        {
+          "path": "development/vendor/luaunit/luaunit.lua",
+          "upstreamPath": "luaunit.lua",
+          "url": "https://raw.githubusercontent.com/bluebird75/luaunit/cd1311c20046a37cba76491d26bc7f748590ea17/luaunit.lua",
+          "sha256": "de796cac09f95af778870f8e9180426f62d76832e47694c6080eba7ffa920b0f",
+          "sizeBytes": 139091
+        }
+      ]
+    },
+    {
+      "id": "libserialize",
+      "repository": "https://github.com/rossnichols/LibSerialize",
+      "revision": "aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5",
+      "versionScope": "LibSerialize API minor 7; serialization1/deserialization2",
+      "capturedUtc": "2026-11-28T21:39:58.091657+00:00",
+      "license": "MIT",
+      "attribution": "rossnichols/LibSerialize contributors; retain embedded copyright and license notices",
+      "modified": false,
+      "verification": "Exact upstream bytes, sizes and SHA-256 retained; no source code executed during acquisition. Complete serialization implementation plus addon metadata; optional LibStub/WoW environment integration requires consumer inspection; not a live-client qualification.",
+      "files": [
+        {
+          "path": "development/vendor/libserialize/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/rossnichols/LibSerialize/aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5/LICENSE",
+          "sha256": "20dfddf4b7b254dc9048734b9cf67658769299189cd0a53b3c638eafd4c0da06",
+          "sizeBytes": 1069
+        },
+        {
+          "path": "development/vendor/libserialize/LibSerialize.lua",
+          "upstreamPath": "LibSerialize.lua",
+          "url": "https://raw.githubusercontent.com/rossnichols/LibSerialize/aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5/LibSerialize.lua",
+          "sha256": "5aa318ac8f511094a0e0f6437941754528a109fe4c3c307433b7451b3ccf8b4a",
+          "sizeBytes": 75914
+        },
+        {
+          "path": "development/vendor/libserialize/LibSerialize.toc",
+          "upstreamPath": "LibSerialize.toc",
+          "url": "https://raw.githubusercontent.com/rossnichols/LibSerialize/aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5/LibSerialize.toc",
+          "sha256": "45e6ba456a9ff6e05dc5f25b2174f49f7011db6ee97560147faf9906bddb0766",
+          "sizeBytes": 261
+        },
+        {
+          "path": "development/vendor/libserialize/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/rossnichols/LibSerialize/aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5/README.md",
+          "sha256": "9c654dce31091b24ffd70e3bc1420b92522dce0ac90f8840f0d4ad32eb84e990",
+          "sizeBytes": 22308
+        }
+      ]
+    },
+    {
+      "id": "libdeflate",
+      "repository": "https://github.com/SafeteeWoW/LibDeflate",
+      "revision": "afc3b78d12fb3bcfa6b21e5332031ad3d7572e19",
+      "versionScope": "1.0.2-release module version",
+      "capturedUtc": "2026-11-28T21:39:58.091657+00:00",
+      "license": "Zlib",
+      "attribution": "SafeteeWoW/LibDeflate contributors; retain embedded copyright and license notices",
+      "modified": false,
+      "verification": "Exact upstream bytes, sizes and SHA-256 retained; no source code executed during acquisition. Complete pure-Lua compression module; interpreter and optional WoW/LibStub context are not bundled by this source subset.",
+      "files": [
+        {
+          "path": "development/vendor/libdeflate/LICENSE.txt",
+          "upstreamPath": "LICENSE.txt",
+          "url": "https://raw.githubusercontent.com/SafeteeWoW/LibDeflate/afc3b78d12fb3bcfa6b21e5332031ad3d7572e19/LICENSE.txt",
+          "sha256": "07f118887f364847a7389185c703a1b0abf5a7f353d5cdc9da6a48c7f142bb16",
+          "sizeBytes": 859
+        },
+        {
+          "path": "development/vendor/libdeflate/LibDeflate.lua",
+          "upstreamPath": "LibDeflate.lua",
+          "url": "https://raw.githubusercontent.com/SafeteeWoW/LibDeflate/afc3b78d12fb3bcfa6b21e5332031ad3d7572e19/LibDeflate.lua",
+          "sha256": "880e396fbaac7dcf99d33fc706a7f129147f2910f8414a143f8dea57e327c06b",
+          "sizeBytes": 129887
+        },
+        {
+          "path": "development/vendor/libdeflate/LibDeflate.toc",
+          "upstreamPath": "LibDeflate.toc",
+          "url": "https://raw.githubusercontent.com/SafeteeWoW/LibDeflate/afc3b78d12fb3bcfa6b21e5332031ad3d7572e19/LibDeflate.toc",
+          "sha256": "9b7f877eb716283e4f4aecbf55735cc46abed732a336dce1183c251fe1d92ba2",
+          "sizeBytes": 436
+        },
+        {
+          "path": "development/vendor/libdeflate/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/SafeteeWoW/LibDeflate/afc3b78d12fb3bcfa6b21e5332031ad3d7572e19/README.md",
+          "sha256": "027490346145e893d454e27f73e5b8fc0693b83d762dcd2ece8086afff7a53d2",
+          "sizeBytes": 8153
+        }
+      ]
+    },
+    {
+      "id": "directxmath",
+      "repository": "https://github.com/microsoft/DirectXMath",
+      "revision": "6ac6a3c51d4d99237656f22486ae5177c14c565d",
+      "versionScope": "DIRECTX_MATH_VERSION 322",
+      "capturedUtc": "2026-11-28T21:39:58.091657+00:00",
+      "license": "MIT",
+      "attribution": "microsoft/DirectXMath contributors; retain embedded copyright and license notices",
+      "modified": false,
+      "verification": "Exact upstream bytes, sizes and SHA-256 retained; no source code executed during acquisition. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "files": [
+        {
+          "path": "development/vendor/directxmath/Inc/DirectXMath.h",
+          "upstreamPath": "Inc/DirectXMath.h",
+          "url": "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/Inc/DirectXMath.h",
+          "sha256": "93f58c35b6e814cb9547dbb29b95506a37346695438805c90456cda88583c013",
+          "sizeBytes": 143118
+        },
+        {
+          "path": "development/vendor/directxmath/Inc/DirectXMathConvert.inl",
+          "upstreamPath": "Inc/DirectXMathConvert.inl",
+          "url": "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/Inc/DirectXMathConvert.inl",
+          "sha256": "8ee0fa911b4fe9cfdff5f3d3106d8bc4d7b32e7766d66f952fb4d40ebffb73af",
+          "sizeBytes": 80356
+        },
+        {
+          "path": "development/vendor/directxmath/Inc/DirectXMathMatrix.inl",
+          "upstreamPath": "Inc/DirectXMathMatrix.inl",
+          "url": "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/Inc/DirectXMathMatrix.inl",
+          "sha256": "5eb39beb52057655e4b221c4fbf191f6d200463c138f6d51cd65f7219a489255",
+          "sizeBytes": 134053
+        },
+        {
+          "path": "development/vendor/directxmath/Inc/DirectXMathMisc.inl",
+          "upstreamPath": "Inc/DirectXMathMisc.inl",
+          "url": "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/Inc/DirectXMathMisc.inl",
+          "sha256": "7d7d7bb333e4891fb39ced23ae26495714d51cc0a4199685025f38c89337cf5b",
+          "sizeBytes": 81244
+        },
+        {
+          "path": "development/vendor/directxmath/Inc/DirectXMathVector.inl",
+          "upstreamPath": "Inc/DirectXMathVector.inl",
+          "url": "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/Inc/DirectXMathVector.inl",
+          "sha256": "d2ed5bd4c4cc6a3b344ff8183df0fbba2dd11fcf0673a6dec0502d86ab438c82",
+          "sizeBytes": 547717
+        },
+        {
+          "path": "development/vendor/directxmath/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+          "sizeBytes": 1141
+        },
+        {
+          "path": "development/vendor/directxmath/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/README.md",
+          "sha256": "209fa95026e7f14ba03c70ea552db5e475e42d9d9663abedac9d572c2f15ae63",
+          "sizeBytes": 8494
+        }
+      ]
+    },
+    {
+      "id": "nlohmann-json",
+      "repository": "https://github.com/nlohmann/json",
+      "revision": "55f93686c01528224f448c19128836e7df245f72",
+      "versionScope": "v3.12.0",
+      "capturedUtc": "2026-11-28T21:39:58.091657+00:00",
+      "license": "MIT",
+      "attribution": "nlohmann/json contributors; retain embedded copyright and license notices",
+      "modified": false,
+      "verification": "Exact upstream bytes, sizes and SHA-256 retained; no source code executed during acquisition. Stable v3.12.0 amalgamated C++ header; full header closure in one file. Development HEAD not selected because it exceeds bounded library per-file limits; no build toolchain included.",
+      "files": [
+        {
+          "path": "development/vendor/nlohmann-json/LICENSE.MIT",
+          "upstreamPath": "LICENSE.MIT",
+          "url": "https://raw.githubusercontent.com/nlohmann/json/55f93686c01528224f448c19128836e7df245f72/LICENSE.MIT",
+          "sha256": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603",
+          "sizeBytes": 1076
+        },
+        {
+          "path": "development/vendor/nlohmann-json/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/nlohmann/json/55f93686c01528224f448c19128836e7df245f72/README.md",
+          "sha256": "b8c135d4a6d51d271be9623763a6b030255758951b5d05aea5cbdd0499c607f4",
+          "sizeBytes": 112682
+        },
+        {
+          "path": "development/vendor/nlohmann-json/single_include/nlohmann/json.hpp",
+          "upstreamPath": "single_include/nlohmann/json.hpp",
+          "url": "https://raw.githubusercontent.com/nlohmann/json/55f93686c01528224f448c19128836e7df245f72/single_include/nlohmann/json.hpp",
+          "sha256": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+          "sizeBytes": 953436
+        }
+      ]
+    },
+    {
+      "id": "openxr-headers",
+      "repository": "https://github.com/KhronosGroup/OpenXR-SDK",
+      "revision": "24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8",
+      "versionScope": "XR_CURRENT_API_VERSION 1.1.65",
+      "capturedUtc": "2026-11-28T21:41:44.318502+00:00",
+      "license": "Apache-2.0 OR MIT; COPYING.adoc CC-BY-4.0",
+      "attribution": "KhronosGroup/OpenXR-SDK authors/contributors; all embedded copyright and license notices retained",
+      "modified": false,
+      "verification": "Exact source bytes/size/hash retained. Official dated license pages are separately captured byte snapshots at their recorded URL/hash, not Git commit files. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "files": [
+        {
+          "path": "development/vendor/openxr-headers/COPYING.adoc",
+          "upstreamPath": "COPYING.adoc",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/COPYING.adoc",
+          "sha256": "2fd738273dace4314bea8935c4332026138a1d7f9ecb5e66a284ffaeef73818a",
+          "sizeBytes": 5475
+        },
+        {
+          "path": "development/vendor/openxr-headers/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "sizeBytes": 11358
+        },
+        {
+          "path": "development/vendor/openxr-headers/LICENSES/Apache-2.0.txt",
+          "upstreamPath": "LICENSES/Apache-2.0.txt",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/LICENSES/Apache-2.0.txt",
+          "sha256": "d3910dee6fe9fe134856d76268fe82adb1ade1ecf51b3568b7da6b94894b88f3",
+          "sizeBytes": 10283
+        },
+        {
+          "path": "development/vendor/openxr-headers/LICENSES/CC-BY-4.0.txt",
+          "upstreamPath": "LICENSES/CC-BY-4.0.txt",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/LICENSES/CC-BY-4.0.txt",
+          "sha256": "b89aeb7c2a164a0576786dd2a8b57f2fb628b23981f0a06bd77e2f99a9befa0f",
+          "sizeBytes": 16814
+        },
+        {
+          "path": "development/vendor/openxr-headers/LICENSES/MIT.txt",
+          "upstreamPath": "LICENSES/MIT.txt",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/LICENSES/MIT.txt",
+          "sha256": "8f25018489d6fe0dec34a352314c38dc146247b7de65735790f4398a92afa84b",
+          "sizeBytes": 1108
+        },
+        {
+          "path": "development/vendor/openxr-headers/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/README.md",
+          "sha256": "0fa9990da1a3d7e01a48211323fd07e66e81fa7f24d01f42cbb21a38e0fc9862",
+          "sizeBytes": 4371
+        },
+        {
+          "path": "development/vendor/openxr-headers/include/openxr/openxr.h",
+          "upstreamPath": "include/openxr/openxr.h",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/include/openxr/openxr.h",
+          "sha256": "183fce845edd297790082fd23b49f78f023be6438eb529ae59e2af5fbc6d8ee4",
+          "sizeBytes": 712477
+        },
+        {
+          "path": "development/vendor/openxr-headers/include/openxr/openxr_platform.h",
+          "upstreamPath": "include/openxr/openxr_platform.h",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/include/openxr/openxr_platform.h",
+          "sha256": "f17e6d752e0065ede9f2a4c8932155acff96462306a2468a67a6ad77484641d8",
+          "sizeBytes": 35203
+        },
+        {
+          "path": "development/vendor/openxr-headers/include/openxr/openxr_platform_defines.h",
+          "upstreamPath": "include/openxr/openxr_platform_defines.h",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/include/openxr/openxr_platform_defines.h",
+          "sha256": "a458ba5777415f2de518fdcdcc87fcf8651ba0468c9f69a101378672aad80946",
+          "sizeBytes": 3912
+        }
+      ]
+    },
+    {
+      "id": "android-architecture-data",
+      "repository": "https://github.com/android/architecture-samples",
+      "revision": "ee66e1526b84c026615df032c705842b7d2a521f",
+      "versionScope": "Pinned source; see verification limits",
+      "capturedUtc": "2026-11-28T21:41:44.318502+00:00",
+      "license": "Apache-2.0",
+      "attribution": "android/architecture-samples authors/contributors; all embedded copyright and license notices retained",
+      "modified": false,
+      "verification": "Exact source bytes/size/hash retained. Official dated license pages are separately captured byte snapshots at their recorded URL/hash, not Git commit files. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "files": [
+        {
+          "path": "development/vendor/android-architecture-data/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/LICENSE",
+          "sha256": "8515133bdb16915542581da1bce6e1344883d811b05f3bd159152e20b8825259",
+          "sizeBytes": 11361
+        },
+        {
+          "path": "development/vendor/android-architecture-data/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/README.md",
+          "sha256": "682b1d5bf9b74c3d8c56f8dc3bfe7327aa05cc7191220802cc6ecb1766e9f73f",
+          "sizeBytes": 3564
+        },
+        {
+          "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepository.kt",
+          "upstreamPath": "app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepository.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepository.kt",
+          "sha256": "8e03787673ec5f060f0071a43712e7b3156a9e6b16ac954840f8c05807fa8fbc",
+          "sizeBytes": 6888
+        },
+        {
+          "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/Task.kt",
+          "upstreamPath": "app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/Task.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/Task.kt",
+          "sha256": "65dac31af8cd9accd3bfc902e296a01d956f33b6f0659376314b7015dbe60791",
+          "sizeBytes": 1426
+        },
+        {
+          "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/TaskRepository.kt",
+          "upstreamPath": "app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/TaskRepository.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/TaskRepository.kt",
+          "sha256": "1dd016bd55edf08af2e130abb65a580f6662af3f62fc33b5051c89a53be77750",
+          "sizeBytes": 1464
+        },
+        {
+          "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/LocalTask.kt",
+          "upstreamPath": "app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/LocalTask.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/LocalTask.kt",
+          "sha256": "324229f1fe776faf8bff589c20a8cf23e4698584bd598b87a3a158d55c9ac270",
+          "sizeBytes": 1157
+        },
+        {
+          "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/TaskDao.kt",
+          "upstreamPath": "app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/TaskDao.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/TaskDao.kt",
+          "sha256": "04c59e0c67b9341ce5e3371086f378bacc88b3179d51c5b72d8767befaf5722c",
+          "sizeBytes": 2943
+        },
+        {
+          "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/ToDoDatabase.kt",
+          "upstreamPath": "app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/ToDoDatabase.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/ToDoDatabase.kt",
+          "sha256": "0048f7e14029a5c6f6a38c33ec567143cac0a70227718c98dfe551f34392d1b8",
+          "sizeBytes": 1051
+        },
+        {
+          "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/NetworkTask.kt",
+          "upstreamPath": "app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/NetworkTask.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/NetworkTask.kt",
+          "sha256": "33fd7ef907e6d5b19b7e004fd95afa065202df15be08ead17b453af13fce3e9e",
+          "sizeBytes": 1151
+        },
+        {
+          "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/TaskNetworkDataSource.kt",
+          "upstreamPath": "app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/TaskNetworkDataSource.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/TaskNetworkDataSource.kt",
+          "sha256": "df4d460da094c2d90e291689a86ff5b2d9f60d4e368434922c31b51a3ec03108",
+          "sizeBytes": 1782
+        },
+        {
+          "path": "development/vendor/android-architecture-data/app/src/test/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepositoryTest.kt",
+          "upstreamPath": "app/src/test/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepositoryTest.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/test/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepositoryTest.kt",
+          "sha256": "d4314065f52558e212ee3580c389f22ad6dacb61739ac079cbc4978318ab0fd3",
+          "sizeBytes": 10442
+        },
+        {
+          "path": "development/vendor/android-architecture-data/shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/FakeTaskRepository.kt",
+          "upstreamPath": "shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/FakeTaskRepository.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/FakeTaskRepository.kt",
+          "sha256": "2d1de349e4bf7dbe219e661afb6d0dd073efbb0f021bcc0c70483028b1420c36",
+          "sizeBytes": 4547
+        },
+        {
+          "path": "development/vendor/android-architecture-data/shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/FakeTaskDao.kt",
+          "upstreamPath": "shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/FakeTaskDao.kt",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/FakeTaskDao.kt",
+          "sha256": "3cbec1b9870fab7fb04584b7f99122affbba01d4fef2dd969ab00c7b21ea115c",
+          "sizeBytes": 2306
+        },
+        {
+          "path": "development/vendor/android-architecture-data/app/build.gradle.kts",
+          "upstreamPath": "app/build.gradle.kts",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/build.gradle.kts",
+          "sha256": "f97c61d9f8ebc48c4a4ce6327d974c61a6338a2e8481ce43a68901f9d2d23e70",
+          "sizeBytes": 7411
+        },
+        {
+          "path": "development/vendor/android-architecture-data/build.gradle.kts",
+          "upstreamPath": "build.gradle.kts",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/build.gradle.kts",
+          "sha256": "605701b11dede36f85bd1acd6f07af0164c223fe96fb19d4085e7964ebe115c6",
+          "sizeBytes": 921
+        },
+        {
+          "path": "development/vendor/android-architecture-data/gradle/libs.versions.toml",
+          "upstreamPath": "gradle/libs.versions.toml",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/gradle/libs.versions.toml",
+          "sha256": "70bebecfce9e75d8b71d07918d553b3ce8637d74392ef781e216879ef7464339",
+          "sizeBytes": 10798
+        },
+        {
+          "path": "development/vendor/android-architecture-data/gradle/wrapper/gradle-wrapper.properties",
+          "upstreamPath": "gradle/wrapper/gradle-wrapper.properties",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/gradle/wrapper/gradle-wrapper.properties",
+          "sha256": "dcb542328654fb670759f0cbf4710c873c585bbb52896f0c836b7b3c69d472ac",
+          "sizeBytes": 203
+        },
+        {
+          "path": "development/vendor/android-architecture-data/settings.gradle.kts",
+          "upstreamPath": "settings.gradle.kts",
+          "url": "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/settings.gradle.kts",
+          "sha256": "5ee0bb4b4067a4deb055a6de629e6cfc78ca94329b72fbf17fae55aeb1f0a36f",
+          "sizeBytes": 939
+        }
+      ]
+    },
+    {
+      "id": "openapi-spec",
+      "repository": "https://github.com/OAI/OpenAPI-Specification",
+      "revision": "4f86429f134f7e48b6351563549b4502fc69de52",
+      "versionScope": "OpenAPI 3.1.1 and 3.2.0",
+      "capturedUtc": "2026-11-28T21:41:44.318502+00:00",
+      "license": "Apache-2.0",
+      "attribution": "OAI/OpenAPI-Specification authors/contributors; all embedded copyright and license notices retained",
+      "modified": false,
+      "verification": "Exact source bytes/size/hash retained. Official dated license pages are separately captured byte snapshots at their recorded URL/hash, not Git commit files. Official OpenAPI 3.1.1 and 3.2.0 specifications; examples/links are source references. No code generator, API client package or schema validator is bundled.",
+      "files": [
+        {
+          "path": "development/vendor/openapi-spec/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/4f86429f134f7e48b6351563549b4502fc69de52/LICENSE",
+          "sha256": "4948367c65e1ce06690e2cadc6e86fce1a6a6db55ef874ce4b78c0f472ce5f13",
+          "sizeBytes": 11345
+        },
+        {
+          "path": "development/vendor/openapi-spec/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/4f86429f134f7e48b6351563549b4502fc69de52/README.md",
+          "sha256": "f82aa230dc9a2c4485b3bd289bf6be60220712036f605bdcba6221259e4b5449",
+          "sizeBytes": 5875
+        },
+        {
+          "path": "development/vendor/openapi-spec/versions/3.1.1.md",
+          "upstreamPath": "versions/3.1.1.md",
+          "url": "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/4f86429f134f7e48b6351563549b4502fc69de52/versions/3.1.1.md",
+          "sha256": "a612d2b72d422925616b2cabfa7acc0419ffaaf4b0eb42bfb11dc9b804f92749",
+          "sizeBytes": 212540
+        },
+        {
+          "path": "development/vendor/openapi-spec/versions/3.2.0.md",
+          "upstreamPath": "versions/3.2.0.md",
+          "url": "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/4f86429f134f7e48b6351563549b4502fc69de52/versions/3.2.0.md",
+          "sha256": "5282d73cdedf7019be39d58e4763ee3294cb0ecbbc336de1ffb1d7ae67850397",
+          "sizeBytes": 296276
+        }
+      ]
+    },
+    {
+      "id": "json-schema-spec",
+      "repository": "https://github.com/json-schema-org/json-schema-spec",
+      "revision": "6c537d36f4781f48c27015e7f2bddaf7bcac0308",
+      "versionScope": "Pinned source; see verification limits",
+      "capturedUtc": "2026-11-28T21:41:44.318502+00:00",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "attribution": "json-schema-org/json-schema-spec authors/contributors; all embedded copyright and license notices retained",
+      "modified": false,
+      "verification": "Exact source bytes/size/hash retained. Official dated license pages are separately captured byte snapshots at their recorded URL/hash, not Git commit files. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "files": [
+        {
+          "path": "development/vendor/json-schema-spec/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/LICENSE",
+          "sha256": "909b25a80d4945b21d3adb2fb17f90bf592e0274bdf117c069c088a8e44dc7b6",
+          "sizeBytes": 11739
+        },
+        {
+          "path": "development/vendor/json-schema-spec/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/README.md",
+          "sha256": "0382ac5c160459cef62dcfbac8736130ab59ad26d712d8fe64b8a3511fddc136",
+          "sizeBytes": 9721
+        },
+        {
+          "path": "development/vendor/json-schema-spec/specs/jsonschema-core.md",
+          "upstreamPath": "specs/jsonschema-core.md",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/specs/jsonschema-core.md",
+          "sha256": "c9b5b92f2bd34024fca10baed30a596cab48df162b808ddda060e69c86cfd73c",
+          "sizeBytes": 118565
+        },
+        {
+          "path": "development/vendor/json-schema-spec/specs/jsonschema-validation.md",
+          "upstreamPath": "specs/jsonschema-validation.md",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/specs/jsonschema-validation.md",
+          "sha256": "deef53c28a90bb5393abb7c818e2c7e86a7013cc5ee5cae6ca3e8b05d92ce3cf",
+          "sizeBytes": 39616
+        },
+        {
+          "path": "development/vendor/json-schema-spec/specs/meta/README.md",
+          "upstreamPath": "specs/meta/README.md",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/specs/meta/README.md",
+          "sha256": "f2f238e7e6e2e2d95774cd372c83af23cad2be47028c505fd7cbe04a2e2c674b",
+          "sizeBytes": 2043
+        },
+        {
+          "path": "development/vendor/json-schema-spec/specs/meta/meta.schema.json",
+          "upstreamPath": "specs/meta/meta.schema.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/specs/meta/meta.schema.json",
+          "sha256": "5d0e7f8c52553fd6c556d181bd70c4432797cdf08da1b56360fbdf9f66c21d6a",
+          "sizeBytes": 6957
+        }
+      ]
+    },
+    {
+      "id": "wai-aria-patterns",
+      "repository": "https://github.com/w3c/aria-practices",
+      "revision": "f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "versionScope": "Pinned WAI-ARIA Authoring Practices source",
+      "capturedUtc": "2026-11-28T21:41:44.318502+00:00",
+      "license": "W3C Software and Document License; see retained 2023 terms",
+      "attribution": "w3c/aria-practices authors/contributors; all embedded copyright and license notices retained",
+      "modified": false,
+      "verification": "Exact source bytes/size/hash retained. Official dated license pages are separately captured byte snapshots at their recorded URL/hash, not Git commit files. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "files": [
+        {
+          "path": "development/vendor/wai-aria-patterns/LICENSE.md",
+          "upstreamPath": "LICENSE.md",
+          "url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/LICENSE.md",
+          "sha256": "7519b8221b1bf98b4105477c2fec93323e97a1c9699b3856ec65f492e9076727",
+          "sizeBytes": 165
+        },
+        {
+          "path": "development/vendor/wai-aria-patterns/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/README.md",
+          "sha256": "60e9518c4dba41cdf4ea211b70ef707fdcd6423780f8732a923bf6383fb81efb",
+          "sizeBytes": 5991
+        },
+        {
+          "path": "development/vendor/wai-aria-patterns/W3C-Software-Document-2023.html",
+          "upstreamPath": "W3C-Software-Document-2023.html",
+          "url": "https://www.w3.org/copyright/software-license-2023/",
+          "sha256": "249178c0c4809e8b79368694dcb50d1cd768e13baac054bf74621af345b7cb42",
+          "sizeBytes": 26740
+        },
+        {
+          "path": "development/vendor/wai-aria-patterns/content/patterns/button/examples/css/button.css",
+          "upstreamPath": "content/patterns/button/examples/css/button.css",
+          "url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/button/examples/css/button.css",
+          "sha256": "741b391a30181951081edb5e6f91e78ee210773c191d4a85268d2a5fcde9a9a1",
+          "sizeBytes": 2687
+        },
+        {
+          "path": "development/vendor/wai-aria-patterns/content/patterns/button/examples/js/button.js",
+          "upstreamPath": "content/patterns/button/examples/js/button.js",
+          "url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/button/examples/js/button.js",
+          "sha256": "f71e2ac605bdc457aa03f68997f221d59e262b9ae39b9b11965ca4d54a4584db",
+          "sizeBytes": 3097
+        },
+        {
+          "path": "development/vendor/wai-aria-patterns/content/patterns/dialog-modal/dialog-modal-pattern.html",
+          "upstreamPath": "content/patterns/dialog-modal/dialog-modal-pattern.html",
+          "url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/dialog-modal/dialog-modal-pattern.html",
+          "sha256": "14ce04000352a8d8ee6cf2ec4419e1cf28a8d6648736a1cf6653d38bc24099e3",
+          "sizeBytes": 11000
+        },
+        {
+          "path": "development/vendor/wai-aria-patterns/content/patterns/dialog-modal/examples/css/dialog.css",
+          "upstreamPath": "content/patterns/dialog-modal/examples/css/dialog.css",
+          "url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/dialog-modal/examples/css/dialog.css",
+          "sha256": "dcd7c8e47e752cf6ad03682fb97f9347b1773b97137511839c81b2f10f1d36fc",
+          "sizeBytes": 2279
+        },
+        {
+          "path": "development/vendor/wai-aria-patterns/content/patterns/dialog-modal/examples/js/dialog.js",
+          "upstreamPath": "content/patterns/dialog-modal/examples/js/dialog.js",
+          "url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/dialog-modal/examples/js/dialog.js",
+          "sha256": "b02981c533f33c3447b31292733e06d54bf92a8335b3bc41b5f4dcd2c61a6126",
+          "sizeBytes": 10756
+        },
+        {
+          "path": "development/vendor/wai-aria-patterns/content/patterns/tabs/examples/css/tabs.css",
+          "upstreamPath": "content/patterns/tabs/examples/css/tabs.css",
+          "url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/tabs/examples/css/tabs.css",
+          "sha256": "88335e4cf3c790441dc4f79f235ae8718c86544e723f5327910c278d3c915b57",
+          "sizeBytes": 1429
+        },
+        {
+          "path": "development/vendor/wai-aria-patterns/content/patterns/tabs/examples/js/tabs-manual.js",
+          "upstreamPath": "content/patterns/tabs/examples/js/tabs-manual.js",
+          "url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/tabs/examples/js/tabs-manual.js",
+          "sha256": "546985d94acf58e5a393989ff53abbbe9130dde6ee5549ee442326fb9be300eb",
+          "sizeBytes": 3173
+        },
+        {
+          "path": "development/vendor/wai-aria-patterns/content/patterns/tabs/tabs-pattern.html",
+          "upstreamPath": "content/patterns/tabs/tabs-pattern.html",
+          "url": "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/tabs/tabs-pattern.html",
+          "sha256": "63b7ccff9b8b52c551d6ad769c97f3d05e6a6ee3b8f898a874a2f0a6270a7cf0",
+          "sizeBytes": 9681
+        }
+      ]
+    },
+    {
+      "id": "design-tokens",
+      "repository": "https://github.com/design-tokens/community-group",
+      "revision": "882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "versionScope": "2025.10",
+      "capturedUtc": "2026-11-28T21:41:44.318502+00:00",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "attribution": "design-tokens/community-group authors/contributors; all embedded copyright and license notices retained",
+      "modified": false,
+      "verification": "Exact source bytes/size/hash retained. Official dated license pages are separately captured byte snapshots at their recorded URL/hash, not Git commit files. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "files": [
+        {
+          "path": "development/vendor/design-tokens/LICENSE.md",
+          "upstreamPath": "LICENSE.md",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/LICENSE.md",
+          "sha256": "bf4cbbb7857eed7a71daf931386435bddf72a261610faa6a50c2e8016a8a028d",
+          "sizeBytes": 453
+        },
+        {
+          "path": "development/vendor/design-tokens/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/README.md",
+          "sha256": "5edea1bae93fab3182528ae39e99be56ace940c4bf18fc7d528e894619b4c7fa",
+          "sizeBytes": 6132
+        },
+        {
+          "path": "development/vendor/design-tokens/W3C-BSD-2008.html",
+          "upstreamPath": "W3C-BSD-2008.html",
+          "url": "https://www.w3.org/copyright/3-clause-bsd-license-2008/",
+          "sha256": "c0094ffecc0301ffe890e0442dcb623b0d6907baf289230978fff9eafbd03276",
+          "sizeBytes": 25687
+        },
+        {
+          "path": "development/vendor/design-tokens/W3C-Software-Document-2015.html",
+          "upstreamPath": "W3C-Software-Document-2015.html",
+          "url": "https://www.w3.org/copyright/software-license-2015/",
+          "sha256": "ba6ea10efa05afc04565c8237ec18585b59bf1eba836ff86a692808a6c55e60b",
+          "sizeBytes": 27110
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/CONTRIBUTING.md",
+          "upstreamPath": "schemas/CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/CONTRIBUTING.md",
+          "sha256": "d3712280e036bd497e2d11a2b64c34c72ee32850f4408db46acde07e323db399",
+          "sizeBytes": 3098
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/README.md",
+          "upstreamPath": "schemas/README.md",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/README.md",
+          "sha256": "841e4093a494d5f84a5e3307b5b8046794fb35e975f6f63350517af399688f62",
+          "sizeBytes": 2222
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/schemas.config.json",
+          "upstreamPath": "schemas/schemas.config.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/schemas.config.json",
+          "sha256": "68fa8f3eff07fbc7bf7daa4ab766e32058519dc123aa8c2847ce4009e4e540a1",
+          "sizeBytes": 500
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format.json",
+          "upstreamPath": "schemas/src/2025.10/format.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format.json",
+          "sha256": "7f40fe678340b756e6464a0c20facfc29fe6ff055a202249132cc14eeafc7678",
+          "sizeBytes": 3529
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/group.json",
+          "upstreamPath": "schemas/src/2025.10/format/group.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/group.json",
+          "sha256": "bff8d3b46f005fad4f78b50d41fde3b2fb7303c9d246d03d3691d73112654562",
+          "sizeBytes": 1834
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/groupOrToken.json",
+          "upstreamPath": "schemas/src/2025.10/format/groupOrToken.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/groupOrToken.json",
+          "sha256": "48f80d667161e61ffd12c26aab214cc994d866be9ee21b0ce1a806e02ef44ab4",
+          "sizeBytes": 552
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/token.json",
+          "upstreamPath": "schemas/src/2025.10/format/token.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/token.json",
+          "sha256": "e42d903f33dd57e875bb8eef67b7401891ae50f7a22d96feb2929b795f7fef65",
+          "sizeBytes": 11845
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/tokenType.json",
+          "upstreamPath": "schemas/src/2025.10/format/tokenType.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/tokenType.json",
+          "sha256": "fcc4672f4fb0346cf872f6924d8fb622609f880b5f22885a5f6c543ce6aa5794",
+          "sizeBytes": 471
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/border.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/border.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/border.json",
+          "sha256": "d316b38fbb9f7657d8ba49e0d62661c1d8159a88661af87e40fc372a12953c4e",
+          "sizeBytes": 1397
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/color.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/color.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/color.json",
+          "sha256": "b721abec749fb2206cc397722861cce4f109f57d7433d2089021eaf0ce5fd501",
+          "sizeBytes": 15823
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/cubicBezier.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/cubicBezier.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/cubicBezier.json",
+          "sha256": "b99b9896fbb99fc60f0e8ddbd82b2368cb3250b10accc7008966d5d0826b9831",
+          "sizeBytes": 1792
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/dimension.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/dimension.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/dimension.json",
+          "sha256": "90e6fc121a7e7cb6697959172f93b5be05397124b6eb736ee281397e61f0e869",
+          "sizeBytes": 1228
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/duration.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/duration.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/duration.json",
+          "sha256": "ff8490104550b44258a744901b4ba24bb36a5a1761c893bbefca785d1db1c07f",
+          "sizeBytes": 1112
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/fontFamily.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/fontFamily.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/fontFamily.json",
+          "sha256": "6f8082ae06eab783f4cc2790cae259488b6b3c8677ee4b660543593b5e16e173",
+          "sizeBytes": 1099
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/fontWeight.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/fontWeight.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/fontWeight.json",
+          "sha256": "ff4e05a302e2e1bdd92abc2dc4b7bd3803a4ff4d3f3d47df36603c1aeae816e2",
+          "sizeBytes": 1010
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/gradient.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/gradient.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/gradient.json",
+          "sha256": "77acff5dbf54c009a5d32d3c209c79797ef0212f7bfb9485cedd910b2cd9a603",
+          "sizeBytes": 1606
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/number.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/number.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/number.json",
+          "sha256": "a8c0074125f0833e1cce1db28582b4d3974e1ea234bd5efbf122ca107aaa079d",
+          "sizeBytes": 367
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/shadow.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/shadow.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/shadow.json",
+          "sha256": "006827759f277106f5c2a2324f0fb597febeb8be01dbe9195d28595138f63b50",
+          "sizeBytes": 3448
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/strokeStyle.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/strokeStyle.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/strokeStyle.json",
+          "sha256": "eee4c04cae1104853c8fd5eb742f68feadfc07d8c0204f6b19f477055c356214",
+          "sizeBytes": 1974
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/transition.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/transition.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/transition.json",
+          "sha256": "77fcef3a44f7d817456f12cceed7c5e324a1be418f68b050e522efafd4c76c8d",
+          "sizeBytes": 1497
+        },
+        {
+          "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/typography.json",
+          "upstreamPath": "schemas/src/2025.10/format/values/typography.json",
+          "url": "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/typography.json",
+          "sha256": "991bb82c54166a8fba7a7d521f40e0a109fc5bdd3f5b33e2856df7669de89307",
+          "sizeBytes": 2272
+        }
+      ]
+    },
+    {
+      "id": "json-schema-2020-12",
+      "repository": "https://github.com/json-schema-org/json-schema-spec",
+      "revision": "601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "versionScope": "Draft 2020-12",
+      "licenseClarificationRevision": "51326f80900357fe3069beb4f5f575db24c1b9a7",
+      "licenseClarificationUrl": "https://github.com/json-schema-org/json-schema-spec/commit/51326f80900357fe3069beb4f5f575db24c1b9a7",
+      "capturedUtc": "2026-11-28T21:44:29.502739+00:00",
+      "license": "BSD-3-Clause OR AFL-3.0 (historical terms clarified upstream)",
+      "attribution": "JSON Schema Specification Authors; retain source README and full upstream license terms",
+      "modified": false,
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "files": [
+        {
+          "path": "development/vendor/json-schema-2020-12/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/README.md",
+          "sha256": "54848e8b5b5932577091349eef76cc567be48d31f760c184bb364be0c758477b",
+          "sizeBytes": 6121
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/schema.json",
+          "upstreamPath": "schema.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/schema.json",
+          "sha256": "41da76f5afb7ce062d248f762463a92f7ca47e4e0f905b224ba6afeef91ded0f",
+          "sizeBytes": 2452
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/meta/core.json",
+          "upstreamPath": "meta/core.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/core.json",
+          "sha256": "21f79d143fab1f180245c331e5657057045b36794d41fe151e6e4fed65035299",
+          "sizeBytes": 1471
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/meta/applicator.json",
+          "upstreamPath": "meta/applicator.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/applicator.json",
+          "sha256": "bf273b26f9f735b93ece78f2b61b36676e1d122ce78ab37ad5a2e45dfa1ca2b1",
+          "sizeBytes": 1560
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/meta/unevaluated.json",
+          "upstreamPath": "meta/unevaluated.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/unevaluated.json",
+          "sha256": "fc99f32188da41689a9382af174dd42e8b255e4374965c157b8286556b4ab2bc",
+          "sizeBytes": 406
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/meta/validation.json",
+          "upstreamPath": "meta/validation.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/validation.json",
+          "sha256": "e921c5b79264d3689af01c1af1ffdf692e09f1c45df90a0f08eb7288c9acdeab",
+          "sizeBytes": 2735
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/meta/meta-data.json",
+          "upstreamPath": "meta/meta-data.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/meta-data.json",
+          "sha256": "c664d438a84d58889c8edecd248ce2f945a4bc0e3b087323b11303dc136abfbe",
+          "sizeBytes": 794
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/meta/format-annotation.json",
+          "upstreamPath": "meta/format-annotation.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/format-annotation.json",
+          "sha256": "5c79404f831dd905c0f40fefac7c6f3e51bf3729b4a876a5c2020178d97f3bcc",
+          "sizeBytes": 342
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/meta/format-assertion.json",
+          "upstreamPath": "meta/format-assertion.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/format-assertion.json",
+          "sha256": "6a5a8e13c605e3eff51f9bf8da18078880d81ff1634e391760ccc2e16ee2146f",
+          "sizeBytes": 340
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/meta/content.json",
+          "upstreamPath": "meta/content.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/content.json",
+          "sha256": "a10456605b2b5bb12a1b4dcfc0300f02f54d3e8bb3646bed7724583866627682",
+          "sizeBytes": 423
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/output/schema.json",
+          "upstreamPath": "output/schema.json",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/output/schema.json",
+          "sha256": "50d74de4f87de12e14d0ce45ad39343896bd2ebb6199047ef82c09ca11499249",
+          "sizeBytes": 2399
+        },
+        {
+          "path": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/51326f80900357fe3069beb4f5f575db24c1b9a7/LICENSE",
+          "sha256": "909b25a80d4945b21d3adb2fb17f90bf592e0274bdf117c069c088a8e44dc7b6",
+          "sizeBytes": 11739
+        }
+      ]
+    },
+    {
+      "id": "oci-image-spec",
+      "repository": "https://github.com/opencontainers/image-spec",
+      "revision": "147f9c13cedb47a0c4d9a11a222961073d585877",
+      "versionScope": "v1.1.1",
+      "capturedUtc": "2026-11-28T21:49:39.006611+00:00",
+      "license": "Apache-2.0",
+      "attribution": "Open Container Initiative contributors; original notices retained",
+      "modified": false,
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "files": [
+        {
+          "path": "development/vendor/oci-image-spec/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/LICENSE",
+          "sha256": "b0a3f39513927db306adabea11d14c23f079d4febcea241d123a68d1a0d45418",
+          "sizeBytes": 10767
+        },
+        {
+          "path": "development/vendor/oci-image-spec/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/README.md",
+          "sha256": "3e104c2dc2032ca367461f50f213adca7ef77530ed53785519065a7a674ac4d5",
+          "sizeBytes": 7357
+        },
+        {
+          "path": "development/vendor/oci-image-spec/config.md",
+          "upstreamPath": "config.md",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/config.md",
+          "sha256": "0504e056297a41dd14cf2ec276d53fab4321d2b08a3e7fd98b2f87792f3f0a57",
+          "sizeBytes": 15479
+        },
+        {
+          "path": "development/vendor/oci-image-spec/descriptor.md",
+          "upstreamPath": "descriptor.md",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/descriptor.md",
+          "sha256": "89399b5ffabfeb9688b66de9afcf08b60691710d94d0f5b061cb30e6fbc75428",
+          "sizeBytes": 12152
+        },
+        {
+          "path": "development/vendor/oci-image-spec/image-index.md",
+          "upstreamPath": "image-index.md",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/image-index.md",
+          "sha256": "abbd4ecefe1d85588ae98393600a20b618cc190d630bb534d596c9a642584bf9",
+          "sizeBytes": 8289
+        },
+        {
+          "path": "development/vendor/oci-image-spec/image-layout.md",
+          "upstreamPath": "image-layout.md",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/image-layout.md",
+          "sha256": "1acffaec92b011010edc14264ffc772d0699d8917dfcda6f7f824e16823e2d0c",
+          "sizeBytes": 8783
+        },
+        {
+          "path": "development/vendor/oci-image-spec/layer.md",
+          "upstreamPath": "layer.md",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/layer.md",
+          "sha256": "5d65842c37a770fdd7e76993facea8c3e7256a0c0241ca38884dd52f67fb3e0f",
+          "sizeBytes": 15214
+        },
+        {
+          "path": "development/vendor/oci-image-spec/manifest.md",
+          "upstreamPath": "manifest.md",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/manifest.md",
+          "sha256": "fc35d252c5cc192ce972bbd52b560184ba427a8a374107fc5cdd7442034cd867",
+          "sizeBytes": 14010
+        },
+        {
+          "path": "development/vendor/oci-image-spec/schema/config-schema.json",
+          "upstreamPath": "schema/config-schema.json",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/config-schema.json",
+          "sha256": "089fcf3cf65a378873ffd5bdf450098de95a0a52def0ef41a57ae33275654ba8",
+          "sizeBytes": 3033
+        },
+        {
+          "path": "development/vendor/oci-image-spec/schema/content-descriptor.json",
+          "upstreamPath": "schema/content-descriptor.json",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/content-descriptor.json",
+          "sha256": "d7838a1fd129ff35f2d6461bfd8424e783c1e0185473d2547c09f2d5e8bb4ad4",
+          "sizeBytes": 1374
+        },
+        {
+          "path": "development/vendor/oci-image-spec/schema/defs-descriptor.json",
+          "upstreamPath": "schema/defs-descriptor.json",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/defs-descriptor.json",
+          "sha256": "00d6be02b7a6661c5e7e8e50afa0a2926a092f4ba8ecedb5d8c29a4b372a927b",
+          "sizeBytes": 844
+        },
+        {
+          "path": "development/vendor/oci-image-spec/schema/defs.json",
+          "upstreamPath": "schema/defs.json",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/defs.json",
+          "sha256": "23b4abe55230e4bc7f521dc08e5261e9f1aece585059d6581300e9c56eb1420e",
+          "sizeBytes": 1777
+        },
+        {
+          "path": "development/vendor/oci-image-spec/schema/image-index-schema.json",
+          "upstreamPath": "schema/image-index-schema.json",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/image-index-schema.json",
+          "sha256": "1a4641a610933fac77db9af7a83664d54883efac180f8867efd0497048e1a82e",
+          "sizeBytes": 3367
+        },
+        {
+          "path": "development/vendor/oci-image-spec/schema/image-layout-schema.json",
+          "upstreamPath": "schema/image-layout-schema.json",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/image-layout-schema.json",
+          "sha256": "272dbf81baeb72c105298b6d56553de68b4aee676efff5a44d171f0761395545",
+          "sizeBytes": 439
+        },
+        {
+          "path": "development/vendor/oci-image-spec/schema/image-manifest-schema.json",
+          "upstreamPath": "schema/image-manifest-schema.json",
+          "url": "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/image-manifest-schema.json",
+          "sha256": "040ba9c116f1013175f5be6eb2620d87ca98cd90edc74548ee98ee89394aa4a2",
+          "sizeBytes": 1295
+        }
+      ]
+    },
+    {
+      "id": "stb",
+      "repository": "https://github.com/nothings/stb",
+      "revision": "6b5799bae8a1fe3792691ef4b72ae26434c3e799",
+      "versionScope": "Pinned stb_image/stb_truetype/stb_rect_pack source",
+      "capturedUtc": "2026-11-28T21:58:40.059858+00:00",
+      "license": "MIT OR Unlicense; MIT option selected for this collection",
+      "attribution": "Sean Barrett and contributors; retain full individual header notices and LICENSE",
+      "modified": false,
+      "verification": "Selected complete single-header image decode, font rasterization and rectangle-pack implementations; optional implementation macros must be selected by the consuming project. MIT option retained. Upstream prohibits AI-generated submissions/contributions to their repository; that contribution policy is preserved as data and no upstream submission is made. These source snapshots are not a parser security or runtime qualification.",
+      "files": [
+        {
+          "path": "development/vendor/stb/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/LICENSE",
+          "sha256": "eb36e45c704dd0b59730115523e089b051852625b4db0a6fe76c991900af20e7",
+          "sizeBytes": 2588
+        },
+        {
+          "path": "development/vendor/stb/README.md",
+          "upstreamPath": "README.md",
+          "url": "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/README.md",
+          "sha256": "813443473fa26851bad4971050b977da611e250a93f8924388871186f28c1fa3",
+          "sizeBytes": 9225
+        },
+        {
+          "path": "development/vendor/stb/CONTRIBUTING.md",
+          "upstreamPath": "CONTRIBUTING.md",
+          "url": "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/CONTRIBUTING.md",
+          "sha256": "cce9293b2cbf9ac6798a24d87cb0ef3141eed8ea1cc23fad7d84d9716d5a0ee0",
+          "sizeBytes": 2186
+        },
+        {
+          "path": "development/vendor/stb/.NO_AI/README.md",
+          "upstreamPath": ".NO_AI/README.md",
+          "url": "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/.NO_AI/README.md",
+          "sha256": "5a098fe346bf8bc2e773e3261e89bd2a02a561be750e7f49f3793876ca22c9ae",
+          "sizeBytes": 81
+        },
+        {
+          "path": "development/vendor/stb/stb_image.h",
+          "upstreamPath": "stb_image.h",
+          "url": "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/stb_image.h",
+          "sha256": "dfc2aadda6295f67f677587773f25e5bf8c8ad427ed0db7c518525c91e72e020",
+          "sizeBytes": 278442
+        },
+        {
+          "path": "development/vendor/stb/stb_rect_pack.h",
+          "upstreamPath": "stb_rect_pack.h",
+          "url": "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/stb_rect_pack.h",
+          "sha256": "cc13ffb3eee8b07b82274a16481007ee1f8c852203a89ab41a3ab8a4a9e32db9",
+          "sizeBytes": 20331
+        },
+        {
+          "path": "development/vendor/stb/stb_truetype.h",
+          "upstreamPath": "stb_truetype.h",
+          "url": "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/stb_truetype.h",
+          "sha256": "428cfe93520f2aed5e413a220b0db5bba5b17e2ebe5a64e4a8efa9eeeb67ec5f",
+          "sizeBytes": 209182
+        }
+      ]
     }
   ]
 }

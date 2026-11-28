@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "219e41297287b6ac086e6d60e0623b40fffa27b1695db851ff425213bd6d1001",
+  "catalogSha256": "c049661001f86641ebac4246a2b80d7ef1639739269952c14769491fc5556d89",
   "files": [
     {
       "id": "windows-windows-md",
@@ -537,8 +537,8 @@
     {
       "id": "resource-pack-development-resources-coverage-json",
       "path": "development/resources/coverage.json",
-      "sizeBytes": 33627,
-      "sha256": "123cdbab636722803a4bf76f5889e62b61ddf6c1b63954427fe8cf6bf16dec15",
+      "sizeBytes": 40538,
+      "sha256": "a31d93fbea3e5176f84516e7a97d7f19921b09780027b6e6ef0ee684c844c317",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -551,8 +551,8 @@
     {
       "id": "resource-pack-development-resources-readme-md",
       "path": "development/resources/README.md",
-      "sizeBytes": 1042,
-      "sha256": "5f24e73d8bdadb73ca0c0fa363c6b0e75a5dbe39ad3664935da0b6b17c385227",
+      "sizeBytes": 1592,
+      "sha256": "f5695f3b44b23087c0feaaaaa2affc57bb1f4a495bd319e3fa1cd5d33474357f",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -798,6 +798,174 @@
       "path": "development/samples/godot-physics/README.md",
       "sizeBytes": 3499,
       "sha256": "aa0e5ad5b2f11e84cc3b4114e8115c627c8f5ca3fec66ce5e8390250afb4f92e",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "dependency-source-bundler",
+      "path": "development/tools/resource_bundle.py",
+      "sizeBytes": 7030,
+      "sha256": "8879d02c9b72179ea7f5ee0f4c73282b74427fa5b188fe2cf1d33a0499fae115",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "offline-native-kit",
+      "path": "development/samples/native-dependencies/README.md",
+      "sizeBytes": 3140,
+      "sha256": "e10d282837f0bed92aadbf1b592c2f839fefbdf2de7aa025522233f94f2145d9",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "offline-native-kit-project",
+      "path": "development/samples/native-dependencies/CMakeLists.txt",
+      "sizeBytes": 954,
+      "sha256": "09033bae70a3f15726f4e40bf5af5637ccca7cea60afe8ae32af192d59abc9db",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "offline-native-kit-example",
+      "path": "development/samples/native-dependencies/consumer.cpp",
+      "sizeBytes": 2736,
+      "sha256": "82d99fdc98e35e8613b83f6bc9cfaba119623aa99b09c4cec4ced3f7838dd28d",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "offline-lua-kit",
+      "path": "development/samples/lua-dependencies/README.md",
+      "sizeBytes": 1441,
+      "sha256": "a54c6cda30922ba769d226e39851cb3e4eb8b1429bfb1b43a88970d06c1efead",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "offline-lua-kit-example",
+      "path": "development/samples/lua-dependencies/consumer.lua",
+      "sizeBytes": 1792,
+      "sha256": "e26f746b3ab1fdf859cf0fdc86ecd6ae0a6f388c5b624c1ff82b92deb5d2b6c0",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "offline-kits-build",
+      "path": "development/samples/Build-DependencyKits.ps1",
+      "sizeBytes": 3827,
+      "sha256": "b5e271832b340c9825fc035b08406b180ba14df467da62177905fce55d84df44",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "starter-assets-guide",
+      "path": "development/starter-assets/README.md",
+      "sizeBytes": 4356,
+      "sha256": "70f63ca5dd909b23a2c97444c322e93ed586a3744850dfb83a051e811f1b05ac",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "starter-assets-generator",
+      "path": "development/starter-assets/generate.py",
+      "sizeBytes": 13622,
+      "sha256": "6b52357218562996f4af675b3c2350fe4973bf21bcdede3e2ce18f7925228326",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "starter-assets-manifest",
+      "path": "development/starter-assets/assets/manifest.json",
+      "sizeBytes": 10244,
+      "sha256": "9b39912dab478d6e4c9cbe5f812b2a86786105001eb2adc0db751f861ffa7289",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "starter-assets-contact-sheet",
+      "path": "development/starter-assets/assets/index.html",
+      "sizeBytes": 5352,
+      "sha256": "05250ad87676d9e9b6b7ce3173b0a24b3e3d98db540a3e5aa01db4fc2d9c5692",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "starter-assets-godot-import",
+      "path": "development/samples/asset-import/README.md",
+      "sizeBytes": 2164,
+      "sha256": "adc0574862eaf1d025422833f7b5c38b1e7e3dead3c667dc4ab27cd9e32bc55b",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "accessible-web-guide",
+      "path": "development/examples/accessible-web/README.md",
+      "sizeBytes": 3843,
+      "sha256": "87b0035a543ae6fa5a6ff4ca4e724816d9a457e9cacfbc885b7f05ee13c26734",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "accessible-web-example",
+      "path": "development/examples/accessible-web/index.html",
+      "sizeBytes": 3329,
+      "sha256": "419c222ee44676b91ba86b596582d42468c84583ad9228e8ac7841ef5fc30a5f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "accessible-web-logic",
+      "path": "development/examples/accessible-web/app.js",
+      "sizeBytes": 4680,
+      "sha256": "d65a9d3377647d405c30d7514f11e2873652edae82733dc75b7b0c9d9ad59ccb",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "accessible-web-styles",
+      "path": "development/examples/accessible-web/style.css",
+      "sizeBytes": 2202,
+      "sha256": "6b6d371c01341e3cdf90f1d6a99c971ce82c4713de90817221acd4486a295a93",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "localization-validator",
+      "path": "development/tools/localization.py",
+      "sizeBytes": 6213,
+      "sha256": "f37ae8edcca9151acfdc43b07643b076cbf8b8693dc96d240c4fc5cb35a509f0",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "oci-image-guide",
+      "path": "development/container-images/README.md",
+      "sizeBytes": 5083,
+      "sha256": "d8afba0ea01869fe4d6cec243018e53744abd65791f108ae80cf514e68fadc02",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "oci-image-tool",
+      "path": "development/container-images/oci_fixture.py",
+      "sizeBytes": 13798,
+      "sha256": "cfed163bee68dd4e65083b74e3ac7f242ca38292b75a80553b9109e5d1639bdc",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "oci-image-index",
+      "path": "development/container-images/layout/index.json",
+      "sizeBytes": 369,
+      "sha256": "f76b1fbc3cb80fa9da73e9bf9cc76d9e5611ee2ade3999c0a600e60bd4b718a6",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "accessible-web-locale-en",
+      "path": "development/examples/accessible-web/locales/en.json",
+      "sizeBytes": 1330,
+      "sha256": "a3f4d5232ca4c865e02977e140340256775ffe4b61caa14eef0b1dfdff1f4f86",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "accessible-web-locale-de",
+      "path": "development/examples/accessible-web/locales/de.json",
+      "sizeBytes": 1417,
+      "sha256": "76871dc5f112e7cb8f48b1a53740c3e975c5264f114840be12bb8be90ed0ed6e",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "accessible-web-locale-es",
+      "path": "development/examples/accessible-web/locales/es.json",
+      "sizeBytes": 1406,
+      "sha256": "2096fe73d51fae16546acccdd47e1f18f4374ec10ccf5e95890046d33e7e1159",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "accessible-web-locale-fr",
+      "path": "development/examples/accessible-web/locales/fr.json",
+      "sizeBytes": 1455,
+      "sha256": "a2bd3aa1c26259a526f00dac0a671990acd233af1bbb2752fcce9a66d404708c",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -1246,6 +1414,846 @@
       "path": "development/vendor/gltf-schema/specification/2.0/schema/texture.schema.json",
       "sizeBytes": 629,
       "sha256": "8c49a542b5759cd452248db2a247d503429dcf49f2f62910f4898049c9746a3b",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-doctest-readme-md",
+      "path": "development/vendor/doctest/README.md",
+      "sizeBytes": 9315,
+      "sha256": "61e28aed422b343ebbae519af18c4a0da67fda850a463b3801cc83ae8cd77982",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-doctest-doc-markdown-tutorial-md",
+      "path": "development/vendor/doctest/doc/markdown/tutorial.md",
+      "sizeBytes": 11486,
+      "sha256": "1614609f639e023d4013becd0160de5acc269c35855b6d910aa2f8f5cad1b400",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-doctest-doctest-doctest-h",
+      "path": "development/vendor/doctest/doctest/doctest.h",
+      "sizeBytes": 363071,
+      "sha256": "a58efc9446d70ddd5dd3b7724ebb8742882860f36f46da64d62993b02911fb6f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-cjson-readme-md",
+      "path": "development/vendor/cjson/README.md",
+      "sizeBytes": 27630,
+      "sha256": "a3947fea0e24b4069f93a5379e2fb3103b48c339c1dd4368f714469fa8da4904",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-cjson-cjson-c",
+      "path": "development/vendor/cjson/cJSON.c",
+      "sizeBytes": 80692,
+      "sha256": "607e756460fa0de37d20a7a9181f2de29c97bfb7ce5a0e6c2f548243836cd852",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-cjson-cjson-h",
+      "path": "development/vendor/cjson/cJSON.h",
+      "sizeBytes": 16394,
+      "sha256": "25b0145150d500498e4d209cec69c18c42cf818bffcc54690be3b895a2a16dee",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-uthash-readme-md",
+      "path": "development/vendor/uthash/README.md",
+      "sizeBytes": 375,
+      "sha256": "1d1d80836b3789e2f165b39b541bd28fc14b6624ad388af23840b710bc23cac0",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-uthash-doc-userguide-txt",
+      "path": "development/vendor/uthash/doc/userguide.txt",
+      "sizeBytes": 75092,
+      "sha256": "a605a5bef028b76274ef34a22ed4dbfaa2057a1f79b08b1b8e074115eebbd2a0",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-uthash-src-utarray-h",
+      "path": "development/vendor/uthash/src/utarray.h",
+      "sizeBytes": 13793,
+      "sha256": "36a1f209ca75fa210b5ef8eeca66f656a1d6981c9d3c64cd61141baedb9e3c94",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-uthash-src-uthash-h",
+      "path": "development/vendor/uthash/src/uthash.h",
+      "sizeBytes": 73749,
+      "sha256": "1636295b3b97fe8b7b76677bba2de782b0daef5d5f0fa26c471d39967c505d3b",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-uthash-src-utlist-h",
+      "path": "development/vendor/uthash/src/utlist.h",
+      "sizeBytes": 92255,
+      "sha256": "6aa27f17f55e1126ce2fe2fff58eef48993cff98ffc88871f2394e9fe36aabdb",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-uthash-src-utstring-h",
+      "path": "development/vendor/uthash/src/utstring.h",
+      "sizeBytes": 12248,
+      "sha256": "bfb85b00cc7042d5ecffc82409347b205768f3e8376ea6506c6b85c16421a4a5",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-qoi-readme-md",
+      "path": "development/vendor/qoi/README.md",
+      "sizeBytes": 14700,
+      "sha256": "69530d6c634c6bef6f8b774dfabe2e0fc4dc99e6cc6c6f902ba4acbd536c5bd8",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-qoi-qoi-h",
+      "path": "development/vendor/qoi/qoi.h",
+      "sizeBytes": 18326,
+      "sha256": "7de6fca1a285b1c20d38f2723dec8b774eb9f144edb9710800a95feeea09375a",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-luaunit-readme-rst",
+      "path": "development/vendor/luaunit/README.rst",
+      "sizeBytes": 15329,
+      "sha256": "5d003b19c2e73495185f37e17b5086bf28e25309cb29d42a58324288924d33af",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-luaunit-luaunit-lua",
+      "path": "development/vendor/luaunit/luaunit.lua",
+      "sizeBytes": 139091,
+      "sha256": "de796cac09f95af778870f8e9180426f62d76832e47694c6080eba7ffa920b0f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-libserialize-libserialize-lua",
+      "path": "development/vendor/libserialize/LibSerialize.lua",
+      "sizeBytes": 75914,
+      "sha256": "5aa318ac8f511094a0e0f6437941754528a109fe4c3c307433b7451b3ccf8b4a",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-libserialize-libserialize-toc",
+      "path": "development/vendor/libserialize/LibSerialize.toc",
+      "sizeBytes": 261,
+      "sha256": "45e6ba456a9ff6e05dc5f25b2174f49f7011db6ee97560147faf9906bddb0766",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-libserialize-readme-md",
+      "path": "development/vendor/libserialize/README.md",
+      "sizeBytes": 22308,
+      "sha256": "9c654dce31091b24ffd70e3bc1420b92522dce0ac90f8840f0d4ad32eb84e990",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-libdeflate-libdeflate-lua",
+      "path": "development/vendor/libdeflate/LibDeflate.lua",
+      "sizeBytes": 129887,
+      "sha256": "880e396fbaac7dcf99d33fc706a7f129147f2910f8414a143f8dea57e327c06b",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-libdeflate-libdeflate-toc",
+      "path": "development/vendor/libdeflate/LibDeflate.toc",
+      "sizeBytes": 436,
+      "sha256": "9b7f877eb716283e4f4aecbf55735cc46abed732a336dce1183c251fe1d92ba2",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-libdeflate-readme-md",
+      "path": "development/vendor/libdeflate/README.md",
+      "sizeBytes": 8153,
+      "sha256": "027490346145e893d454e27f73e5b8fc0693b83d762dcd2ece8086afff7a53d2",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-directxmath-inc-directxmath-h",
+      "path": "development/vendor/directxmath/Inc/DirectXMath.h",
+      "sizeBytes": 143118,
+      "sha256": "93f58c35b6e814cb9547dbb29b95506a37346695438805c90456cda88583c013",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-directxmath-inc-directxmathconvert-inl",
+      "path": "development/vendor/directxmath/Inc/DirectXMathConvert.inl",
+      "sizeBytes": 80356,
+      "sha256": "8ee0fa911b4fe9cfdff5f3d3106d8bc4d7b32e7766d66f952fb4d40ebffb73af",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-directxmath-inc-directxmathmatrix-inl",
+      "path": "development/vendor/directxmath/Inc/DirectXMathMatrix.inl",
+      "sizeBytes": 134053,
+      "sha256": "5eb39beb52057655e4b221c4fbf191f6d200463c138f6d51cd65f7219a489255",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-directxmath-inc-directxmathmisc-inl",
+      "path": "development/vendor/directxmath/Inc/DirectXMathMisc.inl",
+      "sizeBytes": 81244,
+      "sha256": "7d7d7bb333e4891fb39ced23ae26495714d51cc0a4199685025f38c89337cf5b",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-directxmath-inc-directxmathvector-inl",
+      "path": "development/vendor/directxmath/Inc/DirectXMathVector.inl",
+      "sizeBytes": 547717,
+      "sha256": "d2ed5bd4c4cc6a3b344ff8183df0fbba2dd11fcf0673a6dec0502d86ab438c82",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-directxmath-readme-md",
+      "path": "development/vendor/directxmath/README.md",
+      "sizeBytes": 8494,
+      "sha256": "209fa95026e7f14ba03c70ea552db5e475e42d9d9663abedac9d572c2f15ae63",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-nlohmann-json-readme-md",
+      "path": "development/vendor/nlohmann-json/README.md",
+      "sizeBytes": 112682,
+      "sha256": "b8c135d4a6d51d271be9623763a6b030255758951b5d05aea5cbdd0499c607f4",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-nlohmann-json-single-include-nlohmann-json-hpp",
+      "path": "development/vendor/nlohmann-json/single_include/nlohmann/json.hpp",
+      "sizeBytes": 953436,
+      "sha256": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-openxr-headers-copying-adoc",
+      "path": "development/vendor/openxr-headers/COPYING.adoc",
+      "sizeBytes": 5475,
+      "sha256": "2fd738273dace4314bea8935c4332026138a1d7f9ecb5e66a284ffaeef73818a",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-openxr-headers-readme-md",
+      "path": "development/vendor/openxr-headers/README.md",
+      "sizeBytes": 4371,
+      "sha256": "0fa9990da1a3d7e01a48211323fd07e66e81fa7f24d01f42cbb21a38e0fc9862",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-openxr-headers-include-openxr-openxr-h",
+      "path": "development/vendor/openxr-headers/include/openxr/openxr.h",
+      "sizeBytes": 712477,
+      "sha256": "183fce845edd297790082fd23b49f78f023be6438eb529ae59e2af5fbc6d8ee4",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-openxr-headers-include-openxr-openxr-platform-h",
+      "path": "development/vendor/openxr-headers/include/openxr/openxr_platform.h",
+      "sizeBytes": 35203,
+      "sha256": "f17e6d752e0065ede9f2a4c8932155acff96462306a2468a67a6ad77484641d8",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-openxr-headers-include-openxr-openxr-platform-defines-h",
+      "path": "development/vendor/openxr-headers/include/openxr/openxr_platform_defines.h",
+      "sizeBytes": 3912,
+      "sha256": "a458ba5777415f2de518fdcdcc87fcf8651ba0468c9f69a101378672aad80946",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-readme-md",
+      "path": "development/vendor/android-architecture-data/README.md",
+      "sizeBytes": 3564,
+      "sha256": "682b1d5bf9b74c3d8c56f8dc3bfe7327aa05cc7191220802cc6ecb1766e9f73f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-5b944012d54a",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepository.kt",
+      "sizeBytes": 6888,
+      "sha256": "8e03787673ec5f060f0071a43712e7b3156a9e6b16ac954840f8c05807fa8fbc",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-4dd1e7e47e46",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/Task.kt",
+      "sizeBytes": 1426,
+      "sha256": "65dac31af8cd9accd3bfc902e296a01d956f33b6f0659376314b7015dbe60791",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-0d04d3b50334",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/TaskRepository.kt",
+      "sizeBytes": 1464,
+      "sha256": "1dd016bd55edf08af2e130abb65a580f6662af3f62fc33b5051c89a53be77750",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-453302d51ac6",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/LocalTask.kt",
+      "sizeBytes": 1157,
+      "sha256": "324229f1fe776faf8bff589c20a8cf23e4698584bd598b87a3a158d55c9ac270",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-f4914b0fddce",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/TaskDao.kt",
+      "sizeBytes": 2943,
+      "sha256": "04c59e0c67b9341ce5e3371086f378bacc88b3179d51c5b72d8767befaf5722c",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-4ec8f6a51d0d",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/ToDoDatabase.kt",
+      "sizeBytes": 1051,
+      "sha256": "0048f7e14029a5c6f6a38c33ec567143cac0a70227718c98dfe551f34392d1b8",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-9c7bf4f671a5",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/NetworkTask.kt",
+      "sizeBytes": 1151,
+      "sha256": "33fd7ef907e6d5b19b7e004fd95afa065202df15be08ead17b453af13fce3e9e",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-1d5a3b5a2ba4",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/TaskNetworkDataSource.kt",
+      "sizeBytes": 1782,
+      "sha256": "df4d460da094c2d90e291689a86ff5b2d9f60d4e368434922c31b51a3ec03108",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-test-java-com-example-android-architecture-ca97c069f497",
+      "path": "development/vendor/android-architecture-data/app/src/test/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepositoryTest.kt",
+      "sizeBytes": 10442,
+      "sha256": "d4314065f52558e212ee3580c389f22ad6dacb61739ac079cbc4978318ab0fd3",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-shared-test-src-main-java-com-example-android-arch-9b0984e4bcb5",
+      "path": "development/vendor/android-architecture-data/shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/FakeTaskRepository.kt",
+      "sizeBytes": 4547,
+      "sha256": "2d1de349e4bf7dbe219e661afb6d0dd073efbb0f021bcc0c70483028b1420c36",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-shared-test-src-main-java-com-example-android-arch-a19f3b8871c3",
+      "path": "development/vendor/android-architecture-data/shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/FakeTaskDao.kt",
+      "sizeBytes": 2306,
+      "sha256": "3cbec1b9870fab7fb04584b7f99122affbba01d4fef2dd969ab00c7b21ea115c",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-openapi-spec-readme-md",
+      "path": "development/vendor/openapi-spec/README.md",
+      "sizeBytes": 5875,
+      "sha256": "f82aa230dc9a2c4485b3bd289bf6be60220712036f605bdcba6221259e4b5449",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-openapi-spec-versions-3-1-1-md",
+      "path": "development/vendor/openapi-spec/versions/3.1.1.md",
+      "sizeBytes": 212540,
+      "sha256": "a612d2b72d422925616b2cabfa7acc0419ffaaf4b0eb42bfb11dc9b804f92749",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-openapi-spec-versions-3-2-0-md",
+      "path": "development/vendor/openapi-spec/versions/3.2.0.md",
+      "sizeBytes": 296276,
+      "sha256": "5282d73cdedf7019be39d58e4763ee3294cb0ecbbc336de1ffb1d7ae67850397",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-spec-readme-md",
+      "path": "development/vendor/json-schema-spec/README.md",
+      "sizeBytes": 9721,
+      "sha256": "0382ac5c160459cef62dcfbac8736130ab59ad26d712d8fe64b8a3511fddc136",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-spec-specs-jsonschema-core-md",
+      "path": "development/vendor/json-schema-spec/specs/jsonschema-core.md",
+      "sizeBytes": 118565,
+      "sha256": "c9b5b92f2bd34024fca10baed30a596cab48df162b808ddda060e69c86cfd73c",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-spec-specs-jsonschema-validation-md",
+      "path": "development/vendor/json-schema-spec/specs/jsonschema-validation.md",
+      "sizeBytes": 39616,
+      "sha256": "deef53c28a90bb5393abb7c818e2c7e86a7013cc5ee5cae6ca3e8b05d92ce3cf",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-spec-specs-meta-readme-md",
+      "path": "development/vendor/json-schema-spec/specs/meta/README.md",
+      "sizeBytes": 2043,
+      "sha256": "f2f238e7e6e2e2d95774cd372c83af23cad2be47028c505fd7cbe04a2e2c674b",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-spec-specs-meta-meta-schema-json",
+      "path": "development/vendor/json-schema-spec/specs/meta/meta.schema.json",
+      "sizeBytes": 6957,
+      "sha256": "5d0e7f8c52553fd6c556d181bd70c4432797cdf08da1b56360fbdf9f66c21d6a",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-wai-aria-patterns-readme-md",
+      "path": "development/vendor/wai-aria-patterns/README.md",
+      "sizeBytes": 5991,
+      "sha256": "60e9518c4dba41cdf4ea211b70ef707fdcd6423780f8732a923bf6383fb81efb",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-button-examples-css-button-css",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/button/examples/css/button.css",
+      "sizeBytes": 2687,
+      "sha256": "741b391a30181951081edb5e6f91e78ee210773c191d4a85268d2a5fcde9a9a1",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-button-examples-js-button-js",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/button/examples/js/button.js",
+      "sizeBytes": 3097,
+      "sha256": "f71e2ac605bdc457aa03f68997f221d59e262b9ae39b9b11965ca4d54a4584db",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-dialog-modal-dialog-modal-pattern-html",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/dialog-modal/dialog-modal-pattern.html",
+      "sizeBytes": 11000,
+      "sha256": "14ce04000352a8d8ee6cf2ec4419e1cf28a8d6648736a1cf6653d38bc24099e3",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-dialog-modal-examples-css-dialog-css",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/dialog-modal/examples/css/dialog.css",
+      "sizeBytes": 2279,
+      "sha256": "dcd7c8e47e752cf6ad03682fb97f9347b1773b97137511839c81b2f10f1d36fc",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-dialog-modal-examples-js-dialog-js",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/dialog-modal/examples/js/dialog.js",
+      "sizeBytes": 10756,
+      "sha256": "b02981c533f33c3447b31292733e06d54bf92a8335b3bc41b5f4dcd2c61a6126",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-tabs-examples-css-tabs-css",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/tabs/examples/css/tabs.css",
+      "sizeBytes": 1429,
+      "sha256": "88335e4cf3c790441dc4f79f235ae8718c86544e723f5327910c278d3c915b57",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-tabs-examples-js-tabs-manual-js",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/tabs/examples/js/tabs-manual.js",
+      "sizeBytes": 3173,
+      "sha256": "546985d94acf58e5a393989ff53abbbe9130dde6ee5549ee442326fb9be300eb",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-tabs-tabs-pattern-html",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/tabs/tabs-pattern.html",
+      "sizeBytes": 9681,
+      "sha256": "63b7ccff9b8b52c551d6ad769c97f3d05e6a6ee3b8f898a874a2f0a6270a7cf0",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-readme-md",
+      "path": "development/vendor/design-tokens/README.md",
+      "sizeBytes": 6132,
+      "sha256": "5edea1bae93fab3182528ae39e99be56ace940c4bf18fc7d528e894619b4c7fa",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-contributing-md",
+      "path": "development/vendor/design-tokens/schemas/CONTRIBUTING.md",
+      "sizeBytes": 3098,
+      "sha256": "d3712280e036bd497e2d11a2b64c34c72ee32850f4408db46acde07e323db399",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-readme-md",
+      "path": "development/vendor/design-tokens/schemas/README.md",
+      "sizeBytes": 2222,
+      "sha256": "841e4093a494d5f84a5e3307b5b8046794fb35e975f6f63350517af399688f62",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-schemas-config-json",
+      "path": "development/vendor/design-tokens/schemas/schemas.config.json",
+      "sizeBytes": 500,
+      "sha256": "68fa8f3eff07fbc7bf7daa4ab766e32058519dc123aa8c2847ce4009e4e540a1",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format.json",
+      "sizeBytes": 3529,
+      "sha256": "7f40fe678340b756e6464a0c20facfc29fe6ff055a202249132cc14eeafc7678",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-group-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/group.json",
+      "sizeBytes": 1834,
+      "sha256": "bff8d3b46f005fad4f78b50d41fde3b2fb7303c9d246d03d3691d73112654562",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-grouportoken-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/groupOrToken.json",
+      "sizeBytes": 552,
+      "sha256": "48f80d667161e61ffd12c26aab214cc994d866be9ee21b0ce1a806e02ef44ab4",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-token-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/token.json",
+      "sizeBytes": 11845,
+      "sha256": "e42d903f33dd57e875bb8eef67b7401891ae50f7a22d96feb2929b795f7fef65",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-tokentype-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/tokenType.json",
+      "sizeBytes": 471,
+      "sha256": "fcc4672f4fb0346cf872f6924d8fb622609f880b5f22885a5f6c543ce6aa5794",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-border-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/border.json",
+      "sizeBytes": 1397,
+      "sha256": "d316b38fbb9f7657d8ba49e0d62661c1d8159a88661af87e40fc372a12953c4e",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-color-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/color.json",
+      "sizeBytes": 15823,
+      "sha256": "b721abec749fb2206cc397722861cce4f109f57d7433d2089021eaf0ce5fd501",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-cubicbezier-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/cubicBezier.json",
+      "sizeBytes": 1792,
+      "sha256": "b99b9896fbb99fc60f0e8ddbd82b2368cb3250b10accc7008966d5d0826b9831",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-dimension-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/dimension.json",
+      "sizeBytes": 1228,
+      "sha256": "90e6fc121a7e7cb6697959172f93b5be05397124b6eb736ee281397e61f0e869",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-duration-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/duration.json",
+      "sizeBytes": 1112,
+      "sha256": "ff8490104550b44258a744901b4ba24bb36a5a1761c893bbefca785d1db1c07f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-fontfamily-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/fontFamily.json",
+      "sizeBytes": 1099,
+      "sha256": "6f8082ae06eab783f4cc2790cae259488b6b3c8677ee4b660543593b5e16e173",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-fontweight-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/fontWeight.json",
+      "sizeBytes": 1010,
+      "sha256": "ff4e05a302e2e1bdd92abc2dc4b7bd3803a4ff4d3f3d47df36603c1aeae816e2",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-gradient-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/gradient.json",
+      "sizeBytes": 1606,
+      "sha256": "77acff5dbf54c009a5d32d3c209c79797ef0212f7bfb9485cedd910b2cd9a603",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-number-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/number.json",
+      "sizeBytes": 367,
+      "sha256": "a8c0074125f0833e1cce1db28582b4d3974e1ea234bd5efbf122ca107aaa079d",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-shadow-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/shadow.json",
+      "sizeBytes": 3448,
+      "sha256": "006827759f277106f5c2a2324f0fb597febeb8be01dbe9195d28595138f63b50",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-strokestyle-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/strokeStyle.json",
+      "sizeBytes": 1974,
+      "sha256": "eee4c04cae1104853c8fd5eb742f68feadfc07d8c0204f6b19f477055c356214",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-transition-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/transition.json",
+      "sizeBytes": 1497,
+      "sha256": "77fcef3a44f7d817456f12cceed7c5e324a1be418f68b050e522efafd4c76c8d",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-typography-json",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/typography.json",
+      "sizeBytes": 2272,
+      "sha256": "991bb82c54166a8fba7a7d521f40e0a109fc5bdd3f5b33e2856df7669de89307",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-readme-md",
+      "path": "development/vendor/json-schema-2020-12/README.md",
+      "sizeBytes": 6121,
+      "sha256": "54848e8b5b5932577091349eef76cc567be48d31f760c184bb364be0c758477b",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-schema-json",
+      "path": "development/vendor/json-schema-2020-12/schema.json",
+      "sizeBytes": 2452,
+      "sha256": "41da76f5afb7ce062d248f762463a92f7ca47e4e0f905b224ba6afeef91ded0f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-core-json",
+      "path": "development/vendor/json-schema-2020-12/meta/core.json",
+      "sizeBytes": 1471,
+      "sha256": "21f79d143fab1f180245c331e5657057045b36794d41fe151e6e4fed65035299",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-applicator-json",
+      "path": "development/vendor/json-schema-2020-12/meta/applicator.json",
+      "sizeBytes": 1560,
+      "sha256": "bf273b26f9f735b93ece78f2b61b36676e1d122ce78ab37ad5a2e45dfa1ca2b1",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-unevaluated-json",
+      "path": "development/vendor/json-schema-2020-12/meta/unevaluated.json",
+      "sizeBytes": 406,
+      "sha256": "fc99f32188da41689a9382af174dd42e8b255e4374965c157b8286556b4ab2bc",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-validation-json",
+      "path": "development/vendor/json-schema-2020-12/meta/validation.json",
+      "sizeBytes": 2735,
+      "sha256": "e921c5b79264d3689af01c1af1ffdf692e09f1c45df90a0f08eb7288c9acdeab",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-meta-data-json",
+      "path": "development/vendor/json-schema-2020-12/meta/meta-data.json",
+      "sizeBytes": 794,
+      "sha256": "c664d438a84d58889c8edecd248ce2f945a4bc0e3b087323b11303dc136abfbe",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-format-annotation-json",
+      "path": "development/vendor/json-schema-2020-12/meta/format-annotation.json",
+      "sizeBytes": 342,
+      "sha256": "5c79404f831dd905c0f40fefac7c6f3e51bf3729b4a876a5c2020178d97f3bcc",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-format-assertion-json",
+      "path": "development/vendor/json-schema-2020-12/meta/format-assertion.json",
+      "sizeBytes": 340,
+      "sha256": "6a5a8e13c605e3eff51f9bf8da18078880d81ff1634e391760ccc2e16ee2146f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-content-json",
+      "path": "development/vendor/json-schema-2020-12/meta/content.json",
+      "sizeBytes": 423,
+      "sha256": "a10456605b2b5bb12a1b4dcfc0300f02f54d3e8bb3646bed7724583866627682",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-json-schema-2020-12-output-schema-json",
+      "path": "development/vendor/json-schema-2020-12/output/schema.json",
+      "sizeBytes": 2399,
+      "sha256": "50d74de4f87de12e14d0ce45ad39343896bd2ebb6199047ef82c09ca11499249",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-readme-md",
+      "path": "development/vendor/oci-image-spec/README.md",
+      "sizeBytes": 7357,
+      "sha256": "3e104c2dc2032ca367461f50f213adca7ef77530ed53785519065a7a674ac4d5",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-config-md",
+      "path": "development/vendor/oci-image-spec/config.md",
+      "sizeBytes": 15479,
+      "sha256": "0504e056297a41dd14cf2ec276d53fab4321d2b08a3e7fd98b2f87792f3f0a57",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-descriptor-md",
+      "path": "development/vendor/oci-image-spec/descriptor.md",
+      "sizeBytes": 12152,
+      "sha256": "89399b5ffabfeb9688b66de9afcf08b60691710d94d0f5b061cb30e6fbc75428",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-image-index-md",
+      "path": "development/vendor/oci-image-spec/image-index.md",
+      "sizeBytes": 8289,
+      "sha256": "abbd4ecefe1d85588ae98393600a20b618cc190d630bb534d596c9a642584bf9",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-image-layout-md",
+      "path": "development/vendor/oci-image-spec/image-layout.md",
+      "sizeBytes": 8783,
+      "sha256": "1acffaec92b011010edc14264ffc772d0699d8917dfcda6f7f824e16823e2d0c",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-layer-md",
+      "path": "development/vendor/oci-image-spec/layer.md",
+      "sizeBytes": 15214,
+      "sha256": "5d65842c37a770fdd7e76993facea8c3e7256a0c0241ca38884dd52f67fb3e0f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-manifest-md",
+      "path": "development/vendor/oci-image-spec/manifest.md",
+      "sizeBytes": 14010,
+      "sha256": "fc35d252c5cc192ce972bbd52b560184ba427a8a374107fc5cdd7442034cd867",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-config-schema-json",
+      "path": "development/vendor/oci-image-spec/schema/config-schema.json",
+      "sizeBytes": 3033,
+      "sha256": "089fcf3cf65a378873ffd5bdf450098de95a0a52def0ef41a57ae33275654ba8",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-content-descriptor-json",
+      "path": "development/vendor/oci-image-spec/schema/content-descriptor.json",
+      "sizeBytes": 1374,
+      "sha256": "d7838a1fd129ff35f2d6461bfd8424e783c1e0185473d2547c09f2d5e8bb4ad4",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-defs-descriptor-json",
+      "path": "development/vendor/oci-image-spec/schema/defs-descriptor.json",
+      "sizeBytes": 844,
+      "sha256": "00d6be02b7a6661c5e7e8e50afa0a2926a092f4ba8ecedb5d8c29a4b372a927b",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-defs-json",
+      "path": "development/vendor/oci-image-spec/schema/defs.json",
+      "sizeBytes": 1777,
+      "sha256": "23b4abe55230e4bc7f521dc08e5261e9f1aece585059d6581300e9c56eb1420e",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-image-index-schema-json",
+      "path": "development/vendor/oci-image-spec/schema/image-index-schema.json",
+      "sizeBytes": 3367,
+      "sha256": "1a4641a610933fac77db9af7a83664d54883efac180f8867efd0497048e1a82e",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-image-layout-schema-json",
+      "path": "development/vendor/oci-image-spec/schema/image-layout-schema.json",
+      "sizeBytes": 439,
+      "sha256": "272dbf81baeb72c105298b6d56553de68b4aee676efff5a44d171f0761395545",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-image-manifest-schema-json",
+      "path": "development/vendor/oci-image-spec/schema/image-manifest-schema.json",
+      "sizeBytes": 1295,
+      "sha256": "040ba9c116f1013175f5be6eb2620d87ca98cd90edc74548ee98ee89394aa4a2",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-app-build-gradle-kts",
+      "path": "development/vendor/android-architecture-data/app/build.gradle.kts",
+      "sizeBytes": 7411,
+      "sha256": "f97c61d9f8ebc48c4a4ce6327d974c61a6338a2e8481ce43a68901f9d2d23e70",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-build-gradle-kts",
+      "path": "development/vendor/android-architecture-data/build.gradle.kts",
+      "sizeBytes": 921,
+      "sha256": "605701b11dede36f85bd1acd6f07af0164c223fe96fb19d4085e7964ebe115c6",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-gradle-libs-versions-toml",
+      "path": "development/vendor/android-architecture-data/gradle/libs.versions.toml",
+      "sizeBytes": 10798,
+      "sha256": "70bebecfce9e75d8b71d07918d553b3ce8637d74392ef781e216879ef7464339",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-gradle-wrapper-gradle-wrapper-properties",
+      "path": "development/vendor/android-architecture-data/gradle/wrapper/gradle-wrapper.properties",
+      "sizeBytes": 203,
+      "sha256": "dcb542328654fb670759f0cbf4710c873c585bbb52896f0c836b7b3c69d472ac",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-android-architecture-data-settings-gradle-kts",
+      "path": "development/vendor/android-architecture-data/settings.gradle.kts",
+      "sizeBytes": 939,
+      "sha256": "5ee0bb4b4067a4deb055a6de629e6cfc78ca94329b72fbf17fae55aeb1f0a36f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-stb-readme-md",
+      "path": "development/vendor/stb/README.md",
+      "sizeBytes": 9225,
+      "sha256": "813443473fa26851bad4971050b977da611e250a93f8924388871186f28c1fa3",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-stb-stb-image-h",
+      "path": "development/vendor/stb/stb_image.h",
+      "sizeBytes": 278442,
+      "sha256": "dfc2aadda6295f67f677587773f25e5bf8c8ad427ed0db7c518525c91e72e020",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-stb-stb-rect-pack-h",
+      "path": "development/vendor/stb/stb_rect_pack.h",
+      "sizeBytes": 20331,
+      "sha256": "cc13ffb3eee8b07b82274a16481007ee1f8c852203a89ab41a3ab8a4a9e32db9",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "vendor-stb-stb-truetype-h",
+      "path": "development/vendor/stb/stb_truetype.h",
+      "sizeBytes": 209182,
+      "sha256": "428cfe93520f2aed5e413a220b0db5bba5b17e2ebe5a64e4a8efa9eeeb67ec5f",
       "identityEncoding": "raw-bytes"
     }
   ]

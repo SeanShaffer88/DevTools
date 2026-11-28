@@ -153,3 +153,17 @@ Merged 2026-11-18 from PafDev, WowDev, KotlinDev, and the knowledge layer of God
 ## Godot realistic physics
 
 [Godot physics resources](godot/docs/physics-resources.md) covers all 11 requested references, corrected API guidance and licensed offline source subsets. Addon source presence is not installation or runtime verification.
+
+## Consumable Offline Resource Packs
+
+The [source inventory](development/vendor/README.md) now includes pinned C/C++
+test, serialization, container/math/media and Lua libraries; Android repository
+examples; OpenXR headers; OpenAPI; stable JSON Schema 2020-12 and separately labelled
+development specs; WAI-ARIA patterns; DTCG schemas; and OCI image-format references.
+Use [native](development/samples/native-dependencies/README.md) or
+[Lua](development/samples/lua-dependencies/README.md) packed-source consumers for
+actual offline build/test examples. [Original starter media](development/starter-assets/README.md),
+the [accessible local web reference](development/examples/accessible-web/README.md),
+and a [real minimal OCI image](development/container-images/README.md) add runnable
+starting points. Source capture is not a complete SDK, package registry, security
+or accessibility qualification; the coverage map and each resource retain gaps.
