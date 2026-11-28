@@ -3595,6 +3595,32 @@
       "origin": "Original DevTools content, 2026-11-28",
       "license": "MIT; development/LICENSE",
       "officialSources": []
+    },
+    {
+      "id": "dependencies-package-graphs",
+      "title": "Offline TypeScript, Ajv and pytest package graphs",
+      "domains": [
+        "dependencies",
+        "windows",
+        "websites",
+        "userscripts"
+      ],
+      "kind": "guide",
+      "path": "development/acquisitions/PACKAGE-GRAPHS.md",
+      "summary": "Exact selected runtime dependency closures, saved archives, source and licensing notes; actual consumers have separate execution receipts.",
+      "tags": [
+        "offline",
+        "typescript",
+        "ajv",
+        "pytest",
+        "packages",
+        "wheelhouse"
+      ],
+      "status": "original",
+      "verification": "Publisher package hashes and inert archive checks; actual offline consumer results are recorded separately. Other SDKs and arbitrary package graphs remain project-specific.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
     }
   ]
 }

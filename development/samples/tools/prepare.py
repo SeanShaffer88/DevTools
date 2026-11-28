@@ -171,7 +171,21 @@ def prepare(repo, root, android_sdk, platform, build_tools, targets):
         tools.update({'aapt2': str(bt / 'aapt2.exe'), 'zipalign': str(bt / 'zipalign.exe'), 'androidJar': str(sdk / 'platforms' / platform / 'android.jar'),
             'd8Jar': str(bt / 'lib/d8.jar'), 'apksignerJar': str(bt / 'lib/apksigner.jar'), 'androidSdk': str(sdk)})
     if need_paf:
-        tools.update({'palRoot': str(extracted['portableapps-launcher']), 'installerRoot': str(extracted['portableapps-installer']), 'nsisCompiler': str(one('nsis-compatible-win-x86', 'Bin/makensis.exe'))})
+        # Preserve the exact source inputs alongside the generated fixture. These
+        # are copied as data, never installed or built by preparation.
+        source_inputs = root / 'sources/portableapps-upstream'
+        source_inputs.mkdir()
+        for ident in ('nsis-source', 'nsis-unicode-source', 'scons-bootstrap-wheel', 'scons-bootstrap-source', 'zlib-bootstrap-source'):
+            artifact, paths = checked(ident)
+            if len(paths) != 1:
+                raise ValueError('Expected one saved compiler source/build-input archive')
+            shutil.copyfile(paths[0], source_inputs / artifact['filename'])
+        shutil.copytree(repo / 'development/samples/bootstraps/nsis', source_inputs / 'compiler-bootstrap')
+        (source_inputs / 'source-identities.json').write_text(json.dumps([
+            {key: a[key] for key in ('id', 'version', 'url', 'sha256', 'sizeBytes', 'license')}
+            for a in inventory['artifacts'] if a['id'] in ('portableapps-launcher', 'portableapps-installer', 'nsis-source', 'nsis-unicode-source', 'scons-bootstrap-wheel', 'scons-bootstrap-source', 'zlib-bootstrap-source')
+        ], indent=2) + '\n')
+        tools.update({'palRoot': str(extracted['portableapps-launcher']), 'installerRoot': str(extracted['portableapps-installer']), 'nsisCompiler': str(one('nsis-compatible-win-x86', 'Bin/makensis.exe')), 'sevenZip': str(extractor), 'portableSourceInputs': str(source_inputs)})
     if 'wow-addon' in targets:
         tools['luac'] = str(lua / 'luac.exe')
     if need_games:

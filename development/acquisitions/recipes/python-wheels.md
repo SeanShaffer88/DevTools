@@ -1,13 +1,11 @@
-# Python and target-specific wheelhouse
+# Python and selected wheelhouse
 
-Status: **partial**. This is payload coverage, not an installed/complete offline toolchain.
+Status: **partial**. This is selected payload coverage, not a complete arbitrary-project toolchain.
 
-Acquired payload IDs: `python-embed-win-x64`, `packaging-wheel`, `packaging-source`.
+Acquired payload IDs: `python-embed-win-x64`, `packaging-wheel`, `packaging-source`, `pytest-wheel`, `pytest-source`, `colorama-wheel`, `colorama-source`, `iniconfig-wheel`, `iniconfig-source`, `pluggy-wheel`, `pluggy-source`, `pygments-wheel`, `pygments-source`.
 
-Remaining requirements and limits: Python Windows embeddable distribution plus packaging pure-Python wheel and matching source retained. Embeddable runtime has no pip; use an independently prepared compatible interpreter/pip. Other project requirements and native ABI wheels remain project-specific.
+Saved Python embeddable runtime plus complete selected Windows Python3.15 pytest9.2.0 pure-wheel graph with matching source distributions are retained. Consumer uses app-private vendored imports, not pip-managed embeddable Python. Other project requirements, native ABI wheels and extra/older-Python graphs remain project-specific; see PACKAGE-GRAPHS.md.
 
-Verify from the repository root: `python development/acquisitions/verify.py verify`. The verifier reads local bytes only and checks archive contents without extraction/execution. `inventory.json` records exact source, version/revision, hashes, retained license paths and publisher-checksum evidence.
+Read [the exact graph and rights notes](../PACKAGE-GRAPHS.md) and [consumer instructions](../../samples/package-consumers/README.md). Archive inspection and actual network-denied consumption are distinct checks.
 
-Upstream preparation/terms references:
-- https://pip.pypa.io/en/stable/cli/pip_download/
-- https://pip.pypa.io/en/stable/topics/repeatable-installs/
+Verify local identity and inert archive contents: `python development/acquisitions/verify.py verify`.
