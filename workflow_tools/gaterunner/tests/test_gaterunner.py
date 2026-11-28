@@ -1,7 +1,12 @@
 import io
+import json
+import os
+import shlex
+import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -16,11 +21,8 @@ def write_gate(dirpath: Path, body: str) -> Path:
 
 
 def py_step(name, code, **extra):
-    lines = [f'[[step]]', f'name = "{name}"', f'command = [{sys.executable!r}, "-c", {code!r}]'.replace("'", '"')]
-    # Build TOML manually with proper escaping via repr-like double quotes:
-    # sys.executable and code contain no double quotes in our test cases.
-    cmd = f'command = ["{sys.executable}", "-c", "{code}"]'
-    lines = [f'[[step]]', f'name = "{name}"', cmd]
+    lines = ['[[step]]', 'name = ' + json.dumps(name),
+             'command = ' + json.dumps([sys.executable, '-c', code])]
     for k, v in extra.items():
         if isinstance(v, bool):
             lines.append(f"{k} = {str(v).lower()}")
@@ -30,6 +32,15 @@ def py_step(name, code, **extra):
 
 
 class RunTests(unittest.TestCase):
+    def test_command_roundtrip_preserves_windows_path_and_code(self):
+        executable = r'C:\Program Files\Python\python.exe'
+        code = 'print("quoted")\nvalue = "C:\\data\\file"'
+        name = 'quoted "step"'
+        with tempfile.TemporaryDirectory() as td, patch.object(sys, 'executable', executable):
+            gate = gr.load_gate(write_gate(Path(td), '[gate]\nname="roundtrip"\n' + py_step(name, code)))
+            self.assertEqual(gate.steps[0].command, [executable, '-c', code])
+            self.assertEqual(gate.steps[0].name, name)
+
     def test_three_passing_steps_exit_0(self):
         with tempfile.TemporaryDirectory() as td:
             d = Path(td)
@@ -84,15 +95,19 @@ class RunTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             d = Path(td)
             (d / "sub").mkdir()
+            argv = [sys.executable, '-c', "import os; open('x.txt','w').write(os.environ['GATE_TEST_VALUE'])"]
+            shell_command = subprocess.list2cmdline(argv) if os.name == 'nt' else shlex.join(argv)
             body = (
                 '[gate]\nname = "misc"\n[[step]]\nname = "shell"\n'
-                f'command = "{sys.executable} -c \\"open(\'x.txt\',\'w\').write(\'y\')\\""\n'
+                'command = ' + json.dumps(shell_command) + '\n'
                 'cwd = "sub"\n'
+                'env = { GATE_TEST_VALUE = "y" }\n'
             )
             gate = gr.load_gate(write_gate(d, body))
             code = gr.run_gate(gate, out=io.StringIO())
             self.assertEqual(code, 0)
             self.assertTrue((d / "sub" / "x.txt").exists())
+            self.assertEqual((d / "sub" / "x.txt").read_text(), 'y')
 
     def test_dry_run_executes_nothing(self):
         with tempfile.TemporaryDirectory() as td:

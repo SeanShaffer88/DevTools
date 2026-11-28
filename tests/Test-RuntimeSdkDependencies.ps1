@@ -41,7 +41,35 @@ try{
     $req2.minInclusive='21.0.13.0.3';$r=Runtime $req2 $inv2;Assert ($LASTEXITCODE -eq 2) 'Java vendor tail compared without truncation'
     $req2.minInclusive='8';$req2.maxExclusive='9';$inv2.observations[0].version='1.8.0_443';$r=Runtime $req2 $inv2;Assert $r.valid 'Legacy Java8 update normalized'
     $req.id='same';$bad=JsonFile 'bad-requirements.json' @{schemaVersion=1;requirements=@($req,$req)};$r=& (Join-Path $toolRoot 'Test-RuntimeRequirements.ps1') -ManifestPath $bad -InventoryPath (Join-Path $fixture 'inventory.json') -Json | ConvertFrom-Json;Assert ($LASTEXITCODE -eq 125 -and $r.error) 'Duplicate requirement rejected before observation evaluation'
-    $hostManifest=JsonFile 'host-requirements.json' @{schemaVersion=1;requirements=@(@{id='windows';kind='Windows';architecture='Any';minInclusive='6'},@{id='host-java';kind='Java';architecture='Any';minInclusive='1'})};$r=& (Join-Path $toolRoot 'Test-RuntimeRequirements.ps1') -ManifestPath $hostManifest -Json | ConvertFrom-Json;Assert (-not $r.error -and $r.source -eq 'Host' -and @($r.observations | Where-Object kind -eq Windows).Count -eq 1) 'Real host runtime inventory without inspected-app execution';Assert (@($r.observations | Where-Object {$_.kind -eq 'Java' -and $_.version -eq '21.0.13.0.2'}).Count -ge 1 -and $r.findings[1].status -eq 'pass') 'Actual installed Java vendor version evaluated'
+    $hostManifest=JsonFile 'host-requirements.json' @{schemaVersion=1;requirements=@(@{id='windows';kind='Windows';architecture='Any';minInclusive='6'},@{id='host-java';kind='Java';architecture='Any';minInclusive='1'})}
+    $r=& (Join-Path $toolRoot 'Test-RuntimeRequirements.ps1') -ManifestPath $hostManifest -Json | ConvertFrom-Json
+    $runtimeExit=$LASTEXITCODE
+    Assert (-not $r.error -and $r.source -eq 'Host' -and @($r.observations | Where-Object kind -eq Windows).Count -eq 1) 'Real host runtime inventory without inspected-app execution'
+    . (Join-Path $toolRoot 'lib/RuntimeCommon.ps1')
+    $javaFindings=@($r.findings | Where-Object id -eq 'host-java')
+    Assert ($javaFindings.Count -eq 1) 'Host Java finding selected by stable requirement id'
+    $javaFinding=$javaFindings[0]
+    $observedJava=@($r.observations | Where-Object {$_.kind -eq 'Java' -and $_.status -eq 'Observed'})
+    $eligibleJava=@($observedJava | Where-Object {try{$version=ConvertTo-DevVersion $_.version 'Java';-not $version.prerelease -and $version.value -ge (ConvertTo-DevVersion '1' 'Java').value}catch{$false}})
+    if($env:JAVA_HOME){
+        $javaRoot=[IO.Path]::GetFullPath($env:JAVA_HOME).TrimEnd('\','/')
+        $release=Join-Path $javaRoot 'release'
+        if([IO.File]::Exists($release) -and (Get-Item -LiteralPath $release).Length -le 65536){
+            $metadata=[IO.File]::ReadAllText($release)
+            if($metadata -match '(?m)^JAVA_VERSION="([^"]+)"'){
+                $releaseVersion=$Matches[1]
+                Assert (@($observedJava | Where-Object {$_.version -ceq $releaseVersion -and [IO.Path]::GetFullPath($_.path).TrimEnd('\','/') -ieq $javaRoot}).Count -ge 1) 'Actual JAVA_HOME release metadata observed without hardcoded vendor version'
+            }
+        }
+    }
+    if($eligibleJava.Count){
+        Assert ($javaFinding.status -eq 'pass' -and @($javaFinding.matching).Count -ge 1 -and $runtimeExit -eq 0) 'Eligible observed Java satisfies host runtime requirement'
+        foreach($match in $javaFinding.matching){Assert (@($observedJava | Where-Object {$_.version -ceq $match.version -and $_.path -ieq $match.path}).Count -ge 1) 'Java matching evidence comes from actual host observations'}
+    }else{
+        Assert ($javaFinding.status -eq 'unknown' -and @($javaFinding.matching).Count -eq 0 -and $runtimeExit -eq 3) 'Missing or unsupported host Java remains Unknown'
+        Write-Output 'Host Java: Unknown; no eligible runtime observed.'
+    }
+    $hostChecks.Add(@{profile='RuntimeJava';valid=$javaFinding.status -eq 'pass';findings=@($javaFinding);exitCode=$runtimeExit;observations=$observedJava})
     $native=Join-Path $fixture 'MSVC';$sdk=Join-Path $fixture 'Windows Kits';$sv='10.0.12345.0'
     foreach($part in @('bin\Hostx64\x64\cl.exe','bin\Hostx64\x64\link.exe','bin\Hostx64\x64\lib.exe','include\vcruntime.h','include\vadefs.h','lib\x64\vcruntime.lib','lib\x64\libcmt.lib')){Touch (Join-Path $native $part)}
     foreach($part in @("Include\$sv\um\Windows.h","Include\$sv\shared\sdkddkver.h","Include\$sv\ucrt\stdlib.h","Include\$sv\ucrt\stddef.h","Lib\$sv\um\x64\kernel32.lib","Lib\$sv\ucrt\x64\ucrt.lib","Lib\$sv\ucrt\x64\libucrt.lib","bin\$sv\x64\rc.exe")){Touch (Join-Path $sdk $part)}
@@ -50,7 +78,21 @@ try{
     Touch (Join-Path $sdk "Lib\$sv\ucrt\x64\libucrt.lib");$r=& (Join-Path $toolRoot 'Test-SdkCompleteness.ps1') -Profile NativeWindows -Root $native -Architecture Arm64 -WindowsSdkRoot $sdk -WindowsSdkVersion $sv -Json | ConvertFrom-Json;Assert ($LASTEXITCODE -eq 2) 'Wrong target architecture SDK directories fail'
     Remove-Item -LiteralPath (Join-Path $sdk "bin\$sv\x64\rc.exe");$r=& (Join-Path $toolRoot 'Test-SdkCompleteness.ps1') -Profile NativeWindows -Root $native -WindowsSdkRoot $sdk -WindowsSdkVersion $sv -Json | ConvertFrom-Json;Assert (-not $r.valid) 'Missing resource compiler fails'
     $r=& (Join-Path $toolRoot 'Test-SdkCompleteness.ps1') -Profile NativeWindows -Root $native -Version '99.0.0' -WindowsSdkRoot $sdk -WindowsSdkVersion $sv -Json | ConvertFrom-Json;Assert ($LASTEXITCODE -eq 125 -and $r.error -match 'conflicts') 'Direct toolset root cannot silently ignore explicit version'
-    foreach($profile in @('DotNet','NativeWindows','Android','Java')){$r=& (Join-Path $toolRoot 'Test-SdkCompleteness.ps1') -Profile $profile -Json | ConvertFrom-Json;Assert (-not $r.error -and $r.findings.Count -gt 0) "Host $profile SDK checked without configuration mutation";if($profile -eq 'NativeWindows'){Assert $r.valid 'Actual coherent Windows SDK structural inventory passes'};$hostChecks.Add(@{profile=$profile;valid=$r.valid;findings=$r.findings;exitCode=$LASTEXITCODE})}
+    foreach($profile in @('DotNet','NativeWindows','Android','Java')){
+        $parameters=@{Profile=$profile;Json=$true}
+        $selectedNative=$profile -eq 'NativeWindows' -and $env:VCToolsInstallDir -and $env:WindowsSdkDir
+        if($selectedNative){
+            $parameters.Root=$env:VCToolsInstallDir.TrimEnd('\','/')
+            $parameters.WindowsSdkRoot=$env:WindowsSdkDir.TrimEnd('\','/')
+            if($env:WindowsSDKVersion){$parameters.WindowsSdkVersion=$env:WindowsSDKVersion.TrimEnd('\','/')}
+        }
+        $r=& (Join-Path $toolRoot 'Test-SdkCompleteness.ps1') @parameters | ConvertFrom-Json
+        $sdkExit=$LASTEXITCODE
+        Assert (-not $r.error -and $r.findings.Count -gt 0) "Host $profile SDK checked without configuration mutation"
+        if($selectedNative){Assert ($r.valid -and $sdkExit -eq 0) 'Explicitly selected Windows toolchain structural inventory passes'}
+        else{Assert (($r.valid -and $sdkExit -eq 0 -and @($r.findings | Where-Object status -ne pass).Count -eq 0) -or (-not $r.valid -and $sdkExit -in @(2,3) -and @($r.findings | Where-Object status -ne pass).Count -gt 0)) "Host $profile SDK findings and exit status agree"}
+        $hostChecks.Add(@{profile=$profile;valid=$r.valid;findings=$r.findings;exitCode=$sdkExit;explicitToolchain=[bool]$selectedNative})
+    }
     $r=& (Join-Path $toolRoot 'Test-SdkCompleteness.ps1') -Profile DotNet -Version '..\bad' -Json | ConvertFrom-Json;Assert ($LASTEXITCODE -eq 125) 'SDK selector traversal rejected'
     $graph=Join-Path $fixture 'Graph';$null=New-Item -ItemType Directory -Path $graph;$app=Join-Path $graph 'root.dll';$dep=Join-Path $graph 'localdep.dll';New-Pe $app $true 'localdep.dll';New-Pe $dep
     $before=(Get-FileHash -LiteralPath $app).Hash;$r=Resolve $app;Assert ($r.valid -and $r.nodes.Count -eq 2 -and $r.edges[0].symbols.Count -eq 2 -and $LASTEXITCODE -eq 0) 'Native named and ordinal dependency checks pass'
@@ -69,7 +111,7 @@ try{
     New-Pe $app;$bytes=[IO.File]::ReadAllBytes($app);[BitConverter]::GetBytes([uint32]0x1500).CopyTo($bytes,(0x98+112+13*8));[IO.File]::WriteAllBytes($app,$bytes);$r=Resolve $app;Assert ($LASTEXITCODE -eq 3 -and 'DelayImportsUnsupported' -in $r.findings.id) 'Nonzero delay imports explicitly unknown'
     New-Pe $app $true 'localdep.dll';New-Pe $dep;$r=Resolve $app 12 1;Assert ($LASTEXITCODE -eq 3 -and 'GraphLimit' -in $r.findings.id) 'Dependency graph node bound explicit'
     Touch (Join-Path $graph 'invalid.dll') 'not-pe';$r=Resolve (Join-Path $graph 'invalid.dll');Assert ($LASTEXITCODE -eq 125 -and $r.error) 'Malformed root PE rejected cleanly'
-    $r=Resolve 'C:\Windows\System32\ntdll.dll';Assert (-not $r.error -and $r.nodes.Count -ge 1) 'Real system native image inspected without loading'
+    $r=Resolve (Join-Path $env:WINDIR 'System32/ntdll.dll');Assert (-not $r.error -and $r.nodes.Count -ge 1) 'Real system native image inspected without loading'
     $code=0
 }catch{$failure=$_.Exception.Message;Write-Error $failure -ErrorAction Continue}
 $evidence=@{schemaVersion=1;observedUtc=[DateTime]::UtcNow.ToString('o');command="pwsh -NoProfile -File '$PSCommandPath'";exitCode=$code;fixturePath=$fixture;checks=@($checks.ToArray());hostChecks=@($hostChecks.ToArray());failure=$failure;limitations=@('Host checks structural/read-only; no installation or compile/link executed.','Supplied runtime evidence and synthetic PE fixture checks are not host compatibility guarantees.','API-set, nonzero delay imports, activation-context and dynamic loading not emulated.');routing='Actual implementation/testing used local fallback after Ruflo worker reads blocked by policy.'}

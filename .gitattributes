@@ -1,0 +1,6 @@
+# Exact original resource identities must survive Windows checkout conversion.
+/CONTRIBUTING.md text eol=lf
+/SECURITY.md text eol=lf
+/.github/ISSUE_TEMPLATE/resource_request.md text eol=lf
+/.github/ISSUE_TEMPLATE/bug_report.md text eol=lf
+/.github/pull_request_template.md text eol=lf

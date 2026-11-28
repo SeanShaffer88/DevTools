@@ -25,6 +25,6 @@ From the repository root:
     python -m py_compile tools/verify.py tools/publish.py tools/scaffold-dll.py tests/test_verify.py
     python -m unittest discover -s tests -v
 
-On Windows 11 x64, run PowerShell suites from the repository root with PowerShell 7. CI installs .NET 10 for compiler-backed fixtures and initializes the x64 Visual C++ environment for the symbol-vault fixture. Most suites accept temporary work/evidence paths; the strict scenario test uses ignored work/.
+On Windows 11 x64, run PowerShell suites from the repository root with PowerShell 7. CI installs .NET 10 for compiler-backed fixtures and initializes the x64 Visual C++ environment for the symbol-vault fixture. Most suites accept temporary work/evidence paths; the strict scenario test creates a unique temporary fixture and removes its own file and directory after checking valid input and duplicate-key rejection.
 
 Checks use synthetic fixtures and mock tools where possible. They do not certify real-device behavior, production deployments, service access, accessibility, or external-resource suitability. Release publishing and the monthly issue-writing link check remain inactive because they publish artifacts or create/update repository issues; enable them only after separate review.

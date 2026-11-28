@@ -1,0 +1,16 @@
+{
+  "id": "example-resource",
+  "maintainer": "Project maintainer",
+  "upstream": "Original resource; replace if derived",
+  "version": "1",
+  "checkedDate": "2026-11-28",
+  "reviewCadenceDays": 90,
+  "supportedPlatforms": [
+    "Project-specific"
+  ],
+  "status": "available",
+  "license": "MIT; development/LICENSE",
+  "provenance": "Original example; no third-party payload",
+  "verification": "Template only; no runtime certification",
+  "replacementNotes": "No deprecation decision recorded"
+}

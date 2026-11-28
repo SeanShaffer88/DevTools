@@ -15,6 +15,12 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Keep sources, notices and fixture tests; full payload integrity is checked separately.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/development/acquisitions/payloads/
 
       - uses: actions/setup-python@v5
         with:
@@ -41,6 +47,15 @@ jobs:
 
       - name: Development library audit
         run: python development/tools/library.py audit --format text
+
+      - name: Development library and resource tests
+        run: python -m unittest discover -s development/tests -v
+
+      - name: Acquisition verifier tests
+        run: python -m unittest discover -s development/acquisitions/tests -v
+
+      - name: Resource coverage and original fixtures
+        run: python development/tools/resource_coverage.py
 
       - name: Knowledge library links and manifests
         run: python tests/check_knowledge.py

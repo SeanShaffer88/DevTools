@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Native program: configure debugger first",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/example.exe",
+      "cwd": "${workspaceFolder}",
+      "args": [],
+      "stopAtEntry": true
+    }
+  ],
+  "verification": "Requires installed compatible debugger; not executed."
+}

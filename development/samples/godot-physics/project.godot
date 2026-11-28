@@ -1,0 +1,18 @@
+; Original offline physics sample. Saved editor and templates: 4.7.2-stable.
+config_version=5
+
+[application]
+config/name="Offline Physics Lab"
+run/main_scene="res://main.tscn"
+
+[display]
+window/size/viewport_width=900
+window/size/viewport_height=560
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.06, 0.09, 0.14, 1)
+
+[physics]
+3d/physics_engine="Jolt Physics"
+common/physics_ticks_per_second=60

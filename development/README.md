@@ -1,5 +1,19 @@
 # Offline development library
 
+The [original resource pack](resources/README.md) adds consumable environment,
+container, testing/security, release, data, configuration, design, compatibility,
+localization/accessibility, governance and maintenance templates. Its
+[coverage map](resources/coverage.json) records 27 categories across ten domains,
+including explicit partial, restricted and unverified requirements. Validate it
+with `python development/tools/resource_coverage.py` using Python 3.11+.
+The library also retains official pinned EditorConfig, SPDX and glTF schema
+snapshots with upstream terms in `vendor/SOURCES.json`. Containers are static
+templates; base images and licensed SDKs are not silently supplied.
+
+For a real offline physics fixture use the
+[Godot physics sample](samples/godot-physics/README.md). Its recorded headless
+checks do not establish graphical, device or advanced-addon behavior.
+
 Original guides and inert examples cover Windows, Android apps/games, websites,
 PC games, userscripts, userstyles and dependencies. Catalog entries distinguish
 original material, pinned vendored references, reference-only pointers and resources
