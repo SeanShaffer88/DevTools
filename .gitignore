@@ -19,7 +19,8 @@
 *.pfx
 *.key
 # Private third-party reference library stays on disk
-/resources/github/
+/resources/github/*
+!/resources/github/catalog.md
 # Preserve Lua build recipe/provenance, exclude third-party build/source cache
 /tools/lua-5.1.5/verified-build/
 # Inert original fixture DLLs are intentional test data
