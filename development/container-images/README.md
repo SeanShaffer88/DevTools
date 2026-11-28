@@ -1,7 +1,7 @@
 # Original Minimal OCI Image
 
 A real, small **Linux/amd64** OCI image layout is saved in [layout/](layout/index.json).
-It contains one 752-byte original freestanding ELF program and its MIT license,
+It contains one 744-byte original freestanding ELF program and its MIT license,
 not a Windows base image, distribution rootfs, shell or third-party runtime.
 `hello.S` uses Linux x86-64 `write` and `exit` directly. No libc or compiler-runtime
 library is linked. This is a useful image-format/runtime smoke fixture, not a

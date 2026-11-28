@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "source": "hello.S",
-  "sourceSha256": "5b0ecf007eba8810234282394287780846eafa88adf178d568c7ddad0888fd12",
+  "sourceSha256": "bc4a4715033f5906d3f4c519862c8996a00526a282d7e455862a4717b3b54b5c",
   "compiler": "Zig 0.17.1",
   "compilerArtifactId": "zig-win-x64",
   "compilerArchiveSha256": "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e",
   "compilerExecutableSha256": "8d6f248cdb0fc2ecd5e17c5282ef3f8a4b614beac12e6d27d12462cde59fe56b",
   "target": "Linux/amd64 freestanding",
-  "elfSha256": "0cb334729d87fe58e0f71f421250f595379d3c4f1e5fef65c748635f0e762b5c",
-  "elfBytes": 752,
+  "elfSha256": "0024a6bb43cbd18c051b7d9d6d16000503810100b717c49c536cd343fa04384d",
+  "elfBytes": 744,
   "flags": [
     "cc",
     "-target",

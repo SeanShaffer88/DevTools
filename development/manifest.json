@@ -923,7 +923,7 @@
       "id": "oci-image-guide",
       "path": "development/container-images/README.md",
       "sizeBytes": 5083,
-      "sha256": "3c427bd4fd00098b9941895632caacbd9070d8f3ee3a8b53de60fea8021944ac",
+      "sha256": "d8afba0ea01869fe4d6cec243018e53744abd65791f108ae80cf514e68fadc02",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -937,7 +937,7 @@
       "id": "oci-image-index",
       "path": "development/container-images/layout/index.json",
       "sizeBytes": 369,
-      "sha256": "4e2cc9881f043596c127050a1ecd57faf5e193e2e3435c299473c9776ddf62af",
+      "sha256": "f76b1fbc3cb80fa9da73e9bf9cc76d9e5611ee2ade3999c0a600e60bd4b718a6",
       "identityEncoding": "raw-bytes"
     },
     {

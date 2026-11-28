@@ -13,9 +13,9 @@ _start:
     mov eax, 1
     mov edi, 1
     lea rsi, [rip + message]
-    mov edx, message_size
+    mov edx, OFFSET message_size
     syscall
-    cmp rax, message_size
+    cmp rax, OFFSET message_size
     jne failed
     xor edi, edi
     jmp finish
