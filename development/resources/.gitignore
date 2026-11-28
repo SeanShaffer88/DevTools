@@ -1,0 +1,2 @@
+# Original inert example only; all real .env files remain ignored by root rules.
+!/templates/environment/.env.example
