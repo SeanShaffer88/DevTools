@@ -4,6 +4,7 @@ Exit 0: recorded checks passed. Exit 2: invalid input or failed check.
 This is not exhaustive repository coverage, legal review or runtime certification.
 """
 import argparse
+from contextlib import closing
 import datetime
 import json
 import os
@@ -147,7 +148,7 @@ def validate(root):
         if set(record) != {'id', 'name', 'enabled'} or type(record['id']) is not int or record['id'] < 1 or not isinstance(record['name'], str) or not record['name'] or type(record['enabled']) is not bool:
             raise Invalid('Invalid record fixture')
         metadata(json.loads(read(root, base + 'maintenance/record.json')))
-        with sqlite3.connect(':memory:') as database:
+        with closing(sqlite3.connect(':memory:')) as database:
             # Executes only the original, bounded fixture SQL; never external references.
             # Extension loading is disabled by default; some Python builds omit this API.
             if callable(getattr(database, 'enable_load_extension', None)):
