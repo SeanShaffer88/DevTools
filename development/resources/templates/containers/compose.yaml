@@ -1,0 +1,17 @@
+# Set DEVTOOLS_IMAGE to a reviewed preloaded image@sha256:digest.
+# No runtime or image payload is bundled; container execution is unverified.
+services:
+  workspace:
+    image: ${DEVTOOLS_IMAGE:?Set reviewed preloaded immutable image}
+    pull_policy: never
+    network_mode: none
+    read_only: true
+    user: "65532:65532"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs: [/tmp]
+    volumes:
+      - type: bind
+        source: .
+        target: /workspace
+        read_only: true

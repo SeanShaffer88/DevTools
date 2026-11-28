@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Practical local coverage and explicit limits, not exhaustive completeness",
+  "categories": [
+    {
+      "id": "documentation",
+      "title": "Documentation and references",
+      "paths": [
+        "godot/docs/physics-resources.md",
+        "development/README.md"
+      ],
+      "status": "partial",
+      "gaps": [
+        "Licensed subsets and original guides, not all upstream documentation."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "sdks-apis",
+      "title": "SDKs and APIs",
+      "paths": [
+        "development/acquisitions/recipes/android-sdk.md",
+        "development/acquisitions/recipes/windows-sdk.md",
+        "resources/quality/v1/contracts/ipc.schema.json"
+      ],
+      "status": "restricted",
+      "gaps": [
+        "Licensed Windows/Android SDK layouts must be prepared privately; schemas do not replace vendor APIs."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "compilers-toolchains",
+      "title": "Compilers and toolchains",
+      "paths": [
+        "development/acquisitions/inventory.json",
+        "development/samples/README.md"
+      ],
+      "status": "partial",
+      "gaps": [
+        "Target-specific compilers and package graphs remain project-dependent."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "runtimes",
+      "title": "Runtimes and interpreters",
+      "paths": [
+        "development/acquisitions/README.md",
+        "Test-RuntimeRequirements.ps1"
+      ],
+      "status": "partial",
+      "gaps": [
+        "Saved archives do not establish installed runtime compatibility."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "packages",
+      "title": "Packages and dependencies",
+      "paths": [
+        "development/guides/dependencies.md",
+        "Get-DependencyAudit.ps1"
+      ],
+      "status": "partial",
+      "gaps": [
+        "Project-specific transitive graphs and advisory captures remain required."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "scaffolding",
+      "title": "Build and project scaffolding",
+      "paths": [
+        "New-DevProject.ps1",
+        "development/samples/README.md"
+      ],
+      "status": "available",
+      "gaps": [
+        "Generation does not establish arbitrary-project build readiness."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "automation",
+      "title": "Automation scripts",
+      "paths": [
+        "Invoke-DevBuild.ps1",
+        "development/samples/Build-OfflineSamples.ps1",
+        "workflow_tools/README.md"
+      ],
+      "status": "available",
+      "gaps": [
+        "Device, publication and installer operations need task-specific scope."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "environment",
+      "title": "Environment setup",
+      "paths": [
+        "development/resources/templates/environment/bootstrap.ps1",
+        "development/resources/templates/environment/toolchain-lock.json"
+      ],
+      "status": "available",
+      "gaps": [
+        "Supply actual installed paths and hashes; bootstrap checks identity without executing tools."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "containers",
+      "title": "Containers and images",
+      "paths": [
+        "development/resources/templates/containers/Dockerfile",
+        "development/resources/templates/containers/compose.yaml"
+      ],
+      "status": "reference-only",
+      "gaps": [
+        "Original static templates only; no runtime/image bundled or container execution verified."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "testing",
+      "title": "Testing resources",
+      "paths": [
+        "development/resources/templates/testing/test-plan.md",
+        "development/resources/templates/testing/fixture.json",
+        "tests/Test-DevTools.ps1"
+      ],
+      "status": "available",
+      "gaps": [
+        "Fixtures need consuming-project assertions; runtime evidence is scoped."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "quality-security",
+      "title": "Quality and security tools",
+      "paths": [
+        "Find-PrivateData.ps1",
+        "Get-DependencyAudit.ps1",
+        "development/resources/templates/security/threat-model.md",
+        "development/resources/templates/security/offline-policy.md"
+      ],
+      "status": "partial",
+      "gaps": [
+        "No universal current advisory database or security certification."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "ci-release",
+      "title": "CI/CD and release resources",
+      "paths": [
+        ".github/workflows/checks.yml",
+        "development/resources/templates/release/checklist.md"
+      ],
+      "status": "available",
+      "gaps": [
+        "Signing keys/publication credentials intentionally absent."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "assets",
+      "title": "Assets and media",
+      "paths": [
+        "resources/quality/v1/media-attribution.md",
+        "development/acquisitions/recipes/media-assets.md",
+        "development/vendor/gltf-schema/specification/2.0/schema/glTF.schema.json"
+      ],
+      "status": "partial",
+      "gaps": [
+        "Licensed fonts/icons and original samples, not an unrestricted media collection."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "games",
+      "title": "Game-development resources",
+      "paths": [
+        "godot/README.md",
+        "godot/docs/physics-resources.md",
+        "development/samples/godot-game/project.godot",
+        "development/samples/godot-physics/README.md"
+      ],
+      "status": "partial",
+      "gaps": [
+        "Advanced addon runtimes and exports need exact prerequisites."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "wow",
+      "title": "WoW addon resources",
+      "paths": [
+        "wow-addons/README.md",
+        "Test-WowAddon.ps1",
+        "Test-WowLua.ps1"
+      ],
+      "status": "available",
+      "gaps": [
+        "Actual client Interface and live-client checks remain target-specific."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "portableapps",
+      "title": "PortableApps.com resources",
+      "paths": [
+        "portableapps/README.md",
+        "development/samples/README.md"
+      ],
+      "status": "available",
+      "gaps": [
+        "Compilation does not verify installation/update/runtime portability."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "data",
+      "title": "Data and schemas",
+      "paths": [
+        "development/resources/templates/data/record.schema.json",
+        "development/resources/templates/data/001-up.sql",
+        "development/resources/templates/data/001-down.sql"
+      ],
+      "status": "available",
+      "gaps": [
+        "SQLite fixture is not a production migration framework."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "configuration",
+      "title": "Configuration and presets",
+      "paths": [
+        "development/resources/templates/config/.editorconfig",
+        "development/resources/templates/config/launch.json",
+        "development/vendor/editorconfig-spec/index.rst"
+      ],
+      "status": "available",
+      "gaps": [
+        "Debugger adapter/executable require consuming-project configuration and testing."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "design",
+      "title": "Design and planning materials",
+      "paths": [
+        "development/resources/templates/design/0001-offline-boundaries.md",
+        "development/resources/templates/design/architecture.md"
+      ],
+      "status": "available",
+      "gaps": [
+        "Proposed template, not an adopted decision for every domain."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "compatibility",
+      "title": "Compatibility resources",
+      "paths": [
+        "development/resources/templates/compatibility/matrix.json",
+        "development/resources/templates/compatibility/feature-detection.js"
+      ],
+      "status": "partial",
+      "gaps": [
+        "Matrix targets are placeholders; actual support and API permissions require checks."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "localization-accessibility",
+      "title": "Localization and accessibility",
+      "paths": [
+        "development/resources/templates/localization/en.json",
+        "development/resources/templates/localization/de.json",
+        "development/resources/templates/accessibility/checklist.md"
+      ],
+      "status": "partial",
+      "gaps": [
+        "Key parity checked; translation review, screen reader and live input remain unverified."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "examples",
+      "title": "Examples and demonstrations",
+      "paths": [
+        "development/samples/README.md",
+        "development/resources/templates/data/record.json"
+      ],
+      "status": "available",
+      "gaps": [
+        "Actual build/run evidence is sample/environment specific."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "distribution",
+      "title": "Distribution and packaging",
+      "paths": [
+        "Test-Package.ps1",
+        "development/resources/templates/release/artifact-manifest.json"
+      ],
+      "status": "available",
+      "gaps": [
+        "Empty manifest template is not signing or distribution evidence."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "community",
+      "title": "Community and governance",
+      "paths": [
+        "development/resources/templates/community/CONTRIBUTING.md",
+        "development/resources/templates/community/CODE_OF_CONDUCT.md",
+        "development/resources/templates/community/SECURITY.md",
+        "development/resources/templates/community/ISSUE_TEMPLATE.md",
+        "development/resources/templates/community/PULL_REQUEST_TEMPLATE.md"
+      ],
+      "status": "available",
+      "gaps": [
+        "Projects must designate owners, private reporting channel and support policy before publication."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "licensing",
+      "title": "Licensing and provenance",
+      "paths": [
+        "development/LICENSE",
+        "development/vendor/SOURCES.json",
+        "development/acquisitions/inventory.json",
+        "development/vendor/spdx-schema/schemas/spdx-schema.json"
+      ],
+      "status": "available",
+      "gaps": [
+        "Per-component terms need review; hashes alone do not grant distribution rights."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "discovery",
+      "title": "Resource indexes and discovery",
+      "paths": [
+        "INDEX.md",
+        "development/catalog.seed.json",
+        "development/tools/library.py"
+      ],
+      "status": "available",
+      "gaps": [
+        "Bounded search covers curated entries, not arbitrary repo files."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    },
+    {
+      "id": "maintenance",
+      "title": "Maintenance metadata",
+      "paths": [
+        "development/resources/maintenance.schema.json",
+        "development/resources/templates/maintenance/record.json",
+        "development/resources/templates/maintenance/update-checklist.md"
+      ],
+      "status": "available",
+      "gaps": [
+        "Per-resource owners and dated revalidation still required; no automatic updates."
+      ],
+      "maintainer": "DevTools maintainers",
+      "upstream": "Canonical local resource; selected files retain exact upstream identities",
+      "version": "Current DevTools checkout; upstream pins remain separate",
+      "checkedDate": "2026-11-28",
+      "reviewCadenceDays": 90,
+      "supportedPlatforms": [
+        "Windows",
+        "Project-specific target"
+      ],
+      "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
+      "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
+      "verification": "Bounded local paths/metadata; runtime, legal, security and compatibility results remain separately scoped",
+      "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
+    }
+  ],
+  "domains": [
+    {
+      "id": "windows",
+      "path": "development/guides/windows.md"
+    },
+    {
+      "id": "android-apps",
+      "path": "development/guides/android-apps.md"
+    },
+    {
+      "id": "android-games",
+      "path": "development/guides/android-games.md"
+    },
+    {
+      "id": "websites",
+      "path": "development/guides/websites.md"
+    },
+    {
+      "id": "pc-games",
+      "path": "development/guides/pc-games.md"
+    },
+    {
+      "id": "userscripts",
+      "path": "development/guides/userscripts.md"
+    },
+    {
+      "id": "userstyles",
+      "path": "development/guides/userstyles.md"
+    },
+    {
+      "id": "dependencies",
+      "path": "development/guides/dependencies.md"
+    },
+    {
+      "id": "portableapps",
+      "path": "portableapps/README.md"
+    },
+    {
+      "id": "wow-addons",
+      "path": "wow-addons/README.md"
+    }
+  ]
+}

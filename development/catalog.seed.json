@@ -1871,6 +1871,1172 @@
         "https://docs.godotengine.org/en/4.7/tutorials/physics/soft_body.html",
         "https://docs.godotengine.org/en/4.7/classes/class_rigidbody3d.html"
       ]
+    },
+    {
+      "id": "resource-pack-development-resources-coverage-json",
+      "title": "Coverage",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/coverage.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "development",
+        "resources",
+        "coverage.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-maintenance-schema-json",
+      "title": "Maintenance.Schema",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/maintenance.schema.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "development",
+        "resources",
+        "maintenance.schema.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-readme-md",
+      "title": "Readme",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/README.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "development",
+        "resources",
+        "README.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-accessibility-checklist-md",
+      "title": "Checklist",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/accessibility/checklist.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "accessibility",
+        "checklist.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-community-code-of-conduct-md",
+      "title": "Code Of Conduct",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/community/CODE_OF_CONDUCT.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "community",
+        "CODE_OF_CONDUCT.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-community-contributing-md",
+      "title": "Contributing",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/community/CONTRIBUTING.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "community",
+        "CONTRIBUTING.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-community-issue-template-md",
+      "title": "Issue Template",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/community/ISSUE_TEMPLATE.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "community",
+        "ISSUE_TEMPLATE.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-community-pull-request-template-md",
+      "title": "Pull Request Template",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/community/PULL_REQUEST_TEMPLATE.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "community",
+        "PULL_REQUEST_TEMPLATE.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-community-security-md",
+      "title": "Security",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/community/SECURITY.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "community",
+        "SECURITY.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-compatibility-feature-detection-js",
+      "title": "Feature Detection",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/compatibility/feature-detection.js",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "compatibility",
+        "feature-detection.js"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-compatibility-matrix-json",
+      "title": "Matrix",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/compatibility/matrix.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "compatibility",
+        "matrix.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-config--editorconfig",
+      "title": ".Editorconfig",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/config/.editorconfig",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "config",
+        ".editorconfig"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-config-launch-json",
+      "title": "Launch",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/config/launch.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "config",
+        "launch.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-containers-compose-yaml",
+      "title": "Compose",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/containers/compose.yaml",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "containers",
+        "compose.yaml"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-containers-dockerfile",
+      "title": "Dockerfile",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/containers/Dockerfile",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "containers",
+        "Dockerfile"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-data-001-down-sql",
+      "title": "001 Down",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/data/001-down.sql",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "data",
+        "001-down.sql"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-data-001-up-sql",
+      "title": "001 Up",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/data/001-up.sql",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "data",
+        "001-up.sql"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-data-record-json",
+      "title": "Record",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/data/record.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "data",
+        "record.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-data-record-schema-json",
+      "title": "Record.Schema",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/data/record.schema.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "data",
+        "record.schema.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-data-seed-csv",
+      "title": "Seed",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/data/seed.csv",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "data",
+        "seed.csv"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-design-0001-offline-boundaries-md",
+      "title": "0001 Offline Boundaries",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/design/0001-offline-boundaries.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "design",
+        "0001-offline-boundaries.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-design-architecture-md",
+      "title": "Architecture",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/design/architecture.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "design",
+        "architecture.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-environment--env-example",
+      "title": ".Env",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/environment/.env.example",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "environment",
+        ".env.example"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-environment-bootstrap-ps1",
+      "title": "Bootstrap",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/environment/bootstrap.ps1",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "environment",
+        "bootstrap.ps1"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-environment-toolchain-lock-json",
+      "title": "Toolchain Lock",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/environment/toolchain-lock.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "environment",
+        "toolchain-lock.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-localization-de-json",
+      "title": "De",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/localization/de.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "localization",
+        "de.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-localization-en-json",
+      "title": "En",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/localization/en.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "localization",
+        "en.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-maintenance-record-json",
+      "title": "Record",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/maintenance/record.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "maintenance",
+        "record.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-maintenance-update-checklist-md",
+      "title": "Update Checklist",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/maintenance/update-checklist.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "maintenance",
+        "update-checklist.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-release-artifact-manifest-json",
+      "title": "Artifact Manifest",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/release/artifact-manifest.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "release",
+        "artifact-manifest.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-release-checklist-md",
+      "title": "Checklist",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/release/checklist.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "release",
+        "checklist.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-security-offline-policy-md",
+      "title": "Offline Policy",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/security/offline-policy.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "security",
+        "offline-policy.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-security-threat-model-md",
+      "title": "Threat Model",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/security/threat-model.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "security",
+        "threat-model.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-testing-fixture-json",
+      "title": "Fixture",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "template",
+      "path": "development/resources/templates/testing/fixture.json",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "testing",
+        "fixture.json"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-resources-templates-testing-test-plan-md",
+      "title": "Test Plan",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "development/resources/templates/testing/test-plan.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "templates",
+        "testing",
+        "test-plan.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-contributing-md",
+      "title": "Contributing",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "CONTRIBUTING.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "CONTRIBUTING.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-security-md",
+      "title": "Security",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies",
+        "portableapps",
+        "wow-addons"
+      ],
+      "kind": "guide",
+      "path": "SECURITY.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "SECURITY.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "resource-pack-development-samples-godot-physics-readme-md",
+      "title": "Readme",
+      "domains": [
+        "pc-games",
+        "android-games"
+      ],
+      "kind": "guide",
+      "path": "development/samples/godot-physics/README.md",
+      "summary": "Original reusable development resource; consult coverage metadata for prerequisites and explicit verification limits.",
+      "tags": [
+        "offline",
+        "resource-pack",
+        "samples",
+        "godot-physics",
+        "README.md"
+      ],
+      "status": "original",
+      "verification": "Original fixture/template; resource validator checks local metadata, JSON, SQLite rollback and locale parity. No universal runtime/accessibility/security certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
     }
   ]
 }

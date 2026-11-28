@@ -445,6 +445,325 @@
           "sizeBytes": 23220
         }
       ]
+    },
+    {
+      "id": "editorconfig-spec",
+      "repository": "https://github.com/editorconfig/specification",
+      "revision": "f58051318a657b52b73ff2d7774a66fa6c296bd8",
+      "versionScope": "Pinned specification source",
+      "capturedUtc": "2026-11-28T19:40:58.434622+00:00",
+      "license": "BSD-2-Clause",
+      "attribution": "EditorConfig contributors",
+      "modified": false,
+      "verification": "Exact immutable source bytes and notices; schema/reference snapshots only, no external tool or runtime execution.",
+      "files": [
+        {
+          "path": "development/vendor/editorconfig-spec/index.rst",
+          "upstreamPath": "index.rst",
+          "url": "https://raw.githubusercontent.com/editorconfig/specification/f58051318a657b52b73ff2d7774a66fa6c296bd8/index.rst",
+          "sha256": "7f92f125512fb669b79377bc7e95881a9f191f0cf11746d290f5ba84bb5ded5e",
+          "sizeBytes": 18962
+        },
+        {
+          "path": "development/vendor/editorconfig-spec/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/editorconfig/specification/f58051318a657b52b73ff2d7774a66fa6c296bd8/LICENSE",
+          "sha256": "f0613f7275057207fe312de3b7829f0a4a1ebd0d3ae361908db52458abdd2ef9",
+          "sizeBytes": 1326
+        }
+      ]
+    },
+    {
+      "id": "spdx-schema",
+      "repository": "https://github.com/spdx/spdx-spec",
+      "revision": "aadf3b0b8dbbabdb4d880b0fc714255fea436ff7",
+      "versionScope": "Pinned specification source",
+      "capturedUtc": "2026-11-28T19:40:58.897964+00:00",
+      "license": "CC-BY-3.0",
+      "attribution": "SPDX Workgroup contributors",
+      "modified": false,
+      "verification": "Exact immutable source bytes and notices; schema/reference snapshots only, no external tool or runtime execution.",
+      "files": [
+        {
+          "path": "development/vendor/spdx-schema/schemas/spdx-schema.json",
+          "upstreamPath": "schemas/spdx-schema.json",
+          "url": "https://raw.githubusercontent.com/spdx/spdx-spec/aadf3b0b8dbbabdb4d880b0fc714255fea436ff7/schemas/spdx-schema.json",
+          "sha256": "239208b7ac287b3cf5d9a9af23f9d69863971102a5e1587a27a398b43490b89b",
+          "sizeBytes": 45312
+        },
+        {
+          "path": "development/vendor/spdx-schema/LICENSE",
+          "upstreamPath": "LICENSE",
+          "url": "https://raw.githubusercontent.com/spdx/spdx-spec/aadf3b0b8dbbabdb4d880b0fc714255fea436ff7/LICENSE",
+          "sha256": "017e38491cccbd2bdb6da0a32a33db9ec245b5dab30fdcd09f2c742c975e5b35",
+          "sizeBytes": 18508
+        }
+      ]
+    },
+    {
+      "id": "gltf-schema",
+      "repository": "https://github.com/KhronosGroup/glTF",
+      "revision": "da88a3bbbe168cc728eddf71fa5e1915cc2c0629",
+      "versionScope": "Pinned specification source",
+      "capturedUtc": "2026-11-28T19:41:06.428487+00:00",
+      "license": "CC-BY-4.0 (specification/schema); retain upstream notices",
+      "attribution": "The Khronos Group Inc. and contributors",
+      "modified": false,
+      "verification": "Exact immutable source bytes and notices; schema/reference snapshots only, no external tool or runtime execution.",
+      "files": [
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/accessor.schema.json",
+          "upstreamPath": "specification/2.0/schema/accessor.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/accessor.schema.json",
+          "sha256": "46da54274776863a55c8370dc3fde0e7a1d2346a5cb0bc17165945e01430f4fc",
+          "sizeBytes": 4928
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/accessor.sparse.indices.schema.json",
+          "upstreamPath": "specification/2.0/schema/accessor.sparse.indices.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/accessor.sparse.indices.schema.json",
+          "sha256": "2a91353f3ea22b147171810c797fea9b42dc86e0df983414d3b5acb5d516124f",
+          "sizeBytes": 1700
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/accessor.sparse.schema.json",
+          "upstreamPath": "specification/2.0/schema/accessor.sparse.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/accessor.sparse.schema.json",
+          "sha256": "df06be7a76517a206d257c9cd8af7bed6334bb568386ac4c4352ffd940f4318c",
+          "sizeBytes": 740
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/accessor.sparse.values.schema.json",
+          "upstreamPath": "specification/2.0/schema/accessor.sparse.values.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/accessor.sparse.values.schema.json",
+          "sha256": "645dcce688a693786fc2b5bafad75c9217602dacabde55dc967796e5d92aaab7",
+          "sizeBytes": 804
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/animation.channel.schema.json",
+          "upstreamPath": "specification/2.0/schema/animation.channel.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/animation.channel.schema.json",
+          "sha256": "07d9f23baa3206dfde20ddcd13e8a25d9a0f66ba68e714c1a1a900b92efb9bd4",
+          "sizeBytes": 711
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/animation.channel.target.schema.json",
+          "upstreamPath": "specification/2.0/schema/animation.channel.target.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/animation.channel.target.schema.json",
+          "sha256": "00da5f482b1128019ea84bae08a7084b15ede7ca41c88bc51d4a5738088d7b83",
+          "sizeBytes": 1407
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/animation.sampler.schema.json",
+          "upstreamPath": "specification/2.0/schema/animation.sampler.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/animation.sampler.schema.json",
+          "sha256": "deea055fdd236d72902b95ddaeadd6737976b1e57b771881425632cad44b7bf9",
+          "sizeBytes": 1986
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/animation.schema.json",
+          "upstreamPath": "specification/2.0/schema/animation.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/animation.schema.json",
+          "sha256": "7ac0c789a51baaf97cbe5a758684d8ecd418af3efa289b32928731f11bc7f233",
+          "sizeBytes": 917
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/asset.schema.json",
+          "upstreamPath": "specification/2.0/schema/asset.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/asset.schema.json",
+          "sha256": "ff59e05bf52e69c1297e88262c9a2c50b25e978cbe1a7d0672de8f2f74861d1a",
+          "sizeBytes": 1094
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/buffer.schema.json",
+          "upstreamPath": "specification/2.0/schema/buffer.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/buffer.schema.json",
+          "sha256": "20c8d7eec24aa9bf80663aea7677cdfa8ead65c90ca6ba217244e235944fb055",
+          "sizeBytes": 734
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/bufferView.schema.json",
+          "upstreamPath": "specification/2.0/schema/bufferView.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/bufferView.schema.json",
+          "sha256": "13c353e88b886532d6a3e5b0758e2320d7405739e783dea9de5d2f16333722cd",
+          "sizeBytes": 1828
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/camera.orthographic.schema.json",
+          "upstreamPath": "specification/2.0/schema/camera.orthographic.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/camera.orthographic.schema.json",
+          "sha256": "8b776f96333ad8cefbb153174aee5fcf5c6c482ae5f7ea80426ad511ec975383",
+          "sizeBytes": 1115
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/camera.perspective.schema.json",
+          "upstreamPath": "specification/2.0/schema/camera.perspective.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/camera.perspective.schema.json",
+          "sha256": "c62575ddf94e3216f7a34a28eb36293c3ec8d90e128bc21b09b124e4913b542e",
+          "sizeBytes": 1282
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/camera.schema.json",
+          "upstreamPath": "specification/2.0/schema/camera.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/camera.schema.json",
+          "sha256": "b85f8773bbbe2f87339ea9e6f4917883c80be679815b1467fd9acf923d42403c",
+          "sizeBytes": 1047
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/extensions.schema.json",
+          "upstreamPath": "specification/2.0/schema/extensions.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/extensions.schema.json",
+          "sha256": "57c27d85fe1a7e4e13cc750ff1e35313cd5da83cc676d1526d626096e3b61d53",
+          "sizeBytes": 424
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/extras.schema.json",
+          "upstreamPath": "specification/2.0/schema/extras.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/extras.schema.json",
+          "sha256": "eb1d12041900272c433600d86b5a1703892d39b3ca1d7a2d539633ef72f4067d",
+          "sizeBytes": 253
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/glTF.schema.json",
+          "upstreamPath": "specification/2.0/schema/glTF.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/glTF.schema.json",
+          "sha256": "eb27daad92765ff5aa675365793d9bd7340b69c3a032127ae618f97448efd562",
+          "sizeBytes": 4095
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/glTFChildOfRootProperty.schema.json",
+          "upstreamPath": "specification/2.0/schema/glTFChildOfRootProperty.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/glTFChildOfRootProperty.schema.json",
+          "sha256": "dfb5d8acb37fb24823848057a03f2d692ecd78a76dbd057206761085da93f2c4",
+          "sizeBytes": 515
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/glTFProperty.schema.json",
+          "upstreamPath": "specification/2.0/schema/glTFProperty.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/glTFProperty.schema.json",
+          "sha256": "e7a785c6c1dd35647086341b1cedee64de250ce37f3c4d1de335f7252fef038a",
+          "sizeBytes": 486
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/glTFid.schema.json",
+          "upstreamPath": "specification/2.0/schema/glTFid.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/glTFid.schema.json",
+          "sha256": "f97f30b53d0fd6617c07c35f0cadceb0377fb4be93f1305f8aebaf51a7bb07bc",
+          "sizeBytes": 302
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/image.schema.json",
+          "upstreamPath": "specification/2.0/schema/image.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/image.schema.json",
+          "sha256": "c43288d2f4b07753c690cfd5fe517e135828880802d374c84ef6b0deca47e2a2",
+          "sizeBytes": 1602
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/material.normalTextureInfo.schema.json",
+          "upstreamPath": "specification/2.0/schema/material.normalTextureInfo.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/material.normalTextureInfo.schema.json",
+          "sha256": "078c3ce843687d495b71955ff95a911a80518408d019b723def7f1ea8ff094b4",
+          "sizeBytes": 734
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/material.occlusionTextureInfo.schema.json",
+          "upstreamPath": "specification/2.0/schema/material.occlusionTextureInfo.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/material.occlusionTextureInfo.schema.json",
+          "sha256": "13d07df5918be701b1dcc47fd67af1a149e90b0f02cbc1ed84b56b21dcec6a8b",
+          "sizeBytes": 842
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/material.pbrMetallicRoughness.schema.json",
+          "upstreamPath": "specification/2.0/schema/material.pbrMetallicRoughness.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/material.pbrMetallicRoughness.schema.json",
+          "sha256": "be15a91333f509f50357a404a1045064eb05f601cf1b252017489d81370eb113",
+          "sizeBytes": 1769
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/material.schema.json",
+          "upstreamPath": "specification/2.0/schema/material.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/material.schema.json",
+          "sha256": "3555a28c4652db03ff9eae8c7ac098d596663c353737f26ef60e7c3f85ebe046",
+          "sizeBytes": 3075
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/material.textureInfo.schema.json",
+          "upstreamPath": "specification/2.0/schema/material.textureInfo.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/material.textureInfo.schema.json",
+          "sha256": "2c9935aa45b96ac22a793b91eb49f7d7af584ef467513e0d3d9b4af19b70f7b4",
+          "sizeBytes": 755
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/mesh.primitive.schema.json",
+          "upstreamPath": "specification/2.0/schema/mesh.primitive.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/mesh.primitive.schema.json",
+          "sha256": "e9df21b4c7337ad00a579344f548086c802e2409b07e52d624e1d631cf0f9e4a",
+          "sizeBytes": 2935
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/mesh.schema.json",
+          "upstreamPath": "specification/2.0/schema/mesh.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/mesh.schema.json",
+          "sha256": "9818daf736127159526b98ee32bc856c6d60d4b0349fe518ab6cefb9a7b5b744",
+          "sizeBytes": 891
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/node.schema.json",
+          "upstreamPath": "specification/2.0/schema/node.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/node.schema.json",
+          "sha256": "e012625ca6f2ffdcec338235ff2d1b5d6d6875e5a8cd54fd66838e73d23a37c8",
+          "sizeBytes": 3206
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/sampler.schema.json",
+          "upstreamPath": "specification/2.0/schema/sampler.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/sampler.schema.json",
+          "sha256": "be26a1dc1b55450f3d0b981e4795325d8a7712530219a5f1bb95ac5c743cd425",
+          "sizeBytes": 5045
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/scene.schema.json",
+          "upstreamPath": "specification/2.0/schema/scene.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/scene.schema.json",
+          "sha256": "52db6cdc1736f05a68a50142d76d7760d15ceecded6109b8e34d64568ad71178",
+          "sizeBytes": 620
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/skin.schema.json",
+          "upstreamPath": "specification/2.0/schema/skin.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/skin.schema.json",
+          "sha256": "d324f4dfd2984dc2a8a83011b4405ffe1cfcc7be3fa5e2e97cf7a59b082e98ba",
+          "sizeBytes": 1137
+        },
+        {
+          "path": "development/vendor/gltf-schema/specification/2.0/schema/texture.schema.json",
+          "upstreamPath": "specification/2.0/schema/texture.schema.json",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/specification/2.0/schema/texture.schema.json",
+          "sha256": "8c49a542b5759cd452248db2a247d503429dcf49f2f62910f4898049c9746a3b",
+          "sizeBytes": 629
+        },
+        {
+          "path": "development/vendor/gltf-schema/LICENSE.adoc",
+          "upstreamPath": "LICENSE.adoc",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/LICENSE.adoc",
+          "sha256": "efd59d5f9985278541bdf06a5128dbad614c3eafdf8bcf82311f3de5d272e47f",
+          "sizeBytes": 1604
+        },
+        {
+          "path": "development/vendor/gltf-schema/COPYING.adoc",
+          "upstreamPath": "COPYING.adoc",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/COPYING.adoc",
+          "sha256": "23d9dab505f0b9f39e7cbce802d464dad5718ff7a8bc78eac79f65615059bf69",
+          "sizeBytes": 3311
+        },
+        {
+          "path": "development/vendor/gltf-schema/LICENSES/CC-BY-4.0.txt",
+          "upstreamPath": "LICENSES/CC-BY-4.0.txt",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/da88a3bbbe168cc728eddf71fa5e1915cc2c0629/LICENSES/CC-BY-4.0.txt",
+          "sha256": "b89aeb7c2a164a0576786dd2a8b57f2fb628b23981f0a06bd77e2f99a9befa0f",
+          "sizeBytes": 16814
+        }
+      ]
     }
   ]
 }

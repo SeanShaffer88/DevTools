@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "platform": "Windows",
+      "architecture": "x86_64",
+      "minimumVersion": "Project must specify",
+      "status": "unverified",
+      "checks": [
+        "build",
+        "launch",
+        "keyboard",
+        "cancellation",
+        "portable-state"
+      ]
+    },
+    {
+      "platform": "Android",
+      "architecture": "arm64-v8a",
+      "minimumVersion": "Project must specify minSdk",
+      "status": "unverified",
+      "checks": [
+        "artifact",
+        "selected-device",
+        "lifecycle",
+        "touch",
+        "accessibility"
+      ]
+    }
+  ],
+  "replacementNotes": "Declare only targets supported by the consuming project."
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "valid",
+      "input": {
+        "name": "Example"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "id": "missing-name",
+      "input": {},
+      "expected": {
+        "valid": false
+      }
+    }
+  ]
+}

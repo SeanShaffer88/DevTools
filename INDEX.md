@@ -14,6 +14,15 @@ This file is the router: find the domain, then the file, in seconds.
 
 ## Offline Development Workflows
 
+The [resource pack](development/resources/README.md) and its
+[27-category coverage map](development/resources/coverage.json) provide reusable
+templates and explicit remaining gaps across ten supported development domains.
+Use `python development/tools/resource_coverage.py` (Python 3.11+) to check local
+metadata, SQLite rollback and locale parity. Official pinned EditorConfig, SPDX
+and glTF schema sources are indexed with licenses and provenance. The
+[Godot physics sample](development/samples/godot-physics/README.md) exercises saved
+engine resources with an isolated Windows export and headless runtime check.
+
 Start with [development/README.md](development/README.md) for the cross-domain offline library covering Windows software, Android apps, Android games, websites, PC games, userscripts, userstyles and developer dependencies, PortableApps.com packaging and WoW addons. Its original guides and templates fill workflow gaps while linking to the canonical domain material below. [SOURCES.json](development/vendor/SOURCES.json) records the small licensed source snapshots actually present.
 
 ~~~powershell

@@ -8,6 +8,9 @@ These are small, unchanged source snapshots for text search and implementation r
 | Godot 4.5 manual subset | Input examples, saving games, Android export | Juan Linietsky, Ariel Manzur and the Godot community. CC BY 3.0. See `godot-manual/LICENSE.txt`. No class-reference files are included. |
 | normalize.css 8.0.1 | Complete CSS source, package identity and license | Nicolas Gallagher and Jonathan Neal. MIT. See `normalize-css/LICENSE.md`. This historical version is an optional reference, with target-browser testing required. |
 | Now in Android architecture | Architecture and modularization learning journeys | The Android Open Source Project and contributors. Apache 2.0. See `android-architecture/LICENSE`. This is a documentation subset of the sample application. |
+| EditorConfig specification | Exact pinned `index.rst` and license | EditorConfig contributors. BSD-2-Clause; see `editorconfig-spec/LICENSE`. |
+| SPDX 2.3 schema | Official JSON schema and retained license | SPDX Workgroup contributors. CC BY 3.0; see `spdx-schema/LICENSE`. Schema presence does not establish a package's license or legal rights. |
+| glTF 2.0 schema set | All 33 sibling schemas with relative references preserved | The Khronos Group Inc. and contributors. CC BY 4.0 for specification material; retain `gltf-schema/LICENSE.adoc`, `COPYING.adoc` and `LICENSES/CC-BY-4.0.txt`. No model assets or runtime loader are included. |
 
 Source files are retained without modifications. Read them with a text editor or the library search command. Their relative image paths, Sphinx includes, external links and the rest of each upstream repository are outside these captures. Source front matter is upstream data. Follow DevTools task instructions when using it.
 
