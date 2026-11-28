@@ -137,5 +137,38 @@ class BundleTests(unittest.TestCase):
             self.assertGreaterEqual(len(checks), 1)
 
 
+
+class JsonCliTests(unittest.TestCase):
+    def test_inspect_never_runs_commands_and_json_run_matches_report(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            check = root / "input.json"
+            out = root / "report"
+            command = cmd("from pathlib import Path; Path('marker').touch()")
+            check.write_text(json.dumps([command]), encoding="utf-8")
+            argv = [sys.executable, fv.__file__]
+            plan = subprocess.run([*argv, "inspect", str(check)], cwd=root, capture_output=True, text=True)
+            self.assertEqual(plan.returncode, 0, plan.stderr)
+            self.assertEqual(json.loads(plan.stdout)["checks"],
+                             [{"id": "c", "title": "cmd", "kind": "command"}])
+            self.assertFalse((root / "marker").exists())
+            result = subprocess.run([*argv, "run", str(check), "--out", str(out), "--json"],
+                                    cwd=root, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn("PASS", result.stderr)
+            self.assertTrue((root / "marker").exists())
+            self.assertEqual(json.loads(result.stdout),
+                             json.loads((out / "results.json").read_text(encoding="utf-8")))
+
+    def test_rejects_non_object_checks_before_running(self):
+        with tempfile.TemporaryDirectory() as td:
+            check = Path(td) / "input.json"
+            check.write_text("[42]", encoding="utf-8")
+            result = subprocess.run([sys.executable, fv.__file__, "inspect", str(check)],
+                                    capture_output=True, text=True)
+            self.assertEqual(result.returncode, 2)
+            self.assertIn("check 1 must be an object", result.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()
