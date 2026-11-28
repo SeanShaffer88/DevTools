@@ -33,7 +33,7 @@ Start here when working with this toolkit. Global Codex instructions in `C:/User
 Run these examples inside PowerShell 7:
 
 ```powershell
-$tools = 'C:\Users\Sean Shaffer\Documents\DevTools'
+$tools = 'C:\Users\Sean Shaffer\Repo\DevTools'
 & "$tools\Get-DevEnvironment.ps1" -Json
 & "$tools\Get-ProjectInfo.ps1" -ProjectPath 'C:\Projects\My App' -Json
 Get-Help "$tools\Invoke-DevBuild.ps1" -Full
@@ -43,7 +43,7 @@ The build runner sets `$LASTEXITCODE` when called as a script. Array arguments a
 
 ```powershell
 # Run from a caller .ps1 launched with: pwsh -NoProfile -File .\build-local.ps1
-& 'C:\Users\Sean Shaffer\Documents\DevTools\Invoke-DevBuild.ps1' `
+& 'C:\Users\Sean Shaffer\Repo\DevTools\Invoke-DevBuild.ps1' `
   -ProjectPath 'C:\Projects\My App' -Executable 'cmake.exe' `
   -ArgumentList @('--build', 'build', '--config', 'Debug') `
   -ArtifactPath @('build\Debug\My App.exe')
@@ -165,7 +165,7 @@ Search `Get-DevReference.ps1 -Resources -Query <text> -Json` for original versio
 
 ## Validation And Extension
 
-Run `pwsh -NoProfile -File 'C:\Users\Sean Shaffer\Documents\DevTools\tests\Test-DevTools.ps1'`. The test script creates a unique fixture under the current chat workspace's `work` folder by default; override `-WorkRoot` for another local scratch directory. Fixtures and run evidence are retained; the suite performs no recursive deletion.
+Run `pwsh -NoProfile -File 'C:\Users\Sean Shaffer\Repo\DevTools\tests\Test-DevTools.ps1'`. The test script creates a unique fixture under the current chat workspace's `work` folder by default; override `-WorkRoot` for another local scratch directory. Fixtures and run evidence are retained; the suite performs no recursive deletion.
 
 Repeatable suites: `tests/Test-DevTools.ps1`, `tests/Test-BinaryAddon.ps1`, `tests/Test-PackageReferences.ps1`, `tests/Test-Extensions.ps1`, `tests/Test-RuntimeSdkDependencies.ps1`, `tests/Test-WindowsDiagnostics.ps1`, `tests/Test-PlatformResources.ps1`. Evidence files are indexed in `toolkit.json`. They retain actual commands, exit codes, checks, limits and fixture paths. No recursive cleanup occurs. Tests explicitly build/run trusted fixture code only; inspection helpers never load arbitrary inspected DLLs or execute addon files.
 
