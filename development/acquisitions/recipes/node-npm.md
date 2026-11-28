@@ -1,13 +1,11 @@
-# Node.js and npm package cache
+# Node.js and selected npm package graphs
 
-Status: **partial**. This is payload coverage, not an installed/complete offline toolchain.
+Status: **partial**. This is selected payload coverage, not a complete arbitrary-project toolchain.
 
-Acquired payload IDs: `node-win-x64`.
+Acquired payload IDs: `node-win-x64`, `npm-typescript`, `npm-typescript-win32-x64`, `npm-ajv`, `npm-fast-uri`, `npm-fast-deep-equal`, `npm-json-schema-traverse`, `npm-require-from-string`, `typescript-go-source`.
 
-Remaining requirements and limits: Node/npm portable Windows x64 distribution retained with complete bundled licenses. Arbitrary project package-lock transitive dependencies/cache/install scripts remain project-specific.
+Saved Node/npm plus complete selected Windows x64 TypeScript7.0.2 and Ajv8.20.0 runtime graphs, exact TypeScript compiler source and component notices are retained. Other targets, upstream development/bootstrap graphs and arbitrary project package-lock/cache/install scripts remain project-specific; see PACKAGE-GRAPHS.md.
 
-Verify from the repository root: `python development/acquisitions/verify.py verify`. The verifier reads local bytes only and checks archive contents without extraction/execution. `inventory.json` records exact source, version/revision, hashes, retained license paths and publisher-checksum evidence.
+Read [the exact graph and rights notes](../PACKAGE-GRAPHS.md) and [consumer instructions](../../samples/package-consumers/README.md). Archive inspection and actual network-denied consumption are distinct checks.
 
-Upstream preparation/terms references:
-- https://docs.npmjs.com/cli/v11/commands/npm-cache/
-- https://docs.npmjs.com/cli/v11/commands/npm-ci/
+Verify local identity and inert archive contents: `python development/acquisitions/verify.py verify`.
