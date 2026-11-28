@@ -64,11 +64,13 @@
       "paths": [
         "development/acquisitions/inventory.json",
         "development/samples/README.md",
-        "development/samples/Build-DependencyKits.ps1"
+        "development/samples/Build-DependencyKits.ps1",
+        "development/acquisitions/PACKAGE-GRAPHS.md",
+        "development/samples/package-consumers/README.md"
       ],
       "status": "partial",
       "gaps": [
-        "Target-specific compilers and package graphs remain project-dependent."
+        "A selected Windows x64 TypeScript compiler closure is supplied; other target compilers, private vendor SDKs and upstream compiler bootstrap dependencies remain project-dependent."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -117,11 +119,13 @@
         "Get-DependencyAudit.ps1",
         "development/samples/native-dependencies/README.md",
         "development/samples/lua-dependencies/README.md",
-        "development/tools/resource_bundle.py"
+        "development/tools/resource_bundle.py",
+        "development/acquisitions/PACKAGE-GRAPHS.md",
+        "development/samples/package-consumers/README.md"
       ],
       "status": "partial",
       "gaps": [
-        "Project-specific transitive graphs and advisory captures remain required."
+        "Selected Windows x64 TypeScript/Ajv and Python3.15 pytest runtime graphs are supplied; arbitrary project transitive graphs, native wheels, other targets and current advisory captures remain required."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -256,11 +260,13 @@
         "tests/Test-DevTools.ps1",
         "development/vendor/doctest/doctest/doctest.h",
         "development/vendor/luaunit/luaunit.lua",
-        "development/examples/accessible-web/test.cjs"
+        "development/examples/accessible-web/test.cjs",
+        "development/acquisitions/PACKAGE-GRAPHS.md",
+        "development/samples/package-consumers/README.md"
       ],
       "status": "available",
       "gaps": [
-        "Selected native/Lua/media/browser/fixture checks only; not full upstream test suites, arbitrary-library security certification or all target runtimes."
+        "Selected pytest, TypeScript/Ajv, native/Lua/media/browser/fixture checks only; not full upstream suites, every schema vocabulary, arbitrary-library security certification or all target runtimes."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",

@@ -45,7 +45,15 @@ The Android SDK is copied from an explicitly supplied licensed local installatio
 
 The PortableApps GUI generators fail with native Win32 error 623 under this isolation context. The sample therefore compiles the unmodified official PAL/Installer source using the current Wizard-derived fixed fixture configuration. The installer compiler is the saved, explicitly derived relocatable NSIS 3.13 x86 build with static zlib 1.4; its source, build inputs, notices and host preparation receipt are in `bootstraps/nsis/`. GUI execution is not claimed passed.
 
-Generated binaries are local verification artifacts, not release assets. In particular, the PAF includes Installer source but does not yet assemble a complete corresponding PAL-source distribution. Redistribution licensing review remains pending; include the complete matching PAL source and required notices before publishing a generated PAF. Saved upstream source resources remain available in the acquisition inventory.
+Generated binaries are local verification artifacts, not release assets. The PAF now retains the full saved PAL source tree, NSIS includes/component documentation and notices, Installer/Wizard sources, exact fixture configuration and matching NSIS source archives/build inputs. The builder creates `OfflineSamplePortable_1.0_source.zip` and `source-closure.json`, then inertly extracts the actual PAF and compares every retained source byte. This establishes source retention for the selected fixture; it does not certify arbitrary third-party plugin redistribution, trademark approval, installer execution or runtime portability.
+
+The compiler output and inert EXE inspection identify these remaining component limits:
+
+| Embedded component | Retained local evidence | Remaining limit |
+| --- | --- | --- |
+| NSIS System, nsExec and nsDialogs | Exact NSIS 2.46.5 Unicode/3.13 source archives and bundled notices | The archives are retained; their plugin/stub rebuilds are not run by this sample. |
+| MoreInfo, newadvsplash, registry and execDos | Exact saved upstream binaries, includes and component documentation; NSIS `COPYING` retained | Individual matching plugin source trees are not independently mapped to the saved binaries. |
+| PAL-specific UAC and newtextreplace; installer w7tbp | Exact upstream component bytes and source-tree notices retained | No separate complete matching C/C++ source/grant audit is established here. Do not publish generated installers as licensing-qualified artifacts on this evidence. |
 
 WoW syntax checks reconstruct the saved `lua515-win-x64` acquisition, including the approved locally built Lua 5.1.5 executables and exact matching source. They do not require ignored tool binaries or an Android SDK.
 
@@ -61,3 +69,11 @@ WoW syntax checks reconstruct the saved `lua515-win-x64` acquisition, including 
   scripts/dictionaries, actual headless render and separately scoped input checks.
 - [Minimal original OCI image](../container-images/README.md): a small Linux/amd64
   smoke rootfs with structural and separately executed runtime checks.
+
+## Package graph consumers
+
+[Package consumers](package-consumers/README.md) use the saved TypeScript compiler,
+Ajv validator and pytest wheel graph against original fixtures, with positive
+and deliberate failure controls. The selected Windows x64 runtime dependency
+closure is recorded in [PACKAGE-GRAPHS.md](../acquisitions/PACKAGE-GRAPHS.md);
+other projects, target platforms and native Python extensions need their own graphs.

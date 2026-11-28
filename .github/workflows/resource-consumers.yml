@@ -33,6 +33,7 @@ jobs:
           python development/examples/accessible-web/build_messages.py
           node --version
           node --test development/examples/accessible-web/test.cjs
+          node --test development/samples/portableapps/test-zip-path.mjs
       - name: Compile independent consumer from exported source ZIP
         run: |
           cmake --version

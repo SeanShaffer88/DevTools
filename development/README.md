@@ -88,3 +88,13 @@ safe text and simple placeholder parity. The [minimal OCI layout](container-imag
 contains original Linux/amd64 code, not a Windows or distribution base image;
 its runtime validation has a separate explicit gate. Read each resource's actual
 limits before adapting it.
+
+## Offline compiler and package consumers
+
+The [selected package graphs](acquisitions/PACKAGE-GRAPHS.md) supply Windows x64
+TypeScript 7.0.2, the complete selected Ajv 8.20.0 runtime graph and a pytest 9.2.0
+pure-Python wheelhouse with matching source. The [consumer sample](samples/package-consumers/README.md)
+compiles typed code, validates JSON Schema fixtures and checks real test-runner
+failures using the saved runtimes. Exact execution evidence is separate from
+passive archive verification. Private SDKs, arbitrary dependencies and other
+platform compiler packages remain explicit gaps.

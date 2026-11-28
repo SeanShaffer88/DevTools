@@ -5,6 +5,7 @@ import cp from 'node:child_process';
 import crypto from 'node:crypto';
 import zlib from 'node:zlib';
 import vm from 'node:vm';
+import { assertZipPath } from '../portableapps/zip-path.mjs';
 const physicalRoot = process.env.DEVTOOLS_PHYSICAL_ROOT;
 const driveAlias = process.env.DEVTOOLS_DRIVE_ALIAS;
 function mapped(value) {
@@ -53,7 +54,7 @@ function crc32(data) {
 function zip(filename, entries) {
   const blocks = [], directory = []; let offset = 0;
   for (const [name, input] of entries) {
-    if (!/^[a-zA-Z0-9_.\/-]+$/.test(name) || name.startsWith('/') || name.split('/').some(p => p === '..' || p === '')) throw Error('Unsafe ZIP path');
+    assertZipPath(name);
     const data = Buffer.isBuffer(input) ? input : Buffer.from(input);
     const encoded = Buffer.from(name); const crc = crc32(data);
     const header = Buffer.alloc(30); header.writeUInt32LE(0x04034b50); header.writeUInt16LE(20,4); header.writeUInt16LE(0x800,6); header.writeUInt16LE(33,12); header.writeUInt32LE(crc,14); header.writeUInt32LE(data.length,18); header.writeUInt32LE(data.length,22); header.writeUInt16LE(encoded.length,26);
@@ -178,6 +179,19 @@ function portableapps() {
   const app=path.join(pkg,'App/OfflineSample');fs.mkdirSync(app,{recursive:true});fs.copyFileSync(path.join(output,'windows/OfflineSample.exe'),path.join(app,'OfflineSample.exe'));fs.copyFileSync(path.join(source,'LICENSE'),path.join(app,'LICENSE'));fs.copyFileSync(path.join(source,'windows/app.c'),path.join(pkg,'Other/Source/BaseApp.c'));
   const info=path.join(pkg,'App/AppInfo');for(const name of ['app.ico','appicon_16.png','appicon_32.png','appicon_128.png'])fs.copyFileSync(path.join(output,'windows',name),path.join(info,name==='app.ico'?'appicon.ico':name));
   const work=path.join(dir,'build-tools');fs.mkdirSync(work);const pal=path.join(work,'PortableApps.comLauncher'),installer=path.join(work,'PortableApps.comInstaller');fs.cpSync(config.tools.palRoot,pal,{recursive:true});fs.cpSync(config.tools.installerRoot,installer,{recursive:true});
+  // Retain every PAL source/include, not merely the base application's C file.
+  // Separate roots prevent upstream Readme/License names from overwriting ours.
+  const packageSource=path.join(pkg,'Other/Source');
+  fs.cpSync(path.join(pal,'Other/Source'),path.join(packageSource,'PAL/Other/Source'),{recursive:true});
+  for(const name of ['Include','Docs','Contrib'])fs.cpSync(path.join(pal,'App/NSIS',name),path.join(packageSource,'PAL/App/NSIS',name),{recursive:true});
+  fs.copyFileSync(path.join(pal,'App/NSIS/COPYING'),path.join(packageSource,'PAL/App/NSIS/COPYING'));
+  fs.cpSync(path.join(installer,'Other/Source'),path.join(packageSource,'InstallerWizard'),{recursive:true});
+  fs.cpSync(config.tools.portableSourceInputs,path.join(packageSource,'Upstream'),{recursive:true});
+  fs.copyFileSync(path.join(source,'LICENSE'),path.join(packageSource,'BaseApp-LICENSE'));
+  fs.copyFileSync(path.join(source,'tools/build.mjs'),path.join(packageSource,'fixture-build.mjs'));
+  fs.copyFileSync(path.join(source,'portableapps/zip-path.mjs'),path.join(packageSource,'fixture-zip-path.mjs'));
+  fs.cpSync(info,path.join(packageSource,'FixtureAppInfo'),{recursive:true});
+  put(path.join(packageSource,'PAL-build-definitions.json'),JSON.stringify({PACKAGE:'.',NamePortable:'Offline Native Sample Portable',AppID:'OfflineSamplePortable',Version:'1.0.0.0',entry:'PAL/Other/Source/PortableApps.comLauncher.nsi'},null,2));
   run('portableapps-launcher-source-compile',path.join(pal,'App/NSIS/makensis.exe'),['/DPACKAGE='+pkg,'/DNamePortable=Offline Native Sample Portable','/DAppID=OfflineSamplePortable','/DVersion=1.0.0.0',path.join(pal,'Other/Source/PortableApps.comLauncher.nsi')],path.join(pal,'Other/Source'));
   artifact('portableapps',path.join(pkg,'OfflineSamplePortable.exe'),'PortableApps.com Launcher executable');
   // Fixed-fixture source backend: each definition follows InstallerWizard.nsi 3.9.24.
@@ -192,7 +206,30 @@ function portableapps() {
   fs.copyFileSync(path.join(info,'appicon.ico'),path.join(installerSource,'PortableApps.comInstaller.ico'));
   const previousNsisDir=process.env.NSISDIR; process.env.NSISDIR=path.join(installer,'App/nsis');
   try { run('portableapps-installer-source-compile',config.tools.nsisCompiler,[path.join(installerSource,'PortableApps.comInstaller.nsi')],installerSource); } finally { if(previousNsisDir===undefined) delete process.env.NSISDIR; else process.env.NSISDIR=previousNsisDir; }
-  const files=fs.readdirSync(dir).filter(name=>name.endsWith('.paf.exe'));if(files.length!==1)throw Error('Expected one PAF installer');artifact('portableapps',path.join(dir,files[0]),'PortableApps.com PAF installer');results.push({target:'portableapps',status:'Built',installation:'NotRun',runtimePortability:'NotRun',sourceBackend:'Official PAL and Installer source; fixed fixture configuration derived from current Wizard',generatorUI:'Blocked by native Win32 error 623; not claimed passed'});
+  const files=fs.readdirSync(dir).filter(name=>name.endsWith('.paf.exe'));if(files.length!==1)throw Error('Expected one PAF installer');const paf=path.join(dir,files[0]);artifact('portableapps',paf,'PortableApps.com PAF installer');
+  // Inspect the actual packed artifact without launching its installer.
+  const unpacked=path.join(dir,'packed-source-check');
+  run('portableapps-inspect-packed-source',config.tools.sevenZip,['x','-y','-o'+unpacked,paf]);
+  const entries=[];let total=0;
+  function collect(directory,relative='') {
+    for(const entry of fs.readdirSync(directory,{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name))) {
+      const name=relative ? relative+'/'+entry.name : entry.name;const filename=path.join(directory,entry.name);
+      if(entry.isSymbolicLink()||!entry.isFile()&&!entry.isDirectory())throw Error('Nonregular source entry');
+      if(entry.isDirectory()){collect(filename,name);continue;}
+      const data=fs.readFileSync(filename);total+=data.length;
+      if(entries.length>=10000||data.length>96*1024*1024||total>256*1024*1024)throw Error('Source bundle budget exceeded');
+      const packed=path.join(unpacked,'Other/Source',...name.split('/'));
+      if(!fs.existsSync(packed)||!data.equals(fs.readFileSync(packed)))throw Error('Packed source mismatch: '+name);
+      entries.push([name,data]);
+    }
+  }
+  collect(packageSource);
+  const sourceFiles=entries.map(([name,data])=>({path:name,sizeBytes:data.length,sha256:crypto.createHash('sha256').update(data).digest('hex')}));
+  const manifest={schemaVersion:1,purpose:'Exact PAL/Installer fixture source retention; no blanket third-party distribution certification',files:sourceFiles,packedSourceMatches:true};
+  put(path.join(dir,'source-closure.json'),JSON.stringify(manifest,null,2));
+  entries.push(['source-closure.json',Buffer.from(JSON.stringify(manifest,null,2))]);
+  const sourceZip=path.join(dir,'OfflineSamplePortable_1.0_source.zip');zip(sourceZip,entries);artifact('portableapps',sourceZip,'Exact matching source and build-input sidecar');artifact('portableapps',path.join(dir,'source-closure.json'),'Packed-source byte comparison receipt');
+  results.push({target:'portableapps',status:'Built',installation:'NotRun',runtimePortability:'NotRun',sourceFiles:sourceFiles.length,packedSourceMatches:true,sourceBackend:'Full saved PAL source/includes, Installer/Wizard source, matching NSIS source archives and fixed fixture build inputs',generatorUI:'Blocked by native Win32 error 623; not claimed passed'});
 }
 
 const targets={windows,website:web,userscript,userstyle,dependency,"android-app":androidApp,"godot-games":godotExports,"wow-addon":wow,portableapps};

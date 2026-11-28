@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "c049661001f86641ebac4246a2b80d7ef1639739269952c14769491fc5556d89",
+  "catalogSha256": "57ba918777b1519a634e80c0b3c4e577faf5eab6d4ed3c0cd430798f0c0dd64e",
   "files": [
     {
       "id": "windows-windows-md",
@@ -404,8 +404,8 @@
     {
       "id": "acquire-node-npm",
       "path": "development/acquisitions/recipes/node-npm.md",
-      "sizeBytes": 830,
-      "sha256": "b52017afdb9db08504771c70fd00ae528c6b8bf52865b0b3c61d24217ddf2dc8",
+      "sizeBytes": 997,
+      "sha256": "80e809446260abd7074ac47bc88bcfdef709f70b78fe61136f6dc396e08674d8",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -418,8 +418,8 @@
     {
       "id": "acquire-python-wheels",
       "path": "development/acquisitions/recipes/python-wheels.md",
-      "sizeBytes": 971,
-      "sha256": "c4b291024fe0ef7a6cf573e2e35b468319292cb56ec17f184e9b22ef0da4ff8f",
+      "sizeBytes": 1071,
+      "sha256": "f36d874d15de8a7872538f2f50b2361aab04138dc957488de456b69408105a85",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -537,8 +537,8 @@
     {
       "id": "resource-pack-development-resources-coverage-json",
       "path": "development/resources/coverage.json",
-      "sizeBytes": 40538,
-      "sha256": "a31d93fbea3e5176f84516e7a97d7f19921b09780027b6e6ef0ee684c844c317",
+      "sizeBytes": 41155,
+      "sha256": "c338a40864f6fb01e2bbc0f8dffc83768fc9a66dc9d5c2149bf32e25225902fa",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -966,6 +966,13 @@
       "path": "development/examples/accessible-web/locales/fr.json",
       "sizeBytes": 1455,
       "sha256": "a2bd3aa1c26259a526f00dac0a671990acd233af1bbb2752fcce9a66d404708c",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "dependencies-package-graphs",
+      "path": "development/acquisitions/PACKAGE-GRAPHS.md",
+      "sizeBytes": 4856,
+      "sha256": "559980874ce112dfea1a340212e112bd586944dc2475f67269af3d796ff9a5e9",
       "identityEncoding": "raw-bytes"
     },
     {
