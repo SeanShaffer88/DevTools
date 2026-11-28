@@ -1,0 +1,1 @@
+{"manifests":[{"annotations":{"org.opencontainers.image.ref.name":"devtools-offline-hello:1"},"digest":"sha256:dd245561df103761b3241a9c08411480d4b6980ac298837eba6ad33136653abf","mediaType":"application/vnd.oci.image.manifest.v1+json","platform":{"architecture":"amd64","os":"linux"},"size":399}],"mediaType":"application/vnd.oci.image.index.v1+json","schemaVersion":2}

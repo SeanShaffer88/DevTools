@@ -48,3 +48,16 @@ The PortableApps GUI generators fail with native Win32 error 623 under this isol
 Generated binaries are local verification artifacts, not release assets. In particular, the PAF includes Installer source but does not yet assemble a complete corresponding PAL-source distribution. Redistribution licensing review remains pending; include the complete matching PAL source and required notices before publishing a generated PAF. Saved upstream source resources remain available in the acquisition inventory.
 
 WoW syntax checks reconstruct the saved `lua515-win-x64` acquisition, including the approved locally built Lua 5.1.5 executables and exact matching source. They do not require ignored tool binaries or an Android SDK.
+
+## Additional Consumable Fixtures
+
+- [Native source-kit consumer](native-dependencies/README.md): five C/C++ libraries,
+  saved compiler, packed-artifact consumption and explicit negative-run evidence.
+- [Lua source-kit consumer](lua-dependencies/README.md): LuaUnit, LibSerialize and
+  LibDeflate on the saved Lua 5.1.5 interpreter; no live-client claim.
+- [Godot original-media consumer](asset-import/README.md): saved engine import and
+  runtime assertions over the original starter assets.
+- [Local accessible web reference](../examples/accessible-web/README.md): local
+  scripts/dictionaries, actual headless render and separately scoped input checks.
+- [Minimal original OCI image](../container-images/README.md): a small Linux/amd64
+  smoke rootfs with structural and separately executed runtime checks.

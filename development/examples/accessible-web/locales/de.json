@@ -1,0 +1,39 @@
+{
+  "app": {
+    "title": "Offline-Referenzlabor",
+    "subtitle": "Eine Kleine Tastatur- Und Übersetzungsreferenz",
+    "language": "Sprache",
+    "greeting": "Hallo, {name}!",
+    "defaultName": "Entwickler",
+    "skip": "Zum Inhalt Springen",
+    "eyebrow": "DevTools / Lokale Referenz"
+  },
+  "tabs": {
+    "label": "Referenzbereiche",
+    "overview": "Übersicht",
+    "checklist": "Prüfliste"
+  },
+  "overview": {
+    "title": "Alles Bleibt Lokal",
+    "body": "Downloads, Konto und Server sind nicht nötig. Dieses Beispiel speichert nichts.",
+    "name": "Anzeigename"
+  },
+  "checklist": {
+    "title": "Das Echte Ziel Prüfen",
+    "keyboard": "Tab, Pfeiltasten, Pos1, Ende Und Escape Verwenden.",
+    "reader": "Namen, Rollen Und Fokus Mit Einem Screenreader Prüfen.",
+    "zoom": "Zoom, Hohen Kontrast Und Schmale Ansichten Prüfen.",
+    "limit": "Dieses Beispiel ist ein Ausgangspunkt und keine Barrierefreiheitszertifizierung."
+  },
+  "dialog": {
+    "open": "Projektnotiz Öffnen",
+    "title": "Projektnotiz",
+    "body": "Der Browser begrenzt den modalen Fokus. Es wird kein externer Dienst kontaktiert.",
+    "close": "Notiz Schließen",
+    "unsupported": "Dieser Browser Unterstützt Keine Nativen Dialoge."
+  },
+  "footer": {
+    "title": "Tastaturreferenz",
+    "body": "Pfeiltasten wechseln Bereiche. Escape schließt die Notiz. Der Fokus kehrt zur öffnenden Schaltfläche zurück."
+  }
+}

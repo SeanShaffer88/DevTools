@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "version": "1",
+  "created": "2026-11-28",
+  "origin": "Original procedural DevTools media; no third-party artwork or recordings",
+  "licenseFile": "LICENSE",
+  "limits": "Not visual/audio quality, accessibility, collision-shape or real-device certification.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sizeBytes": 1148,
+      "sha256": "91d2e0bf91fdbe979e95b9673a525c19a2abf9e3c957589f633aa8ce7f9ec7b6",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "audio/click.wav",
+      "sizeBytes": 3132,
+      "sha256": "308c53960d6592e9c2389cff93da4110bc47455d667252a463b6259e08e29f81",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "audio/confirm.wav",
+      "sizeBytes": 8864,
+      "sha256": "032071f5c7819dc340111cd0ce83a6cc9e1fac7787e4fa40938119e7d6cb00ac",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "audio/notify.wav",
+      "sizeBytes": 11068,
+      "sha256": "ec8845eb005206fd8bb4aa120f78af090b6ce4bf52f68eac138a198e743a0b7b",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "audio/warning.wav",
+      "sizeBytes": 13276,
+      "sha256": "cd9147ce0cce47b6240d1c2755ade87de4dc736591c5e6fd9e18467b42f93df3",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/add.svg",
+      "sizeBytes": 218,
+      "sha256": "c7c0f23c61e72b01b490b90965a179474a6fecf102047092d439b984ed32f3e4",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/check.svg",
+      "sizeBytes": 218,
+      "sha256": "2c5782f3dc1e8286811ec243c0a464ad16fe1787e6d69f888c31bb07caa23863",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/close.svg",
+      "sizeBytes": 224,
+      "sha256": "cde4f1877640970c3d3401e0baca51365f94514ee9ae0506ba5cc92427b5a5e8",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/download.svg",
+      "sizeBytes": 241,
+      "sha256": "4da849617825793404593b4fed70e20bd0ba6791c1e406a0af75ad1e79ad238d",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/file.svg",
+      "sizeBytes": 242,
+      "sha256": "ba913c088e247ab50883c2b42d069b398bf4f2f463035bea9b49d50a0447c4e3",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/folder.svg",
+      "sizeBytes": 223,
+      "sha256": "c34242dddca07899135610fd89da06e53f47899c020d5adc206ab9e46532b8d2",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/info.svg",
+      "sizeBytes": 249,
+      "sha256": "aec6d1fe59d1d8ff6bc482e4a318f8e4538934e920beda48e040d6f5fd614f2b",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/lock.svg",
+      "sizeBytes": 284,
+      "sha256": "f9f461868a3a07b7615657d19564b417d6c9750e0f7e9837b5d13b6cf5b2d83b",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/mute.svg",
+      "sizeBytes": 241,
+      "sha256": "b1cfb772b3e114a079ecb125f67aae3715966bc9be0b37ece47976f66e25b402",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/pause.svg",
+      "sizeBytes": 219,
+      "sha256": "b3e82e235065ed1bf5f9de7c132cba93e27a78f045b9a33f21c5ea5e689bac79",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/play.svg",
+      "sizeBytes": 218,
+      "sha256": "560a9b8d8a14897c4da4fce02f125d93d2d5151e3bdc7ea16e397882d0defeb5",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/redo.svg",
+      "sizeBytes": 239,
+      "sha256": "fe51a4d8f5fe159fe4dc745b8ea7cc800774dc5a206ed77c7086916735cf42e0",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/remove.svg",
+      "sizeBytes": 213,
+      "sha256": "cee0edc16b880ba42efea4169e00a78214736c594e6215bd41477f827cf1b3d0",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/save.svg",
+      "sizeBytes": 245,
+      "sha256": "8a319bd1f4fc54c2ae27175b72aac14a3eb2a74fa9709eaf9e0ae6955a8780c0",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/search.svg",
+      "sizeBytes": 246,
+      "sha256": "328230b14a618d4a22ffe6758d3d0d300f4515bd67704a3a5680b0fba820e4ab",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/stop.svg",
+      "sizeBytes": 240,
+      "sha256": "f164effc8f0bae6590a9d3d1f423d2547d12bcdad9b0205cabc22a245f784f34",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/undo.svg",
+      "sizeBytes": 237,
+      "sha256": "2a1037663632ea5d5cc2612f035548c82ebc7216e5ad668637083b22f1de2eba",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/upload.svg",
+      "sizeBytes": 239,
+      "sha256": "da915bc32605b22deed7cbf92d4f3649d17fac2d5578ef53a51db92ecd599199",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/volume.svg",
+      "sizeBytes": 253,
+      "sha256": "6448f90587a7a67d62cf93136d980808613cb389a1afcbf6421cf82671fa5ff2",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "icons/warning.svg",
+      "sizeBytes": 235,
+      "sha256": "1b73dccd0bff1cba3270b88933885ea9dacd65624dc99ce1b73f845772ef1d39",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "index.html",
+      "sizeBytes": 5352,
+      "sha256": "05250ad87676d9e9b6b7ce3173b0a24b3e3d98db540a3e5aa01db4fc2d9c5692",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "models/ground-plane.gltf",
+      "sizeBytes": 2147,
+      "sha256": "6a9358e6f1bba180ce30edf2913531735339a009e68833bf6aa36704e7b58f9a",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "models/unit-cube.gltf",
+      "sizeBytes": 3527,
+      "sha256": "0dbe36d3034dca7a634e34d6e9a749f8daa1e79b41a67f60d61d2ca6b2e994a2",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "models/unit-ramp.gltf",
+      "sizeBytes": 2976,
+      "sha256": "6c7608014adadfe9a2291e6cbb9e957a2b141275c432f2eee5f25be3b589ed8e",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "palette.css",
+      "sizeBytes": 236,
+      "sha256": "0bcfc873b4c5b03c4a49bedf1ab0cafc4732da3f58d3a7cd4a85dfe0c1d92763",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "palette.json",
+      "sizeBytes": 173,
+      "sha256": "518207ccd15496156eaf52a48d9e45ed1650c9ae155791e59b7cc94c9cc47fdd",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "textures/brick.png",
+      "sizeBytes": 65737,
+      "sha256": "a610301cb8f3a47732e677e7b31438616e0812fe7df158477ba4db858d7d287f",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "textures/checker.png",
+      "sizeBytes": 65737,
+      "sha256": "5be611b262279bb8d9bfdcb6c9f47c34ff080fb6ad61d382351c2c2276426f38",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "textures/diagonal.png",
+      "sizeBytes": 65737,
+      "sha256": "f1606dcb8409a0a818278c730168a67b53c80f5576ae48278206795973573d96",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "textures/grid.png",
+      "sizeBytes": 65737,
+      "sha256": "22026049e23f64dd1499c964fc849cf7012e9338452accdb96a2289f375e9c15",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "textures/noise.png",
+      "sizeBytes": 65737,
+      "sha256": "112ca9e2a075b58169e844fc64cbc16f8cf441f5ab59dc26ae59441aab89c768",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "textures/normal-flat.png",
+      "sizeBytes": 65737,
+      "sha256": "87212db49a20336acd0c6257f48d3670f444577faf5da575552a11b271ed70d7",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "textures/roughness.png",
+      "sizeBytes": 65737,
+      "sha256": "722082df94c26b4acd87fcf78a1ba98baad17f1d7034be670fe0ea1b4603cdce",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    },
+    {
+      "path": "textures/terrain.png",
+      "sizeBytes": 65737,
+      "sha256": "8341e04fc6775425a987e9062600861f5dcc0024ef5d9ec5f29fbffec822cc4c",
+      "license": "MIT",
+      "attribution": "SeanShaffer88 / DevTools original procedural assets"
+    }
+  ]
+}

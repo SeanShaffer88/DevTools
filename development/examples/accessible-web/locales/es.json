@@ -1,0 +1,39 @@
+{
+  "app": {
+    "title": "Laboratorio De Referencia Local",
+    "subtitle": "Una Referencia De Teclado Y Traducción",
+    "language": "Idioma",
+    "greeting": "¡Hola, {name}!",
+    "defaultName": "Desarrollador",
+    "skip": "Saltar Al Contenido",
+    "eyebrow": "DevTools / Referencia Local"
+  },
+  "tabs": {
+    "label": "Secciones De Referencia",
+    "overview": "Resumen",
+    "checklist": "Comprobaciones"
+  },
+  "overview": {
+    "title": "Todo Permanece Local",
+    "body": "No se necesitan descargas, cuenta ni servidor. Este ejemplo no guarda datos.",
+    "name": "Nombre Visible"
+  },
+  "checklist": {
+    "title": "Comprobar El Entorno Real",
+    "keyboard": "Usar Tab, Flechas, Inicio, Fin Y Escape.",
+    "reader": "Comprobar Nombres, Roles Y Foco Con Un Lector De Pantalla.",
+    "zoom": "Comprobar Zoom, Alto Contraste Y Pantallas Estrechas.",
+    "limit": "Este ejemplo es un punto de partida, no una certificación de accesibilidad."
+  },
+  "dialog": {
+    "open": "Abrir Nota Del Proyecto",
+    "title": "Nota Del Proyecto",
+    "body": "El navegador contiene el foco modal. No se contacta ningún servicio externo.",
+    "close": "Cerrar Nota",
+    "unsupported": "Este Navegador No Admite Diálogos Nativos."
+  },
+  "footer": {
+    "title": "Referencia De Teclado",
+    "body": "Las flechas cambian de sección. Escape cierra la nota. El foco vuelve al botón que la abrió."
+  }
+}

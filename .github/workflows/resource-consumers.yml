@@ -1,0 +1,129 @@
+name: Offline resource consumers
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-and-image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/development/acquisitions/payloads/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Original asset and OCI fixture tests
+        run: |
+          python -m unittest discover -s development/tests -p test_starter_assets.py -v
+          python -m unittest discover -s development/tests -p test_oci_fixture.py -v
+          python development/container-images/oci_fixture.py verify
+      - name: Packed-source and localization boundary tests
+        run: |
+          python -m unittest discover -s development/tests -p test_resource_bundle.py -v
+          python -m unittest discover -s development/tests -p test_localization.py -v
+          python development/tools/localization.py development/examples/accessible-web/locales
+          python development/examples/accessible-web/build_messages.py
+          node --version
+          node --test development/examples/accessible-web/test.cjs
+      - name: Compile independent consumer from exported source ZIP
+        run: |
+          cmake --version
+          c++ --version
+          python development/tools/resource_bundle.py --sources doctest cjson uthash qoi nlohmann-json --output "$RUNNER_TEMP/native.zip"
+          python development/samples/native-dependencies/unpack.py "$RUNNER_TEMP/native.zip" "$RUNNER_TEMP/native-consumer"
+          cp development/samples/native-dependencies/consumer.cpp development/samples/native-dependencies/CMakeLists.txt development/samples/LICENSE "$RUNNER_TEMP/native-consumer/"
+          cmake -S "$RUNNER_TEMP/native-consumer" -B "$RUNNER_TEMP/native-consumer/build" -DKIT_ROOT="$RUNNER_TEMP/native-consumer" -DCMAKE_BUILD_TYPE=Release
+          cmake --build "$RUNNER_TEMP/native-consumer/build" --parallel 2
+          ctest --test-dir "$RUNNER_TEMP/native-consumer/build" --output-on-failure -V
+          python - <<'PY'
+          import os, pathlib, re, subprocess
+          executable = pathlib.Path(os.environ['RUNNER_TEMP']) / 'native-consumer/build/dependency-consumer'
+          for arguments, expected in (([], 0), (['--intentional-failure'], 1)):
+              run = subprocess.run([str(executable), *arguments], capture_output=True, text=True, timeout=30)
+              print(run.stdout, run.stderr)
+              assert run.returncode == expected, run.returncode
+              assert re.search(r'test cases:\s+4\s+\|', run.stdout), 'Missing four actual test cases'
+              assert re.search(r'assertions:\s+17\s+\|', run.stdout), 'Missing seventeen actual assertions'
+              if expected:
+                  assert re.search(r'1 failed', run.stdout), 'Intentional assertion not detected'
+                  assert 'intentional_failure' in run.stdout, 'Wrong failure case'
+              else:
+                  assert re.search(r'0 failed', run.stdout), 'Positive consumer failure'
+          PY
+      - name: Run only the original rootfs under restricted Linux Docker
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = x86_64
+          docker version --format '{{.Server.Version}}'
+          test "$(docker info --format '{{.OSType}}')" = linux
+          python development/container-images/oci_fixture.py export-rootfs --output "$RUNNER_TEMP/devtools-rootfs.tar"
+          tag="devtools-own-oci:${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          name="devtools-own-oci-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          owner="${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          if docker image inspect "$tag" >/dev/null 2>&1 || docker container inspect "$name" >/dev/null 2>&1; then
+            echo 'Owned fixture name must be new'; exit 1
+          fi
+          cid=''
+          cleanup() {
+            original_status=$?
+            trap - EXIT
+            cleanup_failed=0
+            candidate="$name"
+            if [[ "$cid" =~ ^[a-f0-9]{64}$ ]]; then candidate="$cid"; fi
+            if docker container inspect "$candidate" >/dev/null 2>&1; then
+              actual_owner="$(docker container inspect --format '{{ index .Config.Labels "devtools.fixture.owner" }}' "$candidate")" || cleanup_failed=1
+              if [ "$actual_owner" = "$owner" ]; then
+                docker container rm -f "$candidate" >/dev/null || cleanup_failed=1
+              else
+                echo 'Refusing to remove a container without the owned label'; cleanup_failed=1
+              fi
+            fi
+            remaining="$(timeout 10 docker container ls -a --filter "name=$name" --format '{{.Names}}')" || cleanup_failed=1
+            if printf '%s\n' "$remaining" | grep -Fxq "$name"; then
+              echo 'Owned container cleanup not confirmed'; cleanup_failed=1
+            fi
+            if docker image inspect "$tag" >/dev/null 2>&1; then
+              actual_owner="$(docker image inspect --format '{{ index .Config.Labels "devtools.fixture.owner" }}' "$tag")" || cleanup_failed=1
+              if [ "$actual_owner" = "$owner" ]; then
+                docker image rm "$tag" >/dev/null || cleanup_failed=1
+              else
+                echo 'Refusing to remove an image without the owned label'; cleanup_failed=1
+              fi
+            fi
+            remaining="$(timeout 10 docker image ls --filter "reference=$tag" --format '{{.Repository}}:{{.Tag}}')" || cleanup_failed=1
+            if [ -n "$remaining" ]; then
+              echo 'Owned image cleanup not confirmed'; cleanup_failed=1
+            fi
+            if [ "$cleanup_failed" -ne 0 ]; then exit 1; fi
+            exit "$original_status"
+          }
+          trap cleanup EXIT
+          docker image import --change 'ENTRYPOINT ["/hello"]' --change 'USER 65532:65532' --change "LABEL devtools.fixture.owner=$owner" "$RUNNER_TEMP/devtools-rootfs.tar" "$tag"
+          cid="$(docker create --name "$name" --label "devtools.fixture.owner=$owner" --pull=never --network=none --read-only --cap-drop=ALL --security-opt=no-new-privileges --user 65532:65532 --pids-limit 16 --memory 16m --cpus 1 "$tag")"
+          [[ "$cid" =~ ^[a-f0-9]{64}$ ]]
+          docker container inspect "$cid" > "$RUNNER_TEMP/owned-container.json"
+          python - <<'PY'
+          import json, os, pathlib
+          record = json.loads((pathlib.Path(os.environ['RUNNER_TEMP']) / 'owned-container.json').read_text())[0]
+          host = record['HostConfig']
+          assert host['NetworkMode'] == 'none' and host['ReadonlyRootfs']
+          assert host['CapDrop'] == ['ALL'] and not host['Privileged']
+          assert any(option in ('no-new-privileges','no-new-privileges=true','no-new-privileges:true') for option in host['SecurityOpt'])
+          assert host['PidsLimit'] == 16 and host['Memory'] == 16 * 1024 * 1024
+          assert host['NanoCpus'] == 1000000000
+          assert record['Config']['User'] == '65532:65532'
+          assert not record['Mounts'] and not host.get('PortBindings')
+          PY
+          output="$(timeout 10 docker start --attach "$cid")"
+          test "$output" = 'DevTools offline OCI fixture'
+          test "$(timeout 10 docker wait "$cid")" = 0
+          echo 'Original rootfs execution passed; OCI layout import remains structural.'

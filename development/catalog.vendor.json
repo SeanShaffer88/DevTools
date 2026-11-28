@@ -1824,6 +1824,3396 @@
       ],
       "sha256": "8c49a542b5759cd452248db2a247d503429dcf49f2f62910f4898049c9746a3b",
       "sizeBytes": 629
+    },
+    {
+      "id": "vendor-doctest-readme-md",
+      "title": "doctest - README.md",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/doctest/README.md",
+      "summary": "Pinned consumable source/reference. Header-only C++ test framework; compile consumer explicitly; no compiler or SDK included.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "doctest",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Header-only C++ test framework; compile consumer explicitly; no compiler or SDK included.",
+      "status": "vendored",
+      "origin": "https://github.com/doctest/doctest@d44d4f6e66232d716af82f00a063759e9d0e50d6",
+      "license": "MIT",
+      "licenseFile": "development/vendor/doctest/LICENSE.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/doctest/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/README.md"
+      ],
+      "sha256": "61e28aed422b343ebbae519af18c4a0da67fda850a463b3801cc83ae8cd77982",
+      "sizeBytes": 9315
+    },
+    {
+      "id": "vendor-doctest-doc-markdown-tutorial-md",
+      "title": "doctest - doc/markdown/tutorial.md",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/doctest/doc/markdown/tutorial.md",
+      "summary": "Pinned consumable source/reference. Header-only C++ test framework; compile consumer explicitly; no compiler or SDK included.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "doctest",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Header-only C++ test framework; compile consumer explicitly; no compiler or SDK included.",
+      "status": "vendored",
+      "origin": "https://github.com/doctest/doctest@d44d4f6e66232d716af82f00a063759e9d0e50d6",
+      "license": "MIT",
+      "licenseFile": "development/vendor/doctest/LICENSE.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/doctest/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/doc/markdown/tutorial.md"
+      ],
+      "sha256": "1614609f639e023d4013becd0160de5acc269c35855b6d910aa2f8f5cad1b400",
+      "sizeBytes": 11486
+    },
+    {
+      "id": "vendor-doctest-doctest-doctest-h",
+      "title": "doctest - doctest/doctest.h",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/doctest/doctest/doctest.h",
+      "summary": "Pinned consumable source/reference. Header-only C++ test framework; compile consumer explicitly; no compiler or SDK included.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "doctest",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Header-only C++ test framework; compile consumer explicitly; no compiler or SDK included.",
+      "status": "vendored",
+      "origin": "https://github.com/doctest/doctest@d44d4f6e66232d716af82f00a063759e9d0e50d6",
+      "license": "MIT",
+      "licenseFile": "development/vendor/doctest/LICENSE.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/doctest/doctest/d44d4f6e66232d716af82f00a063759e9d0e50d6/doctest/doctest.h"
+      ],
+      "sha256": "a58efc9446d70ddd5dd3b7724ebb8742882860f36f46da64d62993b02911fb6f",
+      "sizeBytes": 363071
+    },
+    {
+      "id": "vendor-cjson-readme-md",
+      "title": "cjson - README.md",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/cjson/README.md",
+      "summary": "Pinned consumable source/reference. Complete cJSON core C source/header; external build systems and upstream test dependencies not mirrored.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "cjson",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete cJSON core C source/header; external build systems and upstream test dependencies not mirrored.",
+      "status": "vendored",
+      "origin": "https://github.com/DaveGamble/cJSON@6d9f2443ab071f86e5d9b43025a40929ec41c46c",
+      "license": "MIT",
+      "licenseFile": "development/vendor/cjson/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/DaveGamble/cJSON/6d9f2443ab071f86e5d9b43025a40929ec41c46c/README.md"
+      ],
+      "sha256": "a3947fea0e24b4069f93a5379e2fb3103b48c339c1dd4368f714469fa8da4904",
+      "sizeBytes": 27630
+    },
+    {
+      "id": "vendor-cjson-cjson-c",
+      "title": "cjson - cJSON.c",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/cjson/cJSON.c",
+      "summary": "Pinned consumable source/reference. Complete cJSON core C source/header; external build systems and upstream test dependencies not mirrored.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "cjson",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete cJSON core C source/header; external build systems and upstream test dependencies not mirrored.",
+      "status": "vendored",
+      "origin": "https://github.com/DaveGamble/cJSON@6d9f2443ab071f86e5d9b43025a40929ec41c46c",
+      "license": "MIT",
+      "licenseFile": "development/vendor/cjson/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/DaveGamble/cJSON/6d9f2443ab071f86e5d9b43025a40929ec41c46c/cJSON.c"
+      ],
+      "sha256": "607e756460fa0de37d20a7a9181f2de29c97bfb7ce5a0e6c2f548243836cd852",
+      "sizeBytes": 80692
+    },
+    {
+      "id": "vendor-cjson-cjson-h",
+      "title": "cjson - cJSON.h",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/cjson/cJSON.h",
+      "summary": "Pinned consumable source/reference. Complete cJSON core C source/header; external build systems and upstream test dependencies not mirrored.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "cjson",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete cJSON core C source/header; external build systems and upstream test dependencies not mirrored.",
+      "status": "vendored",
+      "origin": "https://github.com/DaveGamble/cJSON@6d9f2443ab071f86e5d9b43025a40929ec41c46c",
+      "license": "MIT",
+      "licenseFile": "development/vendor/cjson/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/DaveGamble/cJSON/6d9f2443ab071f86e5d9b43025a40929ec41c46c/cJSON.h"
+      ],
+      "sha256": "25b0145150d500498e4d209cec69c18c42cf818bffcc54690be3b895a2a16dee",
+      "sizeBytes": 16394
+    },
+    {
+      "id": "vendor-uthash-readme-md",
+      "title": "uthash - README.md",
+      "domains": [
+        "windows",
+        "android-apps",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/uthash/README.md",
+      "summary": "Pinned consumable source/reference. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "uthash",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "status": "vendored",
+      "origin": "https://github.com/troydhanson/uthash@a49bed0b4abb7dff16c73906dcdc8a9718d582d2",
+      "license": "BSD-1-Clause",
+      "licenseFile": "development/vendor/uthash/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/README.md"
+      ],
+      "sha256": "1d1d80836b3789e2f165b39b541bd28fc14b6624ad388af23840b710bc23cac0",
+      "sizeBytes": 375
+    },
+    {
+      "id": "vendor-uthash-doc-userguide-txt",
+      "title": "uthash - doc/userguide.txt",
+      "domains": [
+        "windows",
+        "android-apps",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/uthash/doc/userguide.txt",
+      "summary": "Pinned consumable source/reference. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "uthash",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "status": "vendored",
+      "origin": "https://github.com/troydhanson/uthash@a49bed0b4abb7dff16c73906dcdc8a9718d582d2",
+      "license": "BSD-1-Clause",
+      "licenseFile": "development/vendor/uthash/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/doc/userguide.txt"
+      ],
+      "sha256": "a605a5bef028b76274ef34a22ed4dbfaa2057a1f79b08b1b8e074115eebbd2a0",
+      "sizeBytes": 75092
+    },
+    {
+      "id": "vendor-uthash-src-utarray-h",
+      "title": "uthash - src/utarray.h",
+      "domains": [
+        "windows",
+        "android-apps",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/uthash/src/utarray.h",
+      "summary": "Pinned consumable source/reference. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "uthash",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "status": "vendored",
+      "origin": "https://github.com/troydhanson/uthash@a49bed0b4abb7dff16c73906dcdc8a9718d582d2",
+      "license": "BSD-1-Clause",
+      "licenseFile": "development/vendor/uthash/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/src/utarray.h"
+      ],
+      "sha256": "36a1f209ca75fa210b5ef8eeca66f656a1d6981c9d3c64cd61141baedb9e3c94",
+      "sizeBytes": 13793
+    },
+    {
+      "id": "vendor-uthash-src-uthash-h",
+      "title": "uthash - src/uthash.h",
+      "domains": [
+        "windows",
+        "android-apps",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/uthash/src/uthash.h",
+      "summary": "Pinned consumable source/reference. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "uthash",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "status": "vendored",
+      "origin": "https://github.com/troydhanson/uthash@a49bed0b4abb7dff16c73906dcdc8a9718d582d2",
+      "license": "BSD-1-Clause",
+      "licenseFile": "development/vendor/uthash/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/src/uthash.h"
+      ],
+      "sha256": "1636295b3b97fe8b7b76677bba2de782b0daef5d5f0fa26c471d39967c505d3b",
+      "sizeBytes": 73749
+    },
+    {
+      "id": "vendor-uthash-src-utlist-h",
+      "title": "uthash - src/utlist.h",
+      "domains": [
+        "windows",
+        "android-apps",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/uthash/src/utlist.h",
+      "summary": "Pinned consumable source/reference. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "uthash",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "status": "vendored",
+      "origin": "https://github.com/troydhanson/uthash@a49bed0b4abb7dff16c73906dcdc8a9718d582d2",
+      "license": "BSD-1-Clause",
+      "licenseFile": "development/vendor/uthash/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/src/utlist.h"
+      ],
+      "sha256": "6aa27f17f55e1126ce2fe2fff58eef48993cff98ffc88871f2394e9fe36aabdb",
+      "sizeBytes": 92255
+    },
+    {
+      "id": "vendor-uthash-src-utstring-h",
+      "title": "uthash - src/utstring.h",
+      "domains": [
+        "windows",
+        "android-apps",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/uthash/src/utstring.h",
+      "summary": "Pinned consumable source/reference. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "uthash",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete single-header hash/list/array/string utilities; documentation examples are reference data, not automatically executed.",
+      "status": "vendored",
+      "origin": "https://github.com/troydhanson/uthash@a49bed0b4abb7dff16c73906dcdc8a9718d582d2",
+      "license": "BSD-1-Clause",
+      "licenseFile": "development/vendor/uthash/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/troydhanson/uthash/a49bed0b4abb7dff16c73906dcdc8a9718d582d2/src/utstring.h"
+      ],
+      "sha256": "bfb85b00cc7042d5ecffc82409347b205768f3e8376ea6506c6b85c16421a4a5",
+      "sizeBytes": 12248
+    },
+    {
+      "id": "vendor-qoi-readme-md",
+      "title": "qoi - README.md",
+      "domains": [
+        "windows",
+        "android-games",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/qoi/README.md",
+      "summary": "Pinned consumable source/reference. Complete QOI single-header codec; implement QOI_IMPLEMENTATION in one translation unit; no media dataset mirrored.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "qoi",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete QOI single-header codec; implement QOI_IMPLEMENTATION in one translation unit; no media dataset mirrored.",
+      "status": "vendored",
+      "origin": "https://github.com/phoboslab/qoi@ffb2d2cb74a1de60819b21b939f7209aa53e91c1",
+      "license": "MIT",
+      "licenseFile": "development/vendor/qoi/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/phoboslab/qoi/ffb2d2cb74a1de60819b21b939f7209aa53e91c1/README.md"
+      ],
+      "sha256": "69530d6c634c6bef6f8b774dfabe2e0fc4dc99e6cc6c6f902ba4acbd536c5bd8",
+      "sizeBytes": 14700
+    },
+    {
+      "id": "vendor-qoi-qoi-h",
+      "title": "qoi - qoi.h",
+      "domains": [
+        "windows",
+        "android-games",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/qoi/qoi.h",
+      "summary": "Pinned consumable source/reference. Complete QOI single-header codec; implement QOI_IMPLEMENTATION in one translation unit; no media dataset mirrored.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "qoi",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete QOI single-header codec; implement QOI_IMPLEMENTATION in one translation unit; no media dataset mirrored.",
+      "status": "vendored",
+      "origin": "https://github.com/phoboslab/qoi@ffb2d2cb74a1de60819b21b939f7209aa53e91c1",
+      "license": "MIT",
+      "licenseFile": "development/vendor/qoi/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/phoboslab/qoi/ffb2d2cb74a1de60819b21b939f7209aa53e91c1/qoi.h"
+      ],
+      "sha256": "7de6fca1a285b1c20d38f2723dec8b774eb9f144edb9710800a95feeea09375a",
+      "sizeBytes": 18326
+    },
+    {
+      "id": "vendor-luaunit-readme-rst",
+      "title": "luaunit - README.rst",
+      "domains": [
+        "wow-addons",
+        "dependencies",
+        "pc-games"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/luaunit/README.rst",
+      "summary": "Pinned consumable source/reference. Standalone LuaUnit module; selected interpreter/version and actual test execution remain explicit prerequisites.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "luaunit",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Standalone LuaUnit module; selected interpreter/version and actual test execution remain explicit prerequisites.",
+      "status": "vendored",
+      "origin": "https://github.com/bluebird75/luaunit@cd1311c20046a37cba76491d26bc7f748590ea17",
+      "license": "BSD-2-Clause",
+      "licenseFile": "development/vendor/luaunit/LICENSE.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/bluebird75/luaunit/cd1311c20046a37cba76491d26bc7f748590ea17/README.rst"
+      ],
+      "sha256": "5d003b19c2e73495185f37e17b5086bf28e25309cb29d42a58324288924d33af",
+      "sizeBytes": 15329
+    },
+    {
+      "id": "vendor-luaunit-luaunit-lua",
+      "title": "luaunit - luaunit.lua",
+      "domains": [
+        "wow-addons",
+        "dependencies",
+        "pc-games"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/luaunit/luaunit.lua",
+      "summary": "Pinned consumable source/reference. Standalone LuaUnit module; selected interpreter/version and actual test execution remain explicit prerequisites.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "luaunit",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Standalone LuaUnit module; selected interpreter/version and actual test execution remain explicit prerequisites.",
+      "status": "vendored",
+      "origin": "https://github.com/bluebird75/luaunit@cd1311c20046a37cba76491d26bc7f748590ea17",
+      "license": "BSD-2-Clause",
+      "licenseFile": "development/vendor/luaunit/LICENSE.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/bluebird75/luaunit/cd1311c20046a37cba76491d26bc7f748590ea17/luaunit.lua"
+      ],
+      "sha256": "de796cac09f95af778870f8e9180426f62d76832e47694c6080eba7ffa920b0f",
+      "sizeBytes": 139091
+    },
+    {
+      "id": "vendor-libserialize-libserialize-lua",
+      "title": "libserialize - LibSerialize.lua",
+      "domains": [
+        "wow-addons",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/libserialize/LibSerialize.lua",
+      "summary": "Pinned consumable source/reference. Complete serialization implementation plus addon metadata; optional LibStub/WoW environment integration requires consumer inspection; not a live-client qualification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "libserialize",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete serialization implementation plus addon metadata; optional LibStub/WoW environment integration requires consumer inspection; not a live-client qualification.",
+      "status": "vendored",
+      "origin": "https://github.com/rossnichols/LibSerialize@aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5",
+      "license": "MIT",
+      "licenseFile": "development/vendor/libserialize/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/rossnichols/LibSerialize/aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5/LibSerialize.lua"
+      ],
+      "sha256": "5aa318ac8f511094a0e0f6437941754528a109fe4c3c307433b7451b3ccf8b4a",
+      "sizeBytes": 75914
+    },
+    {
+      "id": "vendor-libserialize-libserialize-toc",
+      "title": "libserialize - LibSerialize.toc",
+      "domains": [
+        "wow-addons",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/libserialize/LibSerialize.toc",
+      "summary": "Pinned consumable source/reference. Complete serialization implementation plus addon metadata; optional LibStub/WoW environment integration requires consumer inspection; not a live-client qualification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "libserialize",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete serialization implementation plus addon metadata; optional LibStub/WoW environment integration requires consumer inspection; not a live-client qualification.",
+      "status": "vendored",
+      "origin": "https://github.com/rossnichols/LibSerialize@aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5",
+      "license": "MIT",
+      "licenseFile": "development/vendor/libserialize/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/rossnichols/LibSerialize/aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5/LibSerialize.toc"
+      ],
+      "sha256": "45e6ba456a9ff6e05dc5f25b2174f49f7011db6ee97560147faf9906bddb0766",
+      "sizeBytes": 261
+    },
+    {
+      "id": "vendor-libserialize-readme-md",
+      "title": "libserialize - README.md",
+      "domains": [
+        "wow-addons",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/libserialize/README.md",
+      "summary": "Pinned consumable source/reference. Complete serialization implementation plus addon metadata; optional LibStub/WoW environment integration requires consumer inspection; not a live-client qualification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "libserialize",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete serialization implementation plus addon metadata; optional LibStub/WoW environment integration requires consumer inspection; not a live-client qualification.",
+      "status": "vendored",
+      "origin": "https://github.com/rossnichols/LibSerialize@aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5",
+      "license": "MIT",
+      "licenseFile": "development/vendor/libserialize/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/rossnichols/LibSerialize/aa6e50dddad28f8dfa6c27c9b1e15ae40262b4a5/README.md"
+      ],
+      "sha256": "9c654dce31091b24ffd70e3bc1420b92522dce0ac90f8840f0d4ad32eb84e990",
+      "sizeBytes": 22308
+    },
+    {
+      "id": "vendor-libdeflate-libdeflate-lua",
+      "title": "libdeflate - LibDeflate.lua",
+      "domains": [
+        "wow-addons",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/libdeflate/LibDeflate.lua",
+      "summary": "Pinned consumable source/reference. Complete pure-Lua compression module; interpreter and optional WoW/LibStub context are not bundled by this source subset.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "libdeflate",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete pure-Lua compression module; interpreter and optional WoW/LibStub context are not bundled by this source subset.",
+      "status": "vendored",
+      "origin": "https://github.com/SafeteeWoW/LibDeflate@afc3b78d12fb3bcfa6b21e5332031ad3d7572e19",
+      "license": "Zlib",
+      "licenseFile": "development/vendor/libdeflate/LICENSE.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/SafeteeWoW/LibDeflate/afc3b78d12fb3bcfa6b21e5332031ad3d7572e19/LibDeflate.lua"
+      ],
+      "sha256": "880e396fbaac7dcf99d33fc706a7f129147f2910f8414a143f8dea57e327c06b",
+      "sizeBytes": 129887
+    },
+    {
+      "id": "vendor-libdeflate-libdeflate-toc",
+      "title": "libdeflate - LibDeflate.toc",
+      "domains": [
+        "wow-addons",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/libdeflate/LibDeflate.toc",
+      "summary": "Pinned consumable source/reference. Complete pure-Lua compression module; interpreter and optional WoW/LibStub context are not bundled by this source subset.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "libdeflate",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete pure-Lua compression module; interpreter and optional WoW/LibStub context are not bundled by this source subset.",
+      "status": "vendored",
+      "origin": "https://github.com/SafeteeWoW/LibDeflate@afc3b78d12fb3bcfa6b21e5332031ad3d7572e19",
+      "license": "Zlib",
+      "licenseFile": "development/vendor/libdeflate/LICENSE.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/SafeteeWoW/LibDeflate/afc3b78d12fb3bcfa6b21e5332031ad3d7572e19/LibDeflate.toc"
+      ],
+      "sha256": "9b7f877eb716283e4f4aecbf55735cc46abed732a336dce1183c251fe1d92ba2",
+      "sizeBytes": 436
+    },
+    {
+      "id": "vendor-libdeflate-readme-md",
+      "title": "libdeflate - README.md",
+      "domains": [
+        "wow-addons",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/libdeflate/README.md",
+      "summary": "Pinned consumable source/reference. Complete pure-Lua compression module; interpreter and optional WoW/LibStub context are not bundled by this source subset.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "libdeflate",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Complete pure-Lua compression module; interpreter and optional WoW/LibStub context are not bundled by this source subset.",
+      "status": "vendored",
+      "origin": "https://github.com/SafeteeWoW/LibDeflate@afc3b78d12fb3bcfa6b21e5332031ad3d7572e19",
+      "license": "Zlib",
+      "licenseFile": "development/vendor/libdeflate/LICENSE.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/SafeteeWoW/LibDeflate/afc3b78d12fb3bcfa6b21e5332031ad3d7572e19/README.md"
+      ],
+      "sha256": "027490346145e893d454e27f73e5b8fc0693b83d762dcd2ece8086afff7a53d2",
+      "sizeBytes": 8153
+    },
+    {
+      "id": "vendor-directxmath-inc-directxmath-h",
+      "title": "directxmath - Inc/DirectXMath.h",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/directxmath/Inc/DirectXMath.h",
+      "summary": "Pinned consumable source/reference. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "directxmath",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "status": "vendored",
+      "origin": "https://github.com/microsoft/DirectXMath@6ac6a3c51d4d99237656f22486ae5177c14c565d",
+      "license": "MIT",
+      "licenseFile": "development/vendor/directxmath/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/Inc/DirectXMath.h"
+      ],
+      "sha256": "93f58c35b6e814cb9547dbb29b95506a37346695438805c90456cda88583c013",
+      "sizeBytes": 143118
+    },
+    {
+      "id": "vendor-directxmath-inc-directxmathconvert-inl",
+      "title": "directxmath - Inc/DirectXMathConvert.inl",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/directxmath/Inc/DirectXMathConvert.inl",
+      "summary": "Pinned consumable source/reference. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "directxmath",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "status": "vendored",
+      "origin": "https://github.com/microsoft/DirectXMath@6ac6a3c51d4d99237656f22486ae5177c14c565d",
+      "license": "MIT",
+      "licenseFile": "development/vendor/directxmath/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/Inc/DirectXMathConvert.inl"
+      ],
+      "sha256": "8ee0fa911b4fe9cfdff5f3d3106d8bc4d7b32e7766d66f952fb4d40ebffb73af",
+      "sizeBytes": 80356
+    },
+    {
+      "id": "vendor-directxmath-inc-directxmathmatrix-inl",
+      "title": "directxmath - Inc/DirectXMathMatrix.inl",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/directxmath/Inc/DirectXMathMatrix.inl",
+      "summary": "Pinned consumable source/reference. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "directxmath",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "status": "vendored",
+      "origin": "https://github.com/microsoft/DirectXMath@6ac6a3c51d4d99237656f22486ae5177c14c565d",
+      "license": "MIT",
+      "licenseFile": "development/vendor/directxmath/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/Inc/DirectXMathMatrix.inl"
+      ],
+      "sha256": "5eb39beb52057655e4b221c4fbf191f6d200463c138f6d51cd65f7219a489255",
+      "sizeBytes": 134053
+    },
+    {
+      "id": "vendor-directxmath-inc-directxmathmisc-inl",
+      "title": "directxmath - Inc/DirectXMathMisc.inl",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/directxmath/Inc/DirectXMathMisc.inl",
+      "summary": "Pinned consumable source/reference. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "directxmath",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "status": "vendored",
+      "origin": "https://github.com/microsoft/DirectXMath@6ac6a3c51d4d99237656f22486ae5177c14c565d",
+      "license": "MIT",
+      "licenseFile": "development/vendor/directxmath/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/Inc/DirectXMathMisc.inl"
+      ],
+      "sha256": "7d7d7bb333e4891fb39ced23ae26495714d51cc0a4199685025f38c89337cf5b",
+      "sizeBytes": 81244
+    },
+    {
+      "id": "vendor-directxmath-inc-directxmathvector-inl",
+      "title": "directxmath - Inc/DirectXMathVector.inl",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/directxmath/Inc/DirectXMathVector.inl",
+      "summary": "Pinned consumable source/reference. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "directxmath",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "status": "vendored",
+      "origin": "https://github.com/microsoft/DirectXMath@6ac6a3c51d4d99237656f22486ae5177c14c565d",
+      "license": "MIT",
+      "licenseFile": "development/vendor/directxmath/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/Inc/DirectXMathVector.inl"
+      ],
+      "sha256": "d2ed5bd4c4cc6a3b344ff8183df0fbba2dd11fcf0673a6dec0502d86ab438c82",
+      "sizeBytes": 547717
+    },
+    {
+      "id": "vendor-directxmath-readme-md",
+      "title": "directxmath - README.md",
+      "domains": [
+        "windows",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/directxmath/README.md",
+      "summary": "Pinned consumable source/reference. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "directxmath",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Core DirectXMath header/inline closure; requires compatible C++ compiler/intrinsics and sal.h from an explicitly selected SDK or separately licensed compatibility header; no DirectX runtime or Windows SDK supplied.",
+      "status": "vendored",
+      "origin": "https://github.com/microsoft/DirectXMath@6ac6a3c51d4d99237656f22486ae5177c14c565d",
+      "license": "MIT",
+      "licenseFile": "development/vendor/directxmath/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/microsoft/DirectXMath/6ac6a3c51d4d99237656f22486ae5177c14c565d/README.md"
+      ],
+      "sha256": "209fa95026e7f14ba03c70ea552db5e475e42d9d9663abedac9d572c2f15ae63",
+      "sizeBytes": 8494
+    },
+    {
+      "id": "vendor-nlohmann-json-readme-md",
+      "title": "nlohmann-json - README.md",
+      "domains": [
+        "windows",
+        "pc-games",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/nlohmann-json/README.md",
+      "summary": "Pinned consumable source/reference. Stable v3.12.0 amalgamated C++ header; full header closure in one file. Development HEAD not selected because it exceeds bounded library per-file limits; no build toolchain included.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "nlohmann-json",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Stable v3.12.0 amalgamated C++ header; full header closure in one file. Development HEAD not selected because it exceeds bounded library per-file limits; no build toolchain included.",
+      "status": "vendored",
+      "origin": "https://github.com/nlohmann/json@55f93686c01528224f448c19128836e7df245f72",
+      "license": "MIT",
+      "licenseFile": "development/vendor/nlohmann-json/LICENSE.MIT",
+      "officialSources": [
+        "https://raw.githubusercontent.com/nlohmann/json/55f93686c01528224f448c19128836e7df245f72/README.md"
+      ],
+      "sha256": "b8c135d4a6d51d271be9623763a6b030255758951b5d05aea5cbdd0499c607f4",
+      "sizeBytes": 112682
+    },
+    {
+      "id": "vendor-nlohmann-json-single-include-nlohmann-json-hpp",
+      "title": "nlohmann-json - single_include/nlohmann/json.hpp",
+      "domains": [
+        "windows",
+        "pc-games",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/nlohmann-json/single_include/nlohmann/json.hpp",
+      "summary": "Pinned consumable source/reference. Stable v3.12.0 amalgamated C++ header; full header closure in one file. Development HEAD not selected because it exceeds bounded library per-file limits; no build toolchain included.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "nlohmann-json",
+        "source"
+      ],
+      "verification": "Identity and license retained; consumption/runtime results recorded separately. Stable v3.12.0 amalgamated C++ header; full header closure in one file. Development HEAD not selected because it exceeds bounded library per-file limits; no build toolchain included.",
+      "status": "vendored",
+      "origin": "https://github.com/nlohmann/json@55f93686c01528224f448c19128836e7df245f72",
+      "license": "MIT",
+      "licenseFile": "development/vendor/nlohmann-json/LICENSE.MIT",
+      "officialSources": [
+        "https://raw.githubusercontent.com/nlohmann/json/55f93686c01528224f448c19128836e7df245f72/single_include/nlohmann/json.hpp"
+      ],
+      "sha256": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+      "sizeBytes": 953436
+    },
+    {
+      "id": "vendor-openxr-headers-copying-adoc",
+      "title": "openxr-headers - COPYING.adoc",
+      "domains": [
+        "windows",
+        "android-games",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/openxr-headers/COPYING.adoc",
+      "summary": "Pinned primary-source subset. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "openxr-headers"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "status": "vendored",
+      "origin": "https://github.com/KhronosGroup/OpenXR-SDK@24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8",
+      "license": "Apache-2.0 OR MIT; COPYING.adoc CC-BY-4.0",
+      "licenseFile": "development/vendor/openxr-headers/LICENSES/MIT.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/COPYING.adoc"
+      ],
+      "sha256": "2fd738273dace4314bea8935c4332026138a1d7f9ecb5e66a284ffaeef73818a",
+      "sizeBytes": 5475
+    },
+    {
+      "id": "vendor-openxr-headers-readme-md",
+      "title": "openxr-headers - README.md",
+      "domains": [
+        "windows",
+        "android-games",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/openxr-headers/README.md",
+      "summary": "Pinned primary-source subset. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "openxr-headers"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "status": "vendored",
+      "origin": "https://github.com/KhronosGroup/OpenXR-SDK@24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8",
+      "license": "Apache-2.0 OR MIT; COPYING.adoc CC-BY-4.0",
+      "licenseFile": "development/vendor/openxr-headers/LICENSES/MIT.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/README.md"
+      ],
+      "sha256": "0fa9990da1a3d7e01a48211323fd07e66e81fa7f24d01f42cbb21a38e0fc9862",
+      "sizeBytes": 4371
+    },
+    {
+      "id": "vendor-openxr-headers-include-openxr-openxr-h",
+      "title": "openxr-headers - include/openxr/openxr.h",
+      "domains": [
+        "windows",
+        "android-games",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/openxr-headers/include/openxr/openxr.h",
+      "summary": "Pinned primary-source subset. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "openxr-headers"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "status": "vendored",
+      "origin": "https://github.com/KhronosGroup/OpenXR-SDK@24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8",
+      "license": "Apache-2.0 OR MIT; COPYING.adoc CC-BY-4.0",
+      "licenseFile": "development/vendor/openxr-headers/LICENSES/MIT.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/include/openxr/openxr.h"
+      ],
+      "sha256": "183fce845edd297790082fd23b49f78f023be6438eb529ae59e2af5fbc6d8ee4",
+      "sizeBytes": 712477
+    },
+    {
+      "id": "vendor-openxr-headers-include-openxr-openxr-platform-h",
+      "title": "openxr-headers - include/openxr/openxr_platform.h",
+      "domains": [
+        "windows",
+        "android-games",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/openxr-headers/include/openxr/openxr_platform.h",
+      "summary": "Pinned primary-source subset. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "openxr-headers"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "status": "vendored",
+      "origin": "https://github.com/KhronosGroup/OpenXR-SDK@24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8",
+      "license": "Apache-2.0 OR MIT; COPYING.adoc CC-BY-4.0",
+      "licenseFile": "development/vendor/openxr-headers/LICENSES/MIT.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/include/openxr/openxr_platform.h"
+      ],
+      "sha256": "f17e6d752e0065ede9f2a4c8932155acff96462306a2468a67a6ad77484641d8",
+      "sizeBytes": 35203
+    },
+    {
+      "id": "vendor-openxr-headers-include-openxr-openxr-platform-defines-h",
+      "title": "openxr-headers - include/openxr/openxr_platform_defines.h",
+      "domains": [
+        "windows",
+        "android-games",
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/openxr-headers/include/openxr/openxr_platform_defines.h",
+      "summary": "Pinned primary-source subset. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "openxr-headers"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Core OpenXR headers. Platform integration still requires selected Windows/Android/graphics SDK headers; no loader, runtime, headset or device behavior is supplied or tested.",
+      "status": "vendored",
+      "origin": "https://github.com/KhronosGroup/OpenXR-SDK@24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8",
+      "license": "Apache-2.0 OR MIT; COPYING.adoc CC-BY-4.0",
+      "licenseFile": "development/vendor/openxr-headers/LICENSES/MIT.txt",
+      "officialSources": [
+        "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/24a1f2b92d212501a2b1b8d30ffd53abf55fcfa8/include/openxr/openxr_platform_defines.h"
+      ],
+      "sha256": "a458ba5777415f2de518fdcdcc87fcf8651ba0468c9f69a101378672aad80946",
+      "sizeBytes": 3912
+    },
+    {
+      "id": "vendor-android-architecture-data-readme-md",
+      "title": "android-architecture-data - README.md",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/README.md",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/README.md"
+      ],
+      "sha256": "682b1d5bf9b74c3d8c56f8dc3bfe7327aa05cc7191220802cc6ecb1766e9f73f",
+      "sizeBytes": 3564
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-5b944012d54a",
+      "title": "android-architecture-data - app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepository.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepository.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepository.kt"
+      ],
+      "sha256": "8e03787673ec5f060f0071a43712e7b3156a9e6b16ac954840f8c05807fa8fbc",
+      "sizeBytes": 6888
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-4dd1e7e47e46",
+      "title": "android-architecture-data - app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/Task.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/Task.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/Task.kt"
+      ],
+      "sha256": "65dac31af8cd9accd3bfc902e296a01d956f33b6f0659376314b7015dbe60791",
+      "sizeBytes": 1426
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-0d04d3b50334",
+      "title": "android-architecture-data - app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/TaskRepository.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/TaskRepository.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/TaskRepository.kt"
+      ],
+      "sha256": "1dd016bd55edf08af2e130abb65a580f6662af3f62fc33b5051c89a53be77750",
+      "sizeBytes": 1464
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-453302d51ac6",
+      "title": "android-architecture-data - app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/LocalTask.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/LocalTask.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/LocalTask.kt"
+      ],
+      "sha256": "324229f1fe776faf8bff589c20a8cf23e4698584bd598b87a3a158d55c9ac270",
+      "sizeBytes": 1157
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-f4914b0fddce",
+      "title": "android-architecture-data - app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/TaskDao.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/TaskDao.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/TaskDao.kt"
+      ],
+      "sha256": "04c59e0c67b9341ce5e3371086f378bacc88b3179d51c5b72d8767befaf5722c",
+      "sizeBytes": 2943
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-4ec8f6a51d0d",
+      "title": "android-architecture-data - app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/ToDoDatabase.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/ToDoDatabase.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/ToDoDatabase.kt"
+      ],
+      "sha256": "0048f7e14029a5c6f6a38c33ec567143cac0a70227718c98dfe551f34392d1b8",
+      "sizeBytes": 1051
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-9c7bf4f671a5",
+      "title": "android-architecture-data - app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/NetworkTask.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/NetworkTask.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/NetworkTask.kt"
+      ],
+      "sha256": "33fd7ef907e6d5b19b7e004fd95afa065202df15be08ead17b453af13fce3e9e",
+      "sizeBytes": 1151
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-main-java-com-example-android-architecture-1d5a3b5a2ba4",
+      "title": "android-architecture-data - app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/TaskNetworkDataSource.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/TaskNetworkDataSource.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/network/TaskNetworkDataSource.kt"
+      ],
+      "sha256": "df4d460da094c2d90e291689a86ff5b2d9f60d4e368434922c31b51a3ec03108",
+      "sizeBytes": 1782
+    },
+    {
+      "id": "vendor-android-architecture-data-app-src-test-java-com-example-android-architecture-ca97c069f497",
+      "title": "android-architecture-data - app/src/test/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepositoryTest.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/app/src/test/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepositoryTest.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/src/test/java/com/example/android/architecture/blueprints/todoapp/data/DefaultTaskRepositoryTest.kt"
+      ],
+      "sha256": "d4314065f52558e212ee3580c389f22ad6dacb61739ac079cbc4978318ab0fd3",
+      "sizeBytes": 10442
+    },
+    {
+      "id": "vendor-android-architecture-data-shared-test-src-main-java-com-example-android-arch-9b0984e4bcb5",
+      "title": "android-architecture-data - shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/FakeTaskRepository.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/FakeTaskRepository.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/FakeTaskRepository.kt"
+      ],
+      "sha256": "2d1de349e4bf7dbe219e661afb6d0dd073efbb0f021bcc0c70483028b1420c36",
+      "sizeBytes": 4547
+    },
+    {
+      "id": "vendor-android-architecture-data-shared-test-src-main-java-com-example-android-arch-a19f3b8871c3",
+      "title": "android-architecture-data - shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/FakeTaskDao.kt",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/FakeTaskDao.kt",
+      "summary": "Pinned primary-source subset. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "android-architecture-data"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Reference-only Android repository/Room/coroutine examples and tests, not a complete Gradle/Android project or dependency closure. Gradle, Android SDK, Room, Hilt, coroutines and missing project classes must be prepared separately; code has not been compiled.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/shared-test/src/main/java/com/example/android/architecture/blueprints/todoapp/data/source/local/FakeTaskDao.kt"
+      ],
+      "sha256": "3cbec1b9870fab7fb04584b7f99122affbba01d4fef2dd969ab00c7b21ea115c",
+      "sizeBytes": 2306
+    },
+    {
+      "id": "vendor-openapi-spec-readme-md",
+      "title": "openapi-spec - README.md",
+      "domains": [
+        "websites",
+        "android-apps",
+        "windows",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/openapi-spec/README.md",
+      "summary": "Pinned primary-source subset. Official OpenAPI 3.1.1 and 3.2.0 specifications; examples/links are source references. No code generator, API client package or schema validator is bundled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "openapi-spec"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Official OpenAPI 3.1.1 and 3.2.0 specifications; examples/links are source references. No code generator, API client package or schema validator is bundled.",
+      "status": "vendored",
+      "origin": "https://github.com/OAI/OpenAPI-Specification@4f86429f134f7e48b6351563549b4502fc69de52",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/openapi-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/4f86429f134f7e48b6351563549b4502fc69de52/README.md"
+      ],
+      "sha256": "f82aa230dc9a2c4485b3bd289bf6be60220712036f605bdcba6221259e4b5449",
+      "sizeBytes": 5875
+    },
+    {
+      "id": "vendor-openapi-spec-versions-3-1-1-md",
+      "title": "openapi-spec - versions/3.1.1.md",
+      "domains": [
+        "websites",
+        "android-apps",
+        "windows",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/openapi-spec/versions/3.1.1.md",
+      "summary": "Pinned primary-source subset. Official OpenAPI 3.1.1 and 3.2.0 specifications; examples/links are source references. No code generator, API client package or schema validator is bundled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "openapi-spec"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Official OpenAPI 3.1.1 and 3.2.0 specifications; examples/links are source references. No code generator, API client package or schema validator is bundled.",
+      "status": "vendored",
+      "origin": "https://github.com/OAI/OpenAPI-Specification@4f86429f134f7e48b6351563549b4502fc69de52",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/openapi-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/4f86429f134f7e48b6351563549b4502fc69de52/versions/3.1.1.md"
+      ],
+      "sha256": "a612d2b72d422925616b2cabfa7acc0419ffaaf4b0eb42bfb11dc9b804f92749",
+      "sizeBytes": 212540
+    },
+    {
+      "id": "vendor-openapi-spec-versions-3-2-0-md",
+      "title": "openapi-spec - versions/3.2.0.md",
+      "domains": [
+        "websites",
+        "android-apps",
+        "windows",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/openapi-spec/versions/3.2.0.md",
+      "summary": "Pinned primary-source subset. Official OpenAPI 3.1.1 and 3.2.0 specifications; examples/links are source references. No code generator, API client package or schema validator is bundled.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "openapi-spec"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Official OpenAPI 3.1.1 and 3.2.0 specifications; examples/links are source references. No code generator, API client package or schema validator is bundled.",
+      "status": "vendored",
+      "origin": "https://github.com/OAI/OpenAPI-Specification@4f86429f134f7e48b6351563549b4502fc69de52",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/openapi-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/4f86429f134f7e48b6351563549b4502fc69de52/versions/3.2.0.md"
+      ],
+      "sha256": "5282d73cdedf7019be39d58e4763ee3294cb0ecbbc336de1ffb1d7ae67850397",
+      "sizeBytes": 296276
+    },
+    {
+      "id": "vendor-json-schema-spec-readme-md",
+      "title": "json-schema-spec - README.md",
+      "domains": [
+        "websites",
+        "android-apps",
+        "windows",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-spec/README.md",
+      "summary": "Pinned primary-source subset. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-spec"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@6c537d36f4781f48c27015e7f2bddaf7bcac0308",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/README.md"
+      ],
+      "sha256": "0382ac5c160459cef62dcfbac8736130ab59ad26d712d8fe64b8a3511fddc136",
+      "sizeBytes": 9721
+    },
+    {
+      "id": "vendor-json-schema-spec-specs-jsonschema-core-md",
+      "title": "json-schema-spec - specs/jsonschema-core.md",
+      "domains": [
+        "websites",
+        "android-apps",
+        "windows",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-spec/specs/jsonschema-core.md",
+      "summary": "Pinned primary-source subset. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-spec"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@6c537d36f4781f48c27015e7f2bddaf7bcac0308",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/specs/jsonschema-core.md"
+      ],
+      "sha256": "c9b5b92f2bd34024fca10baed30a596cab48df162b808ddda060e69c86cfd73c",
+      "sizeBytes": 118565
+    },
+    {
+      "id": "vendor-json-schema-spec-specs-jsonschema-validation-md",
+      "title": "json-schema-spec - specs/jsonschema-validation.md",
+      "domains": [
+        "websites",
+        "android-apps",
+        "windows",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-spec/specs/jsonschema-validation.md",
+      "summary": "Pinned primary-source subset. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-spec"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@6c537d36f4781f48c27015e7f2bddaf7bcac0308",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/specs/jsonschema-validation.md"
+      ],
+      "sha256": "deef53c28a90bb5393abb7c818e2c7e86a7013cc5ee5cae6ca3e8b05d92ce3cf",
+      "sizeBytes": 39616
+    },
+    {
+      "id": "vendor-json-schema-spec-specs-meta-readme-md",
+      "title": "json-schema-spec - specs/meta/README.md",
+      "domains": [
+        "websites",
+        "android-apps",
+        "windows",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-spec/specs/meta/README.md",
+      "summary": "Pinned primary-source subset. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-spec"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@6c537d36f4781f48c27015e7f2bddaf7bcac0308",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/specs/meta/README.md"
+      ],
+      "sha256": "f2f238e7e6e2e2d95774cd372c83af23cad2be47028c505fd7cbe04a2e2c674b",
+      "sizeBytes": 2043
+    },
+    {
+      "id": "vendor-json-schema-spec-specs-meta-meta-schema-json",
+      "title": "json-schema-spec - specs/meta/meta.schema.json",
+      "domains": [
+        "websites",
+        "android-apps",
+        "windows",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-spec/specs/meta/meta.schema.json",
+      "summary": "Pinned primary-source subset. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-spec"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Pinned current-development JSON Schema specification source, not a ratified stable draft or a validator implementation. Consumers must use an explicit supported dialect; this source is not substituted for Draft 2020-12 metaschemas.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@6c537d36f4781f48c27015e7f2bddaf7bcac0308",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/6c537d36f4781f48c27015e7f2bddaf7bcac0308/specs/meta/meta.schema.json"
+      ],
+      "sha256": "5d0e7f8c52553fd6c556d181bd70c4432797cdf08da1b56360fbdf9f66c21d6a",
+      "sizeBytes": 6957
+    },
+    {
+      "id": "vendor-wai-aria-patterns-readme-md",
+      "title": "wai-aria-patterns - README.md",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/wai-aria-patterns/README.md",
+      "summary": "Pinned primary-source subset. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "wai-aria-patterns"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "status": "vendored",
+      "origin": "https://github.com/w3c/aria-practices@f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "license": "W3C Software and Document License; see retained 2023 terms",
+      "licenseFile": "development/vendor/wai-aria-patterns/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/README.md"
+      ],
+      "sha256": "60e9518c4dba41cdf4ea211b70ef707fdcd6423780f8732a923bf6383fb81efb",
+      "sizeBytes": 5991
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-button-examples-css-button-css",
+      "title": "wai-aria-patterns - content/patterns/button/examples/css/button.css",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/button/examples/css/button.css",
+      "summary": "Pinned primary-source subset. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "wai-aria-patterns"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "status": "vendored",
+      "origin": "https://github.com/w3c/aria-practices@f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "license": "W3C Software and Document License; see retained 2023 terms",
+      "licenseFile": "development/vendor/wai-aria-patterns/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/button/examples/css/button.css"
+      ],
+      "sha256": "741b391a30181951081edb5e6f91e78ee210773c191d4a85268d2a5fcde9a9a1",
+      "sizeBytes": 2687
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-button-examples-js-button-js",
+      "title": "wai-aria-patterns - content/patterns/button/examples/js/button.js",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/button/examples/js/button.js",
+      "summary": "Pinned primary-source subset. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "wai-aria-patterns"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "status": "vendored",
+      "origin": "https://github.com/w3c/aria-practices@f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "license": "W3C Software and Document License; see retained 2023 terms",
+      "licenseFile": "development/vendor/wai-aria-patterns/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/button/examples/js/button.js"
+      ],
+      "sha256": "f71e2ac605bdc457aa03f68997f221d59e262b9ae39b9b11965ca4d54a4584db",
+      "sizeBytes": 3097
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-dialog-modal-dialog-modal-pattern-html",
+      "title": "wai-aria-patterns - content/patterns/dialog-modal/dialog-modal-pattern.html",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/dialog-modal/dialog-modal-pattern.html",
+      "summary": "Pinned primary-source subset. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "wai-aria-patterns"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "status": "vendored",
+      "origin": "https://github.com/w3c/aria-practices@f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "license": "W3C Software and Document License; see retained 2023 terms",
+      "licenseFile": "development/vendor/wai-aria-patterns/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/dialog-modal/dialog-modal-pattern.html"
+      ],
+      "sha256": "14ce04000352a8d8ee6cf2ec4419e1cf28a8d6648736a1cf6653d38bc24099e3",
+      "sizeBytes": 11000
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-dialog-modal-examples-css-dialog-css",
+      "title": "wai-aria-patterns - content/patterns/dialog-modal/examples/css/dialog.css",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/dialog-modal/examples/css/dialog.css",
+      "summary": "Pinned primary-source subset. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "wai-aria-patterns"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "status": "vendored",
+      "origin": "https://github.com/w3c/aria-practices@f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "license": "W3C Software and Document License; see retained 2023 terms",
+      "licenseFile": "development/vendor/wai-aria-patterns/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/dialog-modal/examples/css/dialog.css"
+      ],
+      "sha256": "dcd7c8e47e752cf6ad03682fb97f9347b1773b97137511839c81b2f10f1d36fc",
+      "sizeBytes": 2279
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-dialog-modal-examples-js-dialog-js",
+      "title": "wai-aria-patterns - content/patterns/dialog-modal/examples/js/dialog.js",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/dialog-modal/examples/js/dialog.js",
+      "summary": "Pinned primary-source subset. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "wai-aria-patterns"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "status": "vendored",
+      "origin": "https://github.com/w3c/aria-practices@f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "license": "W3C Software and Document License; see retained 2023 terms",
+      "licenseFile": "development/vendor/wai-aria-patterns/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/dialog-modal/examples/js/dialog.js"
+      ],
+      "sha256": "b02981c533f33c3447b31292733e06d54bf92a8335b3bc41b5f4dcd2c61a6126",
+      "sizeBytes": 10756
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-tabs-examples-css-tabs-css",
+      "title": "wai-aria-patterns - content/patterns/tabs/examples/css/tabs.css",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/tabs/examples/css/tabs.css",
+      "summary": "Pinned primary-source subset. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "wai-aria-patterns"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "status": "vendored",
+      "origin": "https://github.com/w3c/aria-practices@f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "license": "W3C Software and Document License; see retained 2023 terms",
+      "licenseFile": "development/vendor/wai-aria-patterns/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/tabs/examples/css/tabs.css"
+      ],
+      "sha256": "88335e4cf3c790441dc4f79f235ae8718c86544e723f5327910c278d3c915b57",
+      "sizeBytes": 1429
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-tabs-examples-js-tabs-manual-js",
+      "title": "wai-aria-patterns - content/patterns/tabs/examples/js/tabs-manual.js",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/tabs/examples/js/tabs-manual.js",
+      "summary": "Pinned primary-source subset. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "wai-aria-patterns"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "status": "vendored",
+      "origin": "https://github.com/w3c/aria-practices@f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "license": "W3C Software and Document License; see retained 2023 terms",
+      "licenseFile": "development/vendor/wai-aria-patterns/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/tabs/examples/js/tabs-manual.js"
+      ],
+      "sha256": "546985d94acf58e5a393989ff53abbbe9130dde6ee5549ee442326fb9be300eb",
+      "sizeBytes": 3173
+    },
+    {
+      "id": "vendor-wai-aria-patterns-content-patterns-tabs-tabs-pattern-html",
+      "title": "wai-aria-patterns - content/patterns/tabs/tabs-pattern.html",
+      "domains": [
+        "websites",
+        "userscripts",
+        "userstyles",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/wai-aria-patterns/content/patterns/tabs/tabs-pattern.html",
+      "summary": "Pinned primary-source subset. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "wai-aria-patterns"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. Selected WAI-ARIA authoring patterns and source examples. APG website build assets and browser/assistive-technology test matrix are not mirrored; these source subsets are not standalone APG pages or an accessibility certification.",
+      "status": "vendored",
+      "origin": "https://github.com/w3c/aria-practices@f14b2490a6728cda85fd7feafbd148b3c3eaf038",
+      "license": "W3C Software and Document License; see retained 2023 terms",
+      "licenseFile": "development/vendor/wai-aria-patterns/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/w3c/aria-practices/f14b2490a6728cda85fd7feafbd148b3c3eaf038/content/patterns/tabs/tabs-pattern.html"
+      ],
+      "sha256": "63b7ccff9b8b52c551d6ad769c97f3d05e6a6ee3b8f898a874a2f0a6270a7cf0",
+      "sizeBytes": 9681
+    },
+    {
+      "id": "vendor-design-tokens-readme-md",
+      "title": "design-tokens - README.md",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/README.md",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/README.md"
+      ],
+      "sha256": "5edea1bae93fab3182528ae39e99be56ace940c4bf18fc7d528e894619b4c7fa",
+      "sizeBytes": 6132
+    },
+    {
+      "id": "vendor-design-tokens-schemas-contributing-md",
+      "title": "design-tokens - schemas/CONTRIBUTING.md",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/CONTRIBUTING.md",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/CONTRIBUTING.md"
+      ],
+      "sha256": "d3712280e036bd497e2d11a2b64c34c72ee32850f4408db46acde07e323db399",
+      "sizeBytes": 3098
+    },
+    {
+      "id": "vendor-design-tokens-schemas-readme-md",
+      "title": "design-tokens - schemas/README.md",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/README.md",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/README.md"
+      ],
+      "sha256": "841e4093a494d5f84a5e3307b5b8046794fb35e975f6f63350517af399688f62",
+      "sizeBytes": 2222
+    },
+    {
+      "id": "vendor-design-tokens-schemas-schemas-config-json",
+      "title": "design-tokens - schemas/schemas.config.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/schemas.config.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/schemas.config.json"
+      ],
+      "sha256": "68fa8f3eff07fbc7bf7daa4ab766e32058519dc123aa8c2847ce4009e4e540a1",
+      "sizeBytes": 500
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-json",
+      "title": "design-tokens - schemas/src/2025.10/format.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format.json"
+      ],
+      "sha256": "7f40fe678340b756e6464a0c20facfc29fe6ff055a202249132cc14eeafc7678",
+      "sizeBytes": 3529
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-group-json",
+      "title": "design-tokens - schemas/src/2025.10/format/group.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/group.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/group.json"
+      ],
+      "sha256": "bff8d3b46f005fad4f78b50d41fde3b2fb7303c9d246d03d3691d73112654562",
+      "sizeBytes": 1834
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-grouportoken-json",
+      "title": "design-tokens - schemas/src/2025.10/format/groupOrToken.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/groupOrToken.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/groupOrToken.json"
+      ],
+      "sha256": "48f80d667161e61ffd12c26aab214cc994d866be9ee21b0ce1a806e02ef44ab4",
+      "sizeBytes": 552
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-token-json",
+      "title": "design-tokens - schemas/src/2025.10/format/token.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/token.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/token.json"
+      ],
+      "sha256": "e42d903f33dd57e875bb8eef67b7401891ae50f7a22d96feb2929b795f7fef65",
+      "sizeBytes": 11845
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-tokentype-json",
+      "title": "design-tokens - schemas/src/2025.10/format/tokenType.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/tokenType.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/tokenType.json"
+      ],
+      "sha256": "fcc4672f4fb0346cf872f6924d8fb622609f880b5f22885a5f6c543ce6aa5794",
+      "sizeBytes": 471
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-border-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/border.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/border.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/border.json"
+      ],
+      "sha256": "d316b38fbb9f7657d8ba49e0d62661c1d8159a88661af87e40fc372a12953c4e",
+      "sizeBytes": 1397
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-color-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/color.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/color.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/color.json"
+      ],
+      "sha256": "b721abec749fb2206cc397722861cce4f109f57d7433d2089021eaf0ce5fd501",
+      "sizeBytes": 15823
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-cubicbezier-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/cubicBezier.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/cubicBezier.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/cubicBezier.json"
+      ],
+      "sha256": "b99b9896fbb99fc60f0e8ddbd82b2368cb3250b10accc7008966d5d0826b9831",
+      "sizeBytes": 1792
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-dimension-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/dimension.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/dimension.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/dimension.json"
+      ],
+      "sha256": "90e6fc121a7e7cb6697959172f93b5be05397124b6eb736ee281397e61f0e869",
+      "sizeBytes": 1228
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-duration-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/duration.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/duration.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/duration.json"
+      ],
+      "sha256": "ff8490104550b44258a744901b4ba24bb36a5a1761c893bbefca785d1db1c07f",
+      "sizeBytes": 1112
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-fontfamily-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/fontFamily.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/fontFamily.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/fontFamily.json"
+      ],
+      "sha256": "6f8082ae06eab783f4cc2790cae259488b6b3c8677ee4b660543593b5e16e173",
+      "sizeBytes": 1099
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-fontweight-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/fontWeight.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/fontWeight.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/fontWeight.json"
+      ],
+      "sha256": "ff4e05a302e2e1bdd92abc2dc4b7bd3803a4ff4d3f3d47df36603c1aeae816e2",
+      "sizeBytes": 1010
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-gradient-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/gradient.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/gradient.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/gradient.json"
+      ],
+      "sha256": "77acff5dbf54c009a5d32d3c209c79797ef0212f7bfb9485cedd910b2cd9a603",
+      "sizeBytes": 1606
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-number-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/number.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/number.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/number.json"
+      ],
+      "sha256": "a8c0074125f0833e1cce1db28582b4d3974e1ea234bd5efbf122ca107aaa079d",
+      "sizeBytes": 367
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-shadow-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/shadow.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/shadow.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/shadow.json"
+      ],
+      "sha256": "006827759f277106f5c2a2324f0fb597febeb8be01dbe9195d28595138f63b50",
+      "sizeBytes": 3448
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-strokestyle-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/strokeStyle.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/strokeStyle.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/strokeStyle.json"
+      ],
+      "sha256": "eee4c04cae1104853c8fd5eb742f68feadfc07d8c0204f6b19f477055c356214",
+      "sizeBytes": 1974
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-transition-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/transition.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/transition.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/transition.json"
+      ],
+      "sha256": "77fcef3a44f7d817456f12cceed7c5e324a1be418f68b050e522efafd4c76c8d",
+      "sizeBytes": 1497
+    },
+    {
+      "id": "vendor-design-tokens-schemas-src-2025-10-format-values-typography-json",
+      "title": "design-tokens - schemas/src/2025.10/format/values/typography.json",
+      "domains": [
+        "websites",
+        "userstyles",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/design-tokens/schemas/src/2025.10/format/values/typography.json",
+      "summary": "Pinned primary-source subset. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "design-tokens"
+      ],
+      "verification": "Source identity retained; no vendor code executed during capture. DTCG 2025.10 split source schemas with sibling references retained. Bundled build output, pnpm packages, validator and complete specification website are not supplied; schema syntax/reference checks do not certify conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/design-tokens/community-group@882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+      "license": "W3C Software and Document License (reports); W3C BSD-3-Clause (software/test suites)",
+      "licenseFile": "development/vendor/design-tokens/LICENSE.md",
+      "officialSources": [
+        "https://raw.githubusercontent.com/design-tokens/community-group/882ebd6716abef9a46d8ef5fb12e82009d6cee2e/schemas/src/2025.10/format/values/typography.json"
+      ],
+      "sha256": "991bb82c54166a8fba7a7d521f40e0a109fc5bdd3f5b33e2856df7669de89307",
+      "sizeBytes": 2272
+    },
+    {
+      "id": "vendor-json-schema-2020-12-readme-md",
+      "title": "JSON Schema 2020-12 - README.md",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/README.md",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/README.md"
+      ],
+      "sha256": "54848e8b5b5932577091349eef76cc567be48d31f760c184bb364be0c758477b",
+      "sizeBytes": 6121
+    },
+    {
+      "id": "vendor-json-schema-2020-12-schema-json",
+      "title": "JSON Schema 2020-12 - schema.json",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/schema.json",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/schema.json"
+      ],
+      "sha256": "41da76f5afb7ce062d248f762463a92f7ca47e4e0f905b224ba6afeef91ded0f",
+      "sizeBytes": 2452
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-core-json",
+      "title": "JSON Schema 2020-12 - meta/core.json",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/meta/core.json",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/core.json"
+      ],
+      "sha256": "21f79d143fab1f180245c331e5657057045b36794d41fe151e6e4fed65035299",
+      "sizeBytes": 1471
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-applicator-json",
+      "title": "JSON Schema 2020-12 - meta/applicator.json",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/meta/applicator.json",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/applicator.json"
+      ],
+      "sha256": "bf273b26f9f735b93ece78f2b61b36676e1d122ce78ab37ad5a2e45dfa1ca2b1",
+      "sizeBytes": 1560
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-unevaluated-json",
+      "title": "JSON Schema 2020-12 - meta/unevaluated.json",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/meta/unevaluated.json",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/unevaluated.json"
+      ],
+      "sha256": "fc99f32188da41689a9382af174dd42e8b255e4374965c157b8286556b4ab2bc",
+      "sizeBytes": 406
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-validation-json",
+      "title": "JSON Schema 2020-12 - meta/validation.json",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/meta/validation.json",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/validation.json"
+      ],
+      "sha256": "e921c5b79264d3689af01c1af1ffdf692e09f1c45df90a0f08eb7288c9acdeab",
+      "sizeBytes": 2735
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-meta-data-json",
+      "title": "JSON Schema 2020-12 - meta/meta-data.json",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/meta/meta-data.json",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/meta-data.json"
+      ],
+      "sha256": "c664d438a84d58889c8edecd248ce2f945a4bc0e3b087323b11303dc136abfbe",
+      "sizeBytes": 794
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-format-annotation-json",
+      "title": "JSON Schema 2020-12 - meta/format-annotation.json",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/meta/format-annotation.json",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/format-annotation.json"
+      ],
+      "sha256": "5c79404f831dd905c0f40fefac7c6f3e51bf3729b4a876a5c2020178d97f3bcc",
+      "sizeBytes": 342
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-format-assertion-json",
+      "title": "JSON Schema 2020-12 - meta/format-assertion.json",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/meta/format-assertion.json",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/format-assertion.json"
+      ],
+      "sha256": "6a5a8e13c605e3eff51f9bf8da18078880d81ff1634e391760ccc2e16ee2146f",
+      "sizeBytes": 340
+    },
+    {
+      "id": "vendor-json-schema-2020-12-meta-content-json",
+      "title": "JSON Schema 2020-12 - meta/content.json",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/meta/content.json",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/meta/content.json"
+      ],
+      "sha256": "a10456605b2b5bb12a1b4dcfc0300f02f54d3e8bb3646bed7724583866627682",
+      "sizeBytes": 423
+    },
+    {
+      "id": "vendor-json-schema-2020-12-output-schema-json",
+      "title": "JSON Schema 2020-12 - output/schema.json",
+      "domains": [
+        "websites",
+        "windows",
+        "android-apps",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/json-schema-2020-12/output/schema.json",
+      "summary": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "json-schema-2020-12",
+        "schema"
+      ],
+      "verification": "Official stable Draft 2020-12 core/vocabulary/output metaschemas, not a validator implementation. Historical README licenses source BSD/AFL; full terms retained at LICENSE.upstream from the explicit upstream historical-license clarification commit 51326f80900357fe3069beb4f5f575db24c1b9a7. No website symlink pointers or Hyper-Schema extension copied. Schema identity/reference closure does not prove semantic validator conformance.",
+      "status": "vendored",
+      "origin": "https://github.com/json-schema-org/json-schema-spec@601a66c8b0f25246bf0e1fb488c5b5f030a79b72",
+      "license": "BSD-3-Clause OR AFL-3.0",
+      "licenseFile": "development/vendor/json-schema-2020-12/LICENSE.upstream",
+      "officialSources": [
+        "https://raw.githubusercontent.com/json-schema-org/json-schema-spec/601a66c8b0f25246bf0e1fb488c5b5f030a79b72/output/schema.json"
+      ],
+      "sha256": "50d74de4f87de12e14d0ce45ad39343896bd2ebb6199047ef82c09ca11499249",
+      "sizeBytes": 2399
+    },
+    {
+      "id": "vendor-oci-image-spec-readme-md",
+      "title": "OCI Image v1.1.1 - README.md",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/README.md",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/README.md"
+      ],
+      "sha256": "3e104c2dc2032ca367461f50f213adca7ef77530ed53785519065a7a674ac4d5",
+      "sizeBytes": 7357
+    },
+    {
+      "id": "vendor-oci-image-spec-config-md",
+      "title": "OCI Image v1.1.1 - config.md",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/config.md",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/config.md"
+      ],
+      "sha256": "0504e056297a41dd14cf2ec276d53fab4321d2b08a3e7fd98b2f87792f3f0a57",
+      "sizeBytes": 15479
+    },
+    {
+      "id": "vendor-oci-image-spec-descriptor-md",
+      "title": "OCI Image v1.1.1 - descriptor.md",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/descriptor.md",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/descriptor.md"
+      ],
+      "sha256": "89399b5ffabfeb9688b66de9afcf08b60691710d94d0f5b061cb30e6fbc75428",
+      "sizeBytes": 12152
+    },
+    {
+      "id": "vendor-oci-image-spec-image-index-md",
+      "title": "OCI Image v1.1.1 - image-index.md",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/image-index.md",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/image-index.md"
+      ],
+      "sha256": "abbd4ecefe1d85588ae98393600a20b618cc190d630bb534d596c9a642584bf9",
+      "sizeBytes": 8289
+    },
+    {
+      "id": "vendor-oci-image-spec-image-layout-md",
+      "title": "OCI Image v1.1.1 - image-layout.md",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/image-layout.md",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/image-layout.md"
+      ],
+      "sha256": "1acffaec92b011010edc14264ffc772d0699d8917dfcda6f7f824e16823e2d0c",
+      "sizeBytes": 8783
+    },
+    {
+      "id": "vendor-oci-image-spec-layer-md",
+      "title": "OCI Image v1.1.1 - layer.md",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/layer.md",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/layer.md"
+      ],
+      "sha256": "5d65842c37a770fdd7e76993facea8c3e7256a0c0241ca38884dd52f67fb3e0f",
+      "sizeBytes": 15214
+    },
+    {
+      "id": "vendor-oci-image-spec-manifest-md",
+      "title": "OCI Image v1.1.1 - manifest.md",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/manifest.md",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/manifest.md"
+      ],
+      "sha256": "fc35d252c5cc192ce972bbd52b560184ba427a8a374107fc5cdd7442034cd867",
+      "sizeBytes": 14010
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-config-schema-json",
+      "title": "OCI Image v1.1.1 - schema/config-schema.json",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/schema/config-schema.json",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/config-schema.json"
+      ],
+      "sha256": "089fcf3cf65a378873ffd5bdf450098de95a0a52def0ef41a57ae33275654ba8",
+      "sizeBytes": 3033
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-content-descriptor-json",
+      "title": "OCI Image v1.1.1 - schema/content-descriptor.json",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/schema/content-descriptor.json",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/content-descriptor.json"
+      ],
+      "sha256": "d7838a1fd129ff35f2d6461bfd8424e783c1e0185473d2547c09f2d5e8bb4ad4",
+      "sizeBytes": 1374
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-defs-descriptor-json",
+      "title": "OCI Image v1.1.1 - schema/defs-descriptor.json",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/schema/defs-descriptor.json",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/defs-descriptor.json"
+      ],
+      "sha256": "00d6be02b7a6661c5e7e8e50afa0a2926a092f4ba8ecedb5d8c29a4b372a927b",
+      "sizeBytes": 844
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-defs-json",
+      "title": "OCI Image v1.1.1 - schema/defs.json",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/schema/defs.json",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/defs.json"
+      ],
+      "sha256": "23b4abe55230e4bc7f521dc08e5261e9f1aece585059d6581300e9c56eb1420e",
+      "sizeBytes": 1777
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-image-index-schema-json",
+      "title": "OCI Image v1.1.1 - schema/image-index-schema.json",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/schema/image-index-schema.json",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/image-index-schema.json"
+      ],
+      "sha256": "1a4641a610933fac77db9af7a83664d54883efac180f8867efd0497048e1a82e",
+      "sizeBytes": 3367
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-image-layout-schema-json",
+      "title": "OCI Image v1.1.1 - schema/image-layout-schema.json",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/schema/image-layout-schema.json",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/image-layout-schema.json"
+      ],
+      "sha256": "272dbf81baeb72c105298b6d56553de68b4aee676efff5a44d171f0761395545",
+      "sizeBytes": 439
+    },
+    {
+      "id": "vendor-oci-image-spec-schema-image-manifest-schema-json",
+      "title": "OCI Image v1.1.1 - schema/image-manifest-schema.json",
+      "domains": [
+        "dependencies",
+        "websites",
+        "windows"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/oci-image-spec/schema/image-manifest-schema.json",
+      "summary": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "oci",
+        "containers"
+      ],
+      "verification": "OCI Image Specification v1.1.1 documentation and complete selected image JSON-schema sibling closure. No OCI runtime, daemon, VM, base image, Go validator implementation or external Draft-04 meta-schema is supplied; structural checks are not a container runtime execution proof.",
+      "status": "vendored",
+      "origin": "https://github.com/opencontainers/image-spec@147f9c13cedb47a0c4d9a11a222961073d585877",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/oci-image-spec/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/opencontainers/image-spec/147f9c13cedb47a0c4d9a11a222961073d585877/schema/image-manifest-schema.json"
+      ],
+      "sha256": "040ba9c116f1013175f5be6eb2620d87ca98cd90edc74548ee98ee89394aa4a2",
+      "sizeBytes": 1295
+    },
+    {
+      "id": "vendor-android-architecture-data-app-build-gradle-kts",
+      "title": "Android architecture dependency pins - app/build.gradle.kts",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/app/build.gradle.kts",
+      "summary": "Exact upstream build/version-catalog metadata for the selected reference subset; package graph and wrapper JAR not mirrored. Never execute or restore these files implicitly.",
+      "tags": [
+        "offline",
+        "android",
+        "dependency-pins"
+      ],
+      "verification": "Identity retained; reference metadata only, not a complete offline Gradle/Android build.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/app/build.gradle.kts"
+      ],
+      "sha256": "f97c61d9f8ebc48c4a4ce6327d974c61a6338a2e8481ce43a68901f9d2d23e70",
+      "sizeBytes": 7411
+    },
+    {
+      "id": "vendor-android-architecture-data-build-gradle-kts",
+      "title": "Android architecture dependency pins - build.gradle.kts",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/build.gradle.kts",
+      "summary": "Exact upstream build/version-catalog metadata for the selected reference subset; package graph and wrapper JAR not mirrored. Never execute or restore these files implicitly.",
+      "tags": [
+        "offline",
+        "android",
+        "dependency-pins"
+      ],
+      "verification": "Identity retained; reference metadata only, not a complete offline Gradle/Android build.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/build.gradle.kts"
+      ],
+      "sha256": "605701b11dede36f85bd1acd6f07af0164c223fe96fb19d4085e7964ebe115c6",
+      "sizeBytes": 921
+    },
+    {
+      "id": "vendor-android-architecture-data-gradle-libs-versions-toml",
+      "title": "Android architecture dependency pins - gradle/libs.versions.toml",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/gradle/libs.versions.toml",
+      "summary": "Exact upstream build/version-catalog metadata for the selected reference subset; package graph and wrapper JAR not mirrored. Never execute or restore these files implicitly.",
+      "tags": [
+        "offline",
+        "android",
+        "dependency-pins"
+      ],
+      "verification": "Identity retained; reference metadata only, not a complete offline Gradle/Android build.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/gradle/libs.versions.toml"
+      ],
+      "sha256": "70bebecfce9e75d8b71d07918d553b3ce8637d74392ef781e216879ef7464339",
+      "sizeBytes": 10798
+    },
+    {
+      "id": "vendor-android-architecture-data-gradle-wrapper-gradle-wrapper-properties",
+      "title": "Android architecture dependency pins - gradle/wrapper/gradle-wrapper.properties",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/gradle/wrapper/gradle-wrapper.properties",
+      "summary": "Exact upstream build/version-catalog metadata for the selected reference subset; package graph and wrapper JAR not mirrored. Never execute or restore these files implicitly.",
+      "tags": [
+        "offline",
+        "android",
+        "dependency-pins"
+      ],
+      "verification": "Identity retained; reference metadata only, not a complete offline Gradle/Android build.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/gradle/wrapper/gradle-wrapper.properties"
+      ],
+      "sha256": "dcb542328654fb670759f0cbf4710c873c585bbb52896f0c836b7b3c69d472ac",
+      "sizeBytes": 203
+    },
+    {
+      "id": "vendor-android-architecture-data-settings-gradle-kts",
+      "title": "Android architecture dependency pins - settings.gradle.kts",
+      "domains": [
+        "android-apps",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/android-architecture-data/settings.gradle.kts",
+      "summary": "Exact upstream build/version-catalog metadata for the selected reference subset; package graph and wrapper JAR not mirrored. Never execute or restore these files implicitly.",
+      "tags": [
+        "offline",
+        "android",
+        "dependency-pins"
+      ],
+      "verification": "Identity retained; reference metadata only, not a complete offline Gradle/Android build.",
+      "status": "vendored",
+      "origin": "https://github.com/android/architecture-samples@ee66e1526b84c026615df032c705842b7d2a521f",
+      "license": "Apache-2.0",
+      "licenseFile": "development/vendor/android-architecture-data/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/android/architecture-samples/ee66e1526b84c026615df032c705842b7d2a521f/settings.gradle.kts"
+      ],
+      "sha256": "5ee0bb4b4067a4deb055a6de629e6cfc78ca94329b72fbf17fae55aeb1f0a36f",
+      "sizeBytes": 939
+    },
+    {
+      "id": "vendor-stb-readme-md",
+      "title": "stb - README.md",
+      "domains": [
+        "windows",
+        "pc-games",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/stb/README.md",
+      "summary": "Selected complete single-header image decode, font rasterization and rectangle-pack implementations; optional implementation macros must be selected by the consuming project. MIT option retained. Upstream prohibits AI-generated submissions/contributions to their repository; that contribution policy is preserved as data and no upstream submission is made. These source snapshots are not a parser security or runtime qualification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "stb",
+        "media"
+      ],
+      "verification": "Selected complete single-header image decode, font rasterization and rectangle-pack implementations; optional implementation macros must be selected by the consuming project. MIT option retained. Upstream prohibits AI-generated submissions/contributions to their repository; that contribution policy is preserved as data and no upstream submission is made. These source snapshots are not a parser security or runtime qualification.",
+      "status": "vendored",
+      "origin": "https://github.com/nothings/stb@6b5799bae8a1fe3792691ef4b72ae26434c3e799",
+      "license": "MIT (selected from MIT OR Unlicense)",
+      "licenseFile": "development/vendor/stb/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/README.md"
+      ],
+      "sha256": "813443473fa26851bad4971050b977da611e250a93f8924388871186f28c1fa3",
+      "sizeBytes": 9225
+    },
+    {
+      "id": "vendor-stb-stb-image-h",
+      "title": "stb - stb_image.h",
+      "domains": [
+        "windows",
+        "pc-games",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/stb/stb_image.h",
+      "summary": "Selected complete single-header image decode, font rasterization and rectangle-pack implementations; optional implementation macros must be selected by the consuming project. MIT option retained. Upstream prohibits AI-generated submissions/contributions to their repository; that contribution policy is preserved as data and no upstream submission is made. These source snapshots are not a parser security or runtime qualification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "stb",
+        "media"
+      ],
+      "verification": "Selected complete single-header image decode, font rasterization and rectangle-pack implementations; optional implementation macros must be selected by the consuming project. MIT option retained. Upstream prohibits AI-generated submissions/contributions to their repository; that contribution policy is preserved as data and no upstream submission is made. These source snapshots are not a parser security or runtime qualification.",
+      "status": "vendored",
+      "origin": "https://github.com/nothings/stb@6b5799bae8a1fe3792691ef4b72ae26434c3e799",
+      "license": "MIT (selected from MIT OR Unlicense)",
+      "licenseFile": "development/vendor/stb/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/stb_image.h"
+      ],
+      "sha256": "dfc2aadda6295f67f677587773f25e5bf8c8ad427ed0db7c518525c91e72e020",
+      "sizeBytes": 278442
+    },
+    {
+      "id": "vendor-stb-stb-rect-pack-h",
+      "title": "stb - stb_rect_pack.h",
+      "domains": [
+        "windows",
+        "pc-games",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/stb/stb_rect_pack.h",
+      "summary": "Selected complete single-header image decode, font rasterization and rectangle-pack implementations; optional implementation macros must be selected by the consuming project. MIT option retained. Upstream prohibits AI-generated submissions/contributions to their repository; that contribution policy is preserved as data and no upstream submission is made. These source snapshots are not a parser security or runtime qualification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "stb",
+        "media"
+      ],
+      "verification": "Selected complete single-header image decode, font rasterization and rectangle-pack implementations; optional implementation macros must be selected by the consuming project. MIT option retained. Upstream prohibits AI-generated submissions/contributions to their repository; that contribution policy is preserved as data and no upstream submission is made. These source snapshots are not a parser security or runtime qualification.",
+      "status": "vendored",
+      "origin": "https://github.com/nothings/stb@6b5799bae8a1fe3792691ef4b72ae26434c3e799",
+      "license": "MIT (selected from MIT OR Unlicense)",
+      "licenseFile": "development/vendor/stb/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/stb_rect_pack.h"
+      ],
+      "sha256": "cc13ffb3eee8b07b82274a16481007ee1f8c852203a89ab41a3ab8a4a9e32db9",
+      "sizeBytes": 20331
+    },
+    {
+      "id": "vendor-stb-stb-truetype-h",
+      "title": "stb - stb_truetype.h",
+      "domains": [
+        "windows",
+        "pc-games",
+        "android-games",
+        "dependencies"
+      ],
+      "kind": "reference",
+      "path": "development/vendor/stb/stb_truetype.h",
+      "summary": "Selected complete single-header image decode, font rasterization and rectangle-pack implementations; optional implementation macros must be selected by the consuming project. MIT option retained. Upstream prohibits AI-generated submissions/contributions to their repository; that contribution policy is preserved as data and no upstream submission is made. These source snapshots are not a parser security or runtime qualification.",
+      "tags": [
+        "offline",
+        "primary-source",
+        "stb",
+        "media"
+      ],
+      "verification": "Selected complete single-header image decode, font rasterization and rectangle-pack implementations; optional implementation macros must be selected by the consuming project. MIT option retained. Upstream prohibits AI-generated submissions/contributions to their repository; that contribution policy is preserved as data and no upstream submission is made. These source snapshots are not a parser security or runtime qualification.",
+      "status": "vendored",
+      "origin": "https://github.com/nothings/stb@6b5799bae8a1fe3792691ef4b72ae26434c3e799",
+      "license": "MIT (selected from MIT OR Unlicense)",
+      "licenseFile": "development/vendor/stb/LICENSE",
+      "officialSources": [
+        "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/stb_truetype.h"
+      ],
+      "sha256": "428cfe93520f2aed5e413a220b0db5bba5b17e2ebe5a64e4a8efa9eeeb67ec5f",
+      "sizeBytes": 209182
     }
   ]
 }
