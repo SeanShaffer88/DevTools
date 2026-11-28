@@ -220,5 +220,26 @@ class InitTests(unittest.TestCase):
             self.assertEqual(code, 2)
 
 
+
+class JsonCliTests(unittest.TestCase):
+    def test_plan_does_not_execute_and_run_outputs_clean_json(self):
+        with tempfile.TemporaryDirectory() as td:
+            gate = write_gate(Path(td), '\n'.join((
+                py_step("fails", "from pathlib import Path; Path('marker').touch(); print('child'); raise SystemExit(7)"),
+                py_step("skipped", "print('must not run')"),
+            )))
+            argv = [sys.executable, gr.__file__, "run", str(gate), "--json"]
+            plan = subprocess.run([*argv, "--dry-run"], capture_output=True, text=True)
+            self.assertEqual(plan.returncode, 0, plan.stderr)
+            self.assertTrue(json.loads(plan.stdout)["dry_run"])
+            self.assertFalse(gate.with_name("marker").exists())
+            run = subprocess.run(argv, capture_output=True, text=True)
+            self.assertEqual(run.returncode, 1, run.stderr)
+            self.assertEqual([step["result"] for step in json.loads(run.stdout)["steps"]],
+                             ["FAIL", "SKIP"])
+            self.assertIn("child", run.stderr)
+            self.assertTrue(gate.with_name("marker").exists())
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GateRunner — a unified local quality-gate runner.
+"""GateRunner - a unified local quality-gate runner.
 
 Python 3.11+ (uses tomllib), standard library only, zero dependencies.
 
@@ -16,7 +16,7 @@ A gate is declared in a gate.toml file:
     # env = { FOO = "1" }    # optional extra environment variables
     # cwd = "sub/dir"        # optional, relative to the gate file
 
-Commands may be an argv list (preferred, safer — no shell involved) or a
+Commands may be an argv list (preferred, safer - no shell involved) or a
 single string, which is run through the shell. String commands come from
 the user's own gate.toml; that file is trusted configuration (see README).
 
@@ -28,6 +28,7 @@ Lessons encoded as warnings (see collect_warnings):
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import queue
 import shlex
@@ -36,7 +37,7 @@ import sys
 import threading
 import time
 import tomllib
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 __version__ = "0.1.0"
@@ -189,13 +190,13 @@ def _cargo_test_warnings(step: Step) -> list[str]:
 
     if positional:
         warnings.append(
-            f"step '{step.name}': filtered test run — full suite required "
+            f"step '{step.name}': filtered test run - full suite required "
             f"(PR #11 lesson): `cargo test` has filter argument(s) "
             f"{positional}; a filtered run once missed a golden-fixture failure"
         )
     if "--lib" in after:
         warnings.append(
-            f"step '{step.name}': `cargo test --lib` runs library tests only — "
+            f"step '{step.name}': `cargo test --lib` runs library tests only - "
             "GUI/binary-target tests may be skipped; prefer a full "
             "`cargo test --locked` without --lib"
         )
@@ -217,7 +218,7 @@ def _flutter_warnings(steps: list[Step]) -> list[str]:
     if first_format is not None and (first_pubget is None or first_format < first_pubget):
         warnings.append(
             f"step '{format_step_name}': `dart format` is ordered before any "
-            "`flutter pub get` step — run `flutter pub get` BEFORE "
+            "`flutter pub get` step - run `flutter pub get` BEFORE "
             "`dart format`, or the formatter rewrites files in an old style "
             "(Flutter ordering lesson)"
         )
@@ -237,7 +238,7 @@ def collect_warnings(gate: Gate) -> list[str]:
 # ---------------------------------------------------------------------------
 
 
-def _run_one(step: Step, base_dir: Path) -> tuple[str, float]:
+def _run_one(step: Step, base_dir: Path, out) -> tuple[str, float]:
     """Run one step, streaming output prefixed with the step name.
 
     Returns (result, duration) where result is PASS / FAIL / TIMEOUT.
@@ -291,8 +292,8 @@ def _run_one(step: Step, base_dir: Path) -> tuple[str, float]:
             if proc.poll() is not None:
                 break
             continue
-        sys.stdout.write(f"[{step.name}] {line}")
-        sys.stdout.flush()
+        out.write(f"[{step.name}] {line}")
+        out.flush()
     try:
         proc.wait(timeout=5)
     except subprocess.TimeoutExpired:
@@ -309,7 +310,7 @@ def _run_one(step: Step, base_dir: Path) -> tuple[str, float]:
     return ("PASS" if proc.returncode == 0 else "FAIL"), duration
 
 
-def run_gate(gate: Gate, dry_run: bool = False, out=None) -> int:
+def run_gate(gate: Gate, dry_run: bool = False, out=None, *, json_out=None) -> int:
     out = out or sys.stdout
     warnings = collect_warnings(gate)
     total = len(gate.steps)
@@ -318,15 +319,21 @@ def run_gate(gate: Gate, dry_run: bool = False, out=None) -> int:
         print(f"WARNING: {w}", file=out)
 
     if dry_run:
-        print("Dry run — plan only, nothing will be executed:", file=out)
+        print("Dry run - plan only, nothing will be executed:", file=out)
         for i, step in enumerate(gate.steps, start=1):
             pct = round((i - 1) / total * 100) if total else 100
             print(
-                f"[step {i}/{total} — {pct}% — ETA unknown] "
+                f"[step {i}/{total} - {pct}% - ETA unknown] "
                 f"{step.name}: {step.command_display()}"
                 f"{'' if step.required else ' (optional)'}",
                 file=out,
             )
+        if json_out is not None:
+            print(json.dumps({
+                "version": 1, "gate": gate.name, "dry_run": True, "warnings": warnings,
+                "steps": [dict(name=s.name, command=s.command, required=s.required,
+                               cwd=s.cwd, timeout_sec=s.timeout_sec) for s in gate.steps],
+            }), file=json_out)
         return 0
 
     base_dir = gate.path.parent if gate.path else Path.cwd()
@@ -341,27 +348,33 @@ def run_gate(gate: Gate, dry_run: bool = False, out=None) -> int:
         pct = round((i - 1) / total * 100) if total else 100
         eta = format_eta(durations, total - (i - 1))
         eta_text = "ETA unknown" if eta == "unknown" else f"ETA {eta} based on completed steps"
-        print(f"[step {i}/{total} — {pct}% — {eta_text}] {step.name}: {step.command_display()}", file=out, flush=True)
-        result, duration = _run_one(step, base_dir)
+        print(f"[step {i}/{total} - {pct}% - {eta_text}] {step.name}: {step.command_display()}", file=out, flush=True)
+        result, duration = _run_one(step, base_dir, out)
         durations.append(duration)
         results.append(StepResult(step.name, result, duration))
         if result != "PASS":
             if step.required:
-                print(f"Step '{step.name}' {result} (required) — stopping gate.", file=out)
+                print(f"Step '{step.name}' {result} (required) - stopping gate.", file=out)
                 failed_required = True
             else:
-                print(f"Step '{step.name}' {result} (optional) — continuing.", file=out)
+                print(f"Step '{step.name}' {result} (optional) - continuing.", file=out)
 
     print("\nSummary:", file=out)
     print(f"{'Step':<30} {'Result':<8} Duration", file=out)
     print(f"{'-' * 30} {'-' * 8} --------", file=out)
     for r in results:
         print(f"{r.name:<30} {r.result:<8} {r.duration:.2f}s", file=out)
+    if json_out is not None:
+        print(json.dumps({
+            "version": 1, "gate": gate.name, "dry_run": False, "warnings": warnings,
+            "steps": [asdict(result) | {"required": step.required}
+                      for result, step in zip(results, gate.steps)],
+        }), file=json_out)
     return 1 if failed_required else 0
 
 
 # ---------------------------------------------------------------------------
-# init presets — correct by construction
+# init presets - correct by construction
 # ---------------------------------------------------------------------------
 
 _RUST_CLIPPY_WINDOWS_COMMENT = (
@@ -391,7 +404,7 @@ required = false
 
 [[step]]
 name = "test"
-# FULL suite, no filter argument — a filtered run once missed a
+# FULL suite, no filter argument - a filtered run once missed a
 # golden-fixture failure (InstallScope PR #11 lesson).
 command = ["cargo", "test", "--locked"]
 """,
@@ -415,7 +428,7 @@ required = false
 [[step]]
 name = "test"
 # GUI projects: tests live in the BINARY target as well as the library.
-# This step is `cargo test --locked` WITHOUT --lib on purpose — a --lib
+# This step is `cargo test --locked` WITHOUT --lib on purpose - a --lib
 # gate silently skips all binary-target (GUI) tests. FULL suite, no filter.
 command = ["cargo", "test", "--locked"]
 """,
@@ -487,6 +500,7 @@ def main(argv: list[str] | None = None) -> int:
     p_run = sub.add_parser("run", help="run a gate")
     p_run.add_argument("gate", nargs="?", default="gate.toml")
     p_run.add_argument("--dry-run", action="store_true")
+    p_run.add_argument("--json", action="store_true", help="Send JSON to stdout and progress to stderr")
 
     p_init = sub.add_parser("init", help="generate a gate.toml for a stack")
     p_init.add_argument("--stack", required=True, choices=sorted(PRESETS))
@@ -513,7 +527,9 @@ def main(argv: list[str] | None = None) -> int:
         except (tomllib.TOMLDecodeError, ValueError) as exc:
             print(f"error: cannot parse {args.gate}: {exc}", file=sys.stderr)
             return 2
-        return run_gate(gate, dry_run=args.dry_run)
+        return run_gate(gate, dry_run=args.dry_run,
+                        out=sys.stderr if args.json else None,
+                        json_out=sys.stdout if args.json else None)
 
     return 2
 
