@@ -1,12 +1,12 @@
 # PortableApps.com Development Tools
 
-Status: **partial**. Official Launcher 2.2.9, Installer 3.9.24 and NSIS Portable 3.13 archives are saved, with matching NSIS 3.13/2.46.5 Unicode and 7-Zip source. The official tool archives are extracted as data; they are never installed to prepare a build. Original third-party license and source records are in inventory.json.
+Status: **partial**. Explicitly modified source-qualified backend ZIPs derived from Launcher 2.2.9, Installer 3.9.24 and NSIS Portable 3.13 are saved, with matching NSIS 3.13/2.46.5 Unicode and 7-Zip source. The original compiled GUI generators, portable wrappers and unqualified plugins are excluded. Source-backed UAC/ExecDos/w7tbp and original MIT implementations replace the selected plugin dependencies. Read [the source and grant decisions](../PORTABLEAPPS-PLUGIN-SOURCES.md) and `portableapps-plugins.json`; exact original input records and all member dispositions are in `derivations/`.
 
 The original development/samples/portableapps fixture wraps the original native Windows sample. Its target is real PAL launcher and PAF installer compilation. A successful build is **Built** only, not Installation Verified or Runtime Portability Verified. No installer launch, registry tracing, upgrade, drive-letter relocation or host cleanup claim follows from compilation.
 
 Use portableapps/AGENTS.md, docs/01-format-spec.md, docs/02-installer-and-installer-ini.md, docs/03-launcher-overview.md and docs/04-launcher-ini-reference.md. Tool version currency was checked against live publisher pages on 2026-11-21. AppCompactor is not part of this sample.
 
-Verification: python development/acquisitions/verify.py verify. The ordinary verifier passively checks PAF PE envelopes; it does not install or inspect their internal payload. Source ZIP/TAR archives receive full bounded content scans. Separate preparation receipts record tool extraction and member identities.
+Verification: python development/acquisitions/verify.py verify. The current modified tool ZIPs and source ZIP/TAR archives receive full bounded content scans; the verifier never installs or executes them. Separate receipts record actual source builds, contracts, tool extraction and member identities. Old publisher checksums apply to the original inputs, not the modified outputs.
 
 Primary sources:
 - https://portableapps.com/apps/development/portableapps.com_installer

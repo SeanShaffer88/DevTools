@@ -6,6 +6,7 @@ import crypto from 'node:crypto';
 import zlib from 'node:zlib';
 import vm from 'node:vm';
 import { assertZipPath } from '../portableapps/zip-path.mjs';
+import { buildPortablePlugins, installPortablePlugins, verifyPackedPlugins } from '../../portableapps-plugins/build.mjs';
 const physicalRoot = process.env.DEVTOOLS_PHYSICAL_ROOT;
 const driveAlias = process.env.DEVTOOLS_DRIVE_ALIAS;
 function mapped(value) {
@@ -178,7 +179,9 @@ function portableapps() {
   const dir=path.join(output,'portableapps');fs.mkdirSync(dir,{recursive:true});const pkg=path.join(dir,'OfflineSamplePortable');fs.cpSync(path.join(source,'portableapps/OfflineSamplePortable'),pkg,{recursive:true});
   const app=path.join(pkg,'App/OfflineSample');fs.mkdirSync(app,{recursive:true});fs.copyFileSync(path.join(output,'windows/OfflineSample.exe'),path.join(app,'OfflineSample.exe'));fs.copyFileSync(path.join(source,'LICENSE'),path.join(app,'LICENSE'));fs.copyFileSync(path.join(source,'windows/app.c'),path.join(pkg,'Other/Source/BaseApp.c'));
   const info=path.join(pkg,'App/AppInfo');for(const name of ['app.ico','appicon_16.png','appicon_32.png','appicon_128.png'])fs.copyFileSync(path.join(output,'windows',name),path.join(info,name==='app.ico'?'appicon.ico':name));
+  const pluginBuild=buildPortablePlugins({tools:config.tools,output:dir,moduleRoot:path.join(path.dirname(source),'portableapps-plugins'),run,map:mapped});
   const work=path.join(dir,'build-tools');fs.mkdirSync(work);const pal=path.join(work,'PortableApps.comLauncher'),installer=path.join(work,'PortableApps.comInstaller');fs.cpSync(config.tools.palRoot,pal,{recursive:true});fs.cpSync(config.tools.installerRoot,installer,{recursive:true});
+  installPortablePlugins(pluginBuild,pal,installer);
   // Retain every PAL source/include, not merely the base application's C file.
   // Separate roots prevent upstream Readme/License names from overwriting ours.
   const packageSource=path.join(pkg,'Other/Source');
@@ -187,6 +190,8 @@ function portableapps() {
   fs.copyFileSync(path.join(pal,'App/NSIS/COPYING'),path.join(packageSource,'PAL/App/NSIS/COPYING'));
   fs.cpSync(path.join(installer,'Other/Source'),path.join(packageSource,'InstallerWizard'),{recursive:true});
   fs.cpSync(config.tools.portableSourceInputs,path.join(packageSource,'Upstream'),{recursive:true});
+  fs.cpSync(pluginBuild.source,path.join(packageSource,'PluginSources'),{recursive:true});
+  fs.cpSync(path.dirname(config.tools.portablePluginManifest),path.join(packageSource,'PluginArchives'),{recursive:true});
   fs.copyFileSync(path.join(source,'LICENSE'),path.join(packageSource,'BaseApp-LICENSE'));
   fs.copyFileSync(path.join(source,'tools/build.mjs'),path.join(packageSource,'fixture-build.mjs'));
   fs.copyFileSync(path.join(source,'portableapps/zip-path.mjs'),path.join(packageSource,'fixture-zip-path.mjs'));
@@ -210,6 +215,10 @@ function portableapps() {
   // Inspect the actual packed artifact without launching its installer.
   const unpacked=path.join(dir,'packed-source-check');
   run('portableapps-inspect-packed-source',config.tools.sevenZip,['x','-y','-o'+unpacked,paf]);
+  const packedLauncher=path.join(dir,'packed-launcher-check');
+  run('portableapps-inspect-packed-launcher',config.tools.sevenZip,['x','-y','-o'+packedLauncher,path.join(unpacked,'OfflineSamplePortable.exe')]);
+  const pluginReceipt=verifyPackedPlugins(pluginBuild,unpacked,packedLauncher,run);
+  artifact('portableapps',pluginReceipt,'Source-built plugin and independent packed-artifact ABI verification');
   const entries=[];let total=0;
   function collect(directory,relative='') {
     for(const entry of fs.readdirSync(directory,{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name))) {

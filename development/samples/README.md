@@ -12,7 +12,7 @@ These original projects exercise the saved DevTools toolchains. They are build f
 | Userscript | userscript/ | .user.js with narrow metadata, parse and idempotence fixture | Saved Node; manager runtime not tested |
 | Userstyle | userstyle/ | .user.css with narrow scope, balanced structure and local resources | Saved Node; not a complete CSS parser or rendering audit |
 | Reusable dependency | dependency/ | Compiled Java JAR consumed by a separate compiled/run project | Saved JDK, original ZIP/JAR packager |
-| PortableApps.com | portableapps/ | Real official PAL launcher and PAF installer compilation | Saved official Generator/Installer/NSIS tools and matching sources |
+| PortableApps.com | portableapps/ | Source-built PAL launcher and PAF fixture installer | Modified backend ZIPs, matching NSIS source, reviewed plugin releases and original contracts |
 | WoW addon | wow-addon/ | Addon ZIP and actual Lua 5.1.5 syntax check | Existing approved Lua tool; fixture Interface 16001 |
 
 The mockup in mockups/sample-layout.svg precedes the UI sources. Each project uses original code and the scoped MIT license. The canonical PortableApps.com domain remains authoritative for format/INI rules; tooling and its bundled components retain their own separate licenses.
@@ -43,17 +43,31 @@ Compiled EXE/APK/JAR/PAF results are distinct from packaged/validated website, u
 
 The Android SDK is copied from an explicitly supplied licensed local installation into private task scratch. It is not redistributed in DevTools and is not replaced by an original validator. Android passes therefore mean saved editor/JDK resources plus the declared private SDK can build offline, not that the Git repository alone contains every Android prerequisite.
 
-The PortableApps GUI generators fail with native Win32 error 623 under this isolation context. The sample therefore compiles the unmodified official PAL/Installer source using the current Wizard-derived fixed fixture configuration. The installer compiler is the saved, explicitly derived relocatable NSIS 3.13 x86 build with static zlib 1.4; its source, build inputs, notices and host preparation receipt are in `bootstraps/nsis/`. GUI execution is not claimed passed.
+Earlier tests of the original PortableApps GUI generators failed with native Win32 error 623 in this isolation context. The current backend ZIPs omit those compiled generators and unqualified plugins. The sample compiles selected GPL PAL/Installer source with reviewed source-built plugins, original interface wrappers and the Wizard-derived fixed fixture configuration. The installer compiler is the saved, explicitly derived relocatable NSIS 3.13 x86 build with static zlib 1.4; its source, build inputs, notices and host preparation receipt are in `bootstraps/nsis/`. GUI execution is not claimed passed.
 
-Generated binaries are local verification artifacts, not release assets. The PAF now retains the full saved PAL source tree, NSIS includes/component documentation and notices, Installer/Wizard sources, exact fixture configuration and matching NSIS source archives/build inputs. The builder creates `OfflineSamplePortable_1.0_source.zip` and `source-closure.json`, then inertly extracts the actual PAF and compares every retained source byte. This establishes source retention for the selected fixture; it does not certify arbitrary third-party plugin redistribution, trademark approval, installer execution or runtime portability.
+Generated binaries are local verification artifacts, not release assets. The PAF retains the selected PAL source, original wrappers/plugins, reviewed upstream plugin sources/notices, NSIS core includes and documentation, Installer/Wizard source, exact fixture configuration and matching NSIS source archives/build inputs. The builder creates `OfflineSamplePortable_1.0_source.zip` and `source-closure.json`, then inertly extracts the actual PAF and compares retained source bytes. Source retention, actual compilation and actual ABI execution have separate receipts. None establishes arbitrary plugin compatibility, trademark approval, installer execution or runtime portability.
 
-The compiler output and inert EXE inspection identify these remaining component limits:
+Read the [source and grant decisions](../acquisitions/PORTABLEAPPS-PLUGIN-SOURCES.md),
+[pinned plugin manifest](../acquisitions/portableapps-plugins.json) and
+[original runtime contracts](../portableapps-plugins/RUNTIME-API.md) before reuse:
 
-| Embedded component | Retained local evidence | Remaining limit |
+| Component | Source and scope | Verification limit |
 | --- | --- | --- |
-| NSIS System, nsExec and nsDialogs | Exact NSIS 2.46.5 Unicode/3.13 source archives and bundled notices | The archives are retained; their plugin/stub rebuilds are not run by this sample. |
-| MoreInfo, newadvsplash, registry and execDos | Exact saved upstream binaries, includes and component documentation; NSIS `COPYING` retained | Individual matching plugin source trees are not independently mapped to the saved binaries. |
-| PAL-specific UAC and newtextreplace; installer w7tbp | Exact upstream component bytes and source-tree notices retained | No separate complete matching C/C++ source/grant audit is established here. Do not publish generated installers as licensing-qualified artifacts on this evidence. |
+| UAC | Retained upstream zlib source, upgraded to paired 0.2.4c source/header | Not the old bundled binary; upstream is deprecated. Actual live elevation is a separate test. |
+| ExecDos | Retained 2011-01-18 source with explicit zlib grant; release DLL matches the old bundled identity | New compilation and declared ABI results require their own receipts. Historical behavior is not universally qualified. |
+| w7tbp | Retained 20091109 source with explicit zlib grant; release DLL matches the old bundled identity | Source presence does not prove taskbar behavior across all Windows versions. |
+| MoreInfo | Original MIT product/company version-resource getters | Other legacy getters are outside this implementation. |
+| newtextreplace | Original MIT PAL file-replacement contract and wrappers | Legacy raw-pointer/buffer APIs are outside the contract. |
+| registry | Original MIT declared PAL registry calls and wrappers, bounded to Windows 10/11 Unicode x86 | Native `.reg` import is not transactional; concurrent hostile mutation, ACL copying and all historical APIs are not qualified. |
+| newadvsplash | Original MIT PAL JPEG show/stop contract | Audio, GIF, fades and unrelated historical exports are unsupported; runtime behavior needs an actual receipt. |
+| NSIS System, nsExec and nsDialogs | Source-qualified NSIS core bytes, matching source archives and retained notices | The core plugins/stubs are not rebuilt by this selected noncore-plugin sample. |
+
+Original compiled PAF inputs and their uncertain embedded plugins are absent from
+the current payload selection. Their identities and exact exclusions remain in
+the derivative records; existing Git history was not rewritten. The selected
+original plugins target Windows 10/11. Builds on other OS versions, installer
+lifecycle, relocation, live elevation and application portability remain separate
+checks. No blanket legal or complete legacy compatibility certification is made.
 
 WoW syntax checks reconstruct the saved `lua515-win-x64` acquisition, including the approved locally built Lua 5.1.5 executables and exact matching source. They do not require ignored tool binaries or an Android SDK.
 

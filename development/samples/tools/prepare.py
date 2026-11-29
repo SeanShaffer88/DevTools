@@ -155,6 +155,7 @@ def prepare(repo, root, android_sdk, platform, build_tools, targets):
     for name in ('sources', 'outputs', 'home', 'home/AppData/Local/Temp', 'home/AppData/Roaming', 'temp', 'cache', 'requests', 'results'):
         (root / name).mkdir(parents=True, exist_ok=True)
     shutil.copytree(repo / 'development/samples', root / 'sources/samples', ignore=shutil.ignore_patterns('__pycache__', 'isolation'))
+    shutil.copytree(repo / 'development/portableapps-plugins', root / 'sources/portableapps-plugins', ignore=shutil.ignore_patterns('__pycache__'))
     def one(ident, pattern):
         choices = list(extracted[ident].rglob(pattern))
         if len(choices) != 1:
@@ -186,6 +187,10 @@ def prepare(repo, root, android_sdk, platform, build_tools, targets):
             for a in inventory['artifacts'] if a['id'] in ('portableapps-launcher', 'portableapps-installer', 'nsis-source', 'nsis-unicode-source', 'scons-bootstrap-wheel', 'scons-bootstrap-source', 'zlib-bootstrap-source')
         ], indent=2) + '\n')
         tools.update({'palRoot': str(extracted['portableapps-launcher']), 'installerRoot': str(extracted['portableapps-installer']), 'nsisCompiler': str(one('nsis-compatible-win-x86', 'Bin/makensis.exe')), 'sevenZip': str(extractor), 'portableSourceInputs': str(source_inputs)})
+        plugin_spec = importlib.util.spec_from_file_location('portable_plugin_preparation', repo / 'development/portableapps-plugins/prepare.py')
+        plugin_preparation = importlib.util.module_from_spec(plugin_spec)
+        plugin_spec.loader.exec_module(plugin_preparation)
+        tools['portablePluginManifest'] = str(plugin_preparation.prepare(repo, root, inventory, checked, extract_zip))
     if 'wow-addon' in targets:
         tools['luac'] = str(lua / 'luac.exe')
     if need_games:

@@ -5,7 +5,8 @@ param(
     [string]$SdkPlatform = 'android-34',
     [string]$SdkBuildTools = '36.0.0',
     [ValidateSet('website','userscript','userstyle','dependency','windows','android-app','godot-games','wow-addon','portableapps')]
-    [string[]]$Targets = @('website','userscript','userstyle','dependency','windows','android-app','godot-games','wow-addon','portableapps')
+    [string[]]$Targets = @('website','userscript','userstyle','dependency','windows','android-app','godot-games','wow-addon','portableapps'),
+    [switch]$AllowPluginWindows
 )
 $ErrorActionPreference = 'Stop'
 $Targets = @($Targets | ForEach-Object { $_.ToLowerInvariant() })
@@ -64,6 +65,7 @@ $environment = @{
     TEMP=(Join-Path $root 'temp'); TMP=(Join-Path $root 'temp'); TMPDIR=(Join-Path $root 'temp')
     PATH=(@((Join-Path $env:SystemRoot 'System32'),(Split-Path -Parent $tools.node)) -join ';')
     ZIG_GLOBAL_CACHE_DIR=(Join-Path $root 'cache\zig-global'); ZIG_LOCAL_CACHE_DIR=(Join-Path $root 'cache\zig-local')
+    DEVTOOLS_ALLOW_SPLASH_WINDOW=$(if($AllowPluginWindows){'1'}else{'0'})
 }
 if ($javaBin) { $environment.JAVA_HOME = Split-Path -Parent $javaBin; $environment.PATH += ';'+$javaBin }
 if ($tools.ContainsKey('zig')) { $environment.PATH += ';'+(Split-Path -Parent $tools.zig) }

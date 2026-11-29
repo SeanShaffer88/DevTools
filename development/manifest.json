@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "57ba918777b1519a634e80c0b3c4e577faf5eab6d4ed3c0cd430798f0c0dd64e",
+  "catalogSha256": "a4370573f5588f8ea6ef93827b9d6ac3ef912d7a99eaf7934068b37168461525",
   "files": [
     {
       "id": "windows-windows-md",
@@ -523,8 +523,8 @@
     {
       "id": "acquire-portableapps",
       "path": "development/acquisitions/recipes/portableapps.md",
-      "sizeBytes": 2132,
-      "sha256": "4ff922ac7e294b413d8c9513911c77f3115fa580b55ea3923e18ba87a3d89c68",
+      "sizeBytes": 2468,
+      "sha256": "188805184cc0a40e859bafb44579e8f4fc798086d31c6cf460eab1641b3df9b2",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -537,8 +537,8 @@
     {
       "id": "resource-pack-development-resources-coverage-json",
       "path": "development/resources/coverage.json",
-      "sizeBytes": 41155,
-      "sha256": "c338a40864f6fb01e2bbc0f8dffc83768fc9a66dc9d5c2149bf32e25225902fa",
+      "sizeBytes": 41757,
+      "sha256": "5379303f8029aa4cdb697ab2369385de93ef69475f46f6c65cc4225fce5d763e",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -973,6 +973,13 @@
       "path": "development/acquisitions/PACKAGE-GRAPHS.md",
       "sizeBytes": 4856,
       "sha256": "559980874ce112dfea1a340212e112bd586944dc2475f67269af3d796ff9a5e9",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "portableapps-plugin-source-closure",
+      "path": "development/acquisitions/PORTABLEAPPS-PLUGIN-SOURCES.md",
+      "sizeBytes": 5941,
+      "sha256": "2e0de49dc62178e923a4c0379dd0d9400ecd23ef2ec4df29f61ea07f627b0549",
       "identityEncoding": "raw-bytes"
     },
     {
