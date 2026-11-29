@@ -148,3 +148,7 @@ MIT - see `LICENSE`.
 ## Credits
 
 Built for Godot 4. Uses only the Godot engine's own APIs; no third-party code.
+
+### Additional Windows4.7.2 verification
+
+The opt-in [host runner](tests/HOST-VERIFICATION.md) verifies the nine first-party suites/CLIs and actual editor dock lifecycle on saved Godot4.7.2 with Dummy audio and a copied self-contained editor. This adds a narrow version qualification; it does not replace the historical4.3 evidence or certify physical accessibility, exports or real multiplayer.
