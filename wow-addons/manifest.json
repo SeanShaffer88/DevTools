@@ -43,12 +43,12 @@
     },
     {
       "path": "README.md",
-      "bytes": 10363,
+      "bytes": 10348,
       "summary": "WowDev \u2014 World of Warcraft Addon Development Knowledge Base"
     },
     {
       "path": "SOURCES.md",
-      "bytes": 15625,
+      "bytes": 17272,
       "summary": "SOURCES.md \u2014 The seed list, verified"
     },
     {
@@ -138,7 +138,7 @@
     },
     {
       "path": "docs/15-radar-hud-patterns.md",
-      "bytes": 15265,
+      "bytes": 19326,
       "summary": "Radar HUD Patterns And Verification Boundaries"
     },
     {

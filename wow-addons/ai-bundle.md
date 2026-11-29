@@ -126,7 +126,7 @@ needs a server, an account, or this repository's website.
 | [12-patterns-cookbook.md](docs/12-patterns-cookbook.md) | The recurring code shapes: namespace, event frame, SavedVariables defaults merge, slash commands, throttled OnUpdate, frame-sliced work, the localization table |
 | [13-performance-and-memory.md](docs/13-performance-and-memory.md) | The frame budget, events over polling, bucket events, measuring memory/CPU, SavedVariables hygiene |
 | [14-localization.md](docs/14-localization.md) | The L-table pattern, AceLocale-3.0, locale file layout, rules that keep translations working |
-| [15-radar-hud-patterns.md](docs/15-radar-hud-patterns.md) | Forever radar HUD recipes: facing/bearing geometry, scaling and native sizing, pooled composite icons, readable identity, inert sharing, Undo, profiling and replay limits |
+| [15-radar-hud-patterns.md](docs/15-radar-hud-patterns.md) | Forever radar HUD recipes: facing/scaling, pooled icons, guarded native text measurement and Focus bounds, inert sharing, Undo, profiling and replay limits |
 | [SOURCES.md](SOURCES.md) | The original resource list this repo was built from, entry by entry, with verification status and corrections |
 
 ## Working material
@@ -258,6 +258,26 @@ of Warcraft addons. Follow these rules exactly.
 <!-- ===== SOURCES.md ===== -->
 
 # SOURCES.md — The seed list, verified
+
+## Native Label Measurement Harvest — 2026-11-29
+
+The measured-label and HUD-only scope additions to [Radar HUD Patterns](docs/15-radar-hud-patterns.md)
+are original reusable notes derived from published [RadarRing 1.2.0](https://github.com/SeanShaffer88/RadarRing/releases/tag/v1.2.0),
+pinned [source 9b4cd8a37a17a799d6204b4999da477d1474ff80](https://github.com/SeanShaffer88/RadarRing/tree/9b4cd8a37a17a799d6204b4999da477d1474ff80).
+Scope: Forever Interface 16001 and the matching Lua 5.1.5 offline interpreter.
+The pinned [SimpleFontString GetStringWidth contract](https://github.com/Gethe/wow-ui-source/blob/d9c22e32cb240afb82bb2ecefbb78ef935333f59/Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleFontStringAPIDocumentation.lua#L339-L351)
+declares a UI-unit result that can be secret when anchoring is secret. Guarded
+calls, finite bounds, successful-only pooled text/font caching and final Focus
+rectangle placement are the retained lessons; no universal font-width claim is made.
+
+The release verification records bounded native 1920x1080 synthetic-party views,
+short-label fitting, Focus containment and minimap access, plus separate offline
+width/edge reproductions. It does not qualify real-group/raid behavior, combat/taint,
+all fonts/DPI, accessibility or native performance. Earlier PR #20 visual-draft,
+pooling and reduced-motion notes remain canonical rather than being duplicated.
+No private images, SavedVariables, roster identities, runtime code or new helpers
+are copied. Original source attribution remains MIT, copyright 2026 Malikor;
+no blanket library or Blizzard-source license is inferred.
 
 ## Classic Polish Recipe Extension — 2026-11-29
 
@@ -1639,8 +1659,11 @@ Camera motion must not alter this character-facing model.
 
 ## Convert Coordinates At Explicit Boundaries
 
-Store independent positions for circle/line and HUD/window views. Given guarded
-positive frame and root effective scales `F` and `R`, let `q = F/R`:
+Historical RadarRing 1.0 stored independent circle/line and HUD/window positions.
+The HUD-only 1.2 design stores one position per selected HUD view; it does not
+require a standalone window or native player-anchor mode. The scale-conversion
+lesson still applies: given guarded positive frame and root effective scales
+`F` and `R`, let `q = F/R`:
 
 - A saved root-space offset becomes a frame anchor offset by dividing by `q`.
 - A frame center becomes a root-space offset by multiplying by `q`, then
@@ -1656,6 +1679,9 @@ Alpha 7 missed-click case was resolved by correcting the click, without a source
 patch; it did not establish a delayed text-change defect.
 
 ## Let Native Sizing Own The Gesture
+
+This is a historical window-sizing recipe from the 1.0 implementation, not an
+active feature requirement for the HUD-only 1.2 design.
 
 Capture a validated pre-gesture snapshot once. Pin the passive resize corner,
 start native sizing and accept bounded size observations. During a circle sizing
@@ -1852,6 +1878,53 @@ immediate invalidation cleanup. A mockup proves design intent; a native mock pro
 its supplied contracts. Neither proves actual font fit, texture/layer appearance,
 combat/taint, accessibility, grouped readability or measured performance. No new
 live qualification or optimization gain is asserted by these candidate notes.
+
+## Measure Native Text Before Applying An Intentional Cap
+
+The 1.2.0 correction uses the existing pooled FontString with its actual text,
+font, size and outline style. Character count and a nominal per-character width
+do not reliably fit proportional glyphs, UTF-8 names or suffixes. The target
+Forever [GetStringWidth contract](https://github.com/Gethe/wow-ui-source/blob/d9c22e32cb240afb82bb2ecefbb78ef935333f59/Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleFontStringAPIDocumentation.lua#L339-L351)
+returns UI units and can be secret when anchored to secret data. That contract
+does not establish equivalent behavior on every client or flavor.
+
+Use the project's guarded native-call boundary, then reject unreadable, failed,
+negative, nonfinite or unreasonable width results before arithmetic or cache
+use. For the tested styling, `ceil(width) + 2` UI units supplies the measured
+natural width plus a small margin. Apply a documented intentional maximum only
+after this measurement; do not confuse that cap with the text's natural width
+or promise every arbitrarily long name will fit.
+
+Cache just the latest exact text, current font-style identity and successful
+width on each existing pooled FontString. A changed text/style must be measured
+again; failed reads must remain retryable. This bounds name-churn state without
+allocating another measuring region or retaining an ever-growing name table.
+If a measurement is unavailable, suppress that label and explain the limitation
+on demand while retaining a currently valid readable member marker.
+
+Reserve the measured final **Focus** or **Focus +N** rectangle before secondary
+labels. Clamp the label's center using its final half-width and the HUD's inner
+edge, symmetrically on both sides. Do not clamp the marker, change its true
+bearing or merge front/rear hemispheres to make text fit. Validate the final
+rectangle again after any count, font or size change.
+
+The [published 1.2.0 source](https://github.com/SeanShaffer88/RadarRing/tree/9b4cd8a37a17a799d6204b4999da477d1474ff80),
+[measurement implementation](https://github.com/SeanShaffer88/RadarRing/blob/9b4cd8a37a17a799d6204b4999da477d1474ff80/Appearance.lua),
+[label placement policy](https://github.com/SeanShaffer88/RadarRing/blob/9b4cd8a37a17a799d6204b4999da477d1474ff80/Model.lua)
+and [HUD regressions](https://github.com/SeanShaffer88/RadarRing/blob/9b4cd8a37a17a799d6204b4999da477d1474ff80/tests/hud-views.lua)
+retain the concrete pattern. Recorded 1920x1080 native synthetic-party observations
+showed four synthetic short-name labels fitting their measured native widths and
+size-16 Focus text contained at both edges. Together with offline width/edge
+reproductions, these are bounded evidence, not real-group,
+all-font/all-DPI, accessibility, combat/taint or performance qualification. The
+[verification record](https://github.com/SeanShaffer88/RadarRing/blob/9b4cd8a37a17a799d6204b4999da477d1474ff80/docs/LIVE-VERIFICATION.md)
+must govern any stronger claim about what was actually rechecked in the client.
+
+For auxiliary access such as a minimap options icon, keep the owned button under
+the relevant native UI parent rather than the hidden/locked/click-through HUD.
+Use geometry appropriate to the actual minimap shape instead of assuming a
+round rim. Missing host UI must leave the slash/options path available. Source
+and mock checks do not prove the native hit region or tooltip fit.
 
 
 ---
