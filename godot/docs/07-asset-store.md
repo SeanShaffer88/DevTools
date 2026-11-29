@@ -35,3 +35,28 @@ Whichever storefront you use, the mechanics are the same:
 - Check the license before bundling anything into a shipped game,
   and keep third-party code inside `addons/` — never copied into
   your own folders, where its origin gets lost.
+
+## Shared Asset Discovery References
+
+For Sean's local game projects, start with the canonical shared index at
+`C:/Users/Sean Shaffer/Repo/GodotAssets/ASSET-REFERENCES.md`. It records selected
+local archive inspections, provenance gaps and external discovery sources. Keep
+the asset inventory there rather than copying it into each game or this guide.
+That machine-local library is not bundled with DevTools; a missing local path
+does not authorize an automatic download or installation.
+
+The following pinned references were requested for game projects. Their primary
+license files were read on 2026-11-28; no referenced asset/addon was imported,
+executed or qualified for Godot 4.7.2, a renderer, Windows or Android.
+
+| Pinned Reference | Discovery Scope | License Evidence And Limit |
+| --- | --- | --- |
+| [TMHSDigital/Free-Game-Dev-Assets](https://github.com/TMHSDigital/Free-Game-Dev-Assets/tree/12fddaaf97320c8df4c374785dbe135ecf9beba9) | Link catalog for asset/tool sources | [CC0-1.0 catalog license](https://github.com/TMHSDigital/Free-Game-Dev-Assets/blob/12fddaaf97320c8df4c374785dbe135ecf9beba9/LICENSE); linked assets retain their own terms. This is not a local asset payload. |
+| [pigdevstudio/assets](https://github.com/pigdevstudio/assets/tree/65228c9234b16ae842597b239a6f284ad7ce6a4a) | Godot audio, controller and game-feel kits | [Root UNLICENSE](https://github.com/pigdevstudio/assets/blob/65228c9234b16ae842597b239a6f284ad7ce6a4a/UNLICENSE); inspect each selected kit's files, notes and engine API before reuse. |
+| [zuujis-cc0/free-game-assets](https://github.com/zuujis-cc0/free-game-assets/tree/cf564e1dc89b15fcaf9e04a4e01d74d8d0909b5d) | Discovery hub for 3D/2D art, backgrounds, icons and effects | [Root CC0-1.0 declaration](https://github.com/zuujis-cc0/free-game-assets/blob/cf564e1dc89b15fcaf9e04a4e01d74d8d0909b5d/LICENSE); verify the particular linked pack/file and applicable source terms. |
+
+Before adoption, retain the exact selected file hash, original source and revision,
+applicable license/attribution, import settings and actual runtime evidence in the
+consuming project's provenance record. A repository name, license string or
+catalog entry does not establish trust, compatibility or permission for every
+linked file. These reference-only links add no runtime dependencies.
