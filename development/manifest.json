@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "2e32a43a9a9714c7068a29481b98762e016d696435cf60749d8a21f40b0d7ee5",
+  "catalogSha256": "9673db50ed3945bd60470530cb3f19b0f4439f9bc4199f09203fe4b3afb89798",
   "files": [
     {
       "id": "windows-windows-md",
@@ -985,15 +985,22 @@
     {
       "id": "blender-unity-offline-resources",
       "path": "development/dcc-resources/README.md",
-      "sizeBytes": 2230,
-      "sha256": "03f003270fd56feb58744e4dda5c0d12e1a84b0939d12719661fbb08fd0cf524",
+      "sizeBytes": 2387,
+      "sha256": "c6bf738a360ffefdc9f02433b49d81754f199a59258dbf1fb2592ab59288826f",
       "identityEncoding": "raw-bytes"
     },
     {
       "id": "blender-unity-real-editor-integration",
       "path": "development/dcc-resources/editor-integration/README.md",
-      "sizeBytes": 5306,
-      "sha256": "30c3051aa99303f653d02fe87bc12c4b481e9b74f689bd173b4aefa2b9ff213f",
+      "sizeBytes": 5627,
+      "sha256": "95bc22996e37bedd1aac97ed05024d043d9723c06826e7074f10d3cfa6af889f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "unity-hardware-realtime-audio",
+      "path": "development/dcc-resources/editor-integration/REALTIME-AUDIO.md",
+      "sizeBytes": 6428,
+      "sha256": "7081d87443927b830fd6aa03c29183217aed58c98953f54114d55d312ff5e8da",
       "identityEncoding": "raw-bytes"
     },
     {

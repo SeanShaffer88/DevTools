@@ -59,8 +59,8 @@ No Unity Editor binary/license is installed or redistributed by the runner.
 The separate [Editor integration](../editor-integration/README.md) tests actual
 Unity 6000.6 compilation, plugin import, Mixer DSP, PlayMode, rendered shader pixels
 and a built Windows x64 player. Native ABI tests alone do not establish those
-results. Hardware audio, realtime performance, other architectures and release
-qualification remain outside the gates. The compiled header API is 1.4.3; the
+results. Hardware audio and realtime callback timing have a separate opt-in gate;
+other architectures and release qualification remain outside these gates. The compiled header API is 1.4.3; the
 measured Editor host API is 1.4.2. The gain module requires no 1.4.3 ambisonic flags.
 
 For a licensed Unity project, place your built `AudioPluginDevToolsGain.dll` in
@@ -68,6 +68,14 @@ For a licensed Unity project, place your built `AudioPluginDevToolsGain.dll` in
 then verify DevTools Gain in an Audio Mixer effect menu. Consult the official
 [native DSP integration guide](https://docs.unity3d.com/6000.0/Documentation/Manual/AudioMixerNativeAudioPlugin.html).
 Unity prefix `AudioPlugin` is intentional. No binary is committed as a shipped release.
+
+Optional `DEVTOOLS_AUDIO_TELEMETRY` instrumentation is compiled only into the
+separate instrumented package. It measures this same canonical DSP callback using
+bounded lock-free storage and QPC, with no callback I/O or allocations. Its ABI,
+single-instance/control-thread contract, real output tests and limitations are
+documented in [realtime audio](../editor-integration/REALTIME-AUDIO.md). The normal
+package has no telemetry exports. Snapshot callers own valid buffer storage;
+disabled recording is followed by an in-flight-writer check before any copy.
 
 ## Unity templates
 

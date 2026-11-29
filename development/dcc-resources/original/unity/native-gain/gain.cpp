@@ -8,6 +8,9 @@
 #include <cstdint>
 #include <new>
 #include "AudioPluginInterface.h"
+#ifdef DEVTOOLS_AUDIO_TELEMETRY
+#include "telemetry.h"
+#endif
 
 namespace {
 struct Data { std::atomic<float> gain{1.0f}; };
@@ -26,12 +29,20 @@ int UNITY_AUDIODSP_CALLBACK create(UnityAudioEffectState* s) {
     void* memory = HeapAlloc(GetProcessHeap(), 0, sizeof(Data));
     if (!memory) return UNITY_AUDIODSP_ERR_UNSUPPORTED;
     s->effectdata = new(memory) Data;
+#ifdef DEVTOOLS_AUDIO_TELEMETRY
+    devtools_telemetry::instances.fetch_add(1, std::memory_order_acq_rel);
+    if (devtools_telemetry::enabled.load(std::memory_order_acquire))
+        devtools_telemetry::dropped.fetch_add(1, std::memory_order_relaxed);
+#endif
     return UNITY_AUDIODSP_OK;
 }
 int UNITY_AUDIODSP_CALLBACK release(UnityAudioEffectState* s) {
     auto* p = data(s);
     if (!p) return UNITY_AUDIODSP_ERR_UNSUPPORTED;
     p->~Data(); HeapFree(GetProcessHeap(), 0, p); s->effectdata = nullptr;
+#ifdef DEVTOOLS_AUDIO_TELEMETRY
+    devtools_telemetry::instances.fetch_sub(1, std::memory_order_acq_rel);
+#endif
     return UNITY_AUDIODSP_OK;
 }
 int UNITY_AUDIODSP_CALLBACK set(UnityAudioEffectState* s, int index, float value) {
@@ -49,7 +60,7 @@ int UNITY_AUDIODSP_CALLBACK get(UnityAudioEffectState* s, int index, float* valu
     return UNITY_AUDIODSP_OK;
 }
 int UNITY_AUDIODSP_CALLBACK reset(UnityAudioEffectState* s) { return set(s, 0, 1.0f); }
-int UNITY_AUDIODSP_CALLBACK process(UnityAudioEffectState* s, float* input, float* output,
+int processCore(UnityAudioEffectState* s, float* input, float* output,
                                   unsigned frames, int inChannels, int outChannels) {
     auto* p = data(s);
     if (!p || frames > maxFrames || inChannels < 1 || inChannels > maxChannels || inChannels != outChannels)
@@ -72,6 +83,16 @@ int UNITY_AUDIODSP_CALLBACK process(UnityAudioEffectState* s, float* input, floa
         output[i] = float(result > limit ? limit : result < -limit ? -limit : result);
     }
     return UNITY_AUDIODSP_OK;
+}
+int UNITY_AUDIODSP_CALLBACK process(UnityAudioEffectState* s, float* input, float* output,
+                                  unsigned frames, int inChannels, int outChannels) {
+#ifdef DEVTOOLS_AUDIO_TELEMETRY
+    devtools_telemetry::Capture capture(s, frames, inChannels);
+    const int result = processCore(s, input, output, frames, inChannels, outChannels);
+    capture.finish(result); return result;
+#else
+    return processCore(s, input, output, frames, inChannels, outChannels);
+#endif
 }
 UnityAudioParameterDefinition parameter = {"Gain", "linear", "Linear gain, 0 to 4", 0, 4, 1, 1, 1};
 UnityAudioEffectDefinition definition = {sizeof(UnityAudioEffectDefinition), sizeof(UnityAudioParameterDefinition),
