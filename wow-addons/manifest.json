@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "purpose": "WowDev \u2014 World of Warcraft Addon Development Knowledge Base",
   "startHere": [
     "AGENTS.md",
@@ -48,7 +48,7 @@
     },
     {
       "path": "SOURCES.md",
-      "bytes": 14456,
+      "bytes": 15625,
       "summary": "SOURCES.md \u2014 The seed list, verified"
     },
     {
@@ -138,7 +138,7 @@
     },
     {
       "path": "docs/15-radar-hud-patterns.md",
-      "bytes": 9934,
+      "bytes": 15265,
       "summary": "Radar HUD Patterns And Verification Boundaries"
     },
     {
