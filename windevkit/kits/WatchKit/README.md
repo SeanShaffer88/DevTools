@@ -72,7 +72,20 @@ Config: `{"roots":[...], "poll_interval_ms":N, "backend":"auto", "ignore":["*.tm
 
 ## Verification status
 
-48 tests: the v0.1 set (detection, the whole coalescing table, poll semantics, queue overflow accounting, ignore globs, cache hit/invalidation/eviction, error codes, multiple roots, background pickup with a clean double close, FFI end-to-end JSON field checks — all driven through `wa_scan_once` except one bounded background-thread wait) plus the v0.2 set: the `backend` config key (values, defaults, invalid values), manual mode reporting `"polling"`, the `FILE_NOTIFY_INFORMATION` parser against hand-crafted buffers (multi-record chains, zero-length names, truncated header/name, bad offsets, unknown actions), the snapshot-merge convergence (upsert/modify/remove, rename pairing inside one native batch, directory-subtree removal, duplicate folding), a per-root rescan producing exactly the full-scan diff, a watcher-level observed-batch test (event + scan-time cache invalidation + no scan counted), and the off-Windows fallback returning "no native backend". The full WinDevKit gate (fmt, clippy on host and `x86_64-pc-windows-msvc`, check on the Windows target, whole suite) is green locally. **The `ReadDirectoryChangesW` runtime path itself is Unverified**: it compiles and type-checks for Windows here, but no Windows machine has run it yet — an on-machine field pass is the remaining proof, and Windows CI's real MSVC build remains the link gate.
+The Windows x64 MSVC suite passes 45 unit tests: the portable coalescing, queue,
+cache, parser, configuration and FFI cases, plus
+`native_windows_crud_cache_and_join_field`. That field test asserts the running
+backend is `native` throughout real create/modify/rename/delete operations,
+checks cache invalidation before consuming events, requires zero scans/dropped
+events, and bounds double shutdown plus joined thread ownership to ten seconds.
+It never calls `wa_scan_once` or accepts polling fallback as native evidence.
+
+This recorded local run uses Rust 1.100.1, caller-scoped Visual Studio 2026 MSVC
+and Windows SDK libraries. It qualifies that owned local-filesystem scenario;
+native overflow under load, network/unreadable roots, other Windows versions
+and broader stress conditions remain unverified. Rename detection retains the
+documented size-and-mtime heuristic. Exact commands and results belong to the
+separate verification receipts, not inferred from source presence.
 
 Building: `cargo build --release` → `watchkit.dll` / `libwatchkit.so`; `cargo test --locked`.
 
