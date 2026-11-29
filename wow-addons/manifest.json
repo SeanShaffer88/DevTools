@@ -1,7 +1,7 @@
 {
   "repo": "SeanShaffer88/DevTools",
   "generated": "2026-11-29",
-  "purpose": "WowDev \u2014 World of Warcraft Addon Development Knowledge Base",
+  "purpose": "WowDev — World of Warcraft Addon Development Knowledge Base",
   "startHere": [
     "AGENTS.md",
     "README.md"
@@ -39,17 +39,17 @@
     {
       "path": "AGENTS.md",
       "bytes": 4705,
-      "summary": "AGENTS.md \u2014 Instructions for AI agents writing WoW addons"
+      "summary": "AGENTS.md — Instructions for AI agents writing WoW addons"
     },
     {
       "path": "README.md",
-      "bytes": 10348,
-      "summary": "WowDev \u2014 World of Warcraft Addon Development Knowledge Base"
+      "bytes": 10375,
+      "summary": "WowDev — World of Warcraft Addon Development Knowledge Base"
     },
     {
       "path": "SOURCES.md",
-      "bytes": 17272,
-      "summary": "SOURCES.md \u2014 The seed list, verified"
+      "bytes": 18329,
+      "summary": "SOURCES.md — The seed list, verified"
     },
     {
       "path": "checklists/addon-checklist.md",
@@ -69,76 +69,76 @@
     {
       "path": "docs/01-addon-anatomy.md",
       "bytes": 4055,
-      "summary": "01 \u2014 Addon Anatomy"
+      "summary": "01 — Addon Anatomy"
     },
     {
       "path": "docs/02-lua-in-wow.md",
       "bytes": 3498,
-      "summary": "02 \u2014 Lua in WoW"
+      "summary": "02 — Lua in WoW"
     },
     {
       "path": "docs/03-api-events-and-widgets.md",
       "bytes": 4551,
-      "summary": "03 \u2014 The API, Events, and Widgets"
+      "summary": "03 — The API, Events, and Widgets"
     },
     {
       "path": "docs/04-flavors-and-interface-numbers.md",
       "bytes": 3300,
-      "summary": "04 \u2014 Flavors and Interface Numbers"
+      "summary": "04 — Flavors and Interface Numbers"
     },
     {
       "path": "docs/05-libraries-and-frameworks.md",
       "bytes": 6141,
-      "summary": "05 \u2014 Libraries and Frameworks"
+      "summary": "05 — Libraries and Frameworks"
     },
     {
       "path": "docs/06-tools-and-editors.md",
       "bytes": 5173,
-      "summary": "06 \u2014 Tools and Editors"
+      "summary": "06 — Tools and Editors"
     },
     {
       "path": "docs/07-textures-and-art.md",
       "bytes": 2419,
-      "summary": "07 \u2014 Textures and Art"
+      "summary": "07 — Textures and Art"
     },
     {
       "path": "docs/08-testing-and-debugging.md",
       "bytes": 2993,
-      "summary": "08 \u2014 Testing and Debugging"
+      "summary": "08 — Testing and Debugging"
     },
     {
       "path": "docs/09-packaging-and-distribution.md",
       "bytes": 4467,
-      "summary": "09 \u2014 Packaging and Distribution"
+      "summary": "09 — Packaging and Distribution"
     },
     {
       "path": "docs/10-communities-and-learning.md",
       "bytes": 4446,
-      "summary": "10 \u2014 Communities and Learning"
+      "summary": "10 — Communities and Learning"
     },
     {
       "path": "docs/11-ai-assisted-development.md",
       "bytes": 3511,
-      "summary": "11 \u2014 AI-Assisted Addon Development"
+      "summary": "11 — AI-Assisted Addon Development"
     },
     {
       "path": "docs/12-patterns-cookbook.md",
       "bytes": 3501,
-      "summary": "12 \u2014 Patterns Cookbook"
+      "summary": "12 — Patterns Cookbook"
     },
     {
       "path": "docs/13-performance-and-memory.md",
       "bytes": 2973,
-      "summary": "13 \u2014 Performance and Memory"
+      "summary": "13 — Performance and Memory"
     },
     {
       "path": "docs/14-localization.md",
       "bytes": 2357,
-      "summary": "14 \u2014 Localization"
+      "summary": "14 — Localization"
     },
     {
       "path": "docs/15-radar-hud-patterns.md",
-      "bytes": 19326,
+      "bytes": 21679,
       "summary": "Radar HUD Patterns And Verification Boundaries"
     },
     {
@@ -154,12 +154,12 @@
     {
       "path": "examples/01-hello-world/README.md",
       "bytes": 988,
-      "summary": "01 \u2014 Hello World"
+      "summary": "01 — Hello World"
     },
     {
       "path": "examples/02-session-tracker/README.md",
       "bytes": 1130,
-      "summary": "02 \u2014 Session Tracker"
+      "summary": "02 — Session Tracker"
     },
     {
       "path": "examples/02-session-tracker/SessionTracker.lua",
@@ -184,7 +184,7 @@
     {
       "path": "examples/03-movable-frame/README.md",
       "bytes": 1057,
-      "summary": "03 \u2014 Movable Frame"
+      "summary": "03 — Movable Frame"
     },
     {
       "path": "examples/README.md",
@@ -194,17 +194,17 @@
     {
       "path": "reference/common-events.md",
       "bytes": 2319,
-      "summary": "Reference \u2014 Common Events (starter subset)"
+      "summary": "Reference — Common Events (starter subset)"
     },
     {
       "path": "reference/interface-numbers.md",
       "bytes": 1707,
-      "summary": "Reference \u2014 Interface Numbers"
+      "summary": "Reference — Interface Numbers"
     },
     {
       "path": "reference/library-directory.md",
       "bytes": 2170,
-      "summary": "Reference \u2014 Library Directory"
+      "summary": "Reference — Library Directory"
     },
     {
       "path": "templates/README.md",
