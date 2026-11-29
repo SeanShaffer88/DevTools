@@ -4,8 +4,13 @@ The saved MIT `AudioPluginInterface.h` supplies the API 0x010403 contract. The
 original gain DSP module compiles against it and is consumed from its package by
 an independent Windows x64 ABI host. Read `original/README.md` for its bounded
 input/lifecycle contract. The opt-in [real Editor integration](editor-integration/README.md)
-adds actual Unity 6000.6 compilation, PlayMode, shader pixels, Audio Mixer DSP and
-Windows player gates. Audio device behavior and real-time performance remain unverified.
+adds actual Unity 6000.6.11f1 Windows x64 compilation, PlayMode, shader pixels,
+Audio Mixer DSP and player build/run gates. The separate [realtime audio gate](editor-integration/REALTIME-AUDIO.md)
+records selected NVIDIA HDMI session routing, process-only capture and timed DSP-core
+spans against buffer-period budgets. Physical audibility is user-confirmed for one
+Soundcore Boom 2 playback; acoustic latency remains on hold with no ETA or accepted
+estimate. Other audio devices, long/load soaks and broad realtime guarantees remain
+unverified.
 
 `third-party/unity-native-rendering` supplies MIT interface headers and a D3D11
 source subset. Other backends, GPU SDKs and build files are incomplete. UnityGLTF

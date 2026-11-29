@@ -537,8 +537,8 @@
     {
       "id": "resource-pack-development-resources-coverage-json",
       "path": "development/resources/coverage.json",
-      "sizeBytes": 42783,
-      "sha256": "7d8de2978199d80be51d1e07d7f4b3cc4027fd6efb86049bf082292376d4eea4",
+      "sizeBytes": 43128,
+      "sha256": "86bb35d81240047c07d12ad1887b064567bd80362ea18bd6d99a706bee3a3fbc",
       "identityEncoding": "raw-bytes"
     },
     {

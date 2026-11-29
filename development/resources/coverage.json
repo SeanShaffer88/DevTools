@@ -46,7 +46,7 @@
       "status": "restricted",
       "gaps": [
         "Licensed Windows/Android SDK layouts must be prepared privately; schemas do not replace vendor APIs.",
-        "Blender/Unity source and bounded original samples are available; actual engine/Editor, GPU/device and complete dependency graph checks remain unverified."
+        "Recorded Blender 5.3.0 and Unity 6000.6.11f1 Windows x64 sample checks cover extension/scene/render, Editor/Mixer/player and selected audio-path/DSP-core timing gates; other versions, broad GPU/device matrices and complete external dependency graphs remain unverified."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -387,7 +387,7 @@
       "status": "partial",
       "gaps": [
         "Advanced addon runtimes and exports need exact prerequisites.",
-        "Blender/Unity source and bounded original samples are available; actual engine/Editor, GPU/device and complete dependency graph checks remain unverified."
+        "Recorded Blender 5.3.0 and Unity 6000.6.11f1 Windows x64 sample checks cover extension/scene/render, Editor/Mixer/player and selected audio-path/DSP-core timing gates; other versions, broad GPU/device matrices and complete external dependency graphs remain unverified."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -621,7 +621,7 @@
       "status": "available",
       "gaps": [
         "Actual build/run evidence is sample/environment specific.",
-        "Blender/Unity source and bounded original samples are available; actual engine/Editor, GPU/device and complete dependency graph checks remain unverified."
+        "Recorded Blender 5.3.0 and Unity 6000.6.11f1 Windows x64 sample checks cover extension/scene/render, Editor/Mixer/player and selected audio-path/DSP-core timing gates; other versions, broad GPU/device matrices and complete external dependency graphs remain unverified."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
