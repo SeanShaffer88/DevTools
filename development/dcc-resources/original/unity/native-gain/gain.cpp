@@ -14,11 +14,14 @@ struct Data { std::atomic<float> gain{1.0f}; };
 static_assert(std::atomic<float>::is_always_lock_free, "Realtime parameter must be lock-free");
 constexpr unsigned maxFrames = 65536;
 constexpr int maxChannels = 32;
+// Measured Unity 6000.6 host API is 1.4.2 with this same 80-byte state.
+// SDK 1.4.3 adds an ambisonic flag; flags=0 below does not require that feature.
+constexpr unsigned minimumHostApi = 0x010402;
 Data* data(UnityAudioEffectState* s) {
     return s && s->structsize >= sizeof(UnityAudioEffectState) ? static_cast<Data*>(s->effectdata) : nullptr;
 }
 int UNITY_AUDIODSP_CALLBACK create(UnityAudioEffectState* s) {
-    if (!s || s->structsize < sizeof(*s) || s->effectdata || s->hostapiversion < UNITY_AUDIO_PLUGIN_API_VERSION)
+    if (!s || s->structsize < sizeof(*s) || s->effectdata || s->hostapiversion < minimumHostApi)
         return UNITY_AUDIODSP_ERR_UNSUPPORTED;
     void* memory = HeapAlloc(GetProcessHeap(), 0, sizeof(Data));
     if (!memory) return UNITY_AUDIODSP_ERR_UNSUPPORTED;

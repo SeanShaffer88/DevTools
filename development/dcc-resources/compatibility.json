@@ -3,16 +3,21 @@
   "maintainer": "DevTools maintainers",
   "checkedDate": "2026-11-28",
   "reviewCadenceDays": 90,
-  "status": "partial",
+  "status": "qualified-subset",
   "targets": [
     {
       "id": "blender",
       "version": "5.2.5 LTS",
       "sourceRevision": "5f2fd03c4701bff02694e06c861d9a4658155710",
       "manualRevision": "4a3be8f9ed3b66b24913e0a0d491d3429a70ea08",
+      "testedEditor": "5.3.0 (02f0899d78e3), Windows x64",
+      "verifiedSubset": [
+        "Packed extension install, registration, geometry, undo and redo",
+        "Original scene creation and separate-process blend reopen",
+        "Tiny CPU render pixels and OBJ geometry roundtrip"
+      ],
       "unverified": [
-        "Engine extension registration and undo",
-        "Rendering/import/export",
+        "Other Blender versions, renderers, GPU and interchange formats",
         "Complete source build dependencies"
       ]
     },
@@ -20,12 +25,21 @@
       "id": "unity",
       "version": "Original templates Unity 6.0; audio SDK API 0x010403",
       "nativeTarget": "Windows x64",
+      "testedEditor": "6000.6.11f1 (34837772f4f8)",
+      "compiledAudioSdkApi": "0x010403",
+      "minimumAudioHostApi": "0x010402",
+      "verifiedSubset": [
+        "Actual C#/asmdef compilation and Built-in shader import",
+        "PlayMode FixedUpdate and scene save/reopen",
+        "Real native Audio Mixer gain ratio and offline engine audio capture",
+        "Windows x64 Mono player build and rotation, shader pixels, Mixer execution"
+      ],
       "unverified": [
-        "Unity Editor compilation/import/audio mixer",
-        "GPU/device/performance",
+        "Other Unity versions and broad GPU compatibility",
+        "Hardware audio and realtime performance",
         "Other architectures and pipelines"
       ],
-      "licenseScope": "Editor absent; UCL and Reference-Only source pointer-only"
+      "licenseScope": "Editor external and not redistributed; UCL and Reference-Only source pointer-only"
     }
   ]
 }

@@ -40,7 +40,15 @@ int main(int argc, char** argv) {
     UnityAudioEffectState shortState{}; shortState.structsize = 8;
     CHECK(d.create(&shortState) != 0);
     UnityAudioEffectState oldState{}; oldState.structsize = sizeof(oldState);
+    oldState.hostapiversion = 0x010401;
     CHECK(d.create(&oldState) != 0);
+    UnityAudioEffectState supportedState{}; supportedState.structsize=sizeof(supportedState);supportedState.hostapiversion=0x010402;supportedState.samplerate=48000;
+    CHECK(d.create(&supportedState)==0);
+    CHECK(d.setfloatparameter(&supportedState,0,2.f)==0);
+    float compatibilityInput[2]={.25f,-.125f},compatibilityOutput[2]{};
+    CHECK(d.process(&supportedState,compatibilityInput,compatibilityOutput,1,2,2)==0);
+    CHECK(compatibilityOutput[0]==.5f && compatibilityOutput[1]==-.25f);
+    CHECK(d.release(&supportedState)==0 && supportedState.effectdata==nullptr);
     UnityAudioEffectState state{}; state.structsize = sizeof(state); state.samplerate = 48000;
     state.hostapiversion = UNITY_AUDIO_PLUGIN_API_VERSION;
     CHECK(d.process(&state, nullptr, nullptr, 0, 1, 1) != 0);
