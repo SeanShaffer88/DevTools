@@ -35,6 +35,18 @@ The subsequent visual pass used offline authored RGBA atlases, Godot 4.7.2 Sprit
 
 The authoring tools and static atlas budget above were observed on the recorded host. Actual scene import and visual inspection establish this case only; no Android performance, universal material compatibility, or subjective style equivalence follows from tool availability.
 
+## Android Touch Ownership And Safe Layout
+
+A subsequent Android-only UI pass used the same Godot 4.7.2 host/toolchain. The two presentation utilities separated pure safe-rectangle math from finger ownership; game rules, saves and audio stayed outside both. No new runtime dependency was introduced.
+
+- Track a movement finger by index. An unrelated release must not cancel it; release/cancel by the owner must clear both direction and residual walking destination. Also clear pending world taps on menus, control replacement, focus loss, pause and battle transitions. A map-origin gesture that finishes over GUI still needs raw-path retirement because its unhandled release may never arrive. Include reused-index and drag-back-to-deadzone regressions.
+- Preserve mouse emulation for ordinary GUI controls while excluding emulated mouse events from world travel, so one native tap cannot issue duplicate movement. Test real engine dispatch in addition to pure state transitions. Buffered synthetic input required an explicit flush in this host harness; direct callback tests alone did not establish GUI routing.
+- Convert display-safe geometry through the actual window origin and viewport transform, then apply one centered uniform transform to HUD and 2D battle. For exact engine commit `ed1daf0bf`, root Viewport screen transform delegates to its final stretch/canvas transform; subtracting the window origin before inversion was verified against that source. Keep non-identity transform, asymmetric inset, invalid and non-finite fallback cases. Do not generalize the implementation detail to another engine version without rechecking.
+- Large logical targets are not automatically Android dp-qualified. The tested design used 80-or-greater logical touch dimensions, paged setup/help/settings and selected-unit configuration, with all menu bounds checked at normal and enlarged text. Actual 1280×720, 2340×1080 and 3120×1440 framebuffer dimensions were inspected. Twelve render samples plus broader geometry checks are distinct evidence; do not label unrendered combinations as visually reviewed.
+
+Observed verification: the final host UI harness executed 2,605 assertions with zero failures, and a separate legal campaign/Continue/pause/speed smoke completed; both exited 0 with empty stderr. An ARM64 debug APK exported successfully and passed offline manifest, alignment, signature, version and permission checks. These results do not qualify physical multitouch comfort, density, Android lifecycle, accessibility, frame rate or store eligibility. A valid APK can still retain a nonfatal template themed-icon reference diagnostic; preserve it rather than treating helper success as absence of warnings.
+
+Sources: [Godot 4.7 touch indices and cancellation](https://docs.godotengine.org/en/4.7/classes/class_inputeventscreentouch.html), [input dispatch](https://docs.godotengine.org/en/4.7/tutorials/inputs/inputevent.html), [display safe area](https://docs.godotengine.org/en/4.7/classes/class_displayserver.html), and [the inspected engine source](https://github.com/godotengine/godot/blob/ed1daf0bf/scene/main/viewport.cpp). This is an original operational note; no project code, private content or test recordings are copied here.
 ## Reference Links
 
 - [Godot 4.7 Windows export](https://docs.godotengine.org/en/4.7/tutorials/export/exporting_for_windows.html).
