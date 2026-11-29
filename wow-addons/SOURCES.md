@@ -1,5 +1,22 @@
 # SOURCES.md — The seed list, verified
 
+## Classic Polish Recipe Extension — 2026-11-29
+
+The additional Classic-polish sections in [Radar HUD Patterns](docs/15-radar-hud-patterns.md)
+are original reusable notes derived from the reviewed RadarRing `1.1.0-beta.1`
+candidate, source [7a647c19e3b87fc884178987be59f945b1a0097c](https://github.com/SeanShaffer88/RadarRing/tree/7a647c19e3b87fc884178987be59f945b1a0097c).
+They retain Forever Interface 16001 / Lua 5.1.5 offline scope, canonical theme
+tokens, cached synthetic appearance drafts, atomic Apply/Undo boundaries and
+effective reduced-motion/invalidation patterns. Source links point to the
+original public specification, concept SVG and test modules; no runtime, asset,
+tool, private image, SavedVariables or roster identity is copied here.
+
+The source project's original code/art attribution remains MIT, copyright 2026
+Malikor; this does not relicense the existing library or Blizzard reference
+material. Candidate mockups and strict native mocks are not in-game captures or
+proof of native font/layer appearance, combat/taint, accessibility, grouped
+readability or performance. No new live or optimization qualification is claimed.
+
 ## Radar HUD Recipe Contribution — 2026-11-28
 
 [Radar HUD Patterns](docs/15-radar-hud-patterns.md) is original reusable prose
