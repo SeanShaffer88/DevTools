@@ -114,7 +114,8 @@ Git history containing the old PAF inputs was not rewritten.
 The [DCC resource pack](dcc-resources/README.md) supplies matching Blender 5.2.5
 GPL API/templates and source, adapted manual prose, MIT Unity SDK references and
 original packaged samples. Recorded Blender 5.3.0 Windows x64 checks cover extension
-installation, undo/redo, CPU rendering, OBJ round-trip and scene reopen. Recorded
+installation, undo/redo, CPU rendering, OBJ round-trip and scene reopen. A separate
+RTX 5050 CUDA render and original cube glTF/GLB round-trip also passed. Recorded
 Unity 6000.6.11f1 Windows x64 checks cover compilation, shader rendering, Mixer DSP
 and player build/run. The [realtime audio gate](dcc-resources/editor-integration/REALTIME-AUDIO.md)
 separately covers selected audio-path routing and DSP-core timing budgets.
@@ -123,3 +124,10 @@ Physical audibility is user-confirmed for one Soundcore Boom 2 playback. Acousti
 latency remains on hold with no ETA or accepted estimate. Other engine versions,
 broad GPU/device coverage and full external dependency graphs remain unverified;
 see the [compatibility record](dcc-resources/compatibility.json).
+
+## Verification ledger
+
+[Verification status](VERIFICATION-STATUS.md) separates actual selected runtime checks,
+reused baseline evidence, pending toolchain receipts and remaining equipment,
+service, license and project-graph requirements. It is not an all-version or
+universal dependency guarantee.

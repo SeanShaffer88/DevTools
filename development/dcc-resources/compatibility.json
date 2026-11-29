@@ -14,10 +14,12 @@
       "verifiedSubset": [
         "Packed extension install, registration, geometry, undo and redo",
         "Original scene creation and separate-process blend reopen",
-        "Tiny CPU render pixels and OBJ geometry roundtrip"
+        "Tiny CPU render pixels and OBJ geometry roundtrip",
+        "RTX 5050 CUDA-only 32x32 render with finite nonuniform pixels",
+        "Original cube glTF to GLB export and separate-process triangle, bounds and PBR-color reimport"
       ],
       "unverified": [
-        "Other Blender versions, renderers, GPU and interchange formats",
+        "Other Blender versions, GPUs, rendering backends and interchange formats",
         "Complete source build dependencies"
       ]
     },

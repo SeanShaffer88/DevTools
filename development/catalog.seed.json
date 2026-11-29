@@ -170,7 +170,7 @@
         "guide"
       ],
       "status": "original",
-      "verification": "Local links and JSON checked; web/userscript Node DOM-fixture checks passed; browser/device/engine integration not performed",
+      "verification": "Local links/JSON and Node fixtures checked; original selected Chrome 158 DOM, dialog/focus, CSS/media, script/style and font/icon subsets passed. Installed managers, physical input and screen-reader behavior remain unverified; see development/VERIFICATION-STATUS.md.",
       "origin": "Original DevTools content, 2026-11-21",
       "license": "MIT; development/LICENSE",
       "officialSources": [
@@ -192,7 +192,7 @@
         "example"
       ],
       "status": "original",
-      "verification": "Local links and JSON checked; web/userscript Node DOM-fixture checks passed; browser/device/engine integration not performed",
+      "verification": "Local links/JSON and Node fixtures checked; original selected Chrome 158 DOM, dialog/focus, CSS/media, script/style and font/icon subsets passed. Installed managers, physical input and screen-reader behavior remain unverified; see development/VERIFICATION-STATUS.md.",
       "origin": "Original DevTools content, 2026-11-21",
       "license": "MIT; development/LICENSE",
       "officialSources": [
@@ -214,7 +214,7 @@
         "example"
       ],
       "status": "original",
-      "verification": "Local links and JSON checked; web/userscript Node DOM-fixture checks passed; browser/device/engine integration not performed",
+      "verification": "Local links/JSON and Node fixtures checked; original selected Chrome 158 DOM, dialog/focus, CSS/media, script/style and font/icon subsets passed. Installed managers, physical input and screen-reader behavior remain unverified; see development/VERIFICATION-STATUS.md.",
       "origin": "Original DevTools content, 2026-11-21",
       "license": "MIT; development/LICENSE",
       "officialSources": [
@@ -236,7 +236,7 @@
         "example"
       ],
       "status": "original",
-      "verification": "Local links and JSON checked; web/userscript Node DOM-fixture checks passed; browser/device/engine integration not performed",
+      "verification": "Local links/JSON and Node fixtures checked; original selected Chrome 158 DOM, dialog/focus, CSS/media, script/style and font/icon subsets passed. Installed managers, physical input and screen-reader behavior remain unverified; see development/VERIFICATION-STATUS.md.",
       "origin": "Original DevTools content, 2026-11-21",
       "license": "MIT; development/LICENSE",
       "officialSources": [
@@ -324,7 +324,7 @@
         "guide"
       ],
       "status": "original",
-      "verification": "Local links and JSON checked; web/userscript Node DOM-fixture checks passed; browser/device/engine integration not performed",
+      "verification": "Local links/JSON and Node fixtures checked; original selected Chrome 158 DOM, dialog/focus, CSS/media, script/style and font/icon subsets passed. Installed managers, physical input and screen-reader behavior remain unverified; see development/VERIFICATION-STATUS.md.",
       "origin": "Original DevTools content, 2026-11-21",
       "license": "MIT; development/LICENSE",
       "officialSources": [
@@ -346,7 +346,7 @@
         "example"
       ],
       "status": "original",
-      "verification": "Local links and JSON checked; web/userscript Node DOM-fixture checks passed; browser/device/engine integration not performed",
+      "verification": "Local links/JSON and Node fixtures checked; original selected Chrome 158 DOM, dialog/focus, CSS/media, script/style and font/icon subsets passed. Installed managers, physical input and screen-reader behavior remain unverified; see development/VERIFICATION-STATUS.md.",
       "origin": "Original DevTools content, 2026-11-21",
       "license": "MIT; development/LICENSE",
       "officialSources": [
@@ -368,7 +368,7 @@
         "guide"
       ],
       "status": "original",
-      "verification": "Local links and JSON checked; web/userscript Node DOM-fixture checks passed; browser/device/engine integration not performed",
+      "verification": "Local links/JSON and Node fixtures checked; original selected Chrome 158 DOM, dialog/focus, CSS/media, script/style and font/icon subsets passed. Installed managers, physical input and screen-reader behavior remain unverified; see development/VERIFICATION-STATUS.md.",
       "origin": "Original DevTools content, 2026-11-21",
       "license": "MIT; development/LICENSE",
       "officialSources": [
@@ -390,7 +390,7 @@
         "example"
       ],
       "status": "original",
-      "verification": "Local links and JSON checked; web/userscript Node DOM-fixture checks passed; browser/device/engine integration not performed",
+      "verification": "Local links/JSON and Node fixtures checked; original selected Chrome 158 DOM, dialog/focus, CSS/media, script/style and font/icon subsets passed. Installed managers, physical input and screen-reader behavior remain unverified; see development/VERIFICATION-STATUS.md.",
       "origin": "Original DevTools content, 2026-11-21",
       "license": "MIT; development/LICENSE",
       "officialSources": [
@@ -3459,7 +3459,7 @@
         "oci-image-guide"
       ],
       "status": "original",
-      "verification": "Saved compiler build, layout/hash/tar/ELF checks; Docker rootfs import/run gate is separate and does not certify direct OCI layout import.",
+      "verification": "Saved compiler build, layout/hash/tar/ELF checks and unchanged-input Linux CI rootfs import/run passed. Direct OCI-layout import and local Windows Docker/WSL remain unverified; see development/VERIFICATION-STATUS.md.",
       "origin": "Original DevTools resource expansion, 2026-11-28",
       "license": "MIT; development/LICENSE (asset/image directories also retain their scoped LICENSE)",
       "officialSources": []
@@ -3690,7 +3690,7 @@
       "summary": "Original opt-in real Editor harnesses consuming hash-verified extension/DSP packages in disposable profiles and projects.",
       "tags": ["blender", "unity", "editor", "testing", "audio", "rendering"],
       "status": "original",
-      "verification": "Blender 5.3 extension, undo/redo, CPU render, OBJ and blend reopen; Unity 6000.6 C#/shader, PlayMode, actual native Mixer DSP, Windows Mono build and player checks passed. Hardware session routing/process capture and realtime DSP core budgets have a separate gate; host execution is not network-denied evidence.",
+      "verification": "Blender 5.3 extension, undo/redo, CPU render, OBJ and blend reopen, plus RTX 5050 CUDA render and original cube GLB separate-process reimport; Unity 6000.6 C#/shader, PlayMode, actual native Mixer DSP, Windows Mono build and player checks passed. Hardware session routing/process capture and realtime DSP core budgets have a separate gate; host execution is not network-denied evidence.",
       "origin": "Original DevTools content, 2026-11-28",
       "license": "MIT; development/LICENSE",
       "officialSources": [
@@ -3715,6 +3715,35 @@
         "https://learn.microsoft.com/en-us/samples/microsoft/windows-classic-samples/applicationloopbackaudio-sample/",
         "https://docs.unity3d.com/6000.6/Documentation/ScriptReference/AudioSettings.GetDSPBufferSize.html"
       ]
+    },
+    {
+      "id": "development-verification-status",
+      "title": "DevTools Verification Status",
+      "domains": [
+        "windows",
+        "android-apps",
+        "android-games",
+        "websites",
+        "pc-games",
+        "userscripts",
+        "userstyles",
+        "dependencies"
+      ],
+      "kind": "guide",
+      "path": "development/VERIFICATION-STATUS.md",
+      "summary": "Finite ledger of qualified original sample checks, reused CI evidence and explicit remaining execution boundaries.",
+      "tags": [
+        "verification",
+        "offline",
+        "testing",
+        "compatibility",
+        "maintenance"
+      ],
+      "status": "original",
+      "verification": "Named Windows native, Godot, Chrome, Blender and closed Gradle/Java/Dart fixture subsets have actual receipts. Restricted build failures and explicit host fallbacks remain distinct; equipment, service, license and arbitrary dependency graphs remain separately scoped.",
+      "origin": "Original DevTools content, 2026-11-29",
+      "license": "MIT; development/LICENSE",
+      "officialSources": []
     }
   ]
 }

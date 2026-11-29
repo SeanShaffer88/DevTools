@@ -12,7 +12,8 @@
         "development/vendor/openapi-spec/versions/3.2.0.md",
         "development/vendor/json-schema-2020-12/README.md",
         "development/dcc-resources/blender-guide.md",
-        "development/dcc-resources/unity-guide.md"
+        "development/dcc-resources/unity-guide.md",
+        "development/VERIFICATION-STATUS.md"
       ],
       "status": "partial",
       "gaps": [
@@ -21,7 +22,7 @@
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
       "version": "Current DevTools checkout; upstream pins remain separate",
-      "checkedDate": "2026-11-28",
+      "checkedDate": "2026-11-29",
       "reviewCadenceDays": 90,
       "supportedPlatforms": [
         "Windows",
@@ -268,7 +269,9 @@
         "development/examples/accessible-web/test.cjs",
         "development/acquisitions/PACKAGE-GRAPHS.md",
         "development/samples/package-consumers/README.md",
-        "development/samples/Build-DccResources.ps1"
+        "development/samples/Build-DccResources.ps1",
+        "development/VERIFICATION-STATUS.md",
+        "development/samples/Test-GodotToolbox.ps1"
       ],
       "status": "available",
       "gaps": [
@@ -277,7 +280,7 @@
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
       "version": "Current DevTools checkout; upstream pins remain separate",
-      "checkedDate": "2026-11-28",
+      "checkedDate": "2026-11-29",
       "reviewCadenceDays": 90,
       "supportedPlatforms": [
         "Windows",
@@ -382,7 +385,8 @@
         "development/starter-assets/README.md",
         "development/vendor/directxmath/README.md",
         "development/vendor/qoi/README.md",
-        "development/dcc-resources/README.md"
+        "development/dcc-resources/README.md",
+        "development/samples/Test-BlenderGpuInterchange.ps1"
       ],
       "status": "partial",
       "gaps": [
@@ -392,7 +396,7 @@
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
       "version": "Current DevTools checkout; upstream pins remain separate",
-      "checkedDate": "2026-11-28",
+      "checkedDate": "2026-11-29",
       "reviewCadenceDays": 90,
       "supportedPlatforms": [
         "Windows",
@@ -557,7 +561,8 @@
         "development/resources/templates/compatibility/feature-detection.js",
         "development/vendor/openxr-headers/README.md",
         "development/samples/native-dependencies/README.md",
-        "development/dcc-resources/compatibility.json"
+        "development/dcc-resources/compatibility.json",
+        "development/VERIFICATION-STATUS.md"
       ],
       "status": "partial",
       "gaps": [
@@ -566,7 +571,7 @@
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
       "version": "Current DevTools checkout; upstream pins remain separate",
-      "checkedDate": "2026-11-28",
+      "checkedDate": "2026-11-29",
       "reviewCadenceDays": 90,
       "supportedPlatforms": [
         "Windows",
