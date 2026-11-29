@@ -63,15 +63,19 @@
       "tags": [
         "android",
         "artifacts",
-        "performance"
+        "performance",
+        "emulator",
+        "aehd",
+        "hypervisor",
+        "lifecycle"
       ],
-      "verification": "Original instructions; actual tests recorded in named validation evidence, runtime limitations retained",
+      "verification": "Original operational note; AEHD 2.2 signature/catalog, installed driver/service and acceleration gate verified on one Windows host 2026-11-29; Android 17/API37 lifecycle foreground-guard refusal retained as nonpass; physical-device limits retained",
       "category": "Android",
-      "capturedUtc": "2026-11-03T21:55:41.5538645Z",
+      "capturedUtc": "2026-11-29T22:13:59.2223126Z",
       "id": "android-artifacts-performance",
       "path": "docs/v1/android-artifacts-performance.md",
-      "versionScope": "DevTools schema1 / resource version1; selected installed toolchains",
-      "source": "Original locally authored operational note; official pointers within note"
+      "versionScope": "DevTools schema1 / resource version1; selected Android toolchains; Windows AEHD 2.2 and Android 17/API37 guard checkpoints 2026-11-29",
+      "source": "Original locally authored operational note; Google AEHD and Android documentation, Microsoft SetupAPI documentation linked within note"
     },
     {
       "title": "Builds Cache And Fixtures",
