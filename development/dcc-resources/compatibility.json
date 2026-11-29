@@ -38,9 +38,23 @@
       ],
       "unverified": [
         "Other Unity versions and broad GPU compatibility",
-        "Physical audibility, acoustic latency, other audio devices and long/load soaks",
+        "Acoustic latency (on hold), other audio devices and long/load soaks",
         "Other architectures and pipelines"
       ],
+      "physicalAudibility": {
+        "status": "user-confirmed",
+        "date": "2026-11-29",
+        "source": "Direct user confirmation in this session",
+        "quote": "I heard the tone.",
+        "scope": "One Soundcore Boom 2 playback of the Unity 6000.6.11f1 Windows x64 sample; human report, not automated, calibrated or broad device certification"
+      },
+      "acousticLatency": {
+        "status": "on-hold",
+        "reason": "The bounded attempt failed signal correlation, and volume changed during the attempt; no latency estimate was accepted",
+        "requirements": "An independent microphone and controlled physical playback/recording setup before resuming",
+        "activeEta": null,
+        "acceptedEstimate": null
+      },
       "licenseScope": "Editor external and not redistributed; UCL and Reference-Only source pointer-only"
     }
   ]

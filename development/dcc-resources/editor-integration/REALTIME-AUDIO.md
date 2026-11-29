@@ -78,8 +78,9 @@ disable/read lifecycle, concurrent stop/read and invalid concurrent writers.
 
 ## Evidence And Limits
 
-Qualified workload: Unity 6000.6.11f1, Windows x64 Mono, original Built-in scene and
-one gain effect, selected NVIDIA HDMI render endpoint. Separate receipts record
+The earlier automated qualification covered Unity 6000.6.11f1, Windows x64 Mono,
+the original Built-in scene and one gain effect on a selected NVIDIA HDMI render
+endpoint. Separate receipts record
 the packed DLL identity, real session binding, signal ratio, immutable device
 volume/mute/default state and each repeated run's callback budgets. No performance
 optimization is needed when the declared budgets already pass.
@@ -92,6 +93,18 @@ Packet discontinuities, callback cadence and processing duration are distinct
 observations. These trusted host applications can use vendor licensing services,
 OS graphics caches and local IPC outside the disposable root; network access is
 not OS-blocked, and no global cleanup is attempted.
+
+## Observation — 2026-11-29
+
+The user stated: "I heard the tone." This records human-confirmed physical
+audibility for one Soundcore Boom 2 playback of the Unity 6000.6.11f1 Windows x64
+sample. It is a user report, not automated, calibrated or broad device certification.
+It is separate from the earlier NVIDIA HDMI digital-path and DSP-core evidence.
+
+Acoustic latency is on hold, with no active ETA and no accepted estimate. The
+bounded attempt failed signal correlation, and volume changed during the attempt.
+Resuming requires an independent microphone and a controlled physical
+playback/recording setup.
 
 Official interfaces: [process-only loopback](https://learn.microsoft.com/en-us/samples/microsoft/windows-classic-samples/applicationloopbackaudio-sample/),
 [audio session PID](https://learn.microsoft.com/en-us/windows/win32/api/audiopolicy/nf-audiopolicy-iaudiosessioncontrol2-getprocessid),

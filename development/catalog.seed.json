@@ -3670,7 +3670,7 @@
         "licensing"
       ],
       "status": "original",
-      "verification": "Source identities and passive archive checks; packaged native ABI and opt-in Blender 5.3/Unity 6000.6 Editor/player gates have separate receipts. A separate quiet realtime gate checks selected HDMI session routing, process-only capture and DSP core buffer budgets. Physical audibility, acoustic latency and broad platform/load coverage remain unverified.",
+      "verification": "Source identities and passive archive checks; packaged native ABI and opt-in Blender 5.3/Unity 6000.6 Editor/player gates have separate receipts. A separate quiet realtime gate checks selected HDMI session routing, process-only capture and DSP core buffer budgets. The user confirmed hearing one Soundcore Boom 2 playback on 2026-11-29. Acoustic latency is on hold without an accepted estimate; broad platform/load coverage remains unverified.",
       "origin": "Original DevTools content, 2026-11-28",
       "license": "MIT; development/LICENSE. Referenced upstream packs retain GPL, CC BY-SA or MIT terms.",
       "officialSources": [
@@ -3708,7 +3708,7 @@
       "summary": "Original opt-in quiet playback, process-only WASAPI capture, hardware session routing and bounded native DSP core timing.",
       "tags": ["unity", "audio", "wasapi", "realtime", "performance", "testing"],
       "status": "original",
-      "verification": "Actual Unity 6000.6 Windows player and selected NVIDIA HDMI session; exact native DLL package, process identity, signal ratio, immutable endpoint state and per-run core timing budgets recorded. No microphone/system-mix recording, acoustic latency, human audibility or broad hard realtime certification.",
+      "verification": "Actual Unity 6000.6 Windows player and selected NVIDIA HDMI session; exact native DLL package, process identity, signal ratio, immutable endpoint state and per-run core timing budgets recorded. The earlier automated gate used process-only capture. On 2026-11-29 the user confirmed hearing one Soundcore Boom 2 playback. Acoustic latency is on hold, without an accepted estimate; broad hard realtime certification remains unverified.",
       "origin": "Original DevTools content, 2026-11-29",
       "license": "MIT; development/LICENSE",
       "officialSources": [
