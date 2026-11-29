@@ -126,7 +126,7 @@ needs a server, an account, or this repository's website.
 | [12-patterns-cookbook.md](docs/12-patterns-cookbook.md) | The recurring code shapes: namespace, event frame, SavedVariables defaults merge, slash commands, throttled OnUpdate, frame-sliced work, the localization table |
 | [13-performance-and-memory.md](docs/13-performance-and-memory.md) | The frame budget, events over polling, bucket events, measuring memory/CPU, SavedVariables hygiene |
 | [14-localization.md](docs/14-localization.md) | The L-table pattern, AceLocale-3.0, locale file layout, rules that keep translations working |
-| [15-radar-hud-patterns.md](docs/15-radar-hud-patterns.md) | Forever radar HUD recipes: facing/scaling, pooled icons, guarded native text measurement and Focus bounds, inert sharing, Undo, profiling and replay limits |
+| [15-radar-hud-patterns.md](docs/15-radar-hud-patterns.md) | Forever radar HUD recipes: facing/scaling, pooled icons, guarded native text measurement and Focus bounds, independent layer opacity, inert sharing, Undo, profiling and replay limits |
 | [SOURCES.md](SOURCES.md) | The original resource list this repo was built from, entry by entry, with verification status and corrections |
 
 ## Working material
@@ -258,6 +258,20 @@ of Warcraft addons. Follow these rules exactly.
 <!-- ===== SOURCES.md ===== -->
 
 # SOURCES.md — The seed list, verified
+
+## Independent Layer Opacity Harvest — 2026-11-29
+
+The opacity-composition addition to [Radar HUD Patterns](docs/15-radar-hud-patterns.md)
+is original reusable guidance derived from published [RadarRing 1.2.1](https://github.com/SeanShaffer88/RadarRing/releases/tag/v1.2.1),
+pinned [source e212680179177b501c34df64828fdcc2ef79191a](https://github.com/SeanShaffer88/RadarRing/tree/e212680179177b501c34df64828fdcc2ef79191a).
+Scope: Forever Interface 16001 and Lua 5.1.5. The release records 244,514 total
+offline assertions, including five focused transparency scenario groups; that
+total is not an opacity-only count. Native alpha behavior and new slider fit
+remain untested. Retained lessons concern scalar ownership, canonical base alpha,
+component-specific fade policy, pooled-view resets and strict preview boundaries.
+No private captures, SavedVariables, roster identities or runtime code are copied.
+Original source attribution remains MIT, copyright 2026 Malikor; this does not
+establish a blanket library or Blizzard-source license.
 
 ## Native Label Measurement Harvest — 2026-11-29
 
@@ -1925,6 +1939,16 @@ the relevant native UI parent rather than the hidden/locked/click-through HUD.
 Use geometry appropriate to the actual minimap shape instead of assuming a
 round rim. Missing host UI must leave the slash/options path available. Source
 and mock checks do not prove the native hit region or tooltip fit.
+
+## Compose independent opacity from owned base state
+
+Separate guide opacity from member-marker opacity when users need independent controls. Validate each ordinary percent preference, then derive its layer factor as `1 - percent / 100`. Repaint from canonical style color and vertex alpha; never multiply the previously rendered alpha on each refresh. The resulting opacity is the style alpha times the layer factor, the component's existing outside/fade policy, and inherited overall HUD opacity. Apply each factor once at its owning level.
+
+Hierarchy determines ownership. Marker children can inherit the marker frame's outside/fade composition. Connectors and dots parented directly to the HUD need the marker layer factor explicitly, while retaining their own existing outside/fade policy. A Focus arrow and member name belong to member presentation; a Status summary, alert, test banner, settings panel, and minimap button do not. Reset pooled text alpha when changing from Focus to Status so a previous view cannot dim the next one.
+
+Keep these ordinary Display preferences outside a strict appearance-draft Apply whitelist when they are not part of that transaction. A detached synthetic preview can read their validated live base factors without gaining permission to overwrite them. Test repeated and alternating 0/50/100 values across views and themes, pooled-view transitions, existing fades and outside markers, reduced-motion behavior, and preset/pin/share boundaries. Check effective output against base inputs rather than against the previous output.
+
+RadarRing 1.2.1 demonstrates this separation for Forever Interface 16001 and Lua 5.1.5. Its opacity changes have offline coverage; native slider fit and alpha behavior remain untested. Earlier native label/layout observations do not qualify the new opacity controls. See the [published release](https://github.com/SeanShaffer88/RadarRing/releases/tag/v1.2.1), [guide/member composition](https://github.com/SeanShaffer88/RadarRing/blob/e212680179177b501c34df64828fdcc2ef79191a/Radar.lua), [style and preview painting](https://github.com/SeanShaffer88/RadarRing/blob/e212680179177b501c34df64828fdcc2ef79191a/Appearance.lua), and [five focused regression groups](https://github.com/SeanShaffer88/RadarRing/blob/e212680179177b501c34df64828fdcc2ef79191a/tests/transparency.lua).
 
 
 ---

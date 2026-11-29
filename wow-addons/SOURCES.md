@@ -1,5 +1,19 @@
 # SOURCES.md — The seed list, verified
 
+## Independent Layer Opacity Harvest — 2026-11-29
+
+The opacity-composition addition to [Radar HUD Patterns](docs/15-radar-hud-patterns.md)
+is original reusable guidance derived from published [RadarRing 1.2.1](https://github.com/SeanShaffer88/RadarRing/releases/tag/v1.2.1),
+pinned [source e212680179177b501c34df64828fdcc2ef79191a](https://github.com/SeanShaffer88/RadarRing/tree/e212680179177b501c34df64828fdcc2ef79191a).
+Scope: Forever Interface 16001 and Lua 5.1.5. The release records 244,514 total
+offline assertions, including five focused transparency scenario groups; that
+total is not an opacity-only count. Native alpha behavior and new slider fit
+remain untested. Retained lessons concern scalar ownership, canonical base alpha,
+component-specific fade policy, pooled-view resets and strict preview boundaries.
+No private captures, SavedVariables, roster identities or runtime code are copied.
+Original source attribution remains MIT, copyright 2026 Malikor; this does not
+establish a blanket library or Blizzard-source license.
+
 ## Native Label Measurement Harvest — 2026-11-29
 
 The measured-label and HUD-only scope additions to [Radar HUD Patterns](docs/15-radar-hud-patterns.md)
