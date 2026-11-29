@@ -1,5 +1,25 @@
 # SOURCES.md — The seed list, verified
 
+## Native Label Measurement Harvest — 2026-11-29
+
+The measured-label and HUD-only scope additions to [Radar HUD Patterns](docs/15-radar-hud-patterns.md)
+are original reusable notes derived from published [RadarRing 1.2.0](https://github.com/SeanShaffer88/RadarRing/releases/tag/v1.2.0),
+pinned [source 9b4cd8a37a17a799d6204b4999da477d1474ff80](https://github.com/SeanShaffer88/RadarRing/tree/9b4cd8a37a17a799d6204b4999da477d1474ff80).
+Scope: Forever Interface 16001 and the matching Lua 5.1.5 offline interpreter.
+The pinned [SimpleFontString GetStringWidth contract](https://github.com/Gethe/wow-ui-source/blob/d9c22e32cb240afb82bb2ecefbb78ef935333f59/Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleFontStringAPIDocumentation.lua#L339-L351)
+declares a UI-unit result that can be secret when anchoring is secret. Guarded
+calls, finite bounds, successful-only pooled text/font caching and final Focus
+rectangle placement are the retained lessons; no universal font-width claim is made.
+
+The release verification records bounded native 1920x1080 synthetic-party views,
+short-label fitting, Focus containment and minimap access, plus separate offline
+width/edge reproductions. It does not qualify real-group/raid behavior, combat/taint,
+all fonts/DPI, accessibility or native performance. Earlier PR #20 visual-draft,
+pooling and reduced-motion notes remain canonical rather than being duplicated.
+No private images, SavedVariables, roster identities, runtime code or new helpers
+are copied. Original source attribution remains MIT, copyright 2026 Malikor;
+no blanket library or Blizzard-source license is inferred.
+
 ## Classic Polish Recipe Extension — 2026-11-29
 
 The additional Classic-polish sections in [Radar HUD Patterns](docs/15-radar-hud-patterns.md)

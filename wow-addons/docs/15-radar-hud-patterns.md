@@ -35,8 +35,11 @@ Camera motion must not alter this character-facing model.
 
 ## Convert Coordinates At Explicit Boundaries
 
-Store independent positions for circle/line and HUD/window views. Given guarded
-positive frame and root effective scales `F` and `R`, let `q = F/R`:
+Historical RadarRing 1.0 stored independent circle/line and HUD/window positions.
+The HUD-only 1.2 design stores one position per selected HUD view; it does not
+require a standalone window or native player-anchor mode. The scale-conversion
+lesson still applies: given guarded positive frame and root effective scales
+`F` and `R`, let `q = F/R`:
 
 - A saved root-space offset becomes a frame anchor offset by dividing by `q`.
 - A frame center becomes a root-space offset by multiplying by `q`, then
@@ -52,6 +55,9 @@ Alpha 7 missed-click case was resolved by correcting the click, without a source
 patch; it did not establish a delayed text-change defect.
 
 ## Let Native Sizing Own The Gesture
+
+This is a historical window-sizing recipe from the 1.0 implementation, not an
+active feature requirement for the HUD-only 1.2 design.
 
 Capture a validated pre-gesture snapshot once. Pin the passive resize corner,
 start native sizing and accept bounded size observations. During a circle sizing
@@ -248,3 +254,50 @@ immediate invalidation cleanup. A mockup proves design intent; a native mock pro
 its supplied contracts. Neither proves actual font fit, texture/layer appearance,
 combat/taint, accessibility, grouped readability or measured performance. No new
 live qualification or optimization gain is asserted by these candidate notes.
+
+## Measure Native Text Before Applying An Intentional Cap
+
+The 1.2.0 correction uses the existing pooled FontString with its actual text,
+font, size and outline style. Character count and a nominal per-character width
+do not reliably fit proportional glyphs, UTF-8 names or suffixes. The target
+Forever [GetStringWidth contract](https://github.com/Gethe/wow-ui-source/blob/d9c22e32cb240afb82bb2ecefbb78ef935333f59/Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleFontStringAPIDocumentation.lua#L339-L351)
+returns UI units and can be secret when anchored to secret data. That contract
+does not establish equivalent behavior on every client or flavor.
+
+Use the project's guarded native-call boundary, then reject unreadable, failed,
+negative, nonfinite or unreasonable width results before arithmetic or cache
+use. For the tested styling, `ceil(width) + 2` UI units supplies the measured
+natural width plus a small margin. Apply a documented intentional maximum only
+after this measurement; do not confuse that cap with the text's natural width
+or promise every arbitrarily long name will fit.
+
+Cache just the latest exact text, current font-style identity and successful
+width on each existing pooled FontString. A changed text/style must be measured
+again; failed reads must remain retryable. This bounds name-churn state without
+allocating another measuring region or retaining an ever-growing name table.
+If a measurement is unavailable, suppress that label and explain the limitation
+on demand while retaining a currently valid readable member marker.
+
+Reserve the measured final **Focus** or **Focus +N** rectangle before secondary
+labels. Clamp the label's center using its final half-width and the HUD's inner
+edge, symmetrically on both sides. Do not clamp the marker, change its true
+bearing or merge front/rear hemispheres to make text fit. Validate the final
+rectangle again after any count, font or size change.
+
+The [published 1.2.0 source](https://github.com/SeanShaffer88/RadarRing/tree/9b4cd8a37a17a799d6204b4999da477d1474ff80),
+[measurement implementation](https://github.com/SeanShaffer88/RadarRing/blob/9b4cd8a37a17a799d6204b4999da477d1474ff80/Appearance.lua),
+[label placement policy](https://github.com/SeanShaffer88/RadarRing/blob/9b4cd8a37a17a799d6204b4999da477d1474ff80/Model.lua)
+and [HUD regressions](https://github.com/SeanShaffer88/RadarRing/blob/9b4cd8a37a17a799d6204b4999da477d1474ff80/tests/hud-views.lua)
+retain the concrete pattern. Recorded 1920x1080 native synthetic-party observations
+showed four synthetic short-name labels fitting their measured native widths and
+size-16 Focus text contained at both edges. Together with offline width/edge
+reproductions, these are bounded evidence, not real-group,
+all-font/all-DPI, accessibility, combat/taint or performance qualification. The
+[verification record](https://github.com/SeanShaffer88/RadarRing/blob/9b4cd8a37a17a799d6204b4999da477d1474ff80/docs/LIVE-VERIFICATION.md)
+must govern any stronger claim about what was actually rechecked in the client.
+
+For auxiliary access such as a minimap options icon, keep the owned button under
+the relevant native UI parent rather than the hidden/locked/click-through HUD.
+Use geometry appropriate to the actual minimap shape instead of assuming a
+round rim. Missing host UI must leave the slash/options path available. Source
+and mock checks do not prove the native hit region or tooltip fit.
