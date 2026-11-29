@@ -64,8 +64,39 @@ Rust 1.80+, edition 2021, no dependencies.
 
 ## Limitations, honestly
 
-- **Windows runtime is Unverified.** The pure logic (spec parsing, tree serialization + caps, find, path validation, the off-Windows error contract) is covered by the test suite on any platform. The Windows backend compiles and is clippy-clean for `x86_64-pc-windows-msvc`, and every IID and vtable slot was verified against the `windows` crate 0.62.2 generated bindings — but the local gate does not link, and no tree has yet been read from a real desktop. That field test, plus CI's real Windows link, is the follow-up.
+- **Windows runtime has a verified owned-fixture subset.** A separately packaged Windows x64 MSVC DLL is consumed through its public C ABI by `tests/native_field.py`. The field run passes 22 checks on two owned Win32 processes: real tree/find/caps, Invoke with the canonical sample's counter feedback, Unicode Value with provider readback, Toggle with checkbox feedback, Focus with bounded GUI-thread readback, missing patterns/paths and stale-target rejection. The canonical sample closes normally through `WM_CLOSE`. This does not qualify arbitrary applications, WPF/WebView providers, physical keyboard use or screen readers.
 - **No screenshots.** Capturing pixels is deliberately out of scope — CaptureKit covers captures. UiProbeKit reports structure and state, not images.
 - **Raw view only in v0.1.** There is no control/content view selection and no condition-based search yet; find walks the raw tree within internal bounds (depth 64, 100 000 nodes).
 - **Four actions only.** Invoke, Toggle, Value and Focus. More patterns (ExpandCollapse, SelectionItem, Scroll, Text, …) are roadmap items, not silent omissions.
 - **Property reads degrade per field.** If one element's name cannot be read (it vanished mid-walk), that field comes back empty and the walk continues. The tree shape — and therefore every path — still reflects the walk as it happened.
+
+## Repeat The Owned Field Check
+
+Use a new external fixture root and an explicitly trusted release build. Package
+the actual DLL with `include/uiprobekit.h` and `LICENSE`, verify their hashes after
+extracting into an independent consumer directory, and build
+`tests/owned_controls.c` with the verified Windows toolchain. The other fixture is
+the unchanged `development/samples/windows/app.c` executable from its matching
+`Build-OfflineSamples.ps1` receipt; verify the source and artifact identities.
+
+```powershell
+python tests/native_field.py --dll C:/owned/consumer/ui_probe_kit.dll `
+  --sample C:/owned/OfflineSample.exe --controls C:/owned/OwnedControls.exe `
+  --result C:/owned/new-field-result.json --trust-owned-code
+```
+
+The consumer matches PID, process creation identity, image path and window class
+before UIA operations. It discovers top-level handles with `EnumWindows` but
+filters the owned PID before reading any class name or title; it never calls the
+unfiltered `up_list_windows` API. It sends no global input and takes no screenshots.
+All actions and Win32 feedback target the selected owned window. Provider actions
+can complete asynchronously, so readback is bounded rather than inferred from
+an accepted action result. Both processes are closed and reaped on success or
+failure. Run the consumer under the existing bounded process helper as well;
+native DLL execution is trusted code, not a security sandbox.
+
+The local Rust run passes 14 unit cases, with the desktop-wide
+`ffi_platform_contract` explicitly excluded from the user's desktop. That case
+remains part of isolated Windows CI. Local MSVC release linking, formatting and
+Clippy checks have separate receipts; no global-desktop enumeration is claimed
+as an owned-target field result.

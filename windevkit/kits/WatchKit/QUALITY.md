@@ -1,5 +1,16 @@
 # WatchKit — Quality Scorecard
 
+## Verification Update — 2026-11-29
+
+The local Windows x64 MSVC run now passes 45 unit tests, formatting and Clippy
+with warnings denied. `native_windows_crud_cache_and_join_field` runs the actual
+native backend through owned local-file CRUD, cache invalidation before poll,
+zero scans/dropped events and bounded shutdown/join. This supersedes the
+native-runtime-not-run statements in the historical v0.2 assessment below for
+that scenario only. It does not rescore this assessment, close the performance
+or scalability measurement waivers, or qualify native overflow/stress and other
+root types.
+
 Scored under The Elite Software Master Prompt v1.1, §17. Every score names its evidence; a score without evidence would be a Fail. This file is updated in the same change as the work it scores.
 
 **State at v0.2.0: total 85.4/100 — the release bar (total ≥ 85, no dimension below 3, no Fail) is met for the local gate.** Two recorded waivers remain (Performance and Scalability measurements), and Windows runtime behaviour is Partially Verified: CI's real MSVC build is the link gate, and an on-machine field pass has not yet run. **The v0.2 `ReadDirectoryChangesW` runtime path is Unverified**: it compiles and clippy/checks clean for `x86_64-pc-windows-msvc` in the local gate, and its pure halves (buffer parser, snapshot merge) are unit-tested on Linux, but no Windows machine has run the native thread yet.

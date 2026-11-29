@@ -34,3 +34,11 @@ Official references: [operators](https://docs.blender.org/api/current/bpy.ops.wm
 `--offline-mode` disables Blender internet access, but this host Editor test is
 not an OS-level network denial proof. It does not qualify interactive UI,
 accessibility, GPU rendering, arbitrary import formats or other Blender versions.
+
+## Optional CUDA and glTF roundtrip
+
+Run `development/samples/Test-BlenderGpuInterchange.ps1 -BlenderPath <absolute blender.exe> -WorkRoot <new external directory> -AllowHostActions` with PowerShell7. It executes trusted first-party code, requires installed Blender5.3 and RTX5050 CUDA, and creates bounded logs/results in the new directory. No downloads or preference saves occur. Config, scripts, data, CUDA cache and temporary paths are owned by that directory; this is not whole-host filesystem or network isolation.
+
+The canonical original scene template and MIT unit-cube.gltf are hashed, imported into an owned scene, and exported as a self-contained GLB. A separate Blender process verifies twelve triangles, material color and world bounds within1e-5. A32x32 four-sample Cycles render disables CPU and other devices; both rendered nonuniform blue pixels and actual Cycles CUDA execution logging must pass. The small image verifies execution, not image quality or performance. This qualifies only Blender5.3 / RTX5050 CUDA, not other formats, GPUs or source builds. No audio, microphone or physical input test is performed.
+
+API basis: installed operator RNA/Cycles source and actual execution; versioned online Blender5.3 documentation was unavailable (HTTP402). Original adapters are MIT under the repository license; media attribution remains in development/starter-assets.

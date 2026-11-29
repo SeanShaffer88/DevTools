@@ -48,8 +48,11 @@ Open `project.godot` in the saved matching editor, or run both exported files
 together on Windows. R resets the scene, Space pauses/resumes, Escape exits.
 The root accepts controls while paused; rigid bodies explicitly remain pausable.
 The automated check injects Godot input events, not physical keyboard events.
-Rendered appearance, physical keyboard interaction, accessibility and other
-OS/GPU configurations require a separate live check. This small fixture does
+The separate [graphical host adapter](../graphical-godot/README.md) checks the
+original viewport pixels and pause/resume/reset/quit input dispatch with Godot
+4.7.2 on one Windows OpenGL adapter, with Dummy audio. Physical keyboard
+interaction, accessibility and other OS/GPU configurations remain unverified.
+This small fixture does
 not benchmark Jolt, establish cross-machine determinism, or validate third-party
 soft-body, rope, water or golf addons.
 

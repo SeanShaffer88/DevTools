@@ -2509,6 +2509,101 @@ mod tests {
         w.shutdown();
     }
 
+    #[cfg(windows)]
+    #[test]
+    fn native_windows_crud_cache_and_join_field() {
+        let d = TestDir::new("native-field");
+        let cfg = parse_config(&format!(
+            "{{\"roots\":[\"{}\"],\"poll_interval_ms\":5000,\"backend\":\"native\"}}",
+            json_escape(&d.s())
+        ))
+        .unwrap();
+        let w = Watcher::create(cfg).unwrap();
+        let started = Instant::now();
+        let deadline = started + Duration::from_secs(10);
+        assert_eq!(w.status().backend, RunningBackend::Native);
+        // There is no public event-wait API. Follow the existing bounded
+        // background test convention, asserting outcomes rather than sleeps.
+        // No manual scan is called: polling fallback must never pass this gate.
+        let wait_for = |condition: &dyn Fn(&Status) -> bool| loop {
+            let status = w.status();
+            assert_eq!(status.backend, RunningBackend::Native);
+            assert_eq!(status.scans, 0, "a polling/rescan path ran: {status:?}");
+            assert_eq!(status.dropped, 0);
+            if condition(&status) {
+                break;
+            }
+            assert!(Instant::now() < deadline, "native field outcome timed out");
+            std::thread::sleep(Duration::from_millis(5));
+        };
+
+        write(&d.join("a.txt"), b"abc");
+        wait_for(&|status| status.files_tracked == 1 && status.queue_len > 0);
+        let created = w.poll_events(0, 0);
+        assert!(created
+            .events
+            .iter()
+            .any(|event| { event.kind == EventKind::Created && event.path == d.file("a.txt") }));
+        assert_eq!(w.folder_size(&d.s()).unwrap().total_bytes, 3);
+        assert!(w.folder_size(&d.s()).unwrap().cached);
+
+        let before_modify = w.status().invalidations;
+        append(&d.join("a.txt"), b"defgh");
+        wait_for(&|status| status.invalidations > before_modify && status.cache_entries == 0);
+        // Cache invalidation must precede consuming the event queue.
+        let updated_size = w.folder_size(&d.s()).unwrap();
+        assert!(!updated_size.cached);
+        assert_eq!(updated_size.total_bytes, 8);
+        let modified = w.poll_events(created.next_seq, 0);
+        assert!(modified
+            .events
+            .iter()
+            .any(|event| { event.kind == EventKind::Modified && event.path == d.file("a.txt") }));
+
+        assert!(w.folder_size(&d.s()).unwrap().cached);
+        let before_rename = w.status().invalidations;
+        std::fs::rename(d.join("a.txt"), d.join("b.txt")).unwrap();
+        wait_for(&|status| status.invalidations > before_rename && status.queue_len > 0);
+        let renamed = w.poll_events(modified.next_seq, 0);
+        assert!(renamed.events.iter().any(|event| {
+            event.kind == EventKind::Renamed
+                && event.path == d.file("b.txt")
+                && event.old_path.as_deref() == Some(d.file("a.txt").as_str())
+        }));
+        assert_eq!(w.folder_size(&d.s()).unwrap().total_bytes, 8);
+        assert!(w.folder_size(&d.s()).unwrap().cached);
+
+        let before_delete = w.status().invalidations;
+        std::fs::remove_file(d.join("b.txt")).unwrap();
+        wait_for(&|status| {
+            status.files_tracked == 0
+                && status.invalidations > before_delete
+                && status.cache_entries == 0
+        });
+        let deleted = w.poll_events(renamed.next_seq, 0);
+        assert!(deleted
+            .events
+            .iter()
+            .any(|event| { event.kind == EventKind::Deleted && event.path == d.file("b.txt") }));
+        assert_eq!(w.folder_size(&d.s()).unwrap().total_bytes, 0);
+
+        let closing = w.clone();
+        let (closed_tx, closed_rx) = std::sync::mpsc::channel();
+        let closer = std::thread::spawn(move || {
+            closing.shutdown();
+            closing.shutdown();
+            closed_tx.send(()).unwrap();
+        });
+        closed_rx
+            .recv_timeout(deadline.saturating_duration_since(Instant::now()))
+            .expect("native shutdown did not join before the field deadline");
+        closer.join().unwrap();
+        assert!(lock(&w.native).is_none());
+        assert!(lock(&w.inner.bg).is_none());
+        assert!(Instant::now() < deadline);
+        println!("WATCHKIT_NATIVE_FIELD_PASS backend=native crud=4 cache_invalidated_before_poll=true joined=true scans=0 elapsed_ms={}", started.elapsed().as_millis());
+    }
+
     #[test]
     fn multiple_roots() {
         let d1 = TestDir::new("root1");

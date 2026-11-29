@@ -16,7 +16,16 @@ try {
   $status=Invoke-NProcess $exe @('-status','-instancename',$instance);Add-NEvidence $r 'OwnedNameStatus' $status
   if($Mode -eq 'Capture') {if($Profile -notmatch '^[A-Za-z][A-Za-z0-9.]{0,63}$'){throw 'Built-in profile name required'};$dest=Assert-QPath $Destination -New;[void][IO.Directory]::CreateDirectory($dest);$trace=Join-Path $dest 'capture.etl'
    $owned=$true;$start=Invoke-NProcess $exe @('-start',$Profile,'-filemode','-instancename',$instance);Add-NEvidence $r 'OwnedStart' $start
-   if($start.ExitCode -eq 0 -and -not $start.TimedOut){$owned=$true;if(-not $start.Truncated){Start-Sleep -Seconds $DurationSeconds;$stop=Invoke-NProcess $exe @('-stop',$trace,'-instancename',$instance) 30;Add-NEvidence $r 'OwnedStop' $stop;if($stop.ExitCode -eq 0 -and -not $stop.TimedOut -and -not $stop.Truncated -and (Test-Path -LiteralPath $trace)){$stopped=$true;$code=0;$r.artifacts+=@{path=$trace;bytes=(Get-Item -LiteralPath $trace).Length}}}}
+   if($start.ExitCode -eq 0 -and -not $start.TimedOut){
+    if($start.Truncated){$r.findings+=@{status='Unknown';reason='StartOutputTruncated';operation='OwnedStart';nativeExitCode=$start.ExitCode}}
+    else{
+     Start-Sleep -Seconds $DurationSeconds
+     $stop=Invoke-NProcess $exe @('-stop',$trace,'-instancename',$instance) 30;Add-NEvidence $r 'OwnedStop' $stop
+     $reason=if($stop.TimedOut){'StopTimedOut'}elseif($stop.ExitCode -ne 0){'StopFailed'}elseif($stop.Truncated){'StopOutputTruncated'}elseif(-not (Test-Path -LiteralPath $trace)){'TraceMissing'}else{$null}
+     if($reason){$r.findings+=@{status='Unknown';reason=$reason;operation='OwnedStop';nativeExitCode=$stop.ExitCode}}
+     else{$stopped=$true;$code=0;$r.artifacts+=@{path=$trace;bytes=(Get-Item -LiteralPath $trace).Length}}
+    }
+   }
    else{$r.findings+=@{status='Blocked';reason='Owned start failed; scoped reconciliation required';nativeExitCode=$start.ExitCode}}
   }else{$r.findings+=@{status='NotPerformed';reason='Probe only; no capture or performance analysis'}}
  }

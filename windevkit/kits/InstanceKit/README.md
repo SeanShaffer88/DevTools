@@ -67,8 +67,14 @@ Error discipline follows the family convention: malformed JSON and unknown keys 
 
 ## Verification status
 
-27 tests on the host: name validation and namespace building, the frame codec (roundtrip, split/batched feeds, the 1 MiB limit enforced on encode *and* on the decode header), the forward envelope and ack recognition, spec parsing for all three calls (defaults, the poll-timeout cap clamping, unknown/duplicate keys, wrong types), poll semantics against a scripted fake channel (exact timeout pass-through), the real mailbox (FIFO, wakeup on push, close waking waiters, drain-after-close), the full acquire state machine against a fake backend (primary registers and polls; secondary with ack / without ack / without args; backend errors propagate), token uniqueness, and FFI end-to-end cycles. The Windows-only integration test (primary → secondary forward → poll → release → re-acquire, through the real mutex and pipe) compiles under the Windows target in the gate and runs in Windows CI; **its runtime behaviour is Unverified until a field pass on a real Windows machine** — see `docs/PARITY.md`.
+27 tests on the host: name validation and namespace building, the frame codec (roundtrip, split/batched feeds, the 1 MiB limit enforced on encode *and* on the decode header), the forward envelope and ack recognition, spec parsing for all three calls (defaults, the poll-timeout cap clamping, unknown/duplicate keys, wrong types), poll semantics against a scripted fake channel (exact timeout pass-through), the real mailbox (FIFO, wakeup on push, close waking waiters, drain-after-close), the full acquire state machine against a fake backend (primary registers and polls; secondary with ack / without ack / without args; backend errors propagate), token uniqueness, and FFI end-to-end cycles. The Windows-only integration test (primary → secondary forward → poll → release → re-acquire, through the real mutex and pipe) compiles under the Windows target in the gate and runs in Windows CI; its bounded Windows field behaviour is now verified as described below — see `docs/PARITY.md`.
 
 Building: `cargo build --release` → `instance_kit.dll` / `libinstance_kit.so`; tests: `cargo test --locked` (full WinDevKit gate: `~/workspace/windevkit/tools/gate.sh`).
 
 License: MIT. Part of the WinDevKit family — see `AGENTS.md` for build discipline and `ROADMAP.md` for what's next.
+
+## Windows field verification (2026-11-29)
+
+The independent `tests/native_field.py` consumer of the packed release DLL passed 17 checks using two owned processes and fresh local GUID namespaces: election, Unicode argument forwarding/queue ACK, one-time poll, empty poll, no-argument secondary, oversize rejection, release/join, double-release rejection, and primary re-acquisition while the secondary remained alive. A separate owned mutex without a pipe verified bounded forward timeout. The Windows suite passed 21 unit and one native integration test. Global/service namespaces, high contention and malicious peers remain unqualified.
+
+Run with absolute `--dll`, a new external `--work-root`, and `--trust-owned-code` in a bounded owned process.

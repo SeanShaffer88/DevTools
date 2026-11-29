@@ -103,6 +103,8 @@ mod win {
         data4: [0x8C, 0xC2, 0x00, 0xC0, 0x4F, 0xC2, 0x95, 0xEE],
     };
 
+    // Windows SDK wintrust.h: forbid CRL/AIA URL retrieval.
+    const WTD_CACHE_ONLY_URL_RETRIEVAL: u32 = 0x0000_1000;
     const WTD_UI_NONE: u32 = 2;
     const WTD_REVOKE_NONE: u32 = 0;
     const WTD_CHOICE_FILE: u32 = 1;
@@ -151,6 +153,44 @@ mod win {
         fn WinVerifyTrust(hwnd: *mut c_void, action_id: *mut Guid, data: *mut c_void) -> i32;
     }
 
+    fn verification_data(file_info: &mut WinTrustFileInfo) -> WinTrustData {
+        WinTrustData {
+            cb_struct: std::mem::size_of::<WinTrustData>() as u32,
+            policy_callback_data: std::ptr::null_mut(),
+            sip_client_data: std::ptr::null_mut(),
+            ui_choice: WTD_UI_NONE,
+            revocation_checks: WTD_REVOKE_NONE,
+            union_choice: WTD_CHOICE_FILE,
+            file_info,
+            state_action: WTD_STATEACTION_VERIFY,
+            state_data: std::ptr::null_mut(),
+            url_reference: std::ptr::null_mut(),
+            prov_flags: WTD_CACHE_ONLY_URL_RETRIEVAL,
+            ui_context: 0,
+            signature_settings: std::ptr::null_mut(),
+        }
+    }
+
+    #[test]
+    fn verification_policy_is_cache_only_and_no_ui() {
+        let mut file = WinTrustFileInfo {
+            cb_struct: std::mem::size_of::<WinTrustFileInfo>() as u32,
+            file_path: std::ptr::null(),
+            file_handle: std::ptr::null_mut(),
+            known_subject: std::ptr::null_mut(),
+        };
+        let expected = &mut file as *mut WinTrustFileInfo;
+        let data = verification_data(&mut file);
+        assert_eq!(data.prov_flags, 0x1000);
+        assert_eq!(data.ui_choice, WTD_UI_NONE);
+        assert_eq!(data.revocation_checks, WTD_REVOKE_NONE);
+        assert_eq!(data.union_choice, WTD_CHOICE_FILE);
+        assert_eq!(data.state_action, WTD_STATEACTION_VERIFY);
+        assert_eq!(data.cb_struct as usize, std::mem::size_of::<WinTrustData>());
+        assert_eq!(data.file_info, expected);
+        assert!(data.state_data.is_null());
+    }
+
     pub fn verify_file(path: &str) -> PResult<VerifyOutcome> {
         let wide: Vec<u16> = OsStr::new(Path::new(path))
             .encode_wide()
@@ -162,21 +202,7 @@ mod win {
             file_handle: std::ptr::null_mut(),
             known_subject: std::ptr::null_mut(),
         };
-        let mut data = WinTrustData {
-            cb_struct: std::mem::size_of::<WinTrustData>() as u32,
-            policy_callback_data: std::ptr::null_mut(),
-            sip_client_data: std::ptr::null_mut(),
-            ui_choice: WTD_UI_NONE,
-            revocation_checks: WTD_REVOKE_NONE,
-            union_choice: WTD_CHOICE_FILE,
-            file_info: &mut file_info,
-            state_action: WTD_STATEACTION_VERIFY,
-            state_data: std::ptr::null_mut(),
-            url_reference: std::ptr::null_mut(),
-            prov_flags: 0,
-            ui_context: 0,
-            signature_settings: std::ptr::null_mut(),
-        };
+        let mut data = verification_data(&mut file_info);
         let mut action = WINTRUST_ACTION_GENERIC_VERIFY_V2;
         // SAFETY: file_info and data outlive both calls; the
         // path buffer outlives them too. The second call with
@@ -224,6 +250,12 @@ mod tests {
             let out = map_trust_status(code).unwrap();
             assert_eq!(out.status, "untrusted", "code 0x{code:08X}");
             assert!(out.message.contains(&format!("0x{code:08X}")));
+        }
+        // Missing cached chain/revocation material is not bad signature bytes.
+        for code in [0x8009_2013, 0x8009_2012, 0x800B_010A, 0x800B_010E] {
+            let err = map_trust_status(code).unwrap_err();
+            assert_eq!(err.0, ERR_PLATFORM);
+            assert!(err.1.contains(&format!("0x{code:08X}")));
         }
         // An unrelated failure is an error, not a verdict.
         let err = map_trust_status(0x8007_0005).unwrap_err();

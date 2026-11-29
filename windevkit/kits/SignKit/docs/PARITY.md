@@ -1,3 +1,7 @@
+## 2026-11-29 Windows field update
+
+Supersedes the historical live-trusted and MSVC-link gaps below: the cache-only shared factory policy, 17 Windows tests, actual MSVC release build, and independent packed-DLL consumer passed. One embedded-signed Windows Explorer file returned trusted/code zero; one owned unsigned executable returned unsigned/0x800B0100. The OS file hash was unchanged. No online retry or signing was used. Missing-chain HRESULTs remain platform errors with raw codes. Revocation remains off; these selected fixtures do not certify other chains or current revocation state.
+
 # SignKit — Parity (spec vs implementation)
 
 Evidence: the Rust test suite in `src/pe.rs`, `src/ffi.rs`,

@@ -116,6 +116,9 @@ jobs:
       - name: Package reference tests
         shell: pwsh
         run: ./tests/Test-PackageReferences.ps1 -WorkRoot "$env:DEVTOOLS_CI_WORK" -EvidenceDirectory "$env:DEVTOOLS_CI_EVIDENCE"
+      - name: Binary and addon static tests
+        shell: pwsh
+        run: ./tests/Test-BinaryAddon.ps1 -WorkRoot "$env:DEVTOOLS_CI_WORK" -EvidenceDirectory "$env:DEVTOOLS_CI_EVIDENCE"
       - name: Platform resource tests
         shell: pwsh
         run: ./tests/Test-PlatformResources.ps1 -WorkRoot "$env:DEVTOOLS_CI_WORK" -EvidenceDirectory "$env:DEVTOOLS_CI_EVIDENCE"

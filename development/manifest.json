@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "30cbcac094b630a14ef3374df71b2c7a5c32a897a8ead8f1f7882d1e2dbcda4f",
+  "catalogSha256": "ed22f6584186b65a888f8668030b5463978c8312340582a5456700d8c4df9eaa",
   "files": [
     {
       "id": "windows-windows-md",
@@ -537,8 +537,8 @@
     {
       "id": "resource-pack-development-resources-coverage-json",
       "path": "development/resources/coverage.json",
-      "sizeBytes": 42783,
-      "sha256": "7d8de2978199d80be51d1e07d7f4b3cc4027fd6efb86049bf082292376d4eea4",
+      "sizeBytes": 43381,
+      "sha256": "48e3c33077c2a4b7e2b484ccfd4b29db477e6d79b7ad73b6b642d26ef3a8ebf5",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -796,8 +796,8 @@
     {
       "id": "resource-pack-development-samples-godot-physics-readme-md",
       "path": "development/samples/godot-physics/README.md",
-      "sizeBytes": 3499,
-      "sha256": "aa0e5ad5b2f11e84cc3b4114e8115c627c8f5ca3fec66ce5e8390250afb4f92e",
+      "sizeBytes": 3679,
+      "sha256": "277a0e05f8d384f1f9f90642f8b6558326a9a2264ee5be7f22b5f09ab5ee895f",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -887,8 +887,8 @@
     {
       "id": "accessible-web-guide",
       "path": "development/examples/accessible-web/README.md",
-      "sizeBytes": 3843,
-      "sha256": "87b0035a543ae6fa5a6ff4ca4e724816d9a457e9cacfbc885b7f05ee13c26734",
+      "sizeBytes": 4074,
+      "sha256": "79554fe936b51b45ebc0093f32da0384ba5c2f3ac31ac6d2f719590575052308",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -922,8 +922,8 @@
     {
       "id": "oci-image-guide",
       "path": "development/container-images/README.md",
-      "sizeBytes": 5083,
-      "sha256": "d8afba0ea01869fe4d6cec243018e53744abd65791f108ae80cf514e68fadc02",
+      "sizeBytes": 5268,
+      "sha256": "3164462bc56cce458e2b2f5c0f88d818e43ee9cccf7ff2accffd493fe4948a2b",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -1001,6 +1001,13 @@
       "path": "development/dcc-resources/editor-integration/REALTIME-AUDIO.md",
       "sizeBytes": 7072,
       "sha256": "0ada1c622c0837928938d11af6ea00fd7eb33fd82962a452cdef3d5a448824ba",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "development-verification-status",
+      "path": "development/VERIFICATION-STATUS.md",
+      "sizeBytes": 12832,
+      "sha256": "9ff2c7eade219ab11431de4eb9ddcae1d94fb54b16fa761b89312533acb722d4",
       "identityEncoding": "raw-bytes"
     },
     {

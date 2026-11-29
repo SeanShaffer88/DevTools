@@ -1,5 +1,13 @@
 # WatchKit Roadmap
 
+## Verification Update — 2026-11-29
+
+The native local Windows x64 CRUD/cache/shutdown scenario has now run in
+`native_windows_crud_cache_and_join_field`, which rejects polling fallback and
+bounds the field path to ten seconds. This supersedes the historical
+native-runtime-unverified statement below for that tested subset; overflow,
+failure takeover under stress and other root types remain separate checks.
+
 ## v0.2.0 (current)
 Everything in v0.1, plus the native change backend (former roadmap item 1): on Windows, one thread per watcher runs `ReadDirectoryChangesW` over every root and stats each OS-named path into the same snapshot/queue/cache pipeline the poller uses — the coalescing table, queue bounds, and invalidation rules are unchanged, and `wa_scan_once` still drives the polling diff synchronously. The config gains a `"backend"` key (`"auto"` default, `"native"`, `"polling"`); `wa_status` reports the backend actually running as `"backend"`. A native request that cannot start falls back to polling and reports polling; a buffer overflow (or a malformed completion) rescans just that root through the polling machinery; if the native thread dies unexpectedly it hands discovery to a polling thread and reports polling. Polling stays the portable fallback everywhere else and the test driver. The `FILE_NOTIFY_INFORMATION` parser and the snapshot-merge are pure functions, unit-tested on every platform; the Windows runtime path itself is Unverified until a field test on a real Windows machine.
 

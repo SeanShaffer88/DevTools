@@ -16,10 +16,12 @@ professional translations or complete locale data.
 Tab reaches the language selector and selected tab. Left/Right, Home and End
 select/focus tabs; Tab continues into the active panel. Open Project Note uses
 native `dialog.showModal()`. Escape or Close Note dismisses it; focus returns to
-the opener. Browsers without native dialog support report Unsupported. Native
-focus containment, rendering, physical keyboard, zoom, high contrast and screen
-reader output must be checked in the actual target browser; Node fixtures do not
-certify browser or assistive-technology behavior.
+the opener. Browsers without native dialog support report Unsupported. The separate [local browser adapter](../../samples/browser-runtime/README.md)
+checks actual Chrome 158 dialog inertness, focus restoration, local rendering,
+CDP-dispatched keyboard events, CSS zoom and media emulation in a new profile.
+These scoped browser checks do not certify physical keyboard, browser-chrome
+zoom, OS display settings or screen-reader output. Node fixtures remain distinct
+from actual browser and assistive-technology evidence.
 
 ```text
 node --test development/examples/accessible-web/test.cjs
