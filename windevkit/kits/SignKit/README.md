@@ -29,7 +29,7 @@ int main(void) {
 - **PE inspection from raw bytes.** `sg_inspect` reads the DOS/COFF/optional headers itself — no Windows APIs — so it works on any platform: PE kind (`exe` / `dll` / `sys` / `unknown`), 32- vs 64-bit, machine type (display name plus the raw code), the raw COFF timestamp, the stored checksum field, section count, overlay size, and the certificate table's location and size.
 - **Signature presence, reported honestly.** A signed file reports `cert_table` (file offset + size) and `signer_blob_size` (the WIN_CERTIFICATE payload length). An unsigned file reports `null`s, not zeros dressed up as data.
 - **The Authenticode hash, exactly defined.** `sg_authenticode_hash` returns the SHA-256 image hash: every byte hashed except the CheckSum field, the security directory entry itself, and the certificate table; bytes after the certificate table count in whole 8-byte blocks only, per the specification's alignment rule. This is the digest a signature must match — an inspection value, not a trust decision.
-- **Trust comes from Windows, or nowhere.** `sg_verify` calls WinVerifyTrust (`WINTRUST_ACTION_GENERIC_VERIFY_V2`, no UI, revocation checks off) and reports `trusted`, `unsigned`, or `untrusted` with the raw error code attached. On non-Windows platforms it fails cleanly with `SG_ERR_NOT_SUPPORTED` instead of guessing.
+- **Trust comes from Windows, or nowhere.** `sg_verify` calls WinVerifyTrust (`WINTRUST_ACTION_GENERIC_VERIFY_V2`, no UI, cache-only URL retrieval, revocation checks off) and reports `trusted`, `unsigned`, or `untrusted` with the raw error code attached. On non-Windows platforms it fails cleanly with `SG_ERR_NOT_SUPPORTED` instead of guessing.
 - **Malformed files are data, not crashes.** Every read is bounds-checked. A truncated or corrupt PE returns a clean error; a file that is not a PE at all reports `{"is_pe":false}` from `sg_inspect`.
 - **Zero external dependencies.** Hand-rolled PE reader, JSON, and SHA-256; small C ABI; thread-local last-error reporting.
 
@@ -53,13 +53,15 @@ There is no `sg_sign`. See the header — it says so too.
 - **Catalog-signed files** (`.cat` signatures, common for drivers) carry no embedded certificate table: `sg_inspect` reports them as unsigned, and `sg_verify`'s verdict is whatever WinVerifyTrust decides.
 - **Revocation checks are off** in `sg_verify` (documented `WTD_REVOKE_NONE` behaviour); an expired certificate still reports `untrusted`, but a certificate revoked after signing may not be caught.
 
+- **Cached trust only.** `WTD_CACHE_ONLY_URL_RETRIEVAL` prevents provider CRL/AIA URL retrieval. Missing cached chain material can return `SG_ERR_PLATFORM` with the raw status; an untrusted root means local policy rejection, not proof of corrupt signature bytes. This policy is not an OS network sandbox or current revocation certification.
+
 ## Building
 
 ```sh
 cargo build --release
 ```
 
-Produces `signkit.dll` / `libsign_kit` (cdylib), an rlib, and a static library from the same crate. The C header is `include/signkit.h`. Rust 1.80+, no dependencies.
+Produces `sign_kit.dll` / `libsign_kit` (cdylib), an rlib, and a static library from the same crate. The C header is `include/signkit.h`. Rust 1.80+, no dependencies.
 
 ## Tests
 
@@ -68,3 +70,9 @@ cargo test
 ```
 
 The suite builds PE fixtures byte by byte (unsigned, signed with a fake certificate table, with overlays and post-certificate tails), checks the hash against a second, independently structured implementation, flips bytes in hashed and excluded regions, and feeds every truncation prefix of a fixture through the parser. On Windows, one test asks WinVerifyTrust about an unsigned fixture and expects `unsigned`.
+
+## Windows field verification (2026-11-29)
+
+The independent `tests/native_field.py` consumer loaded the release DLL extracted from a DLL/header/license bundle. Five checks passed: an embedded-signed Windows Explorer file was trusted under the cache-only policy, an owned unsigned executable returned `0x800B0100`, and the OS file hash stayed unchanged. The actual factory policy and unavailable-chain mappings passed in the 17-test Windows suite. This qualifies those selected files on this host only. No signing, certificate installation or online retry was performed.
+
+Run the consumer with explicit absolute `--dll`, new external `--work-root`, `--signed` and owned `--unsigned` paths plus `--trust-owned-code`, inside a bounded owned process.

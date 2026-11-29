@@ -42,7 +42,7 @@ cargo build --release
 cargo test
 ```
 
-That produces the shared library (`filemetakit.dll` on Windows, `libfile_meta_kit.so` / `.dylib` elsewhere), a static library, and the Rust library. The C header is `include/filemetakit.h`; it documents every export, the JSON shapes, and the ownership rule (free returned strings with `fm_free_string`).
+That produces the shared library (`file_meta_kit.dll` on Windows, `libfile_meta_kit.so` / `.dylib` elsewhere), a static library, and the Rust library. The C header is `include/filemetakit.h`; it documents every export, the JSON shapes, and the ownership rule (free returned strings with `fm_free_string`).
 
 ## The API
 
@@ -72,3 +72,9 @@ The test suite builds every fixture byte-by-byte in code (no binary samples): a 
 ## License
 
 MIT — see `LICENSE`.
+
+## Windows field verification (2026-11-29)
+
+An independent `tests/native_field.py` consumer of the packed release DLL passed 23 checks: Unicode/spaces paths, PNG dimensions/text edit and CRC/image preservation, MP3 ID3v1 edit with frame preservation, exact backups, staging cleanup, comparison, malformed/unsupported/missing/null inputs, and an owned exclusive-file-lock failure followed by recovery. The Windows suite passed 2 unit and 19 integration tests. These are metadata fixtures, not media playback or all-format/large-file certification.
+
+Run with absolute `--dll`, a new external `--work-root`, and `--trust-owned-code` in a bounded owned process.

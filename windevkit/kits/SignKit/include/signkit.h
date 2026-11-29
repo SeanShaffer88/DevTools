@@ -116,6 +116,9 @@ SG_API char *sg_authenticode_hash(const char *path);
  *                signer not trusted, untrusted root, expired
  *                or revoked certificate, digest mismatch and
  *                kin; code / code_hex carry the raw error.
+ * No UI; revocation off; cache-only CRL/AIA URL retrieval. Missing
+ * cached chain material can fail with the raw provider status.
+ * An untrusted root is local policy rejection, not proof of bad bytes.
  * Any other WinVerifyTrust failure returns NULL with
  * SG_ERR_PLATFORM. Windows only: elsewhere this fails with
  * SG_ERR_NOT_SUPPORTED. A "trusted" verdict comes only from
