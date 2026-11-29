@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "9673db50ed3945bd60470530cb3f19b0f4439f9bc4199f09203fe4b3afb89798",
+  "catalogSha256": "30cbcac094b630a14ef3374df71b2c7a5c32a897a8ead8f1f7882d1e2dbcda4f",
   "files": [
     {
       "id": "windows-windows-md",
@@ -999,8 +999,8 @@
     {
       "id": "unity-hardware-realtime-audio",
       "path": "development/dcc-resources/editor-integration/REALTIME-AUDIO.md",
-      "sizeBytes": 6428,
-      "sha256": "7081d87443927b830fd6aa03c29183217aed58c98953f54114d55d312ff5e8da",
+      "sizeBytes": 7072,
+      "sha256": "0ada1c622c0837928938d11af6ea00fd7eb33fd82962a452cdef3d5a448824ba",
       "identityEncoding": "raw-bytes"
     },
     {
