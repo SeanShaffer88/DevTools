@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "maintainer": "DevTools maintainers",
+  "checkedDate": "2026-11-28",
+  "reviewCadenceDays": 90,
+  "status": "partial",
+  "targets": [
+    {
+      "id": "blender",
+      "version": "5.2.5 LTS",
+      "sourceRevision": "5f2fd03c4701bff02694e06c861d9a4658155710",
+      "manualRevision": "4a3be8f9ed3b66b24913e0a0d491d3429a70ea08",
+      "unverified": [
+        "Engine extension registration and undo",
+        "Rendering/import/export",
+        "Complete source build dependencies"
+      ]
+    },
+    {
+      "id": "unity",
+      "version": "Original templates Unity 6.0; audio SDK API 0x010403",
+      "nativeTarget": "Windows x64",
+      "unverified": [
+        "Unity Editor compilation/import/audio mixer",
+        "GPU/device/performance",
+        "Other architectures and pipelines"
+      ],
+      "licenseScope": "Editor absent; UCL and Reference-Only source pointer-only"
+    }
+  ]
+}

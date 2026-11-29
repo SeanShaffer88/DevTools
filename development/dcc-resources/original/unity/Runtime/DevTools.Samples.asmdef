@@ -1,0 +1,7 @@
+{
+  "name": "DevTools.Samples",
+  "rootNamespace": "DevTools.Samples",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

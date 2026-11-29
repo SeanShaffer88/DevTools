@@ -1,0 +1,11 @@
+# Original MIT extension descriptor; Blender 5.2 install/runtime unverified.
+# Structure: pinned Blender scripts/templates_toml/blender_manifest.toml.
+schema_version = "1.0.0"
+id = "devtools_grid"
+version = "1.0.0"
+name = "DevTools Bounded Grid"
+tagline = "Create a bounded procedural mesh grid"
+maintainer = "Sean Shaffer"
+type = "add-on"
+blender_version_min = "5.2.0"
+license = ["SPDX:MIT"]

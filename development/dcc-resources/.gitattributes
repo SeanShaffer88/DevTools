@@ -1,0 +1,3 @@
+third-party/** -text -whitespace
+SOURCES.json text eol=lf
+original/** text eol=lf

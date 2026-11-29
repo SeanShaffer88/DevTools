@@ -7328,6 +7328,419 @@
       "publisherChecksumVerified": false,
       "verificationScope": "Local SHA256 and inert ZIP CRC/content inspection; actual execution is a separate build gate.",
       "sourceCompleteness": "Selected plugin source archive; compiler SDK and NSIS plugin API are separate pinned build inputs."
+    },
+    {
+      "id": "blender-source-5.2.5",
+      "recipe": "blender",
+      "url": "https://codeload.github.com/blender/blender/zip/5f2fd03c4701bff02694e06c861d9a4658155710",
+      "license": "GPL-2.0-or-later for Blender core; retained GPL3/LGPL/Apache/BSD/MIT/CC0 and other component terms remain separate",
+      "expected": null,
+      "algorithm": "sha256",
+      "version": "5.2.5-LTS-source",
+      "revision": "5f2fd03c4701bff02694e06c861d9a4658155710",
+      "format": "zip",
+      "distributionNotes": "Unmodified full selected Git source snapshot, including root copying/attribution, per-file notices and component licenses. No Blender runtime binary is mirrored. This is not the complete corresponding-source/dependency build graph for a vendor binary; external build libraries, submodule/LFS objects and target SDKs remain separate. Assets and bundled studio lights have retained CC0 declarations.",
+      "source": "https://github.com/blender/blender/tree/5f2fd03c4701bff02694e06c861d9a4658155710",
+      "filename": "blender-5.2.5-source.zip",
+      "sizeBytes": 91066273,
+      "sha256": "c30555e940b29652ecd89e34978d73bd54069e70fe376cd09e515948680b3eb8",
+      "pieces": [
+        {
+          "path": "payloads/blender-source-5.2.5/blender-5.2.5-source.zip",
+          "sizeBytes": 91066273,
+          "sha256": "c30555e940b29652ecd89e34978d73bd54069e70fe376cd09e515948680b3eb8"
+        }
+      ],
+      "licenseFiles": [
+        {
+          "path": "notices/blender-source-5.2.5-1-AUTHORS",
+          "sizeBytes": 37006,
+          "sha256": "2e894664012fe18c5e0252e7e259345acba7ff1a4f92fd85e5d07daadbb08ffe",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/AUTHORS"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-2-COPYING",
+          "sizeBytes": 302,
+          "sha256": "19e6f4b541772f9d7b98a52bdbca3ebd5ef9e404956a9a6de68bfc3c1a178387",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/COPYING"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-3-LICENSE",
+          "sizeBytes": 7048,
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/assets/LICENSE"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-4-Apache2-license.txt",
+          "sizeBytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/Apache2-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-5-BL-license.txt",
+          "sizeBytes": 1406,
+          "sha256": "c1a2262f9f025ff19036b95f5e731747134ef50aeddb4923b96ac59691b32ac4",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/BL-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-6-BSD-2-Clause-license.txt",
+          "sizeBytes": 1267,
+          "sha256": "04709a4d8b21dd338ba09f1a7ccbd81237d275b2c084f54491b2562cfc7bca9e",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/BSD-2-Clause-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-7-BSD-3-Clause-license.txt",
+          "sizeBytes": 1465,
+          "sha256": "78176499683c1e601241d901486dfdebcd0d511826e67905dd54881f5dc1d7e3",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/BSD-3-Clause-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-8-Boost-license.txt",
+          "sizeBytes": 1338,
+          "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/Boost-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-9-GPL-license.txt",
+          "sizeBytes": 17992,
+          "sha256": "f2703dec1b0118070caabd3302e21738c00211b0cc3260dbeb1168d6eda726b7",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/GPL-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-10-GPL3-license.txt",
+          "sizeBytes": 35147,
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/GPL3-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-11-LGPL2.1-license.txt",
+          "sizeBytes": 26521,
+          "sha256": "592987e8510228d546540b84a22444bde98e48d03078d3b2eefcd889bec5ce8c",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/LGPL2.1-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-12-MIT-license.txt",
+          "sizeBytes": 1067,
+          "sha256": "26bfd50e59ea3993621f2be8b4956ac190a099859e154615af55e2a498d06cb9",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/MIT-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-13-MPL2-license.txt",
+          "sizeBytes": 16725,
+          "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/MPL2-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-14-SPDX-license-identifiers.txt",
+          "sizeBytes": 1004,
+          "sha256": "f437dba5a7db7cf03c7bc5c73ed9feed5f77f63b8110a5170b530a0f257067e3",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/SPDX-license-identifiers.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-15-Zlib-license.txt",
+          "sizeBytes": 833,
+          "sha256": "52a1da7db7828498bb11719974c41f875e310ea241c97c8e27af7cda21887c19",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/Zlib-license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-16-bf-members.txt",
+          "sizeBytes": 21818,
+          "sha256": "251f51c9004d76a8eb25b93fac6ae33b202dfe679c3892a34952a6917e67ad9f",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/doc/license/bf-members.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-17-AUTHORS",
+          "sizeBytes": 1311,
+          "sha256": "28572b9fd72a96b1a81e5bd8346881a3787d45a81955011f069a17114017bd3b",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/audaspace/AUTHORS"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-18-LICENSE",
+          "sizeBytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/audaspace/LICENSE"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-19-LICENSE",
+          "sizeBytes": 10038,
+          "sha256": "c52718780b46e8c7ea48b9ae0406061d4918761e385b6e024571a37c6d02dd95",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/cuew/LICENSE"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-20-AUTHORS.txt",
+          "sizeBytes": 32,
+          "sha256": "7cf895bf126394b6d67b007631956c856094d7150f1860e9454360c187670075",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/gflags/AUTHORS.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-21-COPYING.txt",
+          "sizeBytes": 1479,
+          "sha256": "90d1f3701813c3cd65eee2dc736746fe46b465918f3f7d6d31463a2018b33fa5",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/gflags/COPYING.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-22-AUTHORS",
+          "sizeBytes": 890,
+          "sha256": "a964843cdd281944ce6f7b60b8b3fd18f46dafbfa6f679de8f7c0f5282a2366c",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/glog/AUTHORS"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-23-COPYING",
+          "sizeBytes": 3215,
+          "sha256": "0fc497129c5c69ff6f22da6933c7e4aaef082fde8437fd57680c2780100772a4",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/glog/COPYING"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-24-LICENSE",
+          "sizeBytes": 1475,
+          "sha256": "9702de7e4117a8e2b20dafab11ffda58c198aede066406496bef670d40a22138",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/gmock/LICENSE"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-25-LICENSE",
+          "sizeBytes": 1475,
+          "sha256": "9702de7e4117a8e2b20dafab11ffda58c198aede066406496bef670d40a22138",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/gtest/LICENSE"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-26-LICENSE",
+          "sizeBytes": 11429,
+          "sha256": "cfd846c95a3d8be5837b3547c4c40477141980745b564c494339912ab493b914",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/mantaflow/LICENSE"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-27-AUTHORS",
+          "sizeBytes": 937,
+          "sha256": "8989a477d45791e7e958879322f80418c2f17f05be3f57b55be9e0b007df4eaa",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/quadriflow/3rd/lemon-1.3.1/AUTHORS"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-28-LICENSE",
+          "sizeBytes": 1709,
+          "sha256": "0057760df95992e06a0bc78f5632a389a03744f6725e497cedd85bc21e39b28a",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/quadriflow/3rd/lemon-1.3.1/LICENSE"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-29-LICENSE.txt",
+          "sizeBytes": 2239,
+          "sha256": "14737a4779999eda6fcedaaa1f0d8180369dc9cbe2bdf300171a6fa8b6c44ee8",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/quadriflow/LICENSE.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-30-LICENSE",
+          "sizeBytes": 2631,
+          "sha256": "0dd48ebadf52273c736256325c8f078c03c8bb4facee22a4122de0ad3f615391",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/ufbx/LICENSE"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-31-LICENSE.txt",
+          "sizeBytes": 1098,
+          "sha256": "1e952913259356d43ee89fcb7d1105bd7f77ab90b6a87086a1e2e144db5d1d5c",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/vulkan_memory_allocator/LICENSE.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-32-LICENSE",
+          "sizeBytes": 1389,
+          "sha256": "6ffedbc0f7878612d2b23589f1ff2ab15633e1df7963a5d9fc750ec5500c7e7a",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/extern/xxhash/LICENSE"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-33-license.txt",
+          "sizeBytes": 123,
+          "sha256": "b611907587d18b7d2a2f7b81e6c0fe5048a5592f2086ec8678f25d682e4cc877",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/datafiles/studiolights/matcap/license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-34-license.txt",
+          "sizeBytes": 707,
+          "sha256": "adb4229abf8701b512dc75bab8e08610ecefb08e2b07e9ff5cdaf1e558195ee5",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/datafiles/studiolights/world/license.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-35-license.md",
+          "sizeBytes": 185151,
+          "sha256": "c3f2d167cedec17d7436923d4387588c61d51ab1c0ad7f654f7877684dac4932",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/license.md"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-36-licenses.json",
+          "sizeBytes": 3624,
+          "sha256": "4fee34811bbbf4be466918efd6c5be7ed07982081bb334e6d794c360a0d70f4d",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/licenses.json"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-37-Arev-Fonts.txt",
+          "sizeBytes": 2252,
+          "sha256": "1c68eacc08c5c60fddb587b528913f3859c4f0e96a5b1b01048bd51de2fefd21",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/others/Arev-Fonts.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-38-ICS.txt",
+          "sizeBytes": 178,
+          "sha256": "8e8f56b5e62935fe7fb284bdde151d11f84dac9d126c030b4fd00eadc83ccd64",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/others/ICS.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-39-LLVM-exception.txt",
+          "sizeBytes": 872,
+          "sha256": "f282823a60a9cd3e8329398f243bf3bc3cc5e80daccace5a30ee1ad7b7dbdc17",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/others/LLVM-exception.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-40-TOST-1.0.txt",
+          "sizeBytes": 10184,
+          "sha256": "c0ff03452fe9c05bff88eea4a40e6a01d80b2cc543fc92ea7220716418341211",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/others/TOST-1.0.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-41-0BSD.txt",
+          "sizeBytes": 631,
+          "sha256": "09ba25c2eecbeacf720f7dc6e2842238a7af557ede34c47dffa8d63bc921a33f",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/0BSD.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-42-Apache-2.0.txt",
+          "sizeBytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/Apache-2.0.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-43-BSD-2-Clause.txt",
+          "sizeBytes": 1291,
+          "sha256": "c0f0a10042900ea04a6c30998342081baf7de45330cb9ca348e59a4d8c58488d",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/BSD-2-Clause.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-44-BSD-3-Clause.txt",
+          "sizeBytes": 1485,
+          "sha256": "7c0bceba5d7abaa63ead2e9af971468b5b26f4cb753aeb2a5e706625555885a6",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/BSD-3-Clause.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-45-BSL-1.0.txt",
+          "sizeBytes": 1338,
+          "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/BSL-1.0.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-46-Bitstream-Vera.txt",
+          "sizeBytes": 2371,
+          "sha256": "3f5b96a6506a1c4381091688dfc35cf4c1ecae9a2b2443d3b14ce92f0bc90171",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/Bitstream-Vera.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-47-FTL.txt",
+          "sizeBytes": 6678,
+          "sha256": "8c2467540e01b1ee3ae14751213ac5988c48ceabe51143aeb2e13316e0ed958a",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/FTL.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-48-GPL-2.0-or-later.txt",
+          "sizeBytes": 17996,
+          "sha256": "a3ade2b6d18c7c30d89faec2ba913283fb2d56370137ea90cfa20891414492f8",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/GPL-2.0-or-later.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-49-GPL-3.0-or-later.txt",
+          "sizeBytes": 35147,
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/GPL-3.0-or-later.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-50-LGPL-2.1-or-later.txt",
+          "sizeBytes": 26530,
+          "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/LGPL-2.1-or-later.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-51-LGPL-3.0-or-later.txt",
+          "sizeBytes": 7652,
+          "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/LGPL-3.0-or-later.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-52-MIT-Khronos-old.txt",
+          "sizeBytes": 1257,
+          "sha256": "19b92e3f10b6003614dbf70ee5a9b3ead460e84913bf9f8c89bbba49d05f2376",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/MIT-Khronos-old.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-53-MIT.txt",
+          "sizeBytes": 1056,
+          "sha256": "123c983ef5ff60697594e3010cb2022341450f7839d9f77d0a3943a9a5d9992c",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/MIT.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-54-MPL-2.0.txt",
+          "sizeBytes": 16725,
+          "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/MPL-2.0.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-55-NCSA.txt",
+          "sizeBytes": 1479,
+          "sha256": "5dbb7a7dc7513d63c7e1b5a77ade261032e52e90d4774c773babcfb00fb560e1",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/NCSA.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-56-OFL-1.1.txt",
+          "sizeBytes": 4215,
+          "sha256": "c1a781a6a032bf00b1bbffc388fd6936bf28a0ded472c263bcff88b181dea456",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/OFL-1.1.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-57-Python-2.0.txt",
+          "sizeBytes": 2396,
+          "sha256": "f59c9e092485634cac6e1ce41ba8387fb93267e3a601093501a1e684486304e6",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/Python-2.0.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-58-SGI-B-2.0.txt",
+          "sizeBytes": 1414,
+          "sha256": "c45c70943f3223662f8647079962efb8bca616f8941812cbfe55ea669a488202",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/SGI-B-2.0.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-59-Zlib.txt",
+          "sizeBytes": 957,
+          "sha256": "e97d76c9516ecd9bd360267ea341c57bf93d5d162f72eb2bf29c49eae4a6a6dc",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/Zlib.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-60-bzip2-1.0.6.txt",
+          "sizeBytes": 1649,
+          "sha256": "beae1a4eb6ee2d815c3aa2a1ce2ec7939420574e724c2fa9570da13ca0dcca17",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/bzip2-1.0.6.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-61-libpng-2.0.txt",
+          "sizeBytes": 1280,
+          "sha256": "d2005336d6716935d77644bf188d474dec4d3a3e0f85b556a30087d00a9e46ba",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/libpng-2.0.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-62-libtiff.txt",
+          "sizeBytes": 1054,
+          "sha256": "a46d5aeb164d5f705a30ee79c356820805fdca01de0ab4c5dbe54b3c1e4d3143",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/license/spdx/libtiff.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-63-copyright.txt",
+          "sizeBytes": 1585,
+          "sha256": "770e6530a763692598a4d52431be0c4bda4499550b7c38cceda2053241453d73",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/release/text/copyright.txt"
+        },
+        {
+          "path": "notices/blender-source-5.2.5-64-AUTHORS",
+          "sizeBytes": 84,
+          "sha256": "39fca3cae563cb257b962449e9556375775435564ae626c00709643f7dba9e4c",
+          "archiveMember": "blender-5f2fd03c4701bff02694e06c861d9a4658155710/scripts/addons_core/bl_pkg/example_extension/AUTHORS"
+        }
+      ],
+      "capturedUtc": "2026-11-29T00:17:14.658917+00:00",
+      "publisherChecksumVerified": false,
+      "verificationScope": "Exact immutable upstream commit selected; local SHA256 and inert ZIP CRC/content inspection. No independent publisher ZIP checksum or engine build/run claim.",
+      "sourceCompleteness": "Full tracked Git archive at selected commit; external source/dependency/SDK graphs are not included."
     }
   ],
   "recipes": [
@@ -7518,7 +7931,7 @@
       "artifactIds": [],
       "report": "recipes/unity.md",
       "originalSubstitute": "original/offline_contracts.py",
-      "remaining": "No Unity editor/proprietary packages mirrored. Original engine-neutral scene/input/save contract and deterministic fixture tests are supplied; they do not provide Unity APIs, rendering, editor/importer or a compiler. Unity.Mathematics download was excluded because actual license is Unity Companion License, not assumed MIT."
+      "remaining": "MIT SDK references and original native/pure samples are saved separately in development/dcc-resources. Unity Editor, engine execution and conditional UCL dependencies remain absent; Reference-Only source is pointer-only."
     },
     {
       "id": "unreal",
@@ -7570,6 +7983,16 @@
       "report": "recipes/portableapps.md",
       "originalSubstitute": null,
       "remaining": "Selected plugin contracts use reviewed source releases or original MIT implementations with separate build/runtime receipts. General historical plugin API coverage, live elevation, installer upgrades, drive relocation and runtime footprint require specific qualification."
+    },
+    {
+      "id": "blender",
+      "status": "partial",
+      "artifactIds": [
+        "blender-source-5.2.5"
+      ],
+      "report": "recipes/blender.md",
+      "originalSubstitute": null,
+      "remaining": "Source/API/template references and adapted prose are saved; no Blender engine binary, full source build-dependency graph or engine execution is supplied."
     }
   ],
   "supportFiles": [
@@ -7810,8 +8233,8 @@
     },
     {
       "path": "recipes/unity.md",
-      "sizeBytes": 1144,
-      "sha256": "ebfb08f90cf46e01f751a263eaf7b4845c853e57b8e2a3416b7d7df3bd5965c7"
+      "sizeBytes": 1552,
+      "sha256": "b5aa57749d2ef7586e1c71ab9f30605e8bcef06dfe922d482328dae0ef265e8d"
     },
     {
       "path": "recipes/unreal.md",
@@ -8082,6 +8505,16 @@
       "path": "derive_portableapps.py",
       "sizeBytes": 9853,
       "sha256": "6b26589afe9e4bb520fe837193853647a81c2e73635d002079489b3f4715c40e"
+    },
+    {
+      "path": "recipes/blender.md",
+      "sizeBytes": 1767,
+      "sha256": "57e3b7d14c1fbf9fa05e73c259fc9c5e3f907b7e9d166b9b88eba1062f5a3520"
+    },
+    {
+      "path": "prepare_blender_prose.py",
+      "sizeBytes": 1831,
+      "sha256": "c7053ac5558b4ca67dd20c7c8c0d8c5bebec436498c9f0ddc4f5e1badebb899f"
     }
   ],
   "publication": "Exact archives at most95MiB; larger archives contiguous48MiB chunks with whole identity and deterministic reconstruction. No LFS pointers or vendor installers executed.",

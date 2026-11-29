@@ -19,7 +19,7 @@ from urllib.parse import urlsplit
 RECIPE_IDS = frozenset(('windows-sdk', 'dotnet-nuget', 'webview2', 'android-sdk',
     'gradle', 'node-npm', 'rust-cargo', 'python-wheels', 'cpp-packages', 'godot',
     'flutter', 'browsers', 'userscript-manager', 'userstyle-manager', 'unity',
-    'unreal', 'platform-services', 'media-assets', 'portableapps'))
+    'unreal', 'platform-services', 'media-assets', 'portableapps', 'blender'))
 # The pinned Firefox source has 510,603 members (3,519,444,241 expanded bytes).
 # Keep a finite reviewed ceiling with modest room for archive directory entries.
 MAX_MEMBERS = 550000

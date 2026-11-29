@@ -10,7 +10,9 @@
         "development/README.md",
         "development/vendor/README.md",
         "development/vendor/openapi-spec/versions/3.2.0.md",
-        "development/vendor/json-schema-2020-12/README.md"
+        "development/vendor/json-schema-2020-12/README.md",
+        "development/dcc-resources/blender-guide.md",
+        "development/dcc-resources/unity-guide.md"
       ],
       "status": "partial",
       "gaps": [
@@ -38,11 +40,13 @@
         "development/acquisitions/recipes/windows-sdk.md",
         "resources/quality/v1/contracts/ipc.schema.json",
         "development/vendor/openxr-headers/include/openxr/openxr.h",
-        "development/vendor/android-architecture-data/README.md"
+        "development/vendor/android-architecture-data/README.md",
+        "development/dcc-resources/SOURCES.json"
       ],
       "status": "restricted",
       "gaps": [
-        "Licensed Windows/Android SDK layouts must be prepared privately; schemas do not replace vendor APIs."
+        "Licensed Windows/Android SDK layouts must be prepared privately; schemas do not replace vendor APIs.",
+        "Blender/Unity source and bounded original samples are available; actual engine/Editor, GPU/device and complete dependency graph checks remain unverified."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -148,7 +152,8 @@
         "New-DevProject.ps1",
         "development/samples/README.md",
         "development/samples/native-dependencies/CMakeLists.txt",
-        "development/examples/accessible-web/README.md"
+        "development/examples/accessible-web/README.md",
+        "development/dcc-resources/original/README.md"
       ],
       "status": "available",
       "gaps": [
@@ -262,7 +267,8 @@
         "development/vendor/luaunit/luaunit.lua",
         "development/examples/accessible-web/test.cjs",
         "development/acquisitions/PACKAGE-GRAPHS.md",
-        "development/samples/package-consumers/README.md"
+        "development/samples/package-consumers/README.md",
+        "development/samples/Build-DccResources.ps1"
       ],
       "status": "available",
       "gaps": [
@@ -375,11 +381,13 @@
         "development/samples/godot-physics/README.md",
         "development/starter-assets/README.md",
         "development/vendor/directxmath/README.md",
-        "development/vendor/qoi/README.md"
+        "development/vendor/qoi/README.md",
+        "development/dcc-resources/README.md"
       ],
       "status": "partial",
       "gaps": [
-        "Advanced addon runtimes and exports need exact prerequisites."
+        "Advanced addon runtimes and exports need exact prerequisites.",
+        "Blender/Unity source and bounded original samples are available; actual engine/Editor, GPU/device and complete dependency graph checks remain unverified."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -548,7 +556,8 @@
         "development/resources/templates/compatibility/matrix.json",
         "development/resources/templates/compatibility/feature-detection.js",
         "development/vendor/openxr-headers/README.md",
-        "development/samples/native-dependencies/README.md"
+        "development/samples/native-dependencies/README.md",
+        "development/dcc-resources/compatibility.json"
       ],
       "status": "partial",
       "gaps": [
@@ -606,11 +615,13 @@
         "development/samples/native-dependencies/README.md",
         "development/samples/lua-dependencies/README.md",
         "development/examples/accessible-web/README.md",
-        "development/container-images/README.md"
+        "development/container-images/README.md",
+        "development/dcc-resources/original/README.md"
       ],
       "status": "available",
       "gaps": [
-        "Actual build/run evidence is sample/environment specific."
+        "Actual build/run evidence is sample/environment specific.",
+        "Blender/Unity source and bounded original samples are available; actual engine/Editor, GPU/device and complete dependency graph checks remain unverified."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -691,7 +702,8 @@
         "development/vendor/spdx-schema/schemas/spdx-schema.json",
         "development/vendor/README.md",
         "development/starter-assets/assets/LICENSE",
-        "development/container-images/LICENSE"
+        "development/container-images/LICENSE",
+        "development/dcc-resources/SOURCES.json"
       ],
       "status": "available",
       "gaps": [
@@ -746,7 +758,8 @@
         "development/resources/maintenance.schema.json",
         "development/resources/templates/maintenance/record.json",
         "development/resources/templates/maintenance/update-checklist.md",
-        "development/vendor/SOURCES.json"
+        "development/vendor/SOURCES.json",
+        "development/dcc-resources/compatibility.json"
       ],
       "status": "available",
       "gaps": [
