@@ -41,6 +41,16 @@ def fixture(root):
 
 
 class VerifierTests(unittest.TestCase):
+    def test_blender_recipe_has_actual_archive_verification(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            inventory, _ = fixture(root)
+            inventory['artifacts'][0]['recipe'] = 'blender'
+            (root / 'inventory.json').write_text(json.dumps(inventory))
+            result = v.verify(root)
+            self.assertTrue(result['valid'])
+            self.assertEqual(result['artifactCount'], 1)
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)
