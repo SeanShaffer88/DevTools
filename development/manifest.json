@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "a4370573f5588f8ea6ef93827b9d6ac3ef912d7a99eaf7934068b37168461525",
+  "catalogSha256": "8bf6ff89d6bb56938e634d39691dd089ac63c82796587889fc0e7113001321fa",
   "files": [
     {
       "id": "windows-windows-md",
@@ -467,8 +467,8 @@
     {
       "id": "acquire-unity",
       "path": "development/acquisitions/recipes/unity.md",
-      "sizeBytes": 1144,
-      "sha256": "ebfb08f90cf46e01f751a263eaf7b4845c853e57b8e2a3416b7d7df3bd5965c7",
+      "sizeBytes": 1552,
+      "sha256": "b5aa57749d2ef7586e1c71ab9f30605e8bcef06dfe922d482328dae0ef265e8d",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -537,8 +537,8 @@
     {
       "id": "resource-pack-development-resources-coverage-json",
       "path": "development/resources/coverage.json",
-      "sizeBytes": 41757,
-      "sha256": "5379303f8029aa4cdb697ab2369385de93ef69475f46f6c65cc4225fce5d763e",
+      "sizeBytes": 42783,
+      "sha256": "7d8de2978199d80be51d1e07d7f4b3cc4027fd6efb86049bf082292376d4eea4",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -980,6 +980,13 @@
       "path": "development/acquisitions/PORTABLEAPPS-PLUGIN-SOURCES.md",
       "sizeBytes": 5941,
       "sha256": "2e0de49dc62178e923a4c0379dd0d9400ecd23ef2ec4df29f61ea07f627b0549",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "blender-unity-offline-resources",
+      "path": "development/dcc-resources/README.md",
+      "sizeBytes": 1903,
+      "sha256": "d52d7265a0fce0bc1088ae655470643aecd30f5e1363f5db56cc29da68bff7d4",
       "identityEncoding": "raw-bytes"
     },
     {

@@ -108,3 +108,10 @@ Windows 10/11 Unicode x86 calls; they do not reproduce every historical plugin
 API. Actual compilation, ABI/runtime behavior, installer lifecycle and elevation
 are separate verification gates. Original input identities are retained; prior
 Git history containing the old PAF inputs was not rewritten.
+
+## Blender and Unity
+
+The [DCC resource pack](dcc-resources/README.md) supplies matching Blender 5.2.5
+GPL API/templates and source, adapted manual prose, MIT Unity SDK references and
+original packaged samples. Offline host/native checks have separate receipts;
+Blender/Unity engine execution and full external dependencies remain unverified.

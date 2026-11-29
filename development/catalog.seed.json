@@ -3650,6 +3650,36 @@
         "https://nsis.sourceforge.io/ExecDos_plug-in",
         "https://nsis.sourceforge.io/TaskbarProgress_plug-in"
       ]
+    },
+    {
+      "id": "blender-unity-offline-resources",
+      "title": "Blender And Unity Offline Development Resources",
+      "domains": [
+        "pc-games",
+        "dependencies"
+      ],
+      "kind": "guide",
+      "path": "development/dcc-resources/README.md",
+      "summary": "Pinned Blender 5.2.5 source/API/templates, adapted manual prose, MIT Unity SDK references and original packed examples.",
+      "tags": [
+        "offline",
+        "blender",
+        "unity",
+        "sdk",
+        "source",
+        "licensing"
+      ],
+      "status": "original",
+      "verification": "Source identities and passive archive checks; original host/native tests have separate receipts. Engine, Editor, GPU and device checks remain unverified.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE. Referenced upstream packs retain GPL, CC BY-SA or MIT terms.",
+      "officialSources": [
+        "https://github.com/blender/blender",
+        "https://projects.blender.org/blender/blender-manual",
+        "https://github.com/Unity-Technologies/NativeAudioPlugins",
+        "https://github.com/Unity-Technologies/NativeRenderingPlugin",
+        "https://github.com/KhronosGroup/UnityGLTF"
+      ]
     }
   ]
 }
