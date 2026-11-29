@@ -23,3 +23,65 @@ Provide scalable text, readable contrast, non-color-only cues, motion controls a
 ## Release
 
 Require signed artifact inspection, ABI/backend matrix, offline launch, suspend/resume, versioned saves, attribution and rollback. Review network behavior, consent and lifecycle cost before adding monetization SDKs. Store requirements change and must be checked for the actual release. Use [the game acceptance contract](../templates/android-games/acceptance.md), recording serial, engine/template versions, measured budgets and every unrun gate.
+
+## Native Java simulation lessons (Cosmunch, 2026-11-29)
+
+These original implementation notes generalize one small game; they do not supply
+its private source, assets, README or runtime evidence. Provenance:
+[Cosmunch PR #1](https://github.com/SeanShaffer88/Cosmunch/pull/1), source commit
+`947a95b35ae519876e110973c2ca942c577eba50` (private repository; access required).
+The reusable prose here is original DevTools material under `development/LICENSE`;
+this grants no rights to the referenced game's source or assets.
+
+- Keep deterministic rules in a plain Java model that can run under the desktop
+  JDK without Android classes. Let the Activity/Canvas adapter own drawing, input,
+  lifecycle and persistence calls. Test model state transitions independently;
+  passing those tests does not verify Canvas rendering or touch handling.
+- Keep lifecycle time accounting explicit. Stop foreground frame callbacks while
+  paused, persist at a defined boundary, and reset the foreground time origin on
+  resume so elapsed background time cannot also become a giant foreground step.
+  Apply bounded offline progress through the same resource rules as live play.
+- Route movement through adjacent waypoints, including already-empty or exterior
+  cells needed for continuous travel. Reward actual edible material only once.
+  Keep a bounded history for following body segments so selecting a new solid
+  target cannot teleport the body across intervening space; check continuity and
+  consumption at boundaries independently.
+- Validate reconstructed save state against the allowed consumed-material prefix
+  and current progress before accepting it. Check finite values and coherent
+  cross-field bounds as well as individual ranges; a syntactically valid save can
+  still describe an impossible simulation state.
+- Cap offline time and the actual material still available. Advance the saved
+  accounting watermark even when rewards saturate, then verify that applying the
+  same timestamp twice awards nothing. Exercise a world that has material left:
+  an exhausted world can hide a broken time cap.
+- When an accelerated mode (Frenzy in this source) subdivides elapsed time, require
+  every iteration to consume positive time or terminate. Handle an epsilon-sized
+  remainder explicitly so rounding cannot leave a loop that makes no progress.
+
+### Recorded scope and verification limits
+
+The source used JDK 21, Android compile/target API 34, minimum API 26 and Build Tools
+36.0.0 with direct `javac`, D8, `aapt2` and `zipalign`; no third-party runtime was
+shipped. This is one verified build configuration, not a current Play submission
+recommendation or a general substitute for the project's configured build system.
+
+The project model harness passed 14 checks (exit 0). A scripted first world took
+212.4 simulated seconds and six ordinary purchases. An independent affordability
+boundary mutation correctly failed (exit 1) and the isolated copy was restored.
+A non-exhausted world-100 scenario passed the two-hour offline cap and repeated
+application/idempotence assertions (exit 0). Build, signing, offline
+`Test-AndroidArtifact.ps1` and `Get-AndroidDiagnostics.ps1` checks exited 0. The
+signed APK was 37,341 bytes, declared no permissions and contained no native
+libraries; SHA256:
+`03C9579B45726FB64B09AFE6A3281C6D58DC1E849415D7FE051BC25E4983BDEC`.
+Independent source/artifact review reported no open findings. These are retained
+project results at the pinned revision; the documentation harvest does not rerun
+the app build or copy private raw logs.
+
+At this verification checkpoint runtime qualification was unperformed: the initial
+default emulator lacked AEHD,
+a software fallback failed to boot, and an installed API-36 AVD referenced a
+missing system image. Emulator/AVD file presence therefore did not establish a
+runnable test target; other configured targets require their own readiness checks.
+No rendering, input, lifecycle runtime, physical Galaxy S24
+Ultra performance, thermal, audio, haptic or accessibility qualification is claimed.

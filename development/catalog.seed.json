@@ -123,14 +123,14 @@
       ],
       "kind": "guide",
       "path": "development/guides/android-games.md",
-      "summary": "Original lifecycle guide; no target runtime certification.",
+      "summary": "Original Android game workflow and native Java model/save/offline lessons; no target runtime certification.",
       "tags": [
         "android-games",
         "offline",
         "guide"
       ],
       "status": "original",
-      "verification": "Local links and JSON checked; web/userscript Node DOM-fixture checks passed; browser/device/engine integration not performed",
+      "verification": "Local links and JSON checked; Cosmunch 947a95b model checks and signed APK static checks passed as recorded in guide; rendering/input/device runtime unperformed",
       "origin": "Original DevTools content, 2026-11-21",
       "license": "MIT; development/LICENSE",
       "officialSources": []
