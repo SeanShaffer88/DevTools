@@ -1,5 +1,34 @@
 # SOURCES.md — The seed list, verified
 
+## Radar HUD Recipe Contribution — 2026-11-28
+
+[Radar HUD Patterns](docs/15-radar-hud-patterns.md) is original reusable prose
+derived from [RadarRing source revision 4e2897f1c4f5584e33aef08bd669f0d88d658ab1](https://github.com/SeanShaffer88/RadarRing/tree/4e2897f1c4f5584e33aef08bd669f0d88d658ab1)
+and its recorded Alpha 6/7 development observations, scoped to Forever
+Interface 16001 / client 1.60.1.71139 and Lua 5.1-compatible code. Release
+anchor: [v1.0.0](https://github.com/SeanShaffer88/RadarRing/releases/tag/v1.0.0).
+RadarRing's original code/art is MIT, copyright 2026 Malikor; its
+[provenance notes](https://github.com/SeanShaffer88/RadarRing/blob/4e2897f1c4f5584e33aef08bd669f0d88d658ab1/docs/PROVENANCE.md)
+distinguish original content from references to installed game assets.
+No runtime source/assets, private images, SavedVariables or roster identities
+were imported. No library-wide or Blizzard-source license is inferred.
+
+Primary traceability retained by that project includes the pinned Forever
+[region geometry contracts](https://github.com/Gethe/wow-ui-source/blob/d9c22e32cb240afb82bb2ecefbb78ef935333f59/Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleScriptRegionAPIDocumentation.lua)
+and [unit/identity contracts](https://github.com/Gethe/wow-ui-source/blob/d9c22e32cb240afb82bb2ecefbb78ef935333f59/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitDocumentation.lua).
+Its 2026-11-28 API audit also read Forever
+[raid markers](https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/RaidMarkersDocumentation.lua),
+[native profiler results](https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnProfilerDocumentation.lua)
+and [native font objects](https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleFontAPIDocumentation.lua).
+The latter branch links are reference pointers, not immutable API captures;
+reverify them for a later client. No API implementation was copied.
+
+Evidence limits: initial native solo/synthetic UI smoke does not establish real
+grouped restrictions, combat/taint, full accessibility or Alpha 7 performance.
+The recorded synthetic native benchmark comparison established no CPU or
+allocation improvement. Offline replay/argument checks establish their supplied
+contracts, not live raid behavior.
+
 This repo was built from a resource list supplied on 2026-11-17. The
 list is preserved here in full, entry by entry, with the verification
 status of each item checked against its live source the same day.

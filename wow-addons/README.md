@@ -116,6 +116,7 @@ needs a server, an account, or this repository's website.
 | [12-patterns-cookbook.md](docs/12-patterns-cookbook.md) | The recurring code shapes: namespace, event frame, SavedVariables defaults merge, slash commands, throttled OnUpdate, frame-sliced work, the localization table |
 | [13-performance-and-memory.md](docs/13-performance-and-memory.md) | The frame budget, events over polling, bucket events, measuring memory/CPU, SavedVariables hygiene |
 | [14-localization.md](docs/14-localization.md) | The L-table pattern, AceLocale-3.0, locale file layout, rules that keep translations working |
+| [15-radar-hud-patterns.md](docs/15-radar-hud-patterns.md) | Forever radar HUD recipes: facing/bearing geometry, scaling and native sizing, pooled composite icons, readable identity, inert sharing, Undo, profiling and replay limits |
 | [SOURCES.md](SOURCES.md) | The original resource list this repo was built from, entry by entry, with verification status and corrections |
 
 ## Working material
