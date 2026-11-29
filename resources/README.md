@@ -2,6 +2,8 @@
 
 Original versioned documentation and recipes live in docs/v1 and recipes/v1. Search them with Get-DevReference.ps1 -Resources -Query <literal text> -Json. The original six-reference search remains the default without -Resources.
 
+[Zen portable profile contract](docs/v1/zen-portable-profile-contract.md) records the verified Zen 1.24.3b Windows CLI, lock/compatibility boundaries, extraction provenance and unperformed portability checks; original operational notes, not a code dependency.
+
 fixtures/v1 contains inert original known-good/broken inputs and fixtures.json expected results. Recreate into a new directory with resources/New-RegressionFixture.ps1 -Destination <new-directory>. Header-only DLLs must never be executed; metadata-only APKs are not installable. Source/provenance/hashes are retained.
 
 cache/catalog.json is a demonstrable offline cache record for an original fixture. Verify with resources/Test-CacheCatalog.ps1 -CatalogPath resources/cache/catalog.json -Json. No downloader or automatic update exists. Metadata does not certify licensing or security.
