@@ -98,3 +98,13 @@ compiles typed code, validates JSON Schema fixtures and checks real test-runner
 failures using the saved runtimes. Exact execution evidence is separate from
 passive archive verification. Private SDKs, arbitrary dependencies and other
 platform compiler packages remain explicit gaps.
+
+## PortableApps Plugin Sources
+
+The [plugin source and license guide](acquisitions/PORTABLEAPPS-PLUGIN-SOURCES.md)
+records three reviewed source releases, four original MIT implementations and
+the exact source-qualified backend ZIP selection. The original contracts target
+Windows 10/11 Unicode x86 calls; they do not reproduce every historical plugin
+API. Actual compilation, ABI/runtime behavior, installer lifecycle and elevation
+are separate verification gates. Original input identities are retained; prior
+Git history containing the old PAF inputs was not rewritten.

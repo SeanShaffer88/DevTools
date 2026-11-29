@@ -431,11 +431,16 @@
         "portableapps/README.md",
         "development/samples/README.md",
         "development/starter-assets/README.md",
-        "development/tools/resource_bundle.py"
+        "development/tools/resource_bundle.py",
+        "development/acquisitions/PORTABLEAPPS-PLUGIN-SOURCES.md",
+        "development/acquisitions/portableapps-plugins.json",
+        "development/portableapps-plugins/RUNTIME-API.md"
       ],
-      "status": "available",
+      "status": "partial",
       "gaps": [
-        "Compilation does not verify installation/update/runtime portability."
+        "Only declared Windows 10/11 Unicode x86 plugin contracts are implemented; historical APIs and older Windows targets are not universally supported.",
+        "Source and archive identities have passive verification; actual source builds and ABI/runtime contracts require separate execution receipts.",
+        "Installer execution, upgrade, relocation, live elevation and application runtime portability require separate qualification. Native registry import is not a transaction."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
@@ -448,7 +453,7 @@
       ],
       "license": "Original pack: MIT (development/LICENSE); referenced components retain their terms",
       "provenance": "Original coverage assessment of listed local resources; no third-party content copied",
-      "verification": "Local resources and exact source identities are verified. Selected packed C/C++/Lua consumers, Godot media and headless browser rendering have separate actual evidence; every other runtime/device/accessibility/SDK claim remains explicitly scoped.",
+      "verification": "Exact source grants, original MIT license identity and source-qualified backend derivations are retained. Compilation, zero-network isolation, ABI contracts and live OS behavior have separate actual receipts; source presence alone proves none of them.",
       "replacementNotes": "Keep canonical domain paths; review replacements for deprecated resources"
     },
     {

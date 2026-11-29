@@ -3621,6 +3621,35 @@
       "origin": "Original DevTools content, 2026-11-28",
       "license": "MIT; development/LICENSE",
       "officialSources": []
+    },
+    {
+      "id": "portableapps-plugin-source-closure",
+      "title": "PortableApps Plugin Source And License Decisions",
+      "domains": [
+        "portableapps",
+        "windows",
+        "dependencies"
+      ],
+      "kind": "guide",
+      "path": "development/acquisitions/PORTABLEAPPS-PLUGIN-SOURCES.md",
+      "summary": "Reviewed source releases, original replacement contracts and exact modified backend ZIP membership; source, compilation and runtime evidence remain separate.",
+      "tags": [
+        "offline",
+        "portableapps",
+        "nsis",
+        "plugins",
+        "licensing",
+        "source"
+      ],
+      "status": "original",
+      "verification": "Explicit retained grants and passive archive/member hashes; actual source-build and ABI results require their separate receipts. No complete legacy API or installer lifecycle certification.",
+      "origin": "Original DevTools content, 2026-11-28",
+      "license": "MIT; development/LICENSE. Referenced upstream components retain their own terms.",
+      "officialSources": [
+        "https://nsis.sourceforge.io/UAC_plug-in",
+        "https://nsis.sourceforge.io/ExecDos_plug-in",
+        "https://nsis.sourceforge.io/TaskbarProgress_plug-in"
+      ]
     }
   ]
 }
