@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "7a8752d7f059e29527145b64ffc3c13f41a1b2aabe28bc36d4303671b2e03b7b",
+  "catalogSha256": "d8a007685267811bf185f2106decdbf38e5ba70e4ae9562d5898a9a9585df844",
   "files": [
     {
       "id": "windows-windows-md",
@@ -33,8 +33,8 @@
     {
       "id": "android-games-android-games-md",
       "path": "development/guides/android-games.md",
-      "sizeBytes": 7114,
-      "sha256": "77248ac66a111466d05a22ea6cb0fbf360313358ae02021a8f507a431c161543",
+      "sizeBytes": 7113,
+      "sha256": "c0687b4ab6c06708d9347db2e279c7c88c427eedc8cfb644e24ce983d13f36c9",
       "identityEncoding": "raw-bytes"
     },
     {
