@@ -54,9 +54,12 @@ installed or launched by these scripts.
 ## Runtime Verification Scope
 
 Local Windows verification covers real offline cross-compilation and OCI/ELF
-structure. Linux/container execution remains unverified until the separate
+structure. The restricted Linux rootfs runtime check passed in
+[workflow run 46296224585](https://github.com/SeanShaffer88/DevTools/actions/runs/46296224585/job/141450706183)
+at commit `2fd106ec80b91381354a0b1f0c5241924fb53bff`; the fixture and workflow
+source identities are unchanged. The
 [resource consumer workflow](../../.github/workflows/resource-consumers.yml)
-actually passes. That workflow checks an existing Linux Docker engine, imports
+checks an existing Linux Docker engine, imports
 only the verified owned **rootfs tar** under a unique owned tag, verifies runtime
 restrictions and runs it without network, mounts, privileges or published ports.
 It cleans up only its own container/tag. This proves the rootfs program under
