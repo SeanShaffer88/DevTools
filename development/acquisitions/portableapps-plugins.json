@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Selected plugin source identities, grant decisions and original replacement scopes; actual source-build evidence is separate. Unresolved rows must not be treated as licensed or build-ready.",
+  "target": {
+    "architecture": "x86",
+    "characterEncoding": "Unicode"
+  },
+  "plugins": [
+    {
+      "id": "uac",
+      "name": "UAC",
+      "sourceArtifactId": "plugin-uac-source",
+      "sourceSubdir": "",
+      "upstreamVersion": "0.2.4c",
+      "oldBinarySha256": "c5ab2926c268257122d0342739e73573d7eeda34c861bc7a68a02cbc69bd41af",
+      "exactBundledBinaryMatch": false,
+      "status": "source-upgrade",
+      "sourceFiles": [
+        "uac.cpp",
+        "RunAs.cpp",
+        "util.cpp",
+        "resource.rc"
+      ],
+      "pairedHeaders": [
+        "UAC.nsh"
+      ],
+      "license": "zlib",
+      "scope": "Explicit source-version upgrade with matching include; no claim it is the old bundled binary",
+      "redistributionApproved": true,
+      "licenseEvidence": [
+        "development/acquisitions/notices/plugin-uac-source-grant.json"
+      ]
+    },
+    {
+      "id": "execdos",
+      "name": "execDos",
+      "sourceArtifactId": "plugin-execdos-source",
+      "sourceSubdir": "Contrib/ExecDos",
+      "upstreamVersion": "2011-01-18",
+      "oldBinarySha256": "720be35cd1b4a333264713dc146b4ad024f3a7ad0644c2d8c6fcedd3c30e8a1f",
+      "exactBundledBinaryMatch": true,
+      "matchingArchiveMember": "Unicode/Plugins/execDos.dll",
+      "status": "source-build",
+      "sourceFiles": [
+        "execDos.c"
+      ],
+      "license": "zlib",
+      "buildNotes": "Archive includes NSIS pluginapi.lib; rebuild plugin API from separately saved licensed NSIS source rather than link this prebuilt library.",
+      "redistributionApproved": true,
+      "licenseEvidence": [
+        "development/acquisitions/notices/plugin-execdos-source-grant.json"
+      ]
+    },
+    {
+      "id": "w7tbp",
+      "name": "w7tbp",
+      "sourceArtifactId": "plugin-w7tbp-source",
+      "sourceSubdir": "",
+      "upstreamVersion": "20091109",
+      "oldBinarySha256": "53bb519e3293164947ac7cbd7e612f637d77a7b863e3534ba1a7e39b350d3c00",
+      "exactBundledBinaryMatch": true,
+      "matchingArchiveMember": "w7tbp.dll",
+      "status": "source-build",
+      "sourceFiles": [
+        "w7tbp.cpp"
+      ],
+      "license": "zlib",
+      "redistributionApproved": true,
+      "licenseEvidence": [
+        "development/acquisitions/notices/plugin-w7tbp-source-grant.json"
+      ]
+    },
+    {
+      "id": "moreinfo",
+      "name": "MoreInfo",
+      "sourceArtifactId": null,
+      "upstreamVersion": "Original DevTools implementation",
+      "oldBinarySha256": "227a4fc9408a44faa5eca608a974bd536814f97b8a4d28b4cac479727167b026",
+      "exactBundledBinaryMatch": false,
+      "status": "original-source",
+      "license": "MIT for original implementation only",
+      "originalSource": "moreinfo.c",
+      "redistributionApproved": true,
+      "licenseEvidence": [
+        "development/portableapps-plugins/LICENSE"
+      ],
+      "scope": "Original implementation of declared documented plugin contracts; actual build/runtime receipt required; no upstream binary or unsupported-API equivalence claim."
+    },
+    {
+      "id": "newtextreplace",
+      "name": "newtextreplace",
+      "sourceArtifactId": null,
+      "upstreamVersion": "Original DevTools implementation",
+      "oldBinarySha256": "156b9b583399faf13c4d46b89339fb0f7f38dc847ac2d7872178d8e3998b9734",
+      "exactBundledBinaryMatch": false,
+      "status": "original-source",
+      "originalSource": "textreplace.c",
+      "license": "MIT for original implementation only",
+      "redistributionApproved": true,
+      "licenseEvidence": [
+        "development/portableapps-plugins/LICENSE"
+      ],
+      "scope": "Original implementation of declared documented plugin contracts; actual build/runtime receipt required; no upstream binary or unsupported-API equivalence claim.",
+      "referenceArtifactId": "plugin-textreplace-base-source"
+    },
+    {
+      "id": "registry",
+      "name": "registry",
+      "sourceArtifactId": null,
+      "upstreamVersion": "Original DevTools implementation",
+      "oldBinarySha256": "acb79c55b3b9c460d032a6f3aaf6c642bf8c1d450e23279d091cc0c6ca510973",
+      "exactBundledBinaryMatch": false,
+      "status": "original-source",
+      "originalSource": "registry.c",
+      "license": "MIT for original implementation only",
+      "redistributionApproved": true,
+      "licenseEvidence": [
+        "development/portableapps-plugins/LICENSE"
+      ],
+      "scope": "Original implementation of declared documented plugin contracts; actual build/runtime receipt required; no upstream binary or unsupported-API equivalence claim."
+    },
+    {
+      "id": "newadvsplash",
+      "name": "newadvsplash",
+      "sourceArtifactId": null,
+      "upstreamVersion": "Original DevTools implementation",
+      "oldBinarySha256": "0a70cc4b93d87ecd93e538cfbed7c9a4b8b5c6f1042c6069757bda0d1279ed06",
+      "exactBundledBinaryMatch": false,
+      "status": "original-source",
+      "originalSource": "splash.cpp",
+      "license": "MIT for original implementation only",
+      "redistributionApproved": true,
+      "licenseEvidence": [
+        "development/portableapps-plugins/LICENSE"
+      ],
+      "scope": "Original implementation of declared documented plugin contracts; actual build/runtime receipt required; no upstream binary or unsupported-API equivalence claim."
+    }
+  ],
+  "limits": [
+    "Matching bundled binary hashes identify source release archives; byte-for-byte reproducibility is not implied. UAC explicitly upgrades to paired 0.2.4c source/header.",
+    "All replacement APIs require explicit implemented behavior and tests; no silent no-op compatibility claim.",
+    "No general installer lifecycle, elevation or runtime portability certification."
+  ],
+  "originalLicense": {
+    "path": "development/portableapps-plugins/LICENSE",
+    "sizeBytes": 1069,
+    "sha256": "5e4bd1e3ce27db9a51911ac76e15fda79f29d309153038950c444432f86dc9c2"
+  }
+}

@@ -1,7 +1,7 @@
 # Offline payloads and original substitutes
 
-All 19 acquisition recipes were reviewed. This pack contains **65 selected
-archives, 5,642,839,368 bytes** (about 5.26 GiB), plus retained
+All 19 acquisition recipes were reviewed. This pack contains **69 selected
+archives, 5,635,651,745 bytes** (about 5.25 GiB), plus retained
 licenses, provenance, original test doubles and inert examples. Every recipe is
 explicitly **partial** or **restricted-with-original**; no arbitrary project is
 claimed ready to build offline.
@@ -14,6 +14,9 @@ Stylus, Flutter, .NET SDK, Android NDK samples, vcpkg, Playwright and Lucide.
 Also present are a portable Temurin 21 JDK with exact source/build scripts,
 JetBrains Mono OFL fonts, a modified Flutter SDK without MinGit, and a modified
 browser reference without uBO with corresponding source and component notices.
+The PortableApps backend ZIPs now exclude unqualified plugins and compiled GUI
+wrappers. [Plugin sources and original implementations](PORTABLEAPPS-PLUGIN-SOURCES.md)
+record explicit source grants, original replacements and exact derivations.
 
 Read `inventory.json` for exact revisions, URLs, whole/part hashes, sizes,
 publisher-checksum comparisons and retained license paths. Read `recipes/` for

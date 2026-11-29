@@ -5594,16 +5594,16 @@
       "recipe": "portableapps",
       "url": "https://downloads.sourceforge.net/portableapps/PortableApps.comInstaller_3.9.24.paf.exe",
       "license": "GPL and component-specific terms retained; no blanket relicensing",
-      "version": "3.9.24",
-      "format": "pe",
-      "filename": "PortableApps.comInstaller_3.9.24.paf.exe",
-      "sizeBytes": 6442672,
-      "sha256": "7ef6e2758cb578843d767fb5fafdbde8bf872b84f0acd6e64f18afbb05c04f00",
+      "version": "3.9.24-devtools-source-qualified",
+      "format": "zip",
+      "filename": "PortableApps.comInstaller_3.9.24.paf-DevTools-source-qualified.zip",
+      "sizeBytes": 2262785,
+      "sha256": "fb9c18be08c36c9a998ed2999e511b22f6004a8323a18b1c38cb77f9c2478899",
       "pieces": [
         {
-          "path": "payloads/portableapps-installer/PortableApps.comInstaller_3.9.24.paf.exe",
-          "sizeBytes": 6442672,
-          "sha256": "7ef6e2758cb578843d767fb5fafdbde8bf872b84f0acd6e64f18afbb05c04f00"
+          "path": "payloads/portableapps-installer/PortableApps.comInstaller_3.9.24.paf-DevTools-source-qualified.zip",
+          "sizeBytes": 2262785,
+          "sha256": "fb9c18be08c36c9a998ed2999e511b22f6004a8323a18b1c38cb77f9c2478899"
         }
       ],
       "licenseFiles": [
@@ -5617,19 +5617,22 @@
           "path": "notices/portableapps-installer-2-License.txt",
           "sizeBytes": 6031,
           "sha256": "519ac0a4bded9c18ea02e0afb71f663d8c47373bd9facd3ac96a79f51d77765d",
-          "archiveMember": "App/7zip/License.txt"
+          "originalArchiveMember": "App/7zip/License.txt",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/portableapps-installer-3-License.txt",
           "sizeBytes": 5188,
           "sha256": "39d2187b942cc88818dd959e53c6b7dddd152097a42061467c4d56050168d646",
-          "archiveMember": "App/7zipLight/License.txt"
+          "originalArchiveMember": "App/7zipLight/License.txt",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/portableapps-installer-4-license.txt",
           "sizeBytes": 1857,
           "sha256": "d49c3efa00f949bf0fa1ebceb56ae7355f9a44eff54ecd8e0d68b40c85131fff",
-          "archiveMember": "App/InnoExtract/license.txt"
+          "originalArchiveMember": "App/InnoExtract/license.txt",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/portableapps-installer-5-COPYING",
@@ -5659,43 +5662,50 @@
           "path": "notices/portableapps-installer-9-LICENSE.brotli.md",
           "sizeBytes": 1084,
           "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
-          "archiveMember": "App/nsis/Docs/NScurl/LICENSE.brotli.md"
+          "originalArchiveMember": "App/nsis/Docs/NScurl/LICENSE.brotli.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/portableapps-installer-10-LICENSE.curl.md",
           "sizeBytes": 3985,
           "sha256": "fe53111d55b3825f9e92c8b122c572032bf6384695d84097431782568a0416b4",
-          "archiveMember": "App/nsis/Docs/NScurl/LICENSE.curl.md"
+          "originalArchiveMember": "App/nsis/Docs/NScurl/LICENSE.curl.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/portableapps-installer-11-LICENSE.md",
           "sizeBytes": 1540,
           "sha256": "462b42a24fa6417eaa9dff47c337296beff012e1099e1e4e28cd83577984d8ac",
-          "archiveMember": "App/nsis/Docs/NScurl/LICENSE.md"
+          "originalArchiveMember": "App/nsis/Docs/NScurl/LICENSE.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/portableapps-installer-12-LICENSE.nghttp2.md",
           "sizeBytes": 1156,
           "sha256": "6b94f3abc1aabd0c72a7c7d92a77f79dda7c8a0cb3df839a97890b4116a2de2a",
-          "archiveMember": "App/nsis/Docs/NScurl/LICENSE.nghttp2.md"
+          "originalArchiveMember": "App/nsis/Docs/NScurl/LICENSE.nghttp2.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/portableapps-installer-13-LICENSE.openssl.md",
           "sizeBytes": 10175,
           "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
-          "archiveMember": "App/nsis/Docs/NScurl/LICENSE.openssl.md"
+          "originalArchiveMember": "App/nsis/Docs/NScurl/LICENSE.openssl.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/portableapps-installer-14-LICENSE.zlib.md",
           "sizeBytes": 1002,
           "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243",
-          "archiveMember": "App/nsis/Docs/NScurl/LICENSE.zlib.md"
+          "originalArchiveMember": "App/nsis/Docs/NScurl/LICENSE.zlib.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/portableapps-installer-15-LICENSE.zstd.md",
           "sizeBytes": 20086,
           "sha256": "434dca949c6da7c500413aef694539fe37f867dd1a94d83d4ed1d260194e2660",
-          "archiveMember": "App/nsis/Docs/NScurl/LICENSE.zstd.md"
+          "originalArchiveMember": "App/nsis/Docs/NScurl/LICENSE.zstd.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/portableapps-installer-16-License.txt",
@@ -5707,30 +5717,39 @@
           "path": "notices/portableapps-installer-17-LICENSE.txt",
           "sizeBytes": 1131,
           "sha256": "281b3a39230a705a4147604df1035a3149eb3fb390a4c4136db33f412b4ee5c0",
-          "archiveMember": "App/nsis/Docs/nsisfilecheck/LICENSE.txt"
+          "originalArchiveMember": "App/nsis/Docs/nsisfilecheck/LICENSE.txt",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         }
       ],
-      "publisherChecksumVerified": true,
-      "distributionNotes": "Exact official PAF archive; installer is never executed to prepare the tools. Bundled source and licenses retained; separate NSIS sources accompany compiler versions. InnoExtract remains an unmodified separately licensed build tool, not embedded in samples.",
-      "source": null,
-      "expected": "7ef6e2758cb578843d767fb5fafdbde8bf872b84f0acd6e64f18afbb05c04f00",
-      "algorithm": "sha256"
+      "publisherChecksumVerified": false,
+      "distributionNotes": "Independently modified source-qualified backend ZIP, not the official PAF. Generator/Wizard/portable wrapper executables, bootstrap DLLs and unqualified/unused third-party plugins and headers are excluded. Exact input record, retained/excluded member hashes and reasons are in derivations/portableapps-installer.json. Original replacement plugins are built separately. No official package/signature/endorsement or general lifecycle qualification.",
+      "source": "https://downloads.sourceforge.net/portableapps/PortableApps.comInstaller_3.9.24.paf.exe",
+      "expected": null,
+      "algorithm": "sha256",
+      "derivation": "derivations/portableapps-installer.json",
+      "originalPublisherInput": {
+        "url": "https://downloads.sourceforge.net/portableapps/PortableApps.comInstaller_3.9.24.paf.exe",
+        "filename": "PortableApps.comInstaller_3.9.24.paf.exe",
+        "sizeBytes": 6442672,
+        "sha256": "7ef6e2758cb578843d767fb5fafdbde8bf872b84f0acd6e64f18afbb05c04f00",
+        "publisherChecksumVerified": true
+      }
     },
     {
       "id": "portableapps-launcher",
       "recipe": "portableapps",
       "url": "https://downloads.sourceforge.net/portableapps/PortableApps.comLauncher_2.2.9.paf.exe",
       "license": "GPL and component-specific terms retained; no blanket relicensing",
-      "version": "2.2.9",
-      "format": "pe",
-      "filename": "PortableApps.comLauncher_2.2.9.paf.exe",
-      "sizeBytes": 2761896,
-      "sha256": "7bc93e47b885d5e953fa2082a2e65169ae98128026ac4d747f774a23bd01345b",
+      "version": "2.2.9-devtools-source-qualified",
+      "format": "zip",
+      "filename": "PortableApps.comLauncher_2.2.9.paf-DevTools-source-qualified.zip",
+      "sizeBytes": 2660481,
+      "sha256": "11873403a0d6dddbe2bc56815774242e61998cb7db0ff98026295d35fd4630b2",
       "pieces": [
         {
-          "path": "payloads/portableapps-launcher/PortableApps.comLauncher_2.2.9.paf.exe",
-          "sizeBytes": 2761896,
-          "sha256": "7bc93e47b885d5e953fa2082a2e65169ae98128026ac4d747f774a23bd01345b"
+          "path": "payloads/portableapps-launcher/PortableApps.comLauncher_2.2.9.paf-DevTools-source-qualified.zip",
+          "sizeBytes": 2660481,
+          "sha256": "11873403a0d6dddbe2bc56815774242e61998cb7db0ff98026295d35fd4630b2"
         }
       ],
       "licenseFiles": [
@@ -5771,27 +5790,35 @@
           "archiveMember": "App/NSIS/Docs/NSISdl/License.txt"
         }
       ],
-      "publisherChecksumVerified": true,
-      "distributionNotes": "Exact official PAF archive; installer is never executed to prepare the tools. Bundled source and licenses retained; separate NSIS sources accompany compiler versions. InnoExtract remains an unmodified separately licensed build tool, not embedded in samples.",
-      "source": null,
-      "expected": "7bc93e47b885d5e953fa2082a2e65169ae98128026ac4d747f774a23bd01345b",
-      "algorithm": "sha256"
+      "publisherChecksumVerified": false,
+      "distributionNotes": "Independently modified source-qualified backend ZIP, not the official PAF. Generator/Wizard/portable wrapper executables, bootstrap DLLs and unqualified/unused third-party plugins and headers are excluded. Exact input record, retained/excluded member hashes and reasons are in derivations/portableapps-launcher.json. Original replacement plugins are built separately. No official package/signature/endorsement or general lifecycle qualification.",
+      "source": "https://downloads.sourceforge.net/portableapps/PortableApps.comLauncher_2.2.9.paf.exe",
+      "expected": null,
+      "algorithm": "sha256",
+      "derivation": "derivations/portableapps-launcher.json",
+      "originalPublisherInput": {
+        "url": "https://downloads.sourceforge.net/portableapps/PortableApps.comLauncher_2.2.9.paf.exe",
+        "filename": "PortableApps.comLauncher_2.2.9.paf.exe",
+        "sizeBytes": 2761896,
+        "sha256": "7bc93e47b885d5e953fa2082a2e65169ae98128026ac4d747f774a23bd01345b",
+        "publisherChecksumVerified": true
+      }
     },
     {
       "id": "nsis-portable",
       "recipe": "portableapps",
       "url": "https://downloads.sourceforge.net/portableapps/NSISPortable_3.13_English.paf.exe",
       "license": "GPL and component-specific terms retained; no blanket relicensing",
-      "version": "3.13",
-      "format": "pe",
-      "filename": "NSISPortable_3.13_English.paf.exe",
-      "sizeBytes": 5118920,
-      "sha256": "cb17f1f8c0c2ed7ddda4307e95661bb753a519f3eee40e8e41312b8bb731fbdc",
+      "version": "3.13-devtools-source-qualified",
+      "format": "zip",
+      "filename": "NSISPortable_3.13_English.paf-DevTools-source-qualified.zip",
+      "sizeBytes": 2085129,
+      "sha256": "4f9a5b07ef62f38f7d702a3db14446de35a4fe8a1ab58196fb7328b1aed474ac",
       "pieces": [
         {
-          "path": "payloads/nsis-portable/NSISPortable_3.13_English.paf.exe",
-          "sizeBytes": 5118920,
-          "sha256": "cb17f1f8c0c2ed7ddda4307e95661bb753a519f3eee40e8e41312b8bb731fbdc"
+          "path": "payloads/nsis-portable/NSISPortable_3.13_English.paf-DevTools-source-qualified.zip",
+          "sizeBytes": 2085129,
+          "sha256": "4f9a5b07ef62f38f7d702a3db14446de35a4fe8a1ab58196fb7328b1aed474ac"
         }
       ],
       "licenseFiles": [
@@ -5829,43 +5856,50 @@
           "path": "notices/nsis-portable-6-LICENSE.brotli.md",
           "sizeBytes": 1084,
           "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
-          "archiveMember": "App/NSIS/Docs/NScurl/LICENSE.brotli.md"
+          "originalArchiveMember": "App/NSIS/Docs/NScurl/LICENSE.brotli.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/nsis-portable-7-LICENSE.curl.md",
           "sizeBytes": 3985,
           "sha256": "fe53111d55b3825f9e92c8b122c572032bf6384695d84097431782568a0416b4",
-          "archiveMember": "App/NSIS/Docs/NScurl/LICENSE.curl.md"
+          "originalArchiveMember": "App/NSIS/Docs/NScurl/LICENSE.curl.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/nsis-portable-8-LICENSE.md",
           "sizeBytes": 1540,
           "sha256": "462b42a24fa6417eaa9dff47c337296beff012e1099e1e4e28cd83577984d8ac",
-          "archiveMember": "App/NSIS/Docs/NScurl/LICENSE.md"
+          "originalArchiveMember": "App/NSIS/Docs/NScurl/LICENSE.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/nsis-portable-9-LICENSE.nghttp2.md",
           "sizeBytes": 1156,
           "sha256": "6b94f3abc1aabd0c72a7c7d92a77f79dda7c8a0cb3df839a97890b4116a2de2a",
-          "archiveMember": "App/NSIS/Docs/NScurl/LICENSE.nghttp2.md"
+          "originalArchiveMember": "App/NSIS/Docs/NScurl/LICENSE.nghttp2.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/nsis-portable-10-LICENSE.openssl.md",
           "sizeBytes": 10175,
           "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
-          "archiveMember": "App/NSIS/Docs/NScurl/LICENSE.openssl.md"
+          "originalArchiveMember": "App/NSIS/Docs/NScurl/LICENSE.openssl.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/nsis-portable-11-LICENSE.zlib.md",
           "sizeBytes": 1002,
           "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243",
-          "archiveMember": "App/NSIS/Docs/NScurl/LICENSE.zlib.md"
+          "originalArchiveMember": "App/NSIS/Docs/NScurl/LICENSE.zlib.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/nsis-portable-12-LICENSE.zstd.md",
           "sizeBytes": 20086,
           "sha256": "434dca949c6da7c500413aef694539fe37f867dd1a94d83d4ed1d260194e2660",
-          "archiveMember": "App/NSIS/Docs/NScurl/LICENSE.zstd.md"
+          "originalArchiveMember": "App/NSIS/Docs/NScurl/LICENSE.zstd.md",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         },
         {
           "path": "notices/nsis-portable-13-License.txt",
@@ -5877,14 +5911,23 @@
           "path": "notices/nsis-portable-14-LICENSE.txt",
           "sizeBytes": 1131,
           "sha256": "281b3a39230a705a4147604df1035a3149eb3fb390a4c4136db33f412b4ee5c0",
-          "archiveMember": "App/NSIS/Docs/nsisfilecheck/LICENSE.txt"
+          "originalArchiveMember": "App/NSIS/Docs/nsisfilecheck/LICENSE.txt",
+          "scope": "Original input notice retained; associated auxiliary component is excluded from the modified backend ZIP."
         }
       ],
-      "publisherChecksumVerified": true,
-      "distributionNotes": "Exact official PAF archive; installer is never executed to prepare the tools. Bundled source and licenses retained; separate NSIS sources accompany compiler versions. InnoExtract remains an unmodified separately licensed build tool, not embedded in samples.",
-      "source": null,
-      "expected": "cb17f1f8c0c2ed7ddda4307e95661bb753a519f3eee40e8e41312b8bb731fbdc",
-      "algorithm": "sha256"
+      "publisherChecksumVerified": false,
+      "distributionNotes": "Independently modified source-qualified backend ZIP, not the official PAF. Generator/Wizard/portable wrapper executables, bootstrap DLLs and unqualified/unused third-party plugins and headers are excluded. Exact input record, retained/excluded member hashes and reasons are in derivations/nsis-portable.json. Original replacement plugins are built separately. No official package/signature/endorsement or general lifecycle qualification.",
+      "source": "https://downloads.sourceforge.net/portableapps/NSISPortable_3.13_English.paf.exe",
+      "expected": null,
+      "algorithm": "sha256",
+      "derivation": "derivations/nsis-portable.json",
+      "originalPublisherInput": {
+        "url": "https://downloads.sourceforge.net/portableapps/NSISPortable_3.13_English.paf.exe",
+        "filename": "NSISPortable_3.13_English.paf.exe",
+        "sizeBytes": 5118920,
+        "sha256": "cb17f1f8c0c2ed7ddda4307e95661bb753a519f3eee40e8e41312b8bb731fbdc",
+        "publisherChecksumVerified": true
+      }
     },
     {
       "id": "nsis-source",
@@ -7132,6 +7175,159 @@
       "publisherChecksumVerified": true,
       "verificationScope": "Exact publisher SHA256 or npm SHA512 integrity checked when published. Local SHA256 and inert archive inspection retained. Execution is a separate consumer gate.",
       "sourceCompleteness": "Full selected archive; no implicit upstream build/dev dependencies, submodules or external objects."
+    },
+    {
+      "id": "plugin-uac-source",
+      "recipe": "portableapps",
+      "url": "https://nsis.sourceforge.io/mediawiki/images/8/8f/UAC.zip",
+      "license": "zlib; selected author/publisher grant and retained full terms",
+      "expected": null,
+      "algorithm": "sha256",
+      "version": "0.2.4c",
+      "format": "zip",
+      "distributionNotes": "Unmodified source release with bundled examples and binaries retained; source builds are recorded separately. No upstream independent checksum was published. Selected redistribution grant evidence accompanies full terms.",
+      "source": "https://nsis.sourceforge.io/mediawiki/images/8/8f/UAC.zip",
+      "filename": "UAC-0.2.4c.zip",
+      "sizeBytes": 52034,
+      "sha256": "20e3192af5598568887c16d88de59a52c2ce4a26e42c5fb8bee8105dcbbd1760",
+      "pieces": [
+        {
+          "path": "payloads/plugin-uac-source/UAC-0.2.4c.zip",
+          "sizeBytes": 52034,
+          "sha256": "20e3192af5598568887c16d88de59a52c2ce4a26e42c5fb8bee8105dcbbd1760"
+        }
+      ],
+      "licenseFiles": [
+        {
+          "path": "notices/plugin-uac-source-LICENSE.txt",
+          "sizeBytes": 956,
+          "sha256": "997fd014643f27a2f240faf9b9b54a98371775c63eb38134829154794f7326fa",
+          "archiveMember": "License.txt"
+        },
+        {
+          "path": "notices/plugin-uac-source-grant.json",
+          "sizeBytes": 420,
+          "sha256": "2ae0abbefc3a6df606d53d65ccee45bebbf6d92d6e3d4c293c9f2e9726eca4f9"
+        }
+      ],
+      "capturedUtc": "2026-11-28T23:18:18.875775+00:00",
+      "publisherChecksumVerified": false,
+      "verificationScope": "Local SHA256 and inert ZIP CRC/content inspection; actual execution is a separate build gate.",
+      "sourceCompleteness": "Selected plugin source archive; compiler SDK and NSIS plugin API are separate pinned build inputs."
+    },
+    {
+      "id": "plugin-execdos-source",
+      "recipe": "portableapps",
+      "url": "https://downloads.sourceforge.net/project/portableapps/Source/NSIS/Plugins/ExecDos-2011-01-18.zip",
+      "license": "zlib; selected author/publisher grant and retained full terms",
+      "expected": null,
+      "algorithm": "sha256",
+      "version": "2011-01-18",
+      "format": "zip",
+      "distributionNotes": "Unmodified source release with bundled examples and binaries retained; source builds are recorded separately. No upstream independent checksum was published. Selected redistribution grant evidence accompanies full terms.",
+      "source": "https://downloads.sourceforge.net/project/portableapps/Source/NSIS/Plugins/ExecDos-2011-01-18.zip",
+      "filename": "ExecDos-2011-01-18.zip",
+      "sizeBytes": 37464,
+      "sha256": "322a9ad615a9a4c7d55645a2a8020aaf4ba70ca434aef0cc1364beacd7b167cb",
+      "pieces": [
+        {
+          "path": "payloads/plugin-execdos-source/ExecDos-2011-01-18.zip",
+          "sizeBytes": 37464,
+          "sha256": "322a9ad615a9a4c7d55645a2a8020aaf4ba70ca434aef0cc1364beacd7b167cb"
+        }
+      ],
+      "licenseFiles": [
+        {
+          "path": "notices/plugin-execdos-source-LICENSE.txt",
+          "sizeBytes": 31266,
+          "sha256": "c6e5bea15cd9a69679aee37e722c276038dc410c8b02f1b5dd2be30afcf1d690"
+        },
+        {
+          "path": "notices/plugin-execdos-source-grant.json",
+          "sizeBytes": 468,
+          "sha256": "fe1303b5d258f7a50c6710fa183d3d1c2137b80d4d97e63338c83f1bd983cfde"
+        }
+      ],
+      "capturedUtc": "2026-11-28T23:18:18.875775+00:00",
+      "publisherChecksumVerified": false,
+      "verificationScope": "Local SHA256 and inert ZIP CRC/content inspection; actual execution is a separate build gate.",
+      "sourceCompleteness": "Selected plugin source archive; compiler SDK and NSIS plugin API are separate pinned build inputs."
+    },
+    {
+      "id": "plugin-w7tbp-source",
+      "recipe": "portableapps",
+      "url": "https://nsis.sourceforge.io/mediawiki/images/6/6f/Win7TaskbarProgress_20091109.zip",
+      "license": "zlib; selected author/publisher grant and retained full terms",
+      "expected": null,
+      "algorithm": "sha256",
+      "version": "20091109",
+      "format": "zip",
+      "distributionNotes": "Unmodified source release with bundled examples and binaries retained; source builds are recorded separately. No upstream independent checksum was published. Selected redistribution grant evidence accompanies full terms.",
+      "source": "https://nsis.sourceforge.io/mediawiki/images/6/6f/Win7TaskbarProgress_20091109.zip",
+      "filename": "Win7TaskbarProgress_20091109.zip",
+      "sizeBytes": 3744,
+      "sha256": "778dbb2ae4fd3b1e9ee9af68af9711993d32fa88aae70624b4c68b14f02be1d8",
+      "pieces": [
+        {
+          "path": "payloads/plugin-w7tbp-source/Win7TaskbarProgress_20091109.zip",
+          "sizeBytes": 3744,
+          "sha256": "778dbb2ae4fd3b1e9ee9af68af9711993d32fa88aae70624b4c68b14f02be1d8"
+        }
+      ],
+      "licenseFiles": [
+        {
+          "path": "notices/plugin-w7tbp-source-LICENSE.txt",
+          "sizeBytes": 31266,
+          "sha256": "c6e5bea15cd9a69679aee37e722c276038dc410c8b02f1b5dd2be30afcf1d690"
+        },
+        {
+          "path": "notices/plugin-w7tbp-source-grant.json",
+          "sizeBytes": 439,
+          "sha256": "c44a14669ebceeffa6e0cbac56db7f493ca3d1f46f22c8a8c431c37029a6fc72"
+        }
+      ],
+      "capturedUtc": "2026-11-28T23:18:18.875775+00:00",
+      "publisherChecksumVerified": false,
+      "verificationScope": "Local SHA256 and inert ZIP CRC/content inspection; actual execution is a separate build gate.",
+      "sourceCompleteness": "Selected plugin source archive; compiler SDK and NSIS plugin API are separate pinned build inputs."
+    },
+    {
+      "id": "plugin-textreplace-base-source",
+      "recipe": "portableapps",
+      "url": "https://nsis.sourceforge.io/mediawiki/images/e/eb/Textreplace.zip",
+      "license": "zlib; selected author/publisher grant and retained full terms",
+      "expected": null,
+      "algorithm": "sha256",
+      "version": "1.5",
+      "format": "zip",
+      "distributionNotes": "Unmodified source release with bundled examples and binaries retained; source builds are recorded separately. No upstream independent checksum was published. Selected redistribution grant evidence accompanies full terms.",
+      "source": "https://nsis.sourceforge.io/mediawiki/images/e/eb/Textreplace.zip",
+      "filename": "TextReplace-1.5.zip",
+      "sizeBytes": 34228,
+      "sha256": "6462c0c22e87e7c81dd9076d40acc74c515243a56f10f4f8fe720f7099db3ba2",
+      "pieces": [
+        {
+          "path": "payloads/plugin-textreplace-base-source/TextReplace-1.5.zip",
+          "sizeBytes": 34228,
+          "sha256": "6462c0c22e87e7c81dd9076d40acc74c515243a56f10f4f8fe720f7099db3ba2"
+        }
+      ],
+      "licenseFiles": [
+        {
+          "path": "notices/plugin-textreplace-base-source-LICENSE.txt",
+          "sizeBytes": 31266,
+          "sha256": "c6e5bea15cd9a69679aee37e722c276038dc410c8b02f1b5dd2be30afcf1d690"
+        },
+        {
+          "path": "notices/plugin-textreplace-base-source-grant.json",
+          "sizeBytes": 438,
+          "sha256": "59ca69c8244675d932ff7840b210955cf2934cc02bb616d606a033eeeb0d83fd"
+        }
+      ],
+      "capturedUtc": "2026-11-28T23:18:18.875775+00:00",
+      "publisherChecksumVerified": false,
+      "verificationScope": "Local SHA256 and inert ZIP CRC/content inspection; actual execution is a separate build gate.",
+      "sourceCompleteness": "Selected plugin source archive; compiler SDK and NSIS plugin API are separate pinned build inputs."
     }
   ],
   "recipes": [
@@ -7365,11 +7561,15 @@
         "nsis-compatible-win-x86",
         "scons-bootstrap-wheel",
         "scons-bootstrap-source",
-        "zlib-bootstrap-source"
+        "zlib-bootstrap-source",
+        "plugin-uac-source",
+        "plugin-execdos-source",
+        "plugin-w7tbp-source",
+        "plugin-textreplace-base-source"
       ],
       "report": "recipes/portableapps.md",
       "originalSubstitute": null,
-      "remaining": "Tools and matching source are saved. The original sample verifies real PAL/PAF compilation; installation, upgrade, relocation and runtime footprint require separate isolated testing."
+      "remaining": "Selected plugin contracts use reviewed source releases or original MIT implementations with separate build/runtime receipts. General historical plugin API coverage, live elevation, installer upgrades, drive relocation and runtime footprint require specific qualification."
     }
   ],
   "supportFiles": [
@@ -7595,8 +7795,8 @@
     },
     {
       "path": "recipes/portableapps.md",
-      "sizeBytes": 2132,
-      "sha256": "4ff922ac7e294b413d8c9513911c77f3115fa580b55ea3923e18ba87a3d89c68"
+      "sizeBytes": 2468,
+      "sha256": "188805184cc0a40e859bafb44579e8f4fc798086d31c6cf460eab1641b3df9b2"
     },
     {
       "path": "recipes/python-wheels.md",
@@ -7852,8 +8052,38 @@
       "sha256": "44fc956199f78803edfd46ffa1a80564e7febbc399ddde042326935dfbd343f3",
       "url": "https://registry.npmjs.org/@typescript/typescript-sunos-x64/7.0.2",
       "scope": "Registry metadata only; foreign-platform native binary excluded."
+    },
+    {
+      "path": "portableapps-plugins.json",
+      "sizeBytes": 6068,
+      "sha256": "cddfbdec2122520fb1a54801a056365cfe6724d9c1ced4c8b90188cd1ecae1af"
+    },
+    {
+      "path": "derivations/portableapps-launcher.json",
+      "sizeBytes": 274813,
+      "sha256": "922a56986d3c31f54b5132b003265e38d79ca778478b273e706e4f19171989ff"
+    },
+    {
+      "path": "derivations/portableapps-installer.json",
+      "sizeBytes": 270012,
+      "sha256": "5796144547e17def44fccfa29aac8cd272435c4626a188c5807ad56bd19c3208"
+    },
+    {
+      "path": "derivations/nsis-portable.json",
+      "sizeBytes": 232009,
+      "sha256": "f3826d398d9fe220bd17c89f71cd1f104b778a0c4c4c5f3be17cf7cdad081f86"
+    },
+    {
+      "path": "PORTABLEAPPS-PLUGIN-SOURCES.md",
+      "sizeBytes": 5941,
+      "sha256": "2e0de49dc62178e923a4c0379dd0d9400ecd23ef2ec4df29f61ea07f627b0549"
+    },
+    {
+      "path": "derive_portableapps.py",
+      "sizeBytes": 9853,
+      "sha256": "6b26589afe9e4bb520fe837193853647a81c2e73635d002079489b3f4715c40e"
     }
   ],
   "publication": "Exact archives at most95MiB; larger archives contiguous48MiB chunks with whole identity and deterministic reconstruction. No LFS pointers or vendor installers executed.",
-  "modifiedDistributions": "FlutterwithoutMinGit and browserwithoutentireuBO are explicitlymodified archives. Publisherchecksums applyonlytooriginalinput, notderivedoutput; outputbytes/memberprovenance separatelyrecorded."
+  "modifiedDistributions": "Flutter without MinGit, browser without entire uBO, and three source-qualified PortableApps backend ZIPs are explicitly modified archives. Publisher checksums apply only to original inputs, not derivative outputs; output identities and member provenance are separately recorded."
 }
