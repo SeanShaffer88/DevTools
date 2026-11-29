@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""FieldVerify - on-machine verification runner (stdlib only, Python 3.10+).
+"""FieldVerify — on-machine verification runner (stdlib only, Python 3.10+).
 
 Runs a JSON checklist sequentially, captures evidence, and writes
 results.json + report.md (+ optional .zip bundle).
@@ -9,7 +9,7 @@ Check kinds:
   file_exists  path, optional min_size
   file_contains path, needle, optional case_sensitive (default true)
   env_var      name, optional equals
-  manual       prompt - SKIPPED-MANUAL non-interactively; y/n/skip with --interactive
+  manual       prompt — SKIPPED-MANUAL non-interactively; y/n/skip with --interactive
 """
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ STARTER = [
     {"id": "python-version", "title": "Python runs a command", "kind": "command",
      "argv": ["python", "--version"], "expect_exit": 0, "timeout_sec": 30},
     {"id": "home-exists", "title": "A file exists (edit this path)", "kind": "file_exists",
-     "path": "C:/path/to/some-file.txt", "notes": "Template - replace with a real path."},
+     "path": "C:/path/to/some-file.txt", "notes": "Template — replace with a real path."},
     {"id": "confirm-visual", "title": "Visually confirm something", "kind": "manual",
      "prompt": "Open the app and confirm the main window renders correctly. Pass?"},
 ]
@@ -184,7 +184,7 @@ def render_report(payload: dict) -> str:
         lines.append(f"| {i} | {r['status']} | {title} (`{r['id']}`) | {r['duration_sec']}s | {detail} |")
     lines += ["", "## Detail", ""]
     for r in payload["results"]:
-        lines += [f"### {r['status']} - {r['title']} (`{r['id']}`, {r['kind']})", "",
+        lines += [f"### {r['status']} — {r['title']} (`{r['id']}`, {r['kind']})", "",
                   f"- Duration: {r['duration_sec']}s", f"- Detail: {r['detail']}"]
         if r.get("exit_code") is not None:
             lines.append(f"- Exit code: {r['exit_code']}")
@@ -210,7 +210,7 @@ def run_checklist(checklist_path: Path, out_dir: Path, interactive: bool = False
         r = run_check(check, interactive=interactive, log_dir=log_dir)
         results.append(r)
         pct = round(i * 100 / total) if total else 100
-        print(f"[{i}/{total}] {r['status']} {r['title']} ({r['duration_sec']}s) - {pct}%", file=progress, flush=True)
+        print(f"[{i}/{total}] {r['status']} {r['title']} ({r['duration_sec']}s) — {pct}%", file=progress, flush=True)
     counts = {"PASS": sum(1 for r in results if r["status"] == "PASS"),
               "FAIL": sum(1 for r in results if r["status"] == "FAIL"),
               "SKIPPED-MANUAL": sum(1 for r in results if r["status"] == "SKIPPED-MANUAL"),
@@ -247,7 +247,7 @@ def main(argv=None) -> int:
     v = sub.add_parser("inspect", help="Read checklist outlines without performing any check")
     v.add_argument("checklist")
     r.add_argument("--zip", action="store_true", help="Also write a .zip bundle beside --out")
-    r.add_argument("--include-hostname", action="store_true", help="Include this computer's hostname in the local report")
+    r.add_argument("--include-hostname", action="store_true", help="Include this computer’s hostname in the local report")
     i = sub.add_parser("init", help="Write a starter checklist")
     i.add_argument("--out", default="fieldverify.json")
     args = ap.parse_args(argv)
@@ -256,7 +256,7 @@ def main(argv=None) -> int:
         if out.exists():
             print(f"refusing to overwrite existing {out}", file=sys.stderr); return 2
         out.write_text(json.dumps({"checks": STARTER}, indent=2) + "\n", encoding="utf-8")
-        print(f"Wrote starter checklist to {out} - edit the paths, then: "
+        print(f"Wrote starter checklist to {out} — edit the paths, then: "
               f"py -3 .\\workflow_tools\\fieldverify\\fieldverify.py run {out}")
         return 0
     try:

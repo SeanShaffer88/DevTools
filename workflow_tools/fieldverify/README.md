@@ -1,6 +1,6 @@
 ## TL;DR
 
-FieldVerify is a standalone, zero-dependency Python runner for verification that can only happen on a real machine. You describe checks in one JSON checklist - commands, files, environment variables, and manual prompts - run it in one sitting, and get back a bundle (`results.json` + `report.md` + logs, optionally zipped) that records exactly what passed, failed, or was skipped, and on what machine.
+FieldVerify is a standalone, zero-dependency Python runner for verification that can only happen on a real machine. You describe checks in one JSON checklist — commands, files, environment variables, and manual prompts — run it in one sitting, and get back a bundle (`results.json` + `report.md` + logs, optionally zipped) that records exactly what passed, failed, or was skipped, and on what machine.
 
 ```powershell
 py -3 .\workflow_tools\fieldverify\fieldverify.py init --out "$env:TEMP\fieldverify.json"  # write a starter checklist
@@ -26,7 +26,7 @@ A checklist is a JSON file: either a top-level list of checks, or an object with
 | `env_var` | `name`, optional `equals` | Variable is set (and equals the value, if given) |
 | `manual` | `prompt` | Operator answers yes (interactive only) |
 
-`manual` checks in non-interactive mode are recorded as `SKIPPED-MANUAL` - never silently passed. With `--interactive` they ask `y/n/skip` on the console.
+`manual` checks in non-interactive mode are recorded as `SKIPPED-MANUAL` — never silently passed. With `--interactive` they ask `y/n/skip` on the console.
 
 ### Full example
 
@@ -66,13 +66,13 @@ A checklist is a JSON file: either a top-level list of checks, or an object with
 
 ## Report and bundle
 
-`run` prints live progress - `[3/12] PASS name (0.4s) - 25%` - runs checks sequentially, and exits `1` if any check fails (`2` for usage / checklist errors). The `--out` directory contains:
+`run` prints live progress — `[3/12] PASS name (0.4s) — 25%` — runs checks sequentially, and exits `1` if any check fails (`2` for usage / checklist errors). The `--out` directory contains:
 
-- `results.json` - machine-readable results: counts, per-check status / detail / duration / captured output, and machine info (platform, Python version, UTC timestamp; hostname only with `--include-hostname`).
-- `report.md` - human-readable summary table (PASS / FAIL / SKIPPED-MANUAL counts) plus per-check detail.
-- `logs/` - full, untruncated stdout/stderr per command check. In `results.json` and `report.md`, captured output is truncated to 8000 characters.
+- `results.json` — machine-readable results: counts, per-check status / detail / duration / captured output, and machine info (platform, Python version, UTC timestamp; hostname only with `--include-hostname`).
+- `report.md` — human-readable summary table (PASS / FAIL / SKIPPED-MANUAL counts) plus per-check detail.
+- `logs/` — full, untruncated stdout/stderr per command check. In `results.json` and `report.md`, captured output is truncated to 8000 characters.
 
-With `--zip`, the out directory is also archived as `<out>.zip` beside it - one file to send back as evidence.
+With `--zip`, the out directory is also archived as `<out>.zip` beside it — one file to send back as evidence.
 
 For local AI, use inspect CHECKLIST to list check IDs, titles and kinds as JSON
 without running any check. Run a reviewed checklist with run CHECKLIST --json
@@ -82,19 +82,19 @@ Check results can contain sensitive local information; review before sharing.
 
 ## Examples
 
-Three real checklists are in `examples/` - all use obvious template paths (`C:/path/to/...`) that you must edit before running:
+Three real checklists are in `examples/` — all use obvious template paths (`C:/path/to/...`) that you must edit before running:
 
-- `examples/winrecovery-smoke.json` - `winrecovery.dll` exists, then run the PowerShell smoke test expecting exit 0.
-- `examples/modernflyouts-install.json` - the signing `.cer` and `.msixbundle` exist, plus a manual check for the certificate-trust / install prompts.
-- `examples/safereturn-basics.json` - build exists, `SystemDrive` is set, plus a manual restore-drill prompt.
+- `examples/winrecovery-smoke.json` — `winrecovery.dll` exists, then run the PowerShell smoke test expecting exit 0.
+- `examples/modernflyouts-install.json` — the signing `.cer` and `.msixbundle` exist, plus a manual check for the certificate-trust / install prompts.
+- `examples/safereturn-basics.json` — build exists, `SystemDrive` is set, plus a manual restore-drill prompt.
 
 ## Security and limitations
 
-- **FieldVerify runs whatever the checklist says.** Command checks execute arbitrary programs with your privileges. Review every checklist - especially one someone sent you - before running it, exactly as you would a script.
+- **FieldVerify runs whatever the checklist says.** Command checks execute arbitrary programs with your privileges. Review every checklist — especially one someone sent you — before running it, exactly as you would a script.
 - Sample Windows paths are templates, not real locations; the examples will fail (by design) until you point them at real files.
 - Manual checks depend on the operator's answer; a bundle proves a check was answered, not that the underlying observation was correct.
 - Output truncation (8000 characters) applies to the report files only; full command output is preserved in `logs/`.
-- FieldVerify does not elevate, install anything, or change system state itself - any change comes from the commands in your checklist.
+- FieldVerify does not elevate, install anything, or change system state itself — any change comes from the commands in your checklist.
 - Hostname is omitted by default; pass `--include-hostname` only when you want it in the report. Environment-variable check values are never written to report details. Command output logs may still contain sensitive text; inspect bundles before sharing.
 
 ## Development
@@ -103,4 +103,4 @@ Three real checklists are in `examples/` - all use obvious template paths (`C:/p
 py -3 -m unittest discover -s .\workflow_tools\fieldverify\tests -v
 ```
 
-MIT - see `LICENSE`.
+MIT — see `LICENSE`.

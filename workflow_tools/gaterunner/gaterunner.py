@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GateRunner - a unified local quality-gate runner.
+"""GateRunner — a unified local quality-gate runner.
 
 Python 3.11+ (uses tomllib), standard library only, zero dependencies.
 
@@ -16,7 +16,7 @@ A gate is declared in a gate.toml file:
     # env = { FOO = "1" }    # optional extra environment variables
     # cwd = "sub/dir"        # optional, relative to the gate file
 
-Commands may be an argv list (preferred, safer - no shell involved) or a
+Commands may be an argv list (preferred, safer — no shell involved) or a
 single string, which is run through the shell. String commands come from
 the user's own gate.toml; that file is trusted configuration (see README).
 
@@ -190,13 +190,13 @@ def _cargo_test_warnings(step: Step) -> list[str]:
 
     if positional:
         warnings.append(
-            f"step '{step.name}': filtered test run - full suite required "
+            f"step '{step.name}': filtered test run — full suite required "
             f"(PR #11 lesson): `cargo test` has filter argument(s) "
             f"{positional}; a filtered run once missed a golden-fixture failure"
         )
     if "--lib" in after:
         warnings.append(
-            f"step '{step.name}': `cargo test --lib` runs library tests only - "
+            f"step '{step.name}': `cargo test --lib` runs library tests only — "
             "GUI/binary-target tests may be skipped; prefer a full "
             "`cargo test --locked` without --lib"
         )
@@ -218,7 +218,7 @@ def _flutter_warnings(steps: list[Step]) -> list[str]:
     if first_format is not None and (first_pubget is None or first_format < first_pubget):
         warnings.append(
             f"step '{format_step_name}': `dart format` is ordered before any "
-            "`flutter pub get` step - run `flutter pub get` BEFORE "
+            "`flutter pub get` step — run `flutter pub get` BEFORE "
             "`dart format`, or the formatter rewrites files in an old style "
             "(Flutter ordering lesson)"
         )
@@ -319,11 +319,11 @@ def run_gate(gate: Gate, dry_run: bool = False, out=None, *, json_out=None) -> i
         print(f"WARNING: {w}", file=out)
 
     if dry_run:
-        print("Dry run - plan only, nothing will be executed:", file=out)
+        print("Dry run — plan only, nothing will be executed:", file=out)
         for i, step in enumerate(gate.steps, start=1):
             pct = round((i - 1) / total * 100) if total else 100
             print(
-                f"[step {i}/{total} - {pct}% - ETA unknown] "
+                f"[step {i}/{total} — {pct}% — ETA unknown] "
                 f"{step.name}: {step.command_display()}"
                 f"{'' if step.required else ' (optional)'}",
                 file=out,
@@ -348,16 +348,16 @@ def run_gate(gate: Gate, dry_run: bool = False, out=None, *, json_out=None) -> i
         pct = round((i - 1) / total * 100) if total else 100
         eta = format_eta(durations, total - (i - 1))
         eta_text = "ETA unknown" if eta == "unknown" else f"ETA {eta} based on completed steps"
-        print(f"[step {i}/{total} - {pct}% - {eta_text}] {step.name}: {step.command_display()}", file=out, flush=True)
+        print(f"[step {i}/{total} — {pct}% — {eta_text}] {step.name}: {step.command_display()}", file=out, flush=True)
         result, duration = _run_one(step, base_dir, out)
         durations.append(duration)
         results.append(StepResult(step.name, result, duration))
         if result != "PASS":
             if step.required:
-                print(f"Step '{step.name}' {result} (required) - stopping gate.", file=out)
+                print(f"Step '{step.name}' {result} (required) — stopping gate.", file=out)
                 failed_required = True
             else:
-                print(f"Step '{step.name}' {result} (optional) - continuing.", file=out)
+                print(f"Step '{step.name}' {result} (optional) — continuing.", file=out)
 
     print("\nSummary:", file=out)
     print(f"{'Step':<30} {'Result':<8} Duration", file=out)
@@ -374,7 +374,7 @@ def run_gate(gate: Gate, dry_run: bool = False, out=None, *, json_out=None) -> i
 
 
 # ---------------------------------------------------------------------------
-# init presets - correct by construction
+# init presets — correct by construction
 # ---------------------------------------------------------------------------
 
 _RUST_CLIPPY_WINDOWS_COMMENT = (
@@ -404,7 +404,7 @@ required = false
 
 [[step]]
 name = "test"
-# FULL suite, no filter argument - a filtered run once missed a
+# FULL suite, no filter argument — a filtered run once missed a
 # golden-fixture failure (InstallScope PR #11 lesson).
 command = ["cargo", "test", "--locked"]
 """,
@@ -428,7 +428,7 @@ required = false
 [[step]]
 name = "test"
 # GUI projects: tests live in the BINARY target as well as the library.
-# This step is `cargo test --locked` WITHOUT --lib on purpose - a --lib
+# This step is `cargo test --locked` WITHOUT --lib on purpose — a --lib
 # gate silently skips all binary-target (GUI) tests. FULL suite, no filter.
 command = ["cargo", "test", "--locked"]
 """,
