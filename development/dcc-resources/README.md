@@ -1,7 +1,7 @@
 # Blender and Unity offline development resources
 
 This pack combines pinned source references with original consumable samples.
-It includes source, SDK headers and prose; Blender and Unity Editor are absent.
+It includes source, SDK headers and prose; Blender and Unity Editor binaries are not bundled.
 Start with [Blender](blender-guide.md), [Unity](unity-guide.md) and
 [original module contracts](original/README.md).
 
@@ -15,7 +15,7 @@ retained license and scope. The full Blender 5.2.5 LTS source ZIP is indexed by
   Blender Documentation Team. Code, scripts, directives, images, icons and logos
   are omitted; raw/stored identities and modifications are recorded separately.
 - Unity NativeAudio and NativeRendering SDK references: exact MIT source files.
-  SDK availability does not establish graphics/audio engine integration.
+  SDK availability alone does not establish graphics/audio engine integration.
 - UnityGLTF 2.25.1: a narrow MIT schema-source/dependency reference. Omitted files,
   Unity/Newtonsoft and conditional UCL dependencies prevent package installation.
 - Original MIT Blender mesh/scene/extension and Unity DSP/C#/shader examples have
@@ -27,4 +27,8 @@ before first use. The runner requires no downloads, vendor sign-in or Editor.
 
 Original MIT, upstream SDK MIT, Blender GPL and adapted manual CC BY-SA retain
 separate boundaries. `compatibility.json` records scope and maintenance.
-Engine, GPU/device, import/export and Editor workflow checks remain unverified.
+The separate opt-in [real Editor integration](editor-integration/README.md) exercises
+installed Blender 5.3 and Unity 6000.6 with disposable projects/profiles and actual
+packed artifacts. Its receipts distinguish Editor, graphics, Mixer and player
+checks from the network-denied package build. Hardware audio, broad GPU/platform
+compatibility and realtime performance remain unverified.

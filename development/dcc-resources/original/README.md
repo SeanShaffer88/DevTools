@@ -14,16 +14,26 @@ The cap is 128 subdivisions and 20,000 validated vertices/faces.
 runner packages **one** canonical `asset_mesh.py` alongside the add-on adapter and
 `blender_manifest.toml` at ZIP root, following the saved 5.2 extension template.
 Use Blender's Install from Disk for `blender-addon.zip` in a test profile;
-installation itself remains unverified. Do not overwrite existing add-ons. Invoke
+the integration gate qualifies installation into a disposable local repository.
+Do not overwrite existing add-ons. Invoke
 `bpy.ops.mesh.devtools_grid()` explicitly after enabling it. Registration has no
 file writes; invoking the operator creates a mesh/object in the current collection.
 `scene_template.build_scene(bpy)` creates a new scene without replacing/saving
 existing scenes. It intentionally contains no camera, automatic rendering or export.
 
-Python syntax, pure logic and packed-module consumption are tested. Blender bpy,
-add-on registration, UI/undo, scene import, rendering and export are **unverified**:
-no Blender executable is required or bundled. The API pointers and pinned upstream
-templates in the sibling third-party set are the reference for engine integration.
+Python syntax, pure logic and packed-module consumption are tested without an
+Editor. The opt-in `Test-DccEditors.ps1` additionally passed 34 real-Editor checks
+on installed Blender 5.3.0 (`02f0899d78e3`): install/enable the ZIP in an owned
+repository, mesh/operator registration and bounds, actual background-stack
+undo/redo, disable/unregister, preserved scenes, CPU Cycles render, OBJ geometry
+roundtrip, and separate-process `.blend` reopen. Saved source/API references
+remain 5.2.5. No Blender executable is bundled.
+
+The host gate redirects Blender config/scripts/data/temp to its new external
+WorkRoot and uses `--offline-mode`; this is a Blender online-access setting, not
+OS-enforced network isolation. Interactive UI/shortcuts/accessibility, GPU,
+other formats/versions and building Blender itself remain unverified.
+See [Blender workflow](../blender-guide.md) for the explicit runner command.
 
 ## Unity native gain module
 
@@ -34,7 +44,7 @@ parameter [0,4], default 1. Lifecycle allocation is outside process; process use
 no allocation, I/O, synchronization locks or telemetry. Parameter changes use a
 compile-time-verified lock-free atomic. Host must serialize create/release with
 other callbacks and provide valid SDK state/buffer storage. Null pointers, incomplete
-state, old host API, invalid parameter/channel/frame bounds, overlapping nonidentical
+state, host API older than 1.4.2, invalid parameter/channel/frame bounds, overlapping nonidentical
 buffers and non-finite input are rejected. Invalid processing writes no output.
 Zero frames permits null buffers. Equal in/out channel counts 1..32, frames 0..65536;
 the bounded product prevents integer overflow. Exact in-place processing is supported.
@@ -45,9 +55,13 @@ Build with `development/samples/Build-DccResources.ps1 -WorkRoot NEW_ABSOLUTE_PA
 The independent consumer loads the DLL extracted from the actual hash-manifested
 ZIP, tests ABI/lifecycle/numerics/guards and unloads it. Bundles include sources,
 original MIT license, SDK header and its separate upstream license/provenance.
-No Unity Editor binary/license is installed or redistributed. Native ABI tests are
-**not** Unity Editor recognition, Mixer integration, audio device, performance,
-other architectures or release qualification.
+No Unity Editor binary/license is installed or redistributed by the runner.
+The separate [Editor integration](../editor-integration/README.md) tests actual
+Unity 6000.6 compilation, plugin import, Mixer DSP, PlayMode, rendered shader pixels
+and a built Windows x64 player. Native ABI tests alone do not establish those
+results. Hardware audio, realtime performance, other architectures and release
+qualification remain outside the gates. The compiled header API is 1.4.3; the
+measured Editor host API is 1.4.2. The gain module requires no 1.4.3 ambisonic flags.
 
 For a licensed Unity project, place your built `AudioPluginDevToolsGain.dll` in
 `Assets/Plugins/x86_64`, review its platform importer settings (Windows x86_64 only),
@@ -55,15 +69,17 @@ then verify DevTools Gain in an Audio Mixer effect menu. Consult the official
 [native DSP integration guide](https://docs.unity3d.com/6000.0/Documentation/Manual/AudioMixerNativeAudioPlugin.html).
 Unity prefix `AudioPlugin` is intentional. No binary is committed as a shipped release.
 
-## Unity templates (engine checks unverified)
+## Unity templates
 
 `unity/Runtime` supplies an assembly definition and a fixed-step rotation component.
 Copy into a new Unity 6.0 project after reviewing conventions. It modifies only the
 attached transform. FixedUpdate rotation is a demonstration, not a Rigidbody motion
 controller. `unity/Shaders/FlatColor.shader` targets Built-in Render Pipeline only;
-it is not an URP/HDRP shader. These need the actual licensed Editor to compile/run.
+it is not an URP/HDRP shader. The opt-in Editor runner compiles and runs them in
+installed Unity 6000.6 with an already usable license.
 No stub UnityEngine assembly or mock execution is presented as engine proof.
 
 Official API source pointers appear beside the code. Dependency/header provenance
 is in `../SOURCES.json`. See the generated verification JSON for exact command exits,
-artifact hashes and limitations; do not infer engine readiness from syntax checks.
+artifact hashes and limitations. Read the separate real Editor receipts when
+engine behavior matters; syntax and standalone ABI checks do not establish it.

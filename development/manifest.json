@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "8bf6ff89d6bb56938e634d39691dd089ac63c82796587889fc0e7113001321fa",
+  "catalogSha256": "2e32a43a9a9714c7068a29481b98762e016d696435cf60749d8a21f40b0d7ee5",
   "files": [
     {
       "id": "windows-windows-md",
@@ -985,8 +985,15 @@
     {
       "id": "blender-unity-offline-resources",
       "path": "development/dcc-resources/README.md",
-      "sizeBytes": 1903,
-      "sha256": "d52d7265a0fce0bc1088ae655470643aecd30f5e1363f5db56cc29da68bff7d4",
+      "sizeBytes": 2230,
+      "sha256": "03f003270fd56feb58744e4dda5c0d12e1a84b0939d12719661fbb08fd0cf524",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "blender-unity-real-editor-integration",
+      "path": "development/dcc-resources/editor-integration/README.md",
+      "sizeBytes": 5306,
+      "sha256": "30c3051aa99303f653d02fe87bc12c4b481e9b74f689bd173b4aefa2b9ff213f",
       "identityEncoding": "raw-bytes"
     },
     {
