@@ -3670,7 +3670,7 @@
         "licensing"
       ],
       "status": "original",
-      "verification": "Source identities and passive archive checks; packaged native ABI tests and opt-in Blender 5.3/Unity 6000.6 Editor, render, Mixer and Windows player gates have separate receipts. Hardware audio, broad GPU/platform compatibility and realtime performance remain unverified.",
+      "verification": "Source identities and passive archive checks; packaged native ABI and opt-in Blender 5.3/Unity 6000.6 Editor/player gates have separate receipts. A separate quiet realtime gate checks selected HDMI session routing, process-only capture and DSP core buffer budgets. Physical audibility, acoustic latency and broad platform/load coverage remain unverified.",
       "origin": "Original DevTools content, 2026-11-28",
       "license": "MIT; development/LICENSE. Referenced upstream packs retain GPL, CC BY-SA or MIT terms.",
       "officialSources": [
@@ -3690,13 +3690,30 @@
       "summary": "Original opt-in real Editor harnesses consuming hash-verified extension/DSP packages in disposable profiles and projects.",
       "tags": ["blender", "unity", "editor", "testing", "audio", "rendering"],
       "status": "original",
-      "verification": "Blender 5.3 extension, undo/redo, CPU render, OBJ and blend reopen; Unity 6000.6 C#/shader, PlayMode, actual native Mixer DSP, Windows Mono build and player checks passed. Trusted host execution is not network-denied evidence; hardware audio and realtime performance unverified.",
+      "verification": "Blender 5.3 extension, undo/redo, CPU render, OBJ and blend reopen; Unity 6000.6 C#/shader, PlayMode, actual native Mixer DSP, Windows Mono build and player checks passed. Hardware session routing/process capture and realtime DSP core budgets have a separate gate; host execution is not network-denied evidence.",
       "origin": "Original DevTools content, 2026-11-28",
       "license": "MIT; development/LICENSE",
       "officialSources": [
         "https://docs.unity3d.com/6000.6/Documentation/Manual/EditorCommandLineArguments.html",
         "https://docs.unity3d.com/6000.6/Documentation/ScriptReference/AudioRenderer.Render.html",
         "https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html"
+      ]
+    },
+    {
+      "id": "unity-hardware-realtime-audio",
+      "title": "Unity Hardware Output And Realtime DSP",
+      "domains": ["pc-games", "dependencies", "windows"],
+      "kind": "guide",
+      "path": "development/dcc-resources/editor-integration/REALTIME-AUDIO.md",
+      "summary": "Original opt-in quiet playback, process-only WASAPI capture, hardware session routing and bounded native DSP core timing.",
+      "tags": ["unity", "audio", "wasapi", "realtime", "performance", "testing"],
+      "status": "original",
+      "verification": "Actual Unity 6000.6 Windows player and selected NVIDIA HDMI session; exact native DLL package, process identity, signal ratio, immutable endpoint state and per-run core timing budgets recorded. No microphone/system-mix recording, acoustic latency, human audibility or broad hard realtime certification.",
+      "origin": "Original DevTools content, 2026-11-29",
+      "license": "MIT; development/LICENSE",
+      "officialSources": [
+        "https://learn.microsoft.com/en-us/samples/microsoft/windows-classic-samples/applicationloopbackaudio-sample/",
+        "https://docs.unity3d.com/6000.6/Documentation/ScriptReference/AudioSettings.GetDSPBufferSize.html"
       ]
     }
   ]

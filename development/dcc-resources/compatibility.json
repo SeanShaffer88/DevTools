@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "maintainer": "DevTools maintainers",
-  "checkedDate": "2026-11-28",
+  "checkedDate": "2026-11-29",
   "reviewCadenceDays": 90,
   "status": "qualified-subset",
   "targets": [
@@ -32,11 +32,13 @@
         "Actual C#/asmdef compilation and Built-in shader import",
         "PlayMode FixedUpdate and scene save/reopen",
         "Real native Audio Mixer gain ratio and offline engine audio capture",
-        "Windows x64 Mono player build and rotation, shader pixels, Mixer execution"
+        "Windows x64 Mono player build and rotation, shader pixels, Mixer execution",
+        "Selected NVIDIA HDMI hardware session routing and process-only quiet tone capture",
+        "Optional instrumented native callback timing against predeclared buffer-period budgets"
       ],
       "unverified": [
         "Other Unity versions and broad GPU compatibility",
-        "Hardware audio and realtime performance",
+        "Physical audibility, acoustic latency, other audio devices and long/load soaks",
         "Other architectures and pipelines"
       ],
       "licenseScope": "Editor external and not redistributed; UCL and Reference-Only source pointer-only"

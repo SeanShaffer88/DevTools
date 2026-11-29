@@ -76,6 +76,11 @@ may still be used outside WorkRoot; no global cleanup or settings changes are
 attempted. Do not infer zero host footprint or blocked network from this test.
 No license activation, login, EULA acceptance, installation or updates occur.
 
+The separate [hardware output and realtime DSP gate](REALTIME-AUDIO.md) uses normal
+wall-clock playback, process-only capture, selected hardware-session routing and
+optional native callback instrumentation. Its reports qualify that bounded
+workload; they do not convert this offline capture gate into hardware evidence.
+
 ## Official API references
 
 - [Unity 6000.6 command line](https://docs.unity3d.com/6000.6/Documentation/Manual/EditorCommandLineArguments.html)

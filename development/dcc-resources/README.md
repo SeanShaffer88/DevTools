@@ -30,5 +30,6 @@ separate boundaries. `compatibility.json` records scope and maintenance.
 The separate opt-in [real Editor integration](editor-integration/README.md) exercises
 installed Blender 5.3 and Unity 6000.6 with disposable projects/profiles and actual
 packed artifacts. Its receipts distinguish Editor, graphics, Mixer and player
-checks from the network-denied package build. Hardware audio, broad GPU/platform
-compatibility and realtime performance remain unverified.
+checks from the network-denied package build. The separate [realtime audio gate](editor-integration/REALTIME-AUDIO.md)
+tests hardware-session routing and native callback budgets. Physical audibility,
+acoustic latency, broad GPU/platform compatibility and long-load reliability remain unverified.

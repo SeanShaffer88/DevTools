@@ -98,6 +98,27 @@ run('consumer-build', tools['zig'], ['c++', *common[:-2], '-I', consumer / 'sdk'
 text = run('packed-native-consumer', exe, [consumer / 'AudioPluginDevToolsGain.dll'])
 counts = re.search(r'DCC_NATIVE_RESULT assertions=(\d+) failures=(\d+)', text)
 if not counts or int(counts[1]) < 400 or int(counts[2]) != 0: raise ValueError('Required ABI assertions absent')
+instrumented = output / 'AudioPluginDevToolsGain-instrumented.dll'
+run('instrumented-gain-build', tools['zig'], ['c++', *common, '-DDEVTOOLS_AUDIO_TELEMETRY=1', '-shared', original / 'unity/native-gain/gain.cpp', '-o', instrumented])
+instrumented_pack = output / 'unity-native-gain-instrumented.zip'
+pack(instrumented_pack, {'AudioPluginDevToolsGain.dll': instrumented,
+    'src/gain.cpp': original / 'unity/native-gain/gain.cpp',
+    'src/telemetry.h': original / 'unity/native-gain/telemetry.h',
+    'src/telemetry_api.h': original / 'unity/native-gain/telemetry_api.h',
+    'LICENSE': original / 'LICENSE', 'README.md': original / 'README.md',
+    'sdk/AudioPluginInterface.h': include / 'AudioPluginInterface.h', 'sdk/LICENSE': sdk / 'LICENSE',
+    'sdk/source.json': root / 'requests/audio-sdk-source.json'})
+instrumented_consumer = output / 'independent-instrumented'
+run('instrumented-unpack', tools['python'], [samples / 'native-dependencies/unpack.py', instrumented_pack, instrumented_consumer])
+text = run('instrumented-packed-native-consumer', exe, [instrumented_consumer / 'AudioPluginDevToolsGain.dll'])
+if not re.search(r'DCC_NATIVE_RESULT assertions=451 failures=0', text): raise ValueError('Instrumented numerical ABI regression')
+telemetry_exe = instrumented_consumer / 'telemetry-consumer.exe'
+run('telemetry-consumer-build', tools['zig'], ['c++', *common, '-I', original / 'unity/native-gain', source / 'telemetry_consumer.cpp', '-o', telemetry_exe])
+text = run('telemetry-contract-consumer', telemetry_exe, [instrumented_consumer / 'AudioPluginDevToolsGain.dll'])
+telemetry_counts = re.search(r'DCC_TELEMETRY_RESULT assertions=(\d+) failures=(\d+)', text)
+if not telemetry_counts or int(telemetry_counts[1]) < 300 or int(telemetry_counts[2]): raise ValueError('Telemetry contracts failed')
+text = run('normal-no-telemetry-exports', telemetry_exe, [consumer / 'AudioPluginDevToolsGain.dll', '--normal'])
+if not re.search(r'DCC_NORMAL_TELEMETRY_ABSENT assertions=4 failures=0', text): raise ValueError('Normal build gained telemetry exports')
 blender_pack = output / 'blender-addon.zip'
 pack(blender_pack, {'__init__.py': original / 'blender/devtools_grid/__init__.py',
                     'blender_manifest.toml': original / 'blender/devtools_grid/blender_manifest.toml',
@@ -114,9 +135,9 @@ run('packed-mesh-consumer', tools['python'], [source / 'mesh_consumer.py', blend
 unit_text = run('mesh-unit-tests', tools['python'], ['-B', repository / 'development/tests/test_dcc_resources.py', '-v'])
 if not re.search(r'Ran 3 tests\b', unit_text) or not re.search(r'\bOK\s*$', unit_text):
     raise ValueError('Expected mesh tests were not observed')
-artifacts = [{'path': persisted(p), **identity(p)} for p in (native_pack, blender_pack, native, exe)]
+artifacts = [{'path': persisted(p), **identity(p)} for p in (native_pack, instrumented_pack, blender_pack, native, instrumented, exe, telemetry_exe)]
 (output / 'verification.json').write_text(json.dumps({'schemaVersion': 1, 'valid': True,
-    'nativeAssertions': int(counts[1]), 'meshUnitTests': 3, 'commands': commands, 'artifacts': artifacts,
+    'nativeAssertions': int(counts[1]), 'telemetryAssertions': int(telemetry_counts[1]), 'meshUnitTests': 3, 'commands': commands, 'artifacts': artifacts,
     'sdkHeader': identity(include / 'AudioPluginInterface.h'),
     'limitations': ['No Blender executable: bpy, add-on registration, scene/import/render/export unverified.',
                     'No Unity Editor: C#/shader compilation, Mixer integration, audio device and GPU unverified.',
