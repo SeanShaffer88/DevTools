@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-11-27",
+  "generated": "2026-11-28",
   "purpose": "Godot Android development — knowledge base",
   "startHere": [
     "AGENTS.md",
@@ -37,7 +37,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 5759,
+      "bytes": 5983,
       "summary": "Godot Android development — knowledge base"
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       "path": "docs/07-asset-store.md",
-      "bytes": 1659,
+      "bytes": 3977,
       "summary": "07 — The Asset Store (and the Asset Library it replaced)"
     },
     {
