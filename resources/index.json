@@ -67,15 +67,17 @@
         "emulator",
         "aehd",
         "hypervisor",
-        "lifecycle"
+        "lifecycle",
+        "qt-hidden",
+        "process-io"
       ],
-      "verification": "Original operational note; AEHD 2.2 signature/catalog, installed driver/service and acceleration gate verified on one Windows host 2026-11-29; Android 17/API37 lifecycle foreground-guard refusal retained as nonpass; physical-device limits retained",
+      "verification": "Original operational note; AEHD 2.2 and API37 guard checkpoints retained; official emulator 37.3.10/Cosmunch 0.2 and canonical 37.2.13/Cosmunch 0.3 Qt-hidden nonheadless sessions retained native exits 0, both EOFs and clean 30-second postflights; concurrent 1 MiB-per-stream reader fixture passed; physical-device limits retained",
       "category": "Android",
-      "capturedUtc": "2026-11-29T22:13:59.2223126Z",
+      "capturedUtc": "2026-11-30T00:48:40.563057Z",
       "id": "android-artifacts-performance",
       "path": "docs/v1/android-artifacts-performance.md",
-      "versionScope": "DevTools schema1 / resource version1; selected Android toolchains; Windows AEHD 2.2 and Android 17/API37 guard checkpoints 2026-11-29",
-      "source": "Original locally authored operational note; Google AEHD and Android documentation, Microsoft SetupAPI documentation linked within note"
+      "versionScope": "DevTools schema1/resource version1; Windows AEHD 2.2/API37; observed emulator 37.2.13/37.3.10 GUI/headless and process-I/O profiles 2026-11-29/30",
+      "source": "Original locally authored operational note; Google AEHD, Android command-line/SDK docs and Microsoft SetupAPI documentation; locally observed executable help/version and process/guest evidence"
     },
     {
       "title": "Builds Cache And Fixtures",
