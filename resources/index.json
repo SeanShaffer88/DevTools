@@ -150,15 +150,16 @@
         "quality",
         "games",
         "resources",
-        "quality-contract-libraries"
+        "quality-contract-libraries",
+        "offline-receipts"
       ],
-      "versionScope": "Quality resource v1 / schema1",
+      "versionScope": "DevTools schema1/resource version1; original Java offline-settlement receipt and source-presentation contracts",
       "category": "Contracts",
       "path": "quality/v1/contract-libraries.md",
-      "capturedUtc": "2026-11-03T23:05:35.7200135Z",
+      "capturedUtc": "2026-11-30T01:13:47.315634Z",
       "title": "Contract Libraries And Gameplay Replay",
-      "source": "Original locally authored resource; no third-party downloads",
-      "verification": "Synthetic fixtures; actual local tests recorded in validation-quality-games.json; live app/device/game gates unperformed",
+      "source": "Original locally authored contract notes and game domain/source observations; no private state or third-party implementation copied",
+      "verification": "Original contract notes; offline settlement receipt accounting and edge cases covered by 29 plain-JVM game checks; source-layer warning visibility reviewed; native/physical behavior not implied",
       "id": "quality-contract-libraries"
     },
     {
