@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anchor-pivot"
+version = "0.1.0"
+description = "Measure and normalise feet/ground/center pivots across rendered 2D sprite sheets, so characters stop hopping between animations in Godot."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "ProTechSean" }]
+keywords = ["gamedev", "godot", "sprite", "spritesheet", "pivot", "anchor", "2d", "pixel-art", "animation"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Games/Entertainment",
+]
+# Deliberately zero runtime dependencies: the PNG codec and all the maths are
+# pure Python so the tool drops into any art pipeline or CI runner.
+dependencies = []
+
+[project.optional-dependencies]
+# Pillow is only an accelerator: when importable it is used to read/write PNGs.
+fast = ["Pillow>=9"]
+# Only needed to read TOML project files on Python < 3.11 (JSON always works).
+toml = ["tomli>=1.1; python_version < '3.11'"]
+
+[project.urls]
+Homepage = "https://github.com/SeanShaffer88/Anchor-Pivot-Alignment-Utility"
+Issues = "https://github.com/SeanShaffer88/Anchor-Pivot-Alignment-Utility/issues"
+
+[project.scripts]
+anchor-pivot = "anchorpivot.cli:run"
+
+[tool.setuptools]
+packages = ["anchorpivot", "anchorpivot.exporters"]
+
+[tool.setuptools.package-data]
+anchorpivot = ["py.typed"]
