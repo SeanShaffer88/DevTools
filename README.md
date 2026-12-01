@@ -205,6 +205,20 @@ py -3 .\workflow_tools\fieldverify\fieldverify.py init --out "$env:TEMP\fieldver
 
 The Python 3.10+ standard-library suite adds 36 offline CLI tools for Godot, WoW addons, Rust projects, userscripts, toolchain identity, export profiles, and game-art pipelines. It includes scene/resource validators, palette and atlas tools, audio processing and bus contracts, Blender preflight, asset batching, dependency/orphan review, SpriteFrames generation and synchronization, shader/material audits, artifact-size reporting, headless Godot probes, userscript metadata checks, PATH/toolchain drift locks, and plan-first local WoW addon packaging. It has no added package dependencies or telemetry. Optional Blender, ffmpeg, oxipng, and Godot integrations require an explicitly selected local executable path; none are downloaded or auto-installed. Start with [AGENT_GUIDE.md](AGENT_GUIDE.md) for cross-domain routing, then use [ai_tools/README.md](ai_tools/README.md) for Python command details, schemas, limits, and safety notes.
 
+### Example: plan a local WoW addon ZIP
+
+The dispatcher emits JSON by default. The packager first produces a read-only file plan; inspect `files[]`, then rerun with `--apply` to create a new ZIP at the selected destination:
+
+```powershell
+$Addon = 'C:\Projects\ExampleAddon'
+$Output = Join-Path $env:TEMP 'ExampleAddon-review.zip'
+py -3 -m ai_tools wow-addon-packager "$Addon" --interface 110200 --include 'art/icon.tga' --output "$Output"
+# After reviewing the plan and file list:
+py -3 -m ai_tools wow-addon-packager "$Addon" --interface 110200 --include 'art/icon.tga' --output "$Output" --apply
+```
+
+It includes only the selected TOC, its statically listed/XML-loaded files, and exact `--include` paths. It does not execute Lua, fetch `.pkgmeta` externals, install into a client folder, or publish. See the [packager guide](ai_tools/tools/wow-addon-packager/README.md) and the [shared report schema](schemas/agent-tool-result-v1.schema.json) for details.
+
 ## Knowledge base
 
 The [`knowledge/`](knowledge/) folder of this repo is a self-contained Windows desktop development knowledge base — the rule layers (Elite Prompt, Engineering Contract V4.0, guardrails), tiered project classes and sanctioned stacks, the QUALITY.md gate, SeanPak packaging, the TesselGUI design system, and release verification — written for AI coding agents and human developers. It is built to be downloaded and used locally: start with [`knowledge/manifest.json`](knowledge/manifest.json) and [`knowledge/AGENTS.md`](knowledge/AGENTS.md), or upload [`knowledge/ai-bundle.md`](knowledge/ai-bundle.md) as a single file.
