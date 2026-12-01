@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "assignments": {
+    "res://Main.tscn::MusicPlayer": "Music"
+  },
+  "loudness": {
+    "res://audio/tone.wav": {
+      "targetLufs": -18.0,
+      "toleranceLufs": 1.0,
+      "maxTruePeakDbtp": -1.0
+    }
+  }
+}

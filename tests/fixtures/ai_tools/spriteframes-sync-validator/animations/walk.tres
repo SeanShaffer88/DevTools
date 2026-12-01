@@ -1,0 +1,4 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[resource]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("frame_a")}], "loop": true, "name": &"idle", "speed": 12.0}, {"frames": [{"duration": 1.0, "texture": SubResource("frame_a")}], "loop": true, "name": &"walk", "speed": 8.0}]

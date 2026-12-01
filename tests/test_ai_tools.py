@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 import tempfile
 import shutil
+import struct
 import unittest
 from unittest.mock import patch
 import subprocess
@@ -40,6 +41,17 @@ from ai_tools.scene_prefab_sweeper import main as sweeper_main
 from ai_tools.spriteframes_generator import build_tres
 from ai_tools.blender_bridge import run_blender_script
 from ai_tools.pixel_image import Image, load_image, save_png
+from ai_tools.asset_batch_processor import main as batch_asset_main
+from ai_tools.godot_uid_cache_auditor import main as uid_cache_main
+from ai_tools.autoload_signal_graph_validator import main as graph_validator_main
+from ai_tools.headless_determinism_auditor import main as determinism_main, parse_snapshot, digest as snapshot_digest
+from ai_tools.shader_pipeline_budget_checker import main as shader_budget_main
+from ai_tools.node_leak_snapshotter import main as node_leak_main, parse_probe
+from ai_tools.export_preset_integrity_linter import main as preset_linter_main
+from ai_tools.build_artifact_size_reporter import main as artifact_size_main, parse_pck
+from ai_tools.spriteframes_sync_validator import main as sprite_sync_main
+from ai_tools.audio_bus_contract_checker import main as audio_bus_main
+from ai_tools.material_default_auditor import main as material_auditor_main
 
 
 def run_json(main, argv):
@@ -64,8 +76,8 @@ def run_json(main_fn, args):
     return code, json.loads(output.getvalue())
 
 class AiToolsTests(unittest.TestCase):
-    def test_dispatcher_has_twenty_two_tools(self):
-        self.assertEqual(len(COMMANDS), 22)
+    def test_dispatcher_has_thirty_three_tools(self):
+        self.assertEqual(len(COMMANDS), 33)
 
     def test_scene_diff_parser_records_nodes_properties(self):
         with tempfile.TemporaryDirectory() as d:
@@ -512,6 +524,188 @@ class AiToolsTests(unittest.TestCase):
             self.assertIn("--python", command)
             self.assertFalse(mocked.call_args.kwargs["shell"])
             self.assertEqual(report["schemaVersion"], 1)
+
+    def test_asset_batch_processor_normalizes_grid_and_keeps_source_untouched(self):
+        fixture = FIXTURES / "asset-batch-processor" / "assets"
+        source = fixture / "sheets" / "water.png"
+        source_hash = __import__("hashlib").sha256(source.read_bytes()).hexdigest()
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "normalized"
+            code, payload = run_json(batch_asset_main, [fixture, "--output-dir", output,
+                "--frame-width", "2", "--frame-height", "2", "--gutter", "1"])
+            self.assertEqual(code, 0, payload)
+            self.assertEqual(payload["assetCount"], 1)
+            manifest = json.loads((output / "asset-batch-manifest.json").read_text())
+            self.assertEqual(manifest["assets"][0]["grid"]["columns"], 2)
+            self.assertEqual(manifest["assets"][0]["outputDimensions"], {"width": 5, "height": 5})
+            image = load_image(output / manifest["assets"][0]["output"])
+            self.assertEqual((image.width, image.height), (5, 5))
+            self.assertEqual(tuple(image.pixels[(0 * image.width + 2) * 4:(0 * image.width + 2) * 4 + 4]),
+                             (0, 0, 0, 0))
+        self.assertEqual(__import__("hashlib").sha256(source.read_bytes()).hexdigest(), source_hash)
+
+    def test_uid_cache_auditor_reports_candidates_without_mutation(self):
+        fixture = FIXTURES / "godot-uid-cache-auditor"
+        cache_file = fixture / ".godot" / "imported" / "unclaimed.ctex"
+        before = cache_file.read_bytes()
+        code, payload = run_json(uid_cache_main, [fixture])
+        self.assertEqual(code, 0)
+        self.assertFalse(payload["quarantineReport"]["automaticDeletion"])
+        candidates = [row["path"] for row in payload["quarantineReport"]["candidates"]]
+        self.assertIn(".godot/imported/unclaimed.ctex", candidates)
+        self.assertIn("UnclaimedImportCache", [row["code"] for row in payload["findings"]])
+        self.assertEqual(cache_file.read_bytes(), before)
+
+    def test_uid_cache_auditor_rejects_import_source_escape(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d) / "project"
+            shutil.copytree(FIXTURES / "godot-uid-cache-auditor", root)
+            sidecar = root / "art" / "icon.png.import"
+            sidecar.write_text(sidecar.read_text(encoding="utf-8").replace(
+                'source_file="res://art/icon.png"', 'source_file="res://../outside.png"'), encoding="utf-8")
+            code, payload = run_json(uid_cache_main, [root])
+        self.assertEqual(code, 2)
+        self.assertIn("UnsafeImportSourcePath", [row["code"] for row in payload["findings"]])
+
+    def test_autoload_signal_graph_checks_instanced_scene_paths(self):
+        fixture = FIXTURES / "autoload-signal-graph-validator"
+        code, payload = run_json(graph_validator_main, [fixture])
+        self.assertEqual(code, 2)
+        codes = [row["code"] for row in payload["findings"]]
+        self.assertIn("UnresolvedSceneConnection", codes)
+        self.assertNotIn("UnresolvedScriptNodePath", codes)  # ../Buddy is valid inside the instanced scene.
+        self.assertNotIn("UnresolvedExportedNodePath", codes)
+        self.assertTrue(any(row["exportedNodePathsChecked"] for row in payload["scriptBindings"]))
+        contexts = {row.get("path") for row in payload["findings"] if row["code"] == "UnresolvedSceneConnection"}
+        self.assertEqual(contexts, {"Main.tscn", "scenes/Child.tscn"})
+        self.assertEqual(payload["autoloads"], {"Globals": "res://scripts/globals.gd"})
+
+    def test_headless_auditor_requires_project_code_ack_and_parses_snapshot(self):
+        fixture = FIXTURES / "headless-determinism-auditor"
+        code, payload = run_json(determinism_main, [fixture, "--godot", "/not/a/godot",
+                                                    "--scene", "Main.tscn"])
+        self.assertEqual(code, 2)
+        self.assertIn("allow-project-code", payload["findings"][0]["message"])
+        sample = {"schemaVersion": 1, "scene": "res://Main.tscn", "seed": 7, "nodes": []}
+        parsed = parse_snapshot("startup\nDEVTOOLS_DETERMINISM " + json.dumps(sample) + "\n")
+        self.assertEqual(parsed, sample)
+        self.assertEqual(snapshot_digest(parsed), snapshot_digest(dict(reversed(list(sample.items())))))
+
+    def test_shader_budget_checker_warns_when_static_estimate_exceeds_limit(self):
+        fixture = FIXTURES / "shader-pipeline-budget-checker"
+        code, payload = run_json(shader_budget_main, [fixture, "--renderer", "mobile", "--warn-over", "1"])
+        self.assertEqual(code, 0)
+        self.assertGreater(payload["uniqueVariantEstimate"], 1)
+        self.assertIn("PipelineVariantBudgetExceeded", [row["code"] for row in payload["findings"]])
+        self.assertEqual(payload["renderer"], "mobile")
+
+    def test_node_leak_snapshotter_requires_project_code_ack(self):
+        fixture = FIXTURES / "node-leak-snapshotter"
+        code, payload = run_json(node_leak_main, [fixture, "--godot", "/not/a/godot", "--scene", "Main.tscn"])
+        self.assertEqual(code, 2)
+        self.assertIn("allow-project-code", payload["findings"][0]["message"])
+        sample = {"schemaVersion": 1, "survivors": [], "survivorCount": 0}
+        self.assertEqual(parse_probe("DEVTOOLS_NODE_LEAK " + json.dumps(sample)), sample)
+
+    def test_export_preset_linter_flags_filters_exclusion_and_platform_setting(self):
+        fixture = FIXTURES / "export-preset-integrity-linter"
+        code, payload = run_json(preset_linter_main, [fixture])
+        self.assertEqual(code, 2)
+        codes = {row["code"] for row in payload["findings"]}
+        self.assertIn("UnmatchedIncludeFilter", codes)
+        self.assertIn("CriticalResourceExcluded", codes)
+        self.assertIn("InvalidAndroidPackageName", codes)
+        self.assertFalse(payload["buildsRun"])
+
+    def test_artifact_size_reporter_attributes_directory_and_platform_pck_budgets(self):
+        fixture = FIXTURES / "build-artifact-size-reporter" / "export"
+        code, payload = run_json(artifact_size_main, [fixture])
+        self.assertEqual(code, 0)
+        self.assertIn("textures", payload["byType"])
+        self.assertEqual(len(payload["scenes"]), 1)
+        with tempfile.TemporaryDirectory() as d:
+            pck = Path(d) / "fixture.pck"
+            entries = [("scenes/Main.tscn", b"scene-bytes"), ("textures/icon.png", b"texture")]
+            directory_offset = 40
+            directory = bytearray(struct.pack("<I", len(entries)))
+            for name, contents in entries:
+                encoded = name.encode("utf-8")
+                directory.extend(struct.pack("<I", len(encoded)))
+                directory.extend(encoded)
+                directory.extend(struct.pack("<QQ", 0, len(contents)))
+                directory.extend(bytes(16))
+                directory.extend(struct.pack("<I", 0))
+            pck.write_bytes(struct.pack("<I", 0x43504447) +
+                struct.pack("<IIIIIQQ", 3, 4, 3, 0, 0, 0, directory_offset) +
+                directory + b"".join(contents for _, contents in entries))
+            self.assertEqual(len(parse_pck(pck, 20)), 2)
+            budget = Path(d) / "budgets.json"
+            budget.write_text(json.dumps({"schemaVersion": 1, "platforms": {
+                "windows-x64": {"maxTotalBytes": 1}, "linux-x64": {"maxTotalBytes": 100000}
+            }}), encoding="utf-8")
+            code, packed = run_json(artifact_size_main, [pck, "--budget", budget, "--platform", "windows-x64"])
+            self.assertEqual(code, 2)
+            self.assertTrue(packed["scenes"])
+            self.assertIn("TotalSizeBudgetExceeded", [row["code"] for row in packed["findings"]])
+            self.assertEqual(packed["platform"], "windows-x64")
+
+    def test_spriteframes_sync_validator_checks_contract_and_consumers(self):
+        fixture = FIXTURES / "spriteframes-sync-validator"
+        code, payload = run_json(sprite_sync_main, [fixture, "--contract", fixture / "contract.json"])
+        self.assertEqual(code, 2)
+        codes = {row["code"] for row in payload["findings"]}
+        self.assertIn("MissingDefaultAnimation", codes)
+        self.assertIn("AnimationPlayerNameMismatch", codes)
+        self.assertIn("ScriptAnimationNameMismatch", codes)
+        self.assertIn("FrameCountMismatch", codes)
+        self.assertIn("AnimationFpsMismatch", codes)
+
+    def test_audio_bus_contract_checker_checks_manifest_and_local_loudness(self):
+        fixture = FIXTURES / "audio-bus-contract-checker"
+        manifest = fixture / "manifest.json"
+        code, payload = run_json(audio_bus_main, [fixture, "--manifest", manifest])
+        self.assertEqual(code, 2)
+        codes = {row["code"] for row in payload["findings"]}
+        self.assertIn("UnknownAudioBusSend", codes)
+        self.assertIn("UnknownAudioBusAssignment", codes)
+        self.assertIn("AudioBusContractMismatch", codes)
+        self.assertIn("FfmpegRequired", codes)
+        with tempfile.TemporaryDirectory() as d:
+            fake_ffmpeg = Path(d) / "ffmpeg"
+            fake_ffmpeg.write_bytes(b"not executed; measurement is mocked")
+            with patch("ai_tools.audio_bus_contract_checker._measure", return_value={
+                    "integratedLufs": -10.0, "truePeakDbtp": -0.2,
+                    "loudnessRangeLu": 2.0, "gatingThresholdLufs": -20.0}):
+                code, measured = run_json(audio_bus_main, [fixture, "--manifest", manifest,
+                                                           "--ffmpeg", fake_ffmpeg])
+            self.assertEqual(code, 2)
+            measured_codes = {row["code"] for row in measured["findings"]}
+            self.assertIn("IntegratedLoudnessOutOfContract", measured_codes)
+            self.assertIn("TruePeakHeadroomExceeded", measured_codes)
+            self.assertTrue(measured["loudnessMeasurements"])
+
+    def test_material_default_auditor_reports_and_writes_standalone_overrides(self):
+        fixture = FIXTURES / "material-default-auditor"
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "overrides"
+            code, payload = run_json(material_auditor_main, [fixture, "--map", fixture / "material-map.json",
+                                                             "--write-overrides", output])
+            self.assertEqual(code, 2)
+            self.assertEqual(payload["deviationCount"], 2)
+            self.assertEqual(len(payload["overrides"]), 1)
+            generated = output / payload["overrides"][0]["path"]
+            text = generated.read_text(encoding="utf-8")
+            self.assertIn("albedo_color = Color(1, 0, 0, 1)", text)
+            self.assertIn("metallic = 0.25", text)
+            self.assertTrue((output / "material-overrides-manifest.json").is_file())
+
+    def test_godot_runner_scripts_are_checked_in_and_user_args_are_static(self):
+        scripts = Path("ai_tools/godot_scripts")
+        determinism = (scripts / "determinism_runner.gd").read_text(encoding="utf-8")
+        leak = (scripts / "node_leak_probe.gd").read_text(encoding="utf-8")
+        self.assertIn("DEVTOOLS_DETERMINISM ", determinism)
+        self.assertIn("DEVTOOLS_NODE_LEAK ", leak)
+        self.assertIn("weakref(node)", leak)
 
 if __name__ == "__main__":
     unittest.main()

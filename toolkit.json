@@ -761,7 +761,7 @@
     "platform": "Windows 11 x64",
     "thirdPartyDependencies": [],
     "telemetry": false,
-    "networkPolicy": "No suite telemetry or network calls; CargoSemanticLint forces Cargo offline mode.",
+    "networkPolicy": "No suite telemetry or network calls; CargoSemanticLint forces Cargo offline mode; image/audio/Godot helpers use local files and explicitly selected local executables only.",
     "commands": [
       {
         "command": "scene-diff",
@@ -1028,12 +1028,235 @@
           "Python >=3.10 stdlib; PNG/BMP inputs"
         ],
         "resultSchemaVersion": 1
+      },
+      {
+        "command": "asset-batch-processor",
+        "implementation": "ai_tools/asset_batch_processor.py",
+        "guide": "ai_tools/tools/asset-batch-processor/README.md",
+        "purpose": "Offline sprite-sheet grid normalization and lossless local PNG re-encoding",
+        "parameters": [
+          "assets",
+          "--output-dir",
+          "--frame-width",
+          "--frame-height",
+          "--gutter",
+          "--zlib-level",
+          "--oxipng",
+          "--max-files"
+        ],
+        "writes": [
+          "New --output-dir only; normalized PNGs and asset-batch-manifest.json"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib; PNG/BMP input",
+          "Optional explicit local oxipng executable; never downloaded or auto-selected"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "godot-uid-cache-auditor",
+        "implementation": "ai_tools/godot_uid_cache_auditor.py",
+        "guide": "ai_tools/tools/godot-uid-cache-auditor/README.md",
+        "purpose": "Read-only UID sidecar/import metadata integrity and cache quarantine-candidate report",
+        "parameters": [
+          "project",
+          "--max-files"
+        ],
+        "writes": [
+          "None; never repairs, deletes, or moves cache files"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "autoload-signal-graph-validator",
+        "implementation": "ai_tools/autoload_signal_graph_validator.py",
+        "guide": "ai_tools/tools/autoload-signal-graph-validator/README.md",
+        "purpose": "Static validation of autoload paths, scene-instanced node paths, signal connections, and literal script lookups",
+        "parameters": [
+          "project",
+          "--max-files"
+        ],
+        "writes": [
+          "None; read-only static scan"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "headless-determinism-auditor",
+        "implementation": "ai_tools/headless_determinism_auditor.py",
+        "guide": "ai_tools/tools/headless-determinism-auditor/README.md",
+        "purpose": "Run repeated same-seed Godot headless scene probes and compare compact runtime snapshots/baselines",
+        "parameters": [
+          "project",
+          "--godot",
+          "--scene",
+          "--seed",
+          "--frames",
+          "--repeat",
+          "--baseline",
+          "--write-baseline",
+          "--allow-project-code"
+        ],
+        "writes": [
+          "Read-only by default; optional --write-baseline creates one new JSON file"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib",
+          "Explicit local Godot executable; --allow-project-code required"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "shader-pipeline-budget-checker",
+        "implementation": "ai_tools/shader_pipeline_budget_checker.py",
+        "guide": "ai_tools/tools/shader-pipeline-budget-checker/README.md",
+        "purpose": "Static renderer-specific estimate of material/shader pipeline signatures and budget warnings",
+        "parameters": [
+          "project",
+          "--renderer",
+          "--warn-over",
+          "--max-files"
+        ],
+        "writes": [
+          "None; read-only static estimate"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "node-leak-snapshotter",
+        "implementation": "ai_tools/node_leak_snapshotter.py",
+        "guide": "ai_tools/tools/node-leak-snapshotter/README.md",
+        "purpose": "Headless scene teardown probe that reports surviving nodes after a transition",
+        "parameters": [
+          "project",
+          "--godot",
+          "--scene",
+          "--after-scene",
+          "--settle-frames",
+          "--timeout",
+          "--allow-project-code"
+        ],
+        "writes": [
+          "None; runs an acknowledged disposable headless process only"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib",
+          "Explicit local Godot executable; --allow-project-code required"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "export-preset-integrity-linter",
+        "implementation": "ai_tools/export_preset_integrity_linter.py",
+        "guide": "ai_tools/tools/export-preset-integrity-linter/README.md",
+        "purpose": "Static export preset filter, reachable resource, and Android/iOS option checks",
+        "parameters": [
+          "project",
+          "--max-files"
+        ],
+        "writes": [
+          "None; does not run exports, sign, or modify presets"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "build-artifact-size-reporter",
+        "implementation": "ai_tools/build_artifact_size_reporter.py",
+        "guide": "ai_tools/tools/build-artifact-size-reporter/README.md",
+        "purpose": "Attribute export directory or PCK indexed bytes by resource type, scene, and folder; enforce JSON budgets",
+        "parameters": [
+          "artifact",
+          "--budget",
+          "--platform",
+          "--largest",
+          "--max-files"
+        ],
+        "writes": [
+          "None; PCK index is read without extracting payloads"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "spriteframes-sync-validator",
+        "implementation": "ai_tools/spriteframes_sync_validator.py",
+        "guide": "ai_tools/tools/spriteframes-sync-validator/README.md",
+        "purpose": "Compare SpriteFrames names/frame counts/FPS with a contract and consuming scene/script/AnimationPlayer references",
+        "parameters": [
+          "project",
+          "--resource",
+          "--scene",
+          "--contract",
+          "--max-files"
+        ],
+        "writes": [
+          "None; read-only text-resource scan"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "audio-bus-contract-checker",
+        "implementation": "ai_tools/audio_bus_contract_checker.py",
+        "guide": "ai_tools/tools/audio-bus-contract-checker/README.md",
+        "purpose": "Validate serialized audio bus routing against a manifest and measure integrated LUFS/true-peak headroom locally",
+        "parameters": [
+          "project",
+          "--manifest",
+          "--ffmpeg",
+          "--timeout",
+          "--max-files"
+        ],
+        "writes": [
+          "None; loudness measurements do not normalize or rewrite audio"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib",
+          "Explicit local ffmpeg executable only when loudness contracts are present"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "material-default-auditor",
+        "implementation": "ai_tools/material_default_auditor.py",
+        "guide": "ai_tools/tools/material-default-auditor/README.md",
+        "purpose": "Compare serialized material parameter defaults with a project map and optionally write standalone .tres copies",
+        "parameters": [
+          "project",
+          "--map",
+          "--strict-coverage",
+          "--write-overrides",
+          "--max-files"
+        ],
+        "writes": [
+          "Read-only by default; explicit --write-overrides creates a new directory with .tres copies and manifest"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
       }
     ],
     "validation": "tests/test_ai_tools.py",
     "validationCommand": "python -m unittest -v tests.test_ai_tools",
     "fixtureRoot": "tests/fixtures/ai_tools",
-    "fixtureCoverage": 22,
+    "fixtureCoverage": 33,
     "optionalExternalExecutables": [
       {
         "name": "Blender",
@@ -1047,9 +1270,25 @@
       {
         "name": "ffmpeg",
         "requiredFor": [
-          "audio-stem-polisher OGG/non-WAV/--target-lufs modes"
+          "audio-stem-polisher OGG/non-WAV/--target-lufs modes",
+          "audio-bus-contract-checker loudness contracts"
         ],
         "selection": "explicit --ffmpeg path; no download or automatic installation"
+      },
+      {
+        "name": "Godot",
+        "requiredFor": [
+          "headless-determinism-auditor",
+          "node-leak-snapshotter"
+        ],
+        "selection": "explicit local --godot path; no download or automatic installation"
+      },
+      {
+        "name": "oxipng",
+        "requiredFor": [
+          "asset-batch-processor optional PNG compression"
+        ],
+        "selection": "explicit local --oxipng path; built-in zlib re-encoding works without it"
       }
     ]
   },
