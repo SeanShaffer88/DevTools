@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="AudioStream" path="res://audio/tone.wav" id="1_tone"]
+
+[node name="Main" type="Node"]
+
+[node name="MusicPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_tone")
+bus = "SFX"

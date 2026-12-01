@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://material.gdshader" id="1_shader"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_variant"]
+transparency = 1
+normal_enabled = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_variant"]
+shader = ExtResource("1_shader")
+shader_parameter/glow = true
+
+[node name="Main" type="Node3D"]

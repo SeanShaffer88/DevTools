@@ -26,6 +26,17 @@ COMMANDS = {
     "scene-prefab-sweeper": "scene_prefab_sweeper",
     "spriteframes-generator": "spriteframes_generator",
     "render-stylizer": "render_stylizer",
+    "asset-batch-processor": "asset_batch_processor",
+    "godot-uid-cache-auditor": "godot_uid_cache_auditor",
+    "autoload-signal-graph-validator": "autoload_signal_graph_validator",
+    "headless-determinism-auditor": "headless_determinism_auditor",
+    "shader-pipeline-budget-checker": "shader_pipeline_budget_checker",
+    "node-leak-snapshotter": "node_leak_snapshotter",
+    "export-preset-integrity-linter": "export_preset_integrity_linter",
+    "build-artifact-size-reporter": "build_artifact_size_reporter",
+    "spriteframes-sync-validator": "spriteframes_sync_validator",
+    "audio-bus-contract-checker": "audio_bus_contract_checker",
+    "material-default-auditor": "material_default_auditor",
 }
 
 def main(argv=None):
