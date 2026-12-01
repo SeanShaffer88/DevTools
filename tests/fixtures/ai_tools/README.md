@@ -11,6 +11,7 @@ One inert fixture folder per command. Tests use these files to exercise parser, 
 | `input-map-auditor` | Missing action and raw key constant |
 | `state-time-machine-validator` | Versioned state graph with dangling edge |
 | `toc-manifest-linter` | TOC metadata and nested XML-to-Lua load order |
+| `wow-addon-packager` | Plan-only and explicit local ZIP packaging from validated TOC/XML loads and declared assets |
 | `addon-memory-taint-auditor` | Advisory secure-execution patterns |
 | `saved-variables-inspector` | Nested table literal with a comment-like string |
 | `addon-api-compat-checker` | One symbol from the advisory catalog |
@@ -37,5 +38,7 @@ One inert fixture folder per command. Tests use these files to exercise parser, 
 | `spriteframes-sync-validator` | SpriteFrames contract, default-name, script, and AnimationPlayer checks |
 | `audio-bus-contract-checker` | Bus/loudness contract checks; ffmpeg measurement subprocess is mocked |
 | `material-default-auditor` | Material map deviations and opt-in standalone `.tres` output |
+| `toolchain-lock` | PATH/tool identity capture, drift, overwrite refusal, and PE parsing |
+| `userscript-metadata-checker` | Safe metadata and advisory userscript risk patterns |
 
 These are synthetic parser fixtures. Tests do not launch Godot, Blender, ffmpeg, Cargo, Lua, or a WoW client; external measurements/runtimes are mocked or gated. The fixtures do not certify engine/runtime behavior.

@@ -1,7 +1,10 @@
 """Unified dispatcher: python -m ai_tools <tool> [tool arguments]."""
 from __future__ import annotations
 import importlib
+import json
 import sys
+
+from .agent_reports import agent_error
 
 COMMANDS = {
     "scene-diff": "scene_diff",
@@ -37,19 +40,38 @@ COMMANDS = {
     "spriteframes-sync-validator": "spriteframes_sync_validator",
     "audio-bus-contract-checker": "audio_bus_contract_checker",
     "material-default-auditor": "material_default_auditor",
+    "toolchain-lock": "toolchain_lock",
+    "userscript-metadata-checker": "userscript_metadata_checker",
+    "wow-addon-packager": "wow_addon_packager",
 }
 
 def main(argv=None):
     args = list(sys.argv[1:] if argv is None else argv)
+    json_prefix = bool(args and args[0] == "--json")
+    if json_prefix:
+        args.pop(0)  # JSON is the default; accept it before or after a command for consistency.
     if not args or args[0] in {"-h", "--help"}:
-        print("AI Developer Utilities (offline; standard library core; optional explicit Blender/ffmpeg integrations)\n\nCommands:")
+        print("AI Developer Utilities (offline; standard library core; optional explicit Godot/Blender/ffmpeg/oxipng integrations)\n\nCommands:")
+        print("JSON is the default output; --json is accepted as an explicit alias. Use --text where supported.")
         for command in COMMANDS:
             print(f"  {command}")
         return 0 if args else 2
     command = args.pop(0)
     if command not in COMMANDS:
-        print(f"Unknown command: {command}", file=sys.stderr)
-        return 2
+        error = agent_error("ai_tools", f"Unknown command: {command}")
+        print(json.dumps(error, ensure_ascii=False, separators=(",", ":")), file=sys.stderr)
+        return 1
+
+    # `--json` is a dispatcher-level alias so individual legacy parsers remain
+    # backwards compatible. Do not consume arguments after a child `--` separator.
+    passthrough = args.index("--") if "--" in args else len(args)
+    json_positions = [index for index, value in enumerate(args[:passthrough]) if value == "--json"]
+    if (json_prefix or json_positions) and "--text" in args[:passthrough]:
+        error = agent_error("ai_tools", "Choose either --json or --text, not both.")
+        print(json.dumps(error, ensure_ascii=False, separators=(",", ":")), file=sys.stderr)
+        return 1
+    for index in reversed(json_positions):
+        del args[index]
     return importlib.import_module(f".{COMMANDS[command]}", "ai_tools").main(args)
 
 if __name__ == "__main__":

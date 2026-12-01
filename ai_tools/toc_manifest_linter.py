@@ -58,12 +58,13 @@ def main(argv=None):
      value=node.attrib["file"].replace("\\","/")
      if not value or value.startswith("/") or ":" in value or ".." in Path(value).parts:
       findings.append(finding("UnsafeXmlReference",rel,"error",f"Unsafe XML reference: {value}"));continue
-     child=(path.parent/value).resolve()
+     child_source=path.parent/value
+     child=child_source.resolve()
      if root not in child.parents:
       findings.append(finding("UnsafeXmlReference",rel,"error",f"XML reference escapes addon directory: {value}"));continue
      if not child.is_file():
       findings.append(finding("MissingXmlDependency",value,"error",f"Included file not found from {rel}"));continue
-     order.append({"path":child.relative_to(root).as_posix(),"source":rel})
+     order.append({"path":child_source.relative_to(root).as_posix(),"source":rel})
      if child.suffix.lower()==".xml": inspect_xml(child,depth+1)
    except (OSError,ET.ParseError,ValueError) as e:
     findings.append(finding("InvalidXml",rel,"error",str(e)))
