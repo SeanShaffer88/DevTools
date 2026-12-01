@@ -21,6 +21,7 @@
     "docs/09-release-and-verification.md",
     "docs/10-project-lifecycle.md",
     "reference/stack-decision-table.md",
+    "reference/winui-and-windows-app-sdk-tooling.md",
     "reference/standard-docs-set.md",
     "reference/tesselgui-carmine-tokens.md",
     "checklists/new-project-checklist.md",
@@ -154,6 +155,11 @@
       "path": "tools/build-ai-bundle.py",
       "bytes": 4415,
       "summary": ""
+    },
+    {
+      "path": "reference/winui-and-windows-app-sdk-tooling.md",
+      "bytes": 4157,
+      "summary": "WinUI and Windows App SDK tooling catalog"
     }
   ]
 }
