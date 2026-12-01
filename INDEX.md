@@ -115,6 +115,7 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | Flutter toolchain setup | [flutter/guides/01-getting-started-and-toolchain.md](flutter/guides/01-getting-started-and-toolchain.md) |
 
 | Godot editor addons — all nine, with the demo project | [godot/toolbox/README.md](godot/toolbox/README.md) |
+| 3D-to-2D sprite pipeline tools (anchor pivots, billboard bakes, diff packer) | [godot/3d-to-2d/README.md](godot/3d-to-2d/README.md) |
 | Godot addon: accessibility checker | [godot/toolbox/addons/accessibility/README.md](godot/toolbox/addons/accessibility/README.md) |
 | Godot addon: asset health scanner | [godot/toolbox/addons/asset_health/README.md](godot/toolbox/addons/asset_health/README.md) |
 | Godot addon: dialogue / quest graph | [godot/toolbox/addons/dialogue_quest/README.md](godot/toolbox/addons/dialogue_quest/README.md) |
