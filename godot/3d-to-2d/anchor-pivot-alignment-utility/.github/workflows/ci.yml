@@ -1,0 +1,52 @@
+name: tests
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      # No dependencies on purpose: the pure-Python path must keep working.
+      - name: Run the test suite
+        run: python -m unittest discover -s tests -t tests -v
+      - name: Smoke-test the CLI on the example art
+        run: |
+          python -m anchorpivot inspect examples/raw --reference hero_idle --no-color
+          python -m anchorpivot bake examples/raw -o /tmp/build --reference hero_idle -q
+          python -m anchorpivot doctor /tmp/build/sheets --no-color
+
+  # The declared floor (3.9) is older than the runner images provide, so it is
+  # exercised in a container instead.
+  test-oldest:
+    runs-on: ubuntu-latest
+    container: python:3.9-slim
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the test suite on the oldest supported Python
+        run: python -m unittest discover -s tests -t tests
+      - name: Smoke-test the CLI on the example art
+        run: |
+          python -m anchorpivot bake examples/raw -o /tmp/build --reference hero_idle -q
+          python -m anchorpivot doctor /tmp/build/sheets --no-color
+
+  test-with-pillow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install ".[fast]"
+      - name: Run the test suite against the Pillow IO path
+        run: python -m unittest discover -s tests -t tests
