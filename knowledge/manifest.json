@@ -22,6 +22,7 @@
     "docs/10-project-lifecycle.md",
     "reference/stack-decision-table.md",
     "reference/winui-and-windows-app-sdk-tooling.md",
+    "reference/winui-tools-to-build.md",
     "reference/standard-docs-set.md",
     "reference/tesselgui-carmine-tokens.md",
     "checklists/new-project-checklist.md",
@@ -158,8 +159,13 @@
     },
     {
       "path": "reference/winui-and-windows-app-sdk-tooling.md",
-      "bytes": 11235,
+      "bytes": 11383,
       "summary": "WinUI and Windows App SDK tooling catalog, with checked sources and starter workflow"
+    },
+    {
+      "path": "reference/winui-tools-to-build.md",
+      "bytes": 6635,
+      "summary": "20 WinUI developer tools you can build, with delivery formats, MVPs, and build-order advice"
     }
   ]
 }

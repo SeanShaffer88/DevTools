@@ -11,6 +11,9 @@ banned as a sanctioned stack for this family's own projects (see
 [stack-decision-table.md](stack-decision-table.md)); a stack named directly
 in a project's brief supersedes that table for that project.
 
+Companion: [winui-tools-to-build.md](winui-tools-to-build.md) — 20 WinUI
+developer tools you can build yourself, with delivery formats and MVPs.
+
 ## IDEs
 
 - **Visual Studio (2022+):** The recommended IDE for building WinUI and Windows App SDK apps. It includes built-in XAML Hot Reload, Live Visual Tree, and rich debugging features. Current Microsoft Learn quickstarts use Visual Studio 2026 with the **WinUI application development** workload; one-command setup: `winget configure -f https://aka.ms/winui-config`. Source: [Build your first WinUI app](https://learn.microsoft.com/en-us/windows/apps/get-started/start-here?tabs=preview)

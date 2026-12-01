@@ -102,6 +102,7 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | Windows project tiers and sanctioned stacks | [knowledge/docs/02-tiers-and-stacks.md](knowledge/docs/02-tiers-and-stacks.md) |
 | Stack decision table (task to stack) | [knowledge/reference/stack-decision-table.md](knowledge/reference/stack-decision-table.md) |
 | WinUI 3 / Windows App SDK tooling (IDEs, live tooling, toolkits, winapp, samples) | [knowledge/reference/winui-and-windows-app-sdk-tooling.md](knowledge/reference/winui-and-windows-app-sdk-tooling.md) |
+| WinUI developer tools to build yourself (20 tool ideas with MVPs) | [knowledge/reference/winui-tools-to-build.md](knowledge/reference/winui-tools-to-build.md) |
 | Package a Windows program with SeanPak | [knowledge/docs/08-packaging-seanpak.md](knowledge/docs/08-packaging-seanpak.md) |
 | TesselGUI Carmine design system | [knowledge/docs/07-design-tesselgui.md](knowledge/docs/07-design-tesselgui.md) |
 | TesselGUI Carmine token values | [knowledge/reference/tesselgui-carmine-tokens.md](knowledge/reference/tesselgui-carmine-tokens.md) |
