@@ -383,8 +383,8 @@
     {
       "id": "acquire-webview2",
       "path": "development/acquisitions/recipes/webview2.md",
-      "sizeBytes": 784,
-      "sha256": "22a9511f1db1fe5f4b372f87482a4f8b71573851c04a34d0c539fcc1443123c4",
+      "sizeBytes": 831,
+      "sha256": "faa3765808c06cca24e5a3d317670429ab5029c781442aae5266f4221f72c1d6",
       "identityEncoding": "raw-bytes"
     },
     {

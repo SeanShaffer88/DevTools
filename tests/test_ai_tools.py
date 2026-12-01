@@ -351,6 +351,33 @@ class AiToolsTests(unittest.TestCase):
             self.assertEqual((diff.width, diff.height), (9, 2))
             self.assertTrue((output / "scan-report.json").is_file())
 
+    def test_palette_auditor_warns_for_near_duplicate_palette_colors(self):
+        fixture = FIXTURES / "palette-value-auditor"
+        with tempfile.TemporaryDirectory() as d:
+            palette = Path(d) / "near-duplicates.json"
+            palette.write_text(json.dumps({
+                "schemaVersion": 1,
+                "name": "near-duplicate-test",
+                "colors": ["#000000", "#040000", "#FFFFFF"],
+            }), encoding="utf-8")
+
+            code, payload = run_json(palette_main, [fixture, "--palette", palette])
+            self.assertEqual(code, 2)
+            finding = next(item for item in payload["findings"]
+                           if item["code"] == "NearDuplicatePaletteColors")
+            self.assertEqual(finding["severity"], "warning")
+            self.assertEqual(finding["pairs"], [{
+                "first": "#000000", "second": "#040000", "rgbDistance": 4.0,
+            }])
+            self.assertEqual(payload["thresholds"]["nearDuplicateDistance"], 8)
+
+            code, disabled = run_json(palette_main, [
+                fixture, "--palette", palette, "--near-duplicate-distance", "0",
+            ])
+            self.assertEqual(code, 2)
+            self.assertNotIn("NearDuplicatePaletteColors",
+                             [item["code"] for item in disabled["findings"]])
+
     def test_atlas_checker_extrudes_tile_edges_and_flags_missing_gutter(self):
         fixture = FIXTURES / "atlas-bleed-checker" / "tiles.png"
         with tempfile.TemporaryDirectory() as d:

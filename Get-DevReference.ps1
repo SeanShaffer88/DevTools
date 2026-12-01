@@ -13,10 +13,10 @@ Uses lib/DevToolsCommon.psm1 for contained paths, bounded strict-UTF-8 reads and
 The index and notes must be valid UTF-8.
 #>
 [CmdletBinding()]
-param([ValidateLength(0,256)][string]$Query,[ValidateSet('Dll','Wow','Android','Packaging','Templates','Toolkit','Runtime','Sdk','Dependencies','Crash','Contracts','Installer','Build','Fixtures','Cache','Recipes')][string]$Category,[switch]$Resources,[switch]$Json)
+param([ValidateLength(0,256)][string]$Query,[ValidateSet('Dll','Wow','Android','Desktop','Packaging','Templates','Toolkit','Runtime','Sdk','Dependencies','Crash','Contracts','Installer','Build','Fixtures','Cache','Recipes')][string]$Category,[switch]$Resources,[switch]$Json)
 $ErrorActionPreference='Stop'
 Import-Module (Join-Path $PSScriptRoot 'lib\DevToolsCommon.psm1') -Force
-$CATEGORIES=@('Dll','Wow','Android','Packaging','Templates','Toolkit','Runtime','Sdk','Dependencies','Crash','Contracts','Installer','Build','Fixtures','Cache','Recipes')
+$CATEGORIES=@('Dll','Wow','Android','Desktop','Packaging','Templates','Toolkit','Runtime','Sdk','Dependencies','Crash','Contracts','Installer','Build','Fixtures','Cache','Recipes')
 $MAX_INDEX_BYTES=262144
 $MAX_NOTE_BYTES=65536
 $MAX_TOTAL_BYTES=1048576

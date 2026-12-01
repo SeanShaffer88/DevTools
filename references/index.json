@@ -117,9 +117,7 @@
       ],
       "path": "caprine-messenger-signin.md",
       "source": "sindresorhus/caprine and MicrosoftDocs/edge-developer; pinned source links",
-      "capturedUtc": "
-2026-12-01T01:27:23Z
-",
+      "capturedUtc": "2026-12-01T01:27:23Z",
       "versionScope": "Caprine 2.61.0 and WinUI 3 WebView2 docs; pinned commits recorded in note",
       "verification": "Pinned source/docs read; persistent UDF API compiled in x64 app; no upstream code copied"
     }

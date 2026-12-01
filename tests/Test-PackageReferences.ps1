@@ -55,9 +55,11 @@ try{
         Assert (-not $r.valid -and 'ReparsePoint' -in $r.findings.code -and 'link\private.txt' -notin $r.files.path) 'Inventory skips reparse content and reports failure'
     }catch{if($_.Exception.Message.StartsWith('FAILED:')){throw};$skipped.Add('Junction test unavailable: '+$_.Exception.Message)}
     $r=& (Join-Path $toolRoot 'Get-DevReference.ps1') -Json | ConvertFrom-Json
-    Assert ($r.valid -and $r.matches.Count -eq 6 -and $r.networkAccess -eq 'NotPerformed') 'Reference library index and all original notes readable offline'
+    Assert ($r.valid -and $r.matches.Count -eq 7 -and $r.networkAccess -eq 'NotPerformed') 'Reference library index and all seven indexed notes readable offline'
     $r=& (Join-Path $toolRoot 'Get-DevReference.ps1') -Query 'sha256' -Category Packaging -Json | ConvertFrom-Json
     Assert ($r.valid -and $r.matches.Count -eq 1 -and $r.matches[0].id -eq 'package-manifest' -and $r.matches[0].content.Contains('required')) 'Literal case-insensitive category search returns original note content'
+    $r=& (Join-Path $toolRoot 'Get-DevReference.ps1') -Category Desktop -Json | ConvertFrom-Json
+    Assert ($r.valid -and $r.matches.Count -eq 1 -and $r.matches[0].id -eq 'caprine-messenger-signin') 'New Desktop reference category resolves its indexed note'
     $r=& (Join-Path $toolRoot 'Get-DevReference.ps1') -Query 'NoSuchReference-42' -Json | ConvertFrom-Json;Assert ($r.valid -and $r.matches.Count -eq 0) 'Unknown reference query empty success'
     foreach($entry in (& (Join-Path $toolRoot 'Get-DevReference.ps1')).matches){Assert ([bool]$entry.source -and [bool]$entry.capturedUtc -and [bool]$entry.versionScope -and [bool]$entry.verification) "Reference provenance: $($entry.id)"}
     $copy=Join-Path $fixture 'ReferenceClone';$null=New-Item -ItemType Directory -Path (Join-Path $copy 'references'),(Join-Path $copy 'lib')
