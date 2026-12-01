@@ -5,7 +5,7 @@ This file is the router: find the domain, then the file, in seconds.
 
 ## How an AI should use this repo
 
-1. Start here. Match the task to a domain in the table below.
+1. Start here (or with `llms.txt`, the compact machine-readable map of the whole repo). Match the task to a domain in the table below.
 2. Follow the domain's `Start` entry. Read its `AGENTS.md` and manifest guidance where present; some collections use a README or direct data index instead.
 3. Short on context? Upload the domain's `ai-bundle.md` instead — the whole domain in one file.
 4. Use the task routing table for direct jumps to the single best file.

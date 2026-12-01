@@ -1,0 +1,43 @@
+# DevTools — Local Developer Toolkit & Knowledge Library
+
+> One repo, three layers: (1) a PowerShell 7 local developer toolkit (root `*.ps1` helpers, indexed by `toolkit.json`), (2) twelve curated development knowledge domains, each with its own manifest and single-file `ai-bundle.md`, and (3) offline Python CLI checks (`ai_tools/`) and workflow runners (`workflow_tools/`). Everything is offline-first; nothing here phones home.
+
+## How an AI should use this repo
+
+1. Start with `INDEX.md` — the master router. Match the task to a domain, then follow that domain's Start entry.
+2. Read the domain's `AGENTS.md` / manifest before its content; respect its version limits and rules.
+3. Short on context? Ingest the domain's `ai-bundle.md` (one file per domain) instead of walking its tree.
+4. `manifest.json` (root) is the machine-readable map: domains, start files, and a curated file index with one-line summaries. Per-domain `manifest.json` files do the same inside each domain.
+5. PowerShell toolkit: read `README.md` + `toolkit.json` before running any root helper. Coding-tool workflows: `AGENT_GUIDE.md`. Workflow runners: `workflow_tools/README.md` (review each gate/checklist before running).
+6. Do not execute anything on sight: helpers are explicit-command tools. Builds, device actions, and installers need the user's explicit instruction.
+
+## Domains
+
+| Domain | Folder | Start | Single-file bundle |
+| :--- | :--- | :--- | :--- |
+| PortableApps.com packaging | `portableapps/` | `portableapps/manifest.json` | `portableapps/ai-bundle.md` |
+| World of Warcraft addon development | `wow-addons/` | `wow-addons/manifest.json` | `wow-addons/ai-bundle.md` |
+| Kotlin Android apps and games | `kotlin/` | `kotlin/manifest.json` | `kotlin/ai-bundle.md` |
+| ForAI resource library | `forai/` | `forai/AI_INDEX.md` | `forai/llms-full.txt` |
+| WinDevKit shared development resources | `windevkit/` | `windevkit/docs/CATALOG.md` | `windevkit/README.md` |
+| AI development resource index | `ai-resources/` | `ai-resources/manifest.json` | `ai-resources/resources.json` |
+| Godot for Android games and apps | `godot/` | `godot/manifest.json` | `godot/ai-bundle.md` |
+| Windows desktop development system | `knowledge/` | `knowledge/manifest.json` | `knowledge/ai-bundle.md` |
+| Flutter development pack | `flutter/` | `flutter/manifest.json` | `flutter/ai-bundle.md` |
+| Offline development workflows | `development/` | `development/README.md` | `development/README.md` |
+| AV/EDR scrub-tool index | `av-scrub-index/` | `av-scrub-index/dist/index.json` | `av-scrub-index/README.md` |
+| Prompt-engineering library | `prompt-architect/` | `prompt-architect/fundamentals/how-llms-read-prompts.md` | `prompt-architect/guides/cheat-sheet.md` |
+
+## Notable sections
+
+- `godot/toolbox/` — nine Godot editor addons with a demo project (`godot/toolbox/README.md`).
+- `godot/3d-to-2d/` — 3D-to-2D sprite pipeline tools copied from their standalone repos (2026-12-01): anchor/pivot alignment (`anchor-pivot-alignment-utility/`), impostor billboard baking (`impostor-billboard-bake-builder/`), and bake diff/regression packing (`3d-to-2d-diff-regressions-packer/`). Start at `godot/3d-to-2d/README.md`.
+- `development/` — cross-domain offline library with a searchable index: `python development/tools/library.py search "<task terms>" --domain <domain>`, `plan --domain <domain>`, and `audit`.
+- `resources/` — quality baselines, budgets, and schemas used by the root helpers.
+
+## Conventions for agents
+
+- Paths in this repo are stable: link and cite them exactly; do not rename or move domain content.
+- Each domain's rules live in its `AGENTS.md` (or the root `AGENTS.md` for the toolkit layer) and override generic habits.
+- Summaries in manifests are descriptive, not normative — open the file itself before relying on a claim.
+- Generated files say so in their header; edit their sources, not the generated output.

@@ -1,5 +1,7 @@
 # Local Developer Toolkit
 
+> **For AI agents:** start with [`llms.txt`](llms.txt) for the compact machine-readable map, or [`INDEX.md`](INDEX.md) for the full router. This README documents only the root PowerShell toolkit layer; the twelve knowledge domains live under their own folders, each with a `manifest.json` and an `ai-bundle.md`.
+
 Start here when working with this toolkit. Global Codex instructions in `C:/Users/Sean Shaffer/.codex/AGENTS.md` tell new local chats to discover this toolkit and use the appropriate helpers automatically during authorized project work. Those instructions include routing guidance for delegated workers. Other machines, profiles and chat products need their own equivalent guidance and access to this folder. Core helpers use **PowerShell 7** (`pwsh`) and built-in .NET. The user specifically approved the bundled local Lua 5.1.5 tools described below; no other dependency installation is automatic. Windows PowerShell 5.1 is not supported for host helpers; the installer lab's guest runner separately targets 5.1.
 
 | Helper | Purpose | Writes |
