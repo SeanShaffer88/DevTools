@@ -1,0 +1,38 @@
+# Copy to your project root as packer.toml and adjust paths.
+[project]
+godot_project = "game"
+staging_dir = ".packer/staging"
+auto_promote = false
+
+[sheet]
+frame_width = 128
+frame_height = 128
+columns = 8
+
+[thresholds]
+pixel_tolerance = 10
+warn_change_ratio = 0.02
+fail_change_ratio = 0.45
+warn_bbox_shift_px = 2
+fail_bbox_shift_px = 8
+warn_palette_drift = 10.0
+fail_palette_drift = 28.0
+
+[[animations]]
+name = "idle"
+row = 0
+frames = 4
+fps = 6.0
+
+[[animations]]
+name = "run"
+row = 1
+frames = 4
+fps = 10.0
+
+[[assets]]
+name = "knight"
+blend = "art/knight.blend"
+candidate = ".packer/staging/knight.png"
+target = "game/sprites/knight.png"
+godot_res = "res://sprites/knight.png"
