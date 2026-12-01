@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-11-28",
+  "generated": "2026-12-01",
   "purpose": "Offline AI development workflows, canonical domain libraries, and the local developer toolkit",
   "startHere": [
     "INDEX.md",
@@ -113,7 +113,7 @@
       "mergedFrom": "SeanShaffer88/av-scrub-index",
       "manifest": "av-scrub-index/manifest.json",
       "bundle": "av-scrub-index/README.md",
-      "files": 46
+      "files": 48
     },
     {
       "id": "prompt-architect",

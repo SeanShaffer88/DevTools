@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "tool": "UserscriptMetadataChecker",
+  "status": "issues",
+  "summary": "UserscriptMetadataChecker: 1 issue(s) — 0 error(s), 1 warning(s), 0 info.",
+  "valid": true,
+  "findingCount": 1,
+  "findings": [
+    {
+      "code": "BroadMatchPattern",
+      "path": "example.user.js",
+      "line": 4,
+      "severity": "warning",
+      "message": "The script matches every page.",
+      "fix_hint": "Narrow @match to the specific hosts and paths required."
+    }
+  ],
+  "issues": [
+    {
+      "file": "example.user.js",
+      "line": 4,
+      "rule": "BroadMatchPattern",
+      "severity": "warning",
+      "message": "The script matches every page.",
+      "fix_hint": "Narrow @match to the specific hosts and paths required."
+    }
+  ],
+  "limitations": ["Static checks are advisory and do not execute JavaScript."]
+}

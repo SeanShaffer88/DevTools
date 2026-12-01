@@ -14,6 +14,8 @@ VENDORS_GLOB = str(REPO_ROOT / "data" / "vendors" / "*.json")
 README_PATH = REPO_ROOT / "README.md"
 
 TEMPLATE = """<!-- AUTO-GENERATED FILE: Do not edit README.md directly. Run `python scripts/generate-readme.py` -->
+> **Part of the DevTools knowledge library** — merged from `SeanShaffer88/av-scrub-index` on 2026-11-23. The master map is [../INDEX.md](../INDEX.md). The machine-readable dataset is [dist/index.json](dist/index.json).
+
 # AV-Scrub-Index
 
 An automated, machine-readable dataset of official uninstallation and scrub utilities for Antivirus and Endpoint Security (AV/EDR/XDR) products.
@@ -55,10 +57,17 @@ Start-BitsTransfer -Source $avast.download_url -Destination "$env:TEMP\\avastcle
 Vendor records live in [`data/vendors/`](data/vendors/) (one JSON file per tool) and are validated against [`data/schema/uninstaller.schema.json`](data/schema/uninstaller.schema.json).
 
 ```bash
+# Check tracked generated files without dependencies or repository writes
+python scripts/check-generated.py
+
+# Optional dependencies for JSON Schema validation, unit tests, and HTTP link checks
+python -m pip install -r requirements-dev.txt
+
 # Validate all vendor entries against the JSON Schema
 python scripts/validate-schema.py
+python -m pytest -q
 
-# Probe vendor download & portal endpoints
+# Probe vendor download & portal endpoints (network access; review before running)
 python scripts/check-links.py --all --output report.json
 
 # Rebuild dist/index.json, dist/index.min.json, and README.md

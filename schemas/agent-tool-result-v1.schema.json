@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:devtools:agent-tool-result:v1",
+  "title": "DevTools Agent Tool Result v1",
+  "description": "Stable JSON envelope for machine-readable DevTools CLI reports. Legacy fields may appear alongside these canonical fields.",
+  "type": "object",
+  "required": ["schemaVersion", "tool", "status", "summary", "issues"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "tool": { "type": "string", "minLength": 1 },
+    "status": {
+      "type": "string",
+      "enum": ["pass", "issues", "fail", "error", "unknown", "not_run"]
+    },
+    "summary": { "type": "string" },
+    "issues": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/issue" }
+    },
+    "valid": { "type": "boolean" },
+    "findingCount": { "type": "integer", "minimum": 0 },
+    "findings": { "type": "array" },
+    "error": { "type": ["string", "null"] },
+    "limitations": { "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "issue": {
+      "type": "object",
+      "required": ["file", "line", "rule", "severity", "message", "fix_hint"],
+      "properties": {
+        "file": { "type": ["string", "null"] },
+        "line": { "type": ["integer", "null"], "minimum": 1 },
+        "rule": { "type": "string", "minLength": 1 },
+        "severity": { "type": "string", "enum": ["error", "warning", "info"] },
+        "message": { "type": "string", "minLength": 1 },
+        "fix_hint": { "type": ["string", "null"] },
+        "details": { "type": "object" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

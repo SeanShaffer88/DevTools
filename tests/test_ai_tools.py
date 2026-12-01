@@ -76,8 +76,8 @@ def run_json(main_fn, args):
     return code, json.loads(output.getvalue())
 
 class AiToolsTests(unittest.TestCase):
-    def test_dispatcher_has_thirty_three_tools(self):
-        self.assertEqual(len(COMMANDS), 33)
+    def test_dispatcher_has_thirty_six_tools(self):
+        self.assertEqual(len(COMMANDS), 36)
 
     def test_scene_diff_parser_records_nodes_properties(self):
         with tempfile.TemporaryDirectory() as d:

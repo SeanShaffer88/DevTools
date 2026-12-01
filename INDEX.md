@@ -6,10 +6,10 @@ This file is the router: find the domain, then the file, in seconds.
 ## How an AI should use this repo
 
 1. Start here. Match the task to a domain in the table below.
-2. Open that domain's `manifest.json` (file map + reading order) and `AGENTS.md` (its rules).
+2. Follow the domain's `Start` entry. Read its `AGENTS.md` and manifest guidance where present; some collections use a README or direct data index instead.
 3. Short on context? Upload the domain's `ai-bundle.md` instead — the whole domain in one file.
 4. Use the task routing table for direct jumps to the single best file.
-5. The root `README.md` + `toolkit.json` describe the PowerShell toolkit scripts, a separate thing from the knowledge library. `ai_tools/` holds offline Python CLI checks.
+5. For local coding-tool workflows, follow [`AGENT_GUIDE.md`](AGENT_GUIDE.md). The root `README.md` + `toolkit.json` describe the PowerShell toolkit scripts, a separate thing from the knowledge library; `ai_tools/` holds offline Python CLI checks.
 6. For local workflow automation, see [`workflow_tools/README.md`](workflow_tools/README.md); review each gate/checklist before running it.
 
 ## Offline Development Workflows

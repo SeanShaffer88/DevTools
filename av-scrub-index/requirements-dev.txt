@@ -1,0 +1,4 @@
+# Optional development/test dependencies for AV-Scrub-Index schema and link checks.
+jsonschema>=4.18,<5
+requests>=2.31,<3
+pytest>=7,<9

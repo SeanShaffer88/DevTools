@@ -7,6 +7,8 @@ from pathlib import Path
 import sys
 from typing import Any, Iterable
 
+from .agent_reports import agent_error, normalize_report
+
 MAX_FILE_BYTES = 8 * 1024 * 1024
 MAX_FILES = 20_000
 SKIP_DIRS = {".git", ".venv", "venv", "node_modules", "target", "bin", "obj", ".godot"}
@@ -14,6 +16,8 @@ SKIP_DIRS = {".git", ".venv", "venv", "node_modules", "target", "bin", "obj", ".
 
 def emit(value: Any, as_json: bool = True) -> None:
     if as_json:
+        if isinstance(value, dict) and value.get("schemaVersion") == 1:
+            value = normalize_report(value)
         print(json.dumps(value, ensure_ascii=False, separators=(",", ":")))
     else:
         print(value if isinstance(value, str) else json.dumps(value, ensure_ascii=False, indent=2))
@@ -81,6 +85,6 @@ def project_path(root: Path, value: str) -> Path:
 
 
 def stderr_error(message: str) -> int:
-    print(json.dumps({"schemaVersion": 1, "valid": False, "error": message}),
-          file=sys.stderr)
+    print(json.dumps(agent_error("ai_tools", message), ensure_ascii=False,
+                     separators=(",", ":")), file=sys.stderr)
     return 125
