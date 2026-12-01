@@ -158,8 +158,8 @@
     },
     {
       "path": "reference/winui-and-windows-app-sdk-tooling.md",
-      "bytes": 4157,
-      "summary": "WinUI and Windows App SDK tooling catalog"
+      "bytes": 11235,
+      "summary": "WinUI and Windows App SDK tooling catalog, with checked sources and starter workflow"
     }
   ]
 }
