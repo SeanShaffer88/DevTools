@@ -102,6 +102,26 @@
       "capturedUtc": "2026-11-03T21:00:11.8006077Z",
       "versionScope": "PowerShell 7 DevTools schemaVersion 1",
       "verification": "Describes verified local foundation behavior and explicit execution boundaries"
+    },
+    {
+      "id": "caprine-messenger-signin",
+      "title": "Caprine Sign-In And WebView2 Profile Reference",
+      "category": "Desktop",
+      "tags": [
+        "Caprine",
+        "Messenger",
+        "Electron",
+        "sign-in",
+        "2FA",
+        "WebView2"
+      ],
+      "path": "caprine-messenger-signin.md",
+      "source": "sindresorhus/caprine and MicrosoftDocs/edge-developer; pinned source links",
+      "capturedUtc": "
+2026-12-01T01:27:23Z
+",
+      "versionScope": "Caprine 2.61.0 and WinUI 3 WebView2 docs; pinned commits recorded in note",
+      "verification": "Pinned source/docs read; persistent UDF API compiled in x64 app; no upstream code copied"
     }
   ]
 }

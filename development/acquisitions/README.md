@@ -1,15 +1,14 @@
 # Offline payloads and original substitutes
 
-All 20 acquisition recipes were reviewed. This pack contains **70 selected
-archives, 5,726,718,018 bytes** (about 5.25 GiB), plus retained
+All 20 acquisition recipes were reviewed. This pack contains **71 selected
+archives, 5,735,518,613 bytes** (about 5.34 GiB), plus retained
 licenses, provenance, original test doubles and inert examples. Every recipe is
 explicitly **partial** or **restricted-with-original**; no arbitrary project is
 claimed ready to build offline.
 
 The archives include Node/npm, CMake, Gradle, Rust for Windows/MSVC, Python's
 embeddable distribution, a pure-Python packaging wheel and matching source, Godot
-standard Windows editor and matching export templates, the WebView2 SDK NuGet
-package, Violentmonkey's extension and exact source, and source snapshots for
+standard Windows editor and matching export templates, two WebView2 SDK NuGet package versions, Violentmonkey's extension and exact source, and source snapshots for
 Stylus, Flutter, .NET SDK, Android NDK samples, vcpkg, Playwright and Lucide.
 Also present are a portable Temurin 21 JDK with exact source/build scripts,
 JetBrains Mono OFL fonts, a modified Flutter SDK without MinGit, and a modified

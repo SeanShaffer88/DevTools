@@ -1852,6 +1852,47 @@
       "sourceCompleteness": "Full selected upstream archive; source archive submodules, LFS external objects, package dependencies and remote linked assets are not implicitly included."
     },
     {
+        "id":  "webview2-sdk-1.0.3179.45",
+        "recipe":  "webview2",
+        "url":  "https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.3179.45/microsoft.web.webview2.1.0.3179.45.nupkg",
+        "license":  "BSD-3-Clause-style Microsoft WebView2 SDK package LICENSE",
+        "expected":  null,
+        "algorithm":  "sha256",
+        "version":  "1.0.3179.45",
+        "format":  "zip",
+        "distributionNotes":  "SDK headers/loaders only; no WebView2 Runtime installer or fixed runtime. License and notice retained.",
+        "source":  null,
+        "filename":  "microsoft.web.webview2.1.0.3179.45.nupkg",
+        "sizeBytes":  8800595,
+        "sha256":  "70bd381c5d67f97a6a80294001cde125ab5b24b6d36098ad901d8e15efd752d0",
+        "pieces":  [
+                       {
+                           "path":  "payloads/webview2-sdk/microsoft.web.webview2.1.0.3179.45.nupkg",
+                           "sha256":  "70bd381c5d67f97a6a80294001cde125ab5b24b6d36098ad901d8e15efd752d0",
+                           "sizeBytes":  8800595
+                       }
+                   ],
+        "licenseFiles":  [
+                             {
+                                 "path":  "notices/webview2-sdk-3179-LICENSE.txt",
+                                 "sha256":  "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55",
+                                 "archiveMember":  "LICENSE.txt",
+                                 "sizeBytes":  1487
+                             },
+                             {
+                                 "path":  "notices/webview2-sdk-3179-NOTICE.txt",
+                                 "sha256":  "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90",
+                                 "archiveMember":  "NOTICE.txt",
+                                 "sizeBytes":  3894
+                             }
+                         ],
+        "finalUrl":  "https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.3179.45/microsoft.web.webview2.1.0.3179.45.nupkg",
+        "capturedUtc":  "2026-11-30T16:38:31Z",
+        "publisherChecksumVerified":  false,
+        "verificationScope":  "Downloaded from the official NuGet flat container; SHA-256 matched the local package-cache copy; license and notice members were inspected passively. No third-party code executed or SDK installed.",
+        "sourceCompleteness":  "Full selected upstream package; WebView2 Runtime, package dependencies and project-specific build graph remain separate."
+    },
+    {
       "id": "packaging-wheel",
       "recipe": "python-wheels",
       "url": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl",
@@ -7769,7 +7810,8 @@
       "id": "webview2",
       "status": "partial",
       "artifactIds": [
-        "webview2-sdk"
+        "webview2-sdk",
+        "webview2-sdk-1.0.3179.45"
       ],
       "report": "recipes/webview2.md",
       "originalSubstitute": null,
