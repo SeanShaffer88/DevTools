@@ -1,0 +1,678 @@
+{
+  "repo": "SeanShaffer88/DevTools",
+  "generated": "2026-12-01",
+  "purpose": "Godot Android development — knowledge base",
+  "startHere": [
+    "AGENTS.md",
+    "README.md"
+  ],
+  "readingOrder": [
+    "README.md",
+    "AGENTS.md",
+    "SOURCES.md",
+    "docs/01-engine-and-versions.md",
+    "docs/02-project-anatomy.md",
+    "docs/03-export-pipeline.md",
+    "docs/04-languages.md",
+    "docs/05-google-play.md",
+    "docs/06-plugins.md",
+    "docs/07-asset-store.md",
+    "docs/08-testing-and-ci.md",
+    "docs/09-permissions.md",
+    "docs/10-renderers.md",
+    "docs/physics-resources.md",
+    "reference/android-preset-options.md",
+    "reference/version-matrix.md",
+    "checklists/first-export-checklist.md",
+    "checklists/play-release-checklist.md",
+    "templates/README.md",
+    "examples/README.md",
+    "tools/README.md",
+    "docs/prototype-verification-lessons.md",
+    "3d-to-2d/README.md"
+  ],
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 2112,
+      "summary": "AGENTS.md — rules for any AI working with Godot for Android"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6353,
+      "summary": "Godot Android development — knowledge base"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 4073,
+      "summary": "SOURCES.md — where the facts live"
+    },
+    {
+      "path": "checklists/first-export-checklist.md",
+      "bytes": 863,
+      "summary": "First Android export checklist"
+    },
+    {
+      "path": "checklists/play-release-checklist.md",
+      "bytes": 1193,
+      "summary": "Google Play release checklist"
+    },
+    {
+      "path": "docs/01-engine-and-versions.md",
+      "bytes": 1745,
+      "summary": "01 — The engine and its versions"
+    },
+    {
+      "path": "docs/02-project-anatomy.md",
+      "bytes": 2467,
+      "summary": "02 — Project anatomy and version control"
+    },
+    {
+      "path": "docs/03-export-pipeline.md",
+      "bytes": 3684,
+      "summary": "03 — The Android export pipeline"
+    },
+    {
+      "path": "docs/04-languages.md",
+      "bytes": 1884,
+      "summary": "04 — Languages: GDScript, C#, GDExtension"
+    },
+    {
+      "path": "docs/05-google-play.md",
+      "bytes": 2839,
+      "summary": "05 — Google Play: the hard requirements in force"
+    },
+    {
+      "path": "docs/06-plugins.md",
+      "bytes": 7688,
+      "summary": "06 — Android plugins"
+    },
+    {
+      "path": "docs/07-asset-store.md",
+      "bytes": 3977,
+      "summary": "07 — The Asset Store (and the Asset Library it replaced)"
+    },
+    {
+      "path": "docs/08-testing-and-ci.md",
+      "bytes": 2067,
+      "summary": "08 — Testing and CI"
+    },
+    {
+      "path": "docs/09-permissions.md",
+      "bytes": 1361,
+      "summary": "09 — Android permissions"
+    },
+    {
+      "path": "docs/10-renderers.md",
+      "bytes": 3306,
+      "summary": "10 — Choosing a renderer for Android"
+    },
+    {
+      "path": "examples/README.md",
+      "bytes": 922,
+      "summary": "Examples"
+    },
+    {
+      "path": "reference/android-preset-options.md",
+      "bytes": 1348,
+      "summary": "Android export preset — option groups"
+    },
+    {
+      "path": "reference/version-matrix.md",
+      "bytes": 1820,
+      "summary": "Version matrix (checked 2026-11-17)"
+    },
+    {
+      "path": "templates/README.md",
+      "bytes": 495,
+      "summary": "Templates"
+    },
+    {
+      "path": "templates/godot.gitignore",
+      "bytes": 188,
+      "summary": ""
+    },
+    {
+      "path": "templates/project-seed.md",
+      "bytes": 1213,
+      "summary": "Seeding a new Godot Android project"
+    },
+    {
+      "path": "tools/README.md",
+      "bytes": 600,
+      "summary": "Tools"
+    },
+    {
+      "path": "tools/build-ai-bundle.py",
+      "bytes": 4415,
+      "summary": ""
+    },
+    {
+      "path": "docs/physics-resources.md",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 9183
+    },
+    {
+      "path": "physics/.gitattributes",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 44
+    },
+    {
+      "path": "physics/README.md",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 365
+    },
+    {
+      "path": "physics/vendor/godot-physics-api/doc/classes/CollisionObject3D.xml",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 13259
+    },
+    {
+      "path": "physics/vendor/godot-physics-api/doc/classes/PhysicalBone3D.xml",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 9482
+    },
+    {
+      "path": "physics/vendor/godot-physics-api/doc/classes/PhysicalBoneSimulator3D.xml",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 1962
+    },
+    {
+      "path": "physics/vendor/godot-physics-api/doc/classes/RigidBody3D.xml",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 23453
+    },
+    {
+      "path": "physics/vendor/godot-physics-api/doc/classes/SoftBody3D.xml",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 10391
+    },
+    {
+      "path": "physics/vendor/godot-physics-api/doc/classes/VehicleBody3D.xml",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 3614
+    },
+    {
+      "path": "physics/vendor/godot-physics-api/LICENSE.txt",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 1149
+    },
+    {
+      "path": "physics/vendor/godot-physics-manual/LICENSE.txt",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 19467
+    },
+    {
+      "path": "physics/vendor/godot-physics-manual/tutorials/physics/interpolation/advanced_physics_interpolation.rst",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 8735
+    },
+    {
+      "path": "physics/vendor/godot-physics-manual/tutorials/physics/physics_introduction.rst",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 21283
+    },
+    {
+      "path": "physics/vendor/godot-physics-manual/tutorials/physics/ragdoll_system.rst",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 12190
+    },
+    {
+      "path": "physics/vendor/godot-physics-manual/tutorials/physics/soft_body.rst",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 8513
+    },
+    {
+      "path": "physics/vendor/godot-physics-manual/tutorials/physics/using_jolt_physics.rst",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 15211
+    },
+    {
+      "path": "physics/vendor/godot-rapier/ARCHITECTURE.md",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 3443
+    },
+    {
+      "path": "physics/vendor/godot-rapier/LICENSE",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 1102
+    },
+    {
+      "path": "physics/vendor/godot-rapier/README.md",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 9639
+    },
+    {
+      "path": "physics/vendor/godot-rapier/THIRDPARTY.txt",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 17012
+    },
+    {
+      "path": "physics/vendor/ocean3d-lite/addons/ocean3d_lite/floating_body.gd",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 4862
+    },
+    {
+      "path": "physics/vendor/ocean3d-lite/LICENSE.md",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 1075
+    },
+    {
+      "path": "physics/vendor/ocean3d-lite/README.md",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 1537
+    },
+    {
+      "path": "physics/vendor/openfairway/addons/openfairway/physics/Aerodynamics.cs",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 4282
+    },
+    {
+      "path": "physics/vendor/openfairway/addons/openfairway/physics/BounceCalculator.cs",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 23220
+    },
+    {
+      "path": "physics/vendor/openfairway/addons/openfairway/README.md",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 26450
+    },
+    {
+      "path": "physics/vendor/openfairway/LICENSE",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 1036
+    },
+    {
+      "path": "physics/vendor/verlet-rope/addons/verlet_rope_4/Physics/VerletRopeRigid.cs",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 14439
+    },
+    {
+      "path": "physics/vendor/verlet-rope/addons/verlet_rope_4/Physics/VerletRopeSimulated.cs",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 27201
+    },
+    {
+      "path": "physics/vendor/verlet-rope/LICENSE",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 1148
+    },
+    {
+      "path": "physics/vendor/verlet-rope/README.md",
+      "summary": "Pinned physics reference; see docs/physics-resources.md for license and verification limits",
+      "bytes": 6009
+    },
+    {
+      "path": "docs/.gitattributes",
+      "bytes": 33,
+      "summary": "Preserve the physics guide byte identity across Windows checkouts"
+    },
+    {
+      "path": "docs/prototype-verification-lessons.md",
+      "bytes": 9137,
+      "summary": "Godot Prototype Verification Lessons"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/.gitignore",
+      "bytes": 70,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] .gitignore"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/LICENSE",
+      "bytes": 1068,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] LICENSE"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/README.md",
+      "bytes": 6831,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] 3D-to-2D Diff & Regressions Packer"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/blender/bake_sprites.py",
+      "bytes": 3043,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] Point the camera rig at the subject's bounding-box center."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/examples/godot/knight_scene_example.gd",
+      "bytes": 481,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] knight_scene_example.gd"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/examples/godot/project.godot",
+      "bytes": 191,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] project.godot"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/examples/packer.toml",
+      "bytes": 676,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] packer.toml"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/__init__.py",
+      "bytes": 315,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] 3D-to-2D Diff & Regressions Packer."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/__main__.py",
+      "bytes": 79,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] __main__.py"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/analyze.py",
+      "bytes": 6407,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] Per-frame image analysis: pixel diff, bounding box / crop shift, palette."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/bake.py",
+      "bytes": 3976,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] Baking: Blender renders frames, the packer tiles them into a sheet."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/cli.py",
+      "bytes": 12290,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] Command line: init · demo · check · bake · pack-frames · pack · watch · serve · rollback"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/config.py",
+      "bytes": 6542,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] packer.toml loading, defaults and validation."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/demo.py",
+      "bytes": 2921,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] Procedural demo sheets: a little knight, baked twice."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/diffengine.py",
+      "bytes": 10744,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] Compare a candidate sheet against the baseline and grade every frame."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/godot.py",
+      "bytes": 4060,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] Godot-facing output: a machine manifest + a SpriteFrames .tres."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/promote.py",
+      "bytes": 2703,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] The gate: only a passing candidate overwrites the Godot-facing asset."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/report.py",
+      "bytes": 5917,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] JSON + self-contained HTML reports (thumbnails inlined as base64)."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/server.py",
+      "bytes": 2718,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] Tiny dashboard server (stdlib only): latest report + one-click re-check."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/packer/watcher.py",
+      "bytes": 2407,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] Watch .blend sources (and staged candidates); re-run the pipeline on change."
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/pyproject.toml",
+      "bytes": 662,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] pyproject.toml"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/requirements.txt",
+      "bytes": 100,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] requirements.txt"
+    },
+    {
+      "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/tests/test_packer.py",
+      "bytes": 4818,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/3D-to-2D-Diff-Regressions-Packer] previous build preserved"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/.github/workflows/ci.yml",
+      "bytes": 1752,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] ci.yml"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/.gitignore",
+      "bytes": 242,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] .gitignore"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/LICENSE",
+      "bytes": 1068,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] LICENSE"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/README.md",
+      "bytes": 13327,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Anchor & Pivot Alignment Utility"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/__init__.py",
+      "bytes": 1871,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Anchor & Pivot Alignment Utility."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/__main__.py",
+      "bytes": 125,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] ``python -m anchorpivot`` entry point."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/anchors.py",
+      "bytes": 2732,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Anchor strategies: how a single frame's pivot point is measured."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/bake.py",
+      "bytes": 9040,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Pixel baking: write normalised frames and repacked sheets."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/cli.py",
+      "bytes": 29273,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Command line interface for the Anchor & Pivot Alignment Utility."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/diagnostics.py",
+      "bytes": 13290,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Turn a solve into human-readable problems (and a CI exit code)."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/exporters/__init__.py",
+      "bytes": 437,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Output formats: JSON manifest, Godot resources and the HTML inspector."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/exporters/godot_gd.py",
+      "bytes": 9062,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] GDScript emission: a constants file plus a tiny drop-in runtime helper."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/exporters/godot_tres.py",
+      "bytes": 9097,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Godot 4 ``SpriteFrames`` (.tres) emission."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/exporters/html_report.py",
+      "bytes": 22399,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Self-contained HTML inspector: before/after, overlays, onion-skin, tables."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/exporters/json_manifest.py",
+      "bytes": 3786,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] The engine-agnostic pivot manifest."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/image.py",
+      "bytes": 8678,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Minimal RGBA image container used across the toolkit."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/layout.py",
+      "bytes": 11605,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Output canvas planning: where does every frame land once it is aligned?"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/mask.py",
+      "bytes": 11742,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Silhouette extraction and fast profile statistics."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/measure.py",
+      "bytes": 6343,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Per-frame silhouette measurements."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/pipeline.py",
+      "bytes": 2256,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] The measure → solve → plan → report pipeline, in one call."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/pngio.py",
+      "bytes": 12800,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] PNG reading/writing with **zero required dependencies**."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/py.typed",
+      "bytes": 0,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] py.typed"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/solver.py",
+      "bytes": 18448,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Cross-frame / cross-sheet pivot solving."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/sources.py",
+      "bytes": 28736,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Input discovery: folders of frames, sprite sheets and project config files."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/stats.py",
+      "bytes": 6123,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Tiny robust-statistics helpers (no numpy required)."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/textreport.py",
+      "bytes": 8475,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Terminal output: tables, verdicts and colour."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/anchorpivot/version.py",
+      "bytes": 77,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Single source of truth for the package version."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/examples/alignment.png",
+      "bytes": 4235,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] alignment.png"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/examples/raw/hero_attack.png",
+      "bytes": 7137,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] hero_attack.png"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/examples/raw/hero_hurt/hurt_00.png",
+      "bytes": 1077,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] hurt_00.png"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/examples/raw/hero_hurt/hurt_01.png",
+      "bytes": 1089,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] hurt_01.png"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/examples/raw/hero_hurt/hurt_02.png",
+      "bytes": 1057,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] hurt_02.png"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/examples/raw/hero_hurt/hurt_03.png",
+      "bytes": 1096,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] hurt_03.png"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/examples/raw/hero_idle.png",
+      "bytes": 3394,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] hero_idle.png"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/examples/raw/hero_walk.png",
+      "bytes": 5767,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] hero_walk.png"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/pyproject.toml",
+      "bytes": 1591,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] pyproject.toml"
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/tests/helpers.py",
+      "bytes": 2731,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Shared fixtures: tiny synthetic characters with exactly known geometry."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/tests/test_bake.py",
+      "bytes": 6239,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Layout planning and pixel baking, including a round-trip stability check."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/tests/test_cli.py",
+      "bytes": 6224,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] End-to-end CLI behaviour, including the CI exit codes."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/tests/test_exporters.py",
+      "bytes": 8384,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Manifest / Godot / HTML emission."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/tests/test_measure.py",
+      "bytes": 3770,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Silhouette measurement: ground line, feet, blobs, soft shadows."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/tests/test_pngio.py",
+      "bytes": 4253,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] The built-in PNG codec must match what Pillow produces, byte for byte."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/tests/test_solver.py",
+      "bytes": 9358,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] The alignment solver: the behaviour this whole tool exists for."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/tests/test_sources.py",
+      "bytes": 10092,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Input discovery: folders, strips, grids, named pairs and config files."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/tools/make_examples.py",
+      "bytes": 9248,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Synthesise the example art shipped with the repository."
+    },
+    {
+      "path": "3d-to-2d/anchor-pivot-alignment-utility/tools/make_proof.py",
+      "bytes": 6576,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Anchor-Pivot-Alignment-Utility] Render ``examples/alignment.png``: the same frames before and after alignment."
+    },
+    {
+      "path": "3d-to-2d/impostor-billboard-bake-builder/LICENSE",
+      "bytes": 1068,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Impostor-Billboard-Bake-Builder] LICENSE"
+    },
+    {
+      "path": "3d-to-2d/impostor-billboard-bake-builder/README.md",
+      "bytes": 310,
+      "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Impostor-Billboard-Bake-Builder] Impostor-Billboard-Bake-Builder"
+    }
+  ],
+  "domain": "godot",
+  "mergedFrom": "SeanShaffer88/GodotDevTools (knowledge/ layer)",
+  "location": "godot/",
+  "toolbox": {
+    "path": "godot/toolbox/",
+    "note": "Complete GodotDevTools addons project (9 editor addons + demo + tests), merged 2026-11-18. Binary files (demo PNGs, addon zips) listed in the root INDEX provenance note."
+  }
+}
