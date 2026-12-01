@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sprite-packer"
+version = "1.0.0"
+description = "3D-to-2D Diff & Regressions Packer — watch .blend files, diff newly baked sprite sheets against the previous build, and gate what overwrites your Godot assets."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["Pillow>=10", "numpy>=1.24"]
+
+[project.optional-dependencies]
+watch = ["watchdog>=3"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+packer = "packer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["packer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
