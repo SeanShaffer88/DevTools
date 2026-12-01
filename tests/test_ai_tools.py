@@ -5,6 +5,7 @@ import io
 import sys
 from pathlib import Path
 import tempfile
+import shutil
 import unittest
 from unittest.mock import patch
 import subprocess
@@ -30,6 +31,15 @@ from ai_tools.cargo_semantic_lint import run as cargo_run
 from ai_tools.module_dep_graph import main as module_graph_main
 from ai_tools.export_matrix import main as export_matrix_main
 from ai_tools.portable_env_auditor import main as portable_env_main
+from ai_tools.palette_value_auditor import main as palette_main
+from ai_tools.atlas_bleed_checker import main as atlas_main
+from ai_tools.render_stylizer import main as stylizer_main
+from ai_tools.audio_stem_polisher import main as audio_main
+from ai_tools.blender_export_preflight import main as blender_preflight_main
+from ai_tools.scene_prefab_sweeper import main as sweeper_main
+from ai_tools.spriteframes_generator import build_tres
+from ai_tools.blender_bridge import run_blender_script
+from ai_tools.pixel_image import Image, load_image, save_png
 
 
 def run_json(main, argv):
@@ -54,8 +64,8 @@ def run_json(main_fn, args):
     return code, json.loads(output.getvalue())
 
 class AiToolsTests(unittest.TestCase):
-    def test_dispatcher_has_fifteen_tools(self):
-        self.assertEqual(len(COMMANDS), 15)
+    def test_dispatcher_has_twenty_two_tools(self):
+        self.assertEqual(len(COMMANDS), 22)
 
     def test_scene_diff_parser_records_nodes_properties(self):
         with tempfile.TemporaryDirectory() as d:
@@ -326,6 +336,155 @@ class AiToolsTests(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertEqual(payload["fileCount"], 2)
         self.assertEqual(len(payload["renameSuggestions"]), 2)
+
+    def test_palette_auditor_reports_snap_and_triptych(self):
+        fixture = FIXTURES / "palette-value-auditor"
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "audit"
+            code, payload = run_json(palette_main, [fixture, "--palette", fixture / "winter.json",
+                "--snap", "--diff", "--output-dir", output])
+            self.assertEqual(code, 2)
+            self.assertIn("OffPalettePixels", [item["code"] for item in payload["findings"]])
+            snapped = load_image(output / "snapped" / "sprite.png.snapped.png")
+            self.assertEqual((snapped.width, snapped.height), (3, 2))
+            diff = load_image(output / "diffs" / "sprite.png.diff.png")
+            self.assertEqual((diff.width, diff.height), (9, 2))
+            self.assertTrue((output / "scan-report.json").is_file())
+
+    def test_atlas_checker_extrudes_tile_edges_and_flags_missing_gutter(self):
+        fixture = FIXTURES / "atlas-bleed-checker" / "tiles.png"
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "atlas-output"
+            code, payload = run_json(atlas_main, [fixture, "--tile-width", "2", "--tile-height", "2",
+                "--columns", "2", "--required-gutter", "1", "--extrude", "1", "--output-dir", output])
+            self.assertEqual(code, 2)
+            self.assertIn("InsufficientGutter", [item["code"] for item in payload["findings"]])
+            extruded = load_image(output / "extruded-atlas.png")
+            self.assertEqual((extruded.width, extruded.height), (8, 4))
+            self.assertEqual(json.loads((output / "atlas-metadata.json").read_text())["extrudedAtlas"]["tiles"][0]["extrusion"], 1)
+
+    def test_render_stylizer_is_deterministic_and_downscales(self):
+        fixture = FIXTURES / "render-stylizer"
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "stylized"
+            code, payload = run_json(stylizer_main, [fixture, "--output-dir", output,
+                "--pixel-size", "2", "--levels", "2", "--edge-threshold", "30"])
+            self.assertEqual(code, 0)
+            image = load_image(output / "images" / "render.png.stylized.png")
+            self.assertEqual((image.width, image.height), (2, 2))
+            self.assertEqual(payload["imageCount"], 1)
+            self.assertTrue((output / "stylizer-manifest.json").is_file())
+
+    def test_audio_polisher_trims_normalizes_fades_and_loops_wav(self):
+        fixture = FIXTURES / "audio-stem-polisher"
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "audio-out"
+            code, payload = run_json(audio_main, [fixture, "--output-dir", output,
+                "--target-rms-dbfs", "-12", "--fade-ms", "0", "--loop", "--loop-crossfade-ms", "20"])
+            self.assertEqual(code, 0, payload)
+            record = payload["settings"]
+            self.assertTrue((output / "audio-manifest.json").is_file())
+            manifest = json.loads((output / "audio-manifest.json").read_text())
+            stem = manifest["stems"][0]
+            self.assertEqual(stem["trimmedLeadingFrames"], 101)  # first sine sample is exactly zero
+            self.assertEqual(stem["trimmedTrailingFrames"], 100)
+            self.assertGreater(stem["loopCrossfadeFrames"], 0)
+            out_wav = output / stem["outputs"][0]["path"]
+            with __import__("wave").open(str(out_wav), "rb") as result:
+                self.assertEqual(result.getnframes(), stem["outputFrames"])
+            self.assertEqual(record["format"], "wav")
+
+    def test_blender_preflight_uses_explicit_binary_and_checked_report(self):
+        fixture = FIXTURES / "blender-export-preflight" / "scene.blend"
+        with tempfile.TemporaryDirectory() as d:
+            fake_blender = Path(d) / "blender"
+            fake_blender.write_bytes(b"not executed by mocked bridge")
+            with patch("ai_tools.blender_export_preflight.run_blender_script", return_value={
+                    "schemaVersion": 1, "meshCount": 1, "findings": [
+                        {"code": "UnappliedScale", "severity": "warning", "object": "Cube", "scale": [1, 2, 1]}]}):
+                code, payload = run_json(blender_preflight_main, [fixture, "--blender", fake_blender])
+            self.assertEqual(code, 0)
+            self.assertIn("UnappliedScale", [item["code"] for item in payload["findings"]])
+            self.assertEqual(payload["target"], "godot")
+
+    def test_scene_sweeper_reports_godot_orphan_and_broken_link(self):
+        fixture = FIXTURES / "scene-prefab-sweeper"
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d) / "project"
+            shutil.copytree(fixture, root)
+            main_scene = root / "Main.tscn"
+            main_scene.write_text(main_scene.read_text() + '\n[ext_resource type="Texture2D" path="res://missing.png" id="2"]\n', encoding="utf-8")
+            code, payload = run_json(sweeper_main, [root, "--engine", "godot"])
+        codes = {item["code"] for item in payload["findings"]}
+        self.assertEqual(code, 2)
+        self.assertIn("BrokenResourceLink", codes)
+        self.assertIn("PotentialOrphan", codes)
+        self.assertEqual(payload["engine"], "godot")
+
+    def test_sweeper_quarantine_is_plan_only_until_apply(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d) / "project"
+            (root / "art").mkdir(parents=True)
+            (root / "project.godot").write_text("config_version=5\n", encoding="utf-8")
+            source = root / "art" / "unused.png"
+            save_png(source, Image(1, 1, bytearray((1, 2, 3, 255))))
+            quarantine = Path(d) / "review"
+            code, planned = run_json(sweeper_main, [root, "--engine", "godot", "--quarantine", quarantine])
+            self.assertEqual(code, 0)
+            self.assertTrue(source.exists())
+            self.assertFalse(quarantine.exists())
+            self.assertEqual(len(planned["quarantinePlan"]), 1)
+            code, applied = run_json(sweeper_main, [root, "--engine", "godot", "--quarantine", quarantine,
+                "--apply", "--select", "art/unused.png"])
+            self.assertEqual(code, 0)
+            self.assertFalse(source.exists())
+            self.assertTrue((quarantine / "art" / "unused.png").is_file())
+            self.assertTrue((quarantine / "quarantine-manifest.json").is_file())
+            self.assertEqual(len(applied["movedFiles"]), 1)
+
+    def test_spriteframes_resource_serializes_atlas_animations(self):
+        tres = build_tres([{"name": "walk_00_angle_000", "fps": 12.0,
+                            "rects": [{"x": 0, "y": 0, "width": 16, "height": 16}]}],
+                          "res://art/spritesheet.png", True)
+        self.assertIn('[gd_resource type="SpriteFrames"', tres)
+        self.assertIn('type="AtlasTexture"', tres)
+        self.assertIn('name": &"walk_00_angle_000"', tres)
+        self.assertIn('loop": true', tres)
+        self.assertIn('Rect2(0, 0, 16, 16)', tres)
+
+    def test_unity_sweeper_resolves_meta_guid_and_reports_broken_guid(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d) / "Unity"
+            assets = root / "Assets"
+            assets.mkdir(parents=True)
+            texture = assets / "ice.png"
+            texture.write_bytes(b"fixture texture identity")
+            (assets / "ice.png.meta").write_text("fileFormatVersion: 2\nguid: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n", encoding="utf-8")
+            (assets / "Level.unity").write_text(
+                "guid: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nguid: bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\n", encoding="utf-8")
+            code, payload = run_json(sweeper_main, [root, "--engine", "unity"])
+            codes = {item["code"] for item in payload["findings"]}
+            self.assertEqual(code, 2)
+            self.assertIn("BrokenUnityGuid", codes)
+            self.assertNotIn("PotentialOrphan", codes)
+
+    def test_blender_bridge_runs_only_checked_in_script_without_shell(self):
+        with tempfile.TemporaryDirectory() as d:
+            source = Path(d) / "model.blend"
+            source.write_bytes(b"small mocked blend")
+            fake_blender = str(Path(d) / "blender")
+            def fake_run(command, **kwargs):
+                config_path = Path(command[-1])
+                config = json.loads(config_path.read_text(encoding="utf-8"))
+                Path(config["resultPath"]).write_text(json.dumps({"schemaVersion": 1, "findings": []}), encoding="utf-8")
+                return subprocess.CompletedProcess(command, 0, stdout="ok", stderr="")
+            with patch("ai_tools.blender_bridge.subprocess.run", side_effect=fake_run) as mocked:
+                report = run_blender_script(fake_blender, source, "preflight.py", {"mode": "preflight"}, 10)
+            command = mocked.call_args.args[0]
+            self.assertIn("--disable-autoexec", command)
+            self.assertIn("--python", command)
+            self.assertFalse(mocked.call_args.kwargs["shell"])
+            self.assertEqual(report["schemaVersion"], 1)
 
 if __name__ == "__main__":
     unittest.main()

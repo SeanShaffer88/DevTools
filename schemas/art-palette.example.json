@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "name": "winter-16",
+  "colors": [
+    "#101820",
+    "#284B63",
+    "#3C6E8F",
+    "#5FA8D3",
+    "#9CC9DE",
+    "#E7F2F8"
+  ],
+  "minLuminance": 16,
+  "maxLuminance": 240,
+  "minValueSpan": 64
+}
