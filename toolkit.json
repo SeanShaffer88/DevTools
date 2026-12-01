@@ -747,7 +747,8 @@
     "resources/quality/v1/budgets/example.json",
     "resources/quality/v1/contracts/replay-scenario.json",
     "resources/quality/v1/contracts/save.schema.json",
-    "resources/quality/v1/media/catalog.json"
+    "resources/quality/v1/media/catalog.json",
+    "schemas/art-palette.example.json"
   ],
   "qualityValidation": [
     "validation-quality-foundations.json",
@@ -851,12 +852,206 @@
         "implementation": "ai_tools/release_manifest_gen.py",
         "guide": "ai_tools/tools/release-manifest-gen/README.md",
         "purpose": "SHA-256 manifest generation"
+      },
+      {
+        "command": "palette-value-auditor",
+        "implementation": "ai_tools/palette_value_auditor.py",
+        "guide": "ai_tools/tools/palette-value-auditor/README.md",
+        "purpose": "Audit PNG/BMP colors and value contrast; snap to declared palettes and create side-by-side diff sheets",
+        "parameters": [
+          "assets",
+          "--palette",
+          "--min-luminance",
+          "--max-luminance",
+          "--min-value-span",
+          "--near-duplicate-distance",
+          "--snap",
+          "--diff",
+          "--output-dir"
+        ],
+        "writes": [
+          "New --output-dir only; scan-report.json and optional snapped/diff PNGs"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib; PNG/BMP inputs"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "blender-export-preflight",
+        "implementation": "ai_tools/blender_export_preflight.py",
+        "guide": "ai_tools/tools/blender-export-preflight/README.md",
+        "purpose": "Headless Blender mesh/export checks with optional new-copy cleanup and GLB/FBX output",
+        "parameters": [
+          "input",
+          "--blender",
+          "--target",
+          "--expected-unit-scale",
+          "--cleanup",
+          "--export-format",
+          "--output-dir",
+          "--watch",
+          "--watch-seconds",
+          "--interval"
+        ],
+        "writes": [
+          "Read-only by default; new --output-dir only for reports, cleaned .blend copies, and explicit exports"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib",
+          "Explicit local Blender executable"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "audio-stem-polisher",
+        "implementation": "ai_tools/audio_stem_polisher.py",
+        "guide": "ai_tools/tools/audio-stem-polisher/README.md",
+        "purpose": "Trim, normalize, fade, and crossfade-loop audio with WAV output and explicit ffmpeg integrations",
+        "parameters": [
+          "input_dir",
+          "--output-dir",
+          "--format",
+          "--ffmpeg",
+          "--target-rms-dbfs",
+          "--target-lufs",
+          "--peak-limit-dbfs",
+          "--trim-threshold-db",
+          "--fade-ms",
+          "--loop"
+        ],
+        "writes": [
+          "New --output-dir only; audio variants and audio-manifest.json"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib for PCM WAV",
+          "Explicit ffmpeg for non-WAV, OGG, or LUFS mode"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "atlas-bleed-checker",
+        "implementation": "ai_tools/atlas_bleed_checker.py",
+        "guide": "ai_tools/tools/atlas-bleed-checker/README.md",
+        "purpose": "Inspect tile grid gutters; extrude edges and emit atlas rectangles/anchors",
+        "parameters": [
+          "atlas",
+          "--tile-width",
+          "--tile-height",
+          "--columns",
+          "--margin-x",
+          "--margin-y",
+          "--spacing-x",
+          "--spacing-y",
+          "--required-gutter",
+          "--extrude",
+          "--output-dir"
+        ],
+        "writes": [
+          "Read-only by default; new --output-dir for metadata and optional extruded atlas"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib; PNG/BMP inputs"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "scene-prefab-sweeper",
+        "implementation": "ai_tools/scene_prefab_sweeper.py",
+        "guide": "ai_tools/tools/scene-prefab-sweeper/README.md",
+        "purpose": "Static Godot/Unity/Blender link and orphan scan with verified quarantine moves",
+        "parameters": [
+          "project",
+          "--engine",
+          "--blender",
+          "--entry-point",
+          "--quarantine",
+          "--select",
+          "--apply",
+          "--all-detected"
+        ],
+        "writes": [
+          "Read-only by default; --apply moves selected orphans into a new external quarantine directory after hash verification"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib",
+          "Explicit local Blender executable for Blender references"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "spriteframes-generator",
+        "implementation": "ai_tools/spriteframes_generator.py",
+        "guide": "ai_tools/tools/spriteframes-generator/README.md",
+        "purpose": "Headless Blender/GLB multi-angle render, atlas pack, and Godot SpriteFrames resource generation",
+        "parameters": [
+          "model",
+          "--blender",
+          "--output-dir",
+          "--preset",
+          "--directions",
+          "--frame-size",
+          "--action",
+          "--start-frame",
+          "--end-frame",
+          "--frame-step",
+          "--fps",
+          "--resource-path"
+        ],
+        "writes": [
+          "New --output-dir only; rendered spritesheet PNG, atlas JSON, and Godot SpriteFrames .tres"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib",
+          "Explicit local Blender executable"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "render-stylizer",
+        "implementation": "ai_tools/render_stylizer.py",
+        "guide": "ai_tools/tools/render-stylizer/README.md",
+        "purpose": "Deterministic pixel downscale, edge posterization, quantization, and palette-lock pass",
+        "parameters": [
+          "renders",
+          "--output-dir",
+          "--pixel-size",
+          "--levels",
+          "--palette",
+          "--edge-threshold",
+          "--edge-color"
+        ],
+        "writes": [
+          "New --output-dir only; stylized PNG copies and manifest"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib; PNG/BMP inputs"
+        ],
+        "resultSchemaVersion": 1
       }
     ],
     "validation": "tests/test_ai_tools.py",
     "validationCommand": "python -m unittest -v tests.test_ai_tools",
     "fixtureRoot": "tests/fixtures/ai_tools",
-    "fixtureCoverage": 15
+    "fixtureCoverage": 22,
+    "optionalExternalExecutables": [
+      {
+        "name": "Blender",
+        "requiredFor": [
+          "blender-export-preflight",
+          "scene-prefab-sweeper --engine blender",
+          "spriteframes-generator"
+        ],
+        "selection": "explicit --blender path; no download or automatic installation"
+      },
+      {
+        "name": "ffmpeg",
+        "requiredFor": [
+          "audio-stem-polisher OGG/non-WAV/--target-lufs modes"
+        ],
+        "selection": "explicit --ffmpeg path; no download or automatic installation"
+      }
+    ]
   },
   "sharedLibrary": {
     "module": "lib/DevToolsCommon.psm1",

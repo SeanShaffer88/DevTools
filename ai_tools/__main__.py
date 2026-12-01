@@ -19,12 +19,19 @@ COMMANDS = {
     "export-matrix": "export_matrix",
     "portable-env-auditor": "portable_env_auditor",
     "release-manifest-gen": "release_manifest_gen",
+    "palette-value-auditor": "palette_value_auditor",
+    "blender-export-preflight": "blender_export_preflight",
+    "audio-stem-polisher": "audio_stem_polisher",
+    "atlas-bleed-checker": "atlas_bleed_checker",
+    "scene-prefab-sweeper": "scene_prefab_sweeper",
+    "spriteframes-generator": "spriteframes_generator",
+    "render-stylizer": "render_stylizer",
 }
 
 def main(argv=None):
     args = list(sys.argv[1:] if argv is None else argv)
     if not args or args[0] in {"-h", "--help"}:
-        print("AI Developer Utilities (offline; Python standard library only)\n\nCommands:")
+        print("AI Developer Utilities (offline; standard library core; optional explicit Blender/ffmpeg integrations)\n\nCommands:")
         for command in COMMANDS:
             print(f"  {command}")
         return 0 if args else 2

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "name": "fixture-winter",
+  "colors": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "minValueSpan": 32
+}

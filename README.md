@@ -203,7 +203,7 @@ py -3 .\workflow_tools\fieldverify\fieldverify.py init --out "$env:TEMP\fieldver
 
 ## AI-native Developer Utilities
 
-The Python 3.10+ standard-library suite adds 15 offline CLI checks for Godot, WoW addons, Rust projects, export profiles, and release manifests. It has no added package dependencies or telemetry. Start with [ai_tools/README.md](ai_tools/README.md) for commands, schemas, limits, and safety notes.
+The Python 3.10+ standard-library suite adds 22 offline CLI tools for Godot, WoW addons, Rust projects, export profiles, release manifests, and game-art pipelines (palette/value, atlas padding, audio polishing, Blender preflight, dependency/orphan review, multi-angle SpriteFrames, and render stylization). It has no added package dependencies or telemetry. Blender and ffmpeg features are optional integrations that require an explicit local executable path. Start with [ai_tools/README.md](ai_tools/README.md) for commands, schemas, limits, and safety notes.
 
 ## Knowledge base
 
