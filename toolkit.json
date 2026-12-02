@@ -683,7 +683,7 @@
   "templateRoot": "templates",
   "referenceIndex": "references/index.json",
   "discovery": {
-    "globalInstructions": "C:/Users/Sean Shaffer/.codex/AGENTS.md",
+    "globalInstructions": "%USERPROFILE%/.codex/AGENTS.md",
     "scope": "New local Codex chats using this profile",
     "behavior": "Automatically select relevant helpers for authorized project work; delegated workers receive toolkit context"
   },
@@ -1301,5 +1301,14 @@
     "writes": [
       "Only where callers invoke New-DtRunDirectory or Write-DtFileAtomic"
     ]
+  },
+  "license": "MIT",
+  "documentation": {
+    "quickstart": "README.md",
+    "helperReference": "docs/HELPERS.md",
+    "exitCodes": "docs/EXIT-CODES.md",
+    "threatModel": "docs/THREAT-MODEL.md",
+    "changelog": "CHANGELOG.md",
+    "versionFile": "VERSION"
   }
 }
