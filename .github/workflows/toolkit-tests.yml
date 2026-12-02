@@ -1,0 +1,20 @@
+name: toolkit-tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  toolkit-tests:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the PowerShell toolkit suite
+        shell: pwsh
+        run: pwsh -NoProfile -File .\tests\Test-DevTools.ps1 -WorkRoot $env:RUNNER_TEMP
