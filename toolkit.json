@@ -17,7 +17,10 @@
       "New-WowDiagnosticsAddon.ps1": ">=7.1",
       "resources/Test-MediaAttribution.ps1": ">=7.1",
       "Manage-CrashSymbolVault.ps1": ">=7.3",
-      "tools/lua-5.1.5/Build-Lua.ps1": ">=7.3"
+      "tools/lua-5.1.5/Build-Lua.ps1": ">=7.3",
+      "Get-SandboxReport.ps1": ">=7.4",
+      "New-SandboxJob.ps1": ">=7.4",
+      "Register-SandboxInboxTask.ps1": ">=7.4"
     },
     "platform": "Windows",
     "thirdPartyDependencies": [],
@@ -649,6 +652,107 @@
         "Explicit new Destination only"
       ],
       "resultSchemaVersion": 1
+    },
+    {
+      "resultSchemaVersion": 1,
+      "purpose": "Diagnose supplied access/sharing/policy failure evidence without executing it or changing settings",
+      "writes": [],
+      "path": "Get-PolicyDiagnostics.ps1",
+      "exitCodes": {
+        "pass": 0,
+        "setup": 125,
+        "unknownOrUnavailable": 3,
+        "failure": 2
+      },
+      "parameters": [
+        "EvidencePath (required)",
+        "TargetPath",
+        "ExecutablePath",
+        "Json"
+      ]
+    },
+    {
+      "resultSchemaVersion": 1,
+      "purpose": "Add, verify or find explicitly selected local crash symbol entries without loading targets",
+      "writes": [
+        "Add only: explicit vault root; staged copies promoted to a new verified entry, unverified staging retained"
+      ],
+      "path": "Manage-CrashSymbolVault.ps1",
+      "exitCodes": {
+        "pass": 0,
+        "setup": 125,
+        "unknownOrUnavailable": 3,
+        "failure": 2
+      },
+      "parameters": [
+        "Mode (required; Add|Verify|Find)",
+        "VaultRoot",
+        "BuildManifestPath",
+        "EntryPath",
+        "BuildId",
+        "Json"
+      ]
+    },
+    {
+      "path": "Get-SandboxReport.ps1",
+      "purpose": "Summarise a build-sandbox run folder as compact Markdown (overall result, per-step table, failed-step log tails, artifacts)",
+      "parameters": [
+        "RunPath (required)",
+        "TailLines (0-2000; default 40)",
+        "AllSteps",
+        "IncludeToolchains",
+        "OutFile (new file)"
+      ],
+      "writes": [
+        "Optional explicit new OutFile only; otherwise Markdown to stdout"
+      ]
+    },
+    {
+      "resultSchemaVersion": 1,
+      "purpose": "Create a build-sandbox job folder from a source tree with auto-detected CMake/Python/.NET presets; optionally submit to an inbox, run one sweep and wait for the result",
+      "writes": [
+        "New job folder at OutputPath, or staged then moved into InboxRoot with READY written last; WhatIfSteps writes nothing"
+      ],
+      "path": "New-SandboxJob.ps1",
+      "exitCodes": {
+        "pass": 0,
+        "setup": 125,
+        "failure": 2
+      },
+      "parameters": [
+        "SourcePath (required)",
+        "Preset (auto|cmake|python|dotnet; default auto)",
+        "Name",
+        "TimeoutSeconds (30-14400; default 1800)",
+        "Configuration (Debug|Release; default Debug)",
+        "ContinueOnFailure",
+        "OutputPath (Output set; new folder)",
+        "InboxRoot (Inbox set)",
+        "OutboxRoot (Inbox set)",
+        "ImagePath (Inbox set)",
+        "RunNow (Inbox set)",
+        "Wait (Inbox set)",
+        "WaitTimeoutMinutes (1-1440; default 60; Inbox set)",
+        "WhatIfSteps",
+        "Json"
+      ]
+    },
+    {
+      "path": "Register-SandboxInboxTask.ps1",
+      "purpose": "Register, remove or show the current-user scheduled task that sweeps the build-sandbox inbox",
+      "parameters": [
+        "InboxRoot (Register set)",
+        "OutboxRoot (Register set)",
+        "ImagePath (Register set)",
+        "IntervalMinutes (1-1440; default 5; Register set)",
+        "NoDevTools (Register set)",
+        "Unregister (Unregister set)",
+        "Status (Status set)",
+        "TaskName (default 'DevTools Build Sandbox Inbox')"
+      ],
+      "writes": [
+        "Register/Unregister only: the named scheduled task under \\DevTools\\ for the current user; nothing is registered under -WhatIf"
+      ]
     }
   ],
   "validation": "tests/Test-DevTools.ps1",
@@ -1251,12 +1355,73 @@
           "Python >=3.10 stdlib"
         ],
         "resultSchemaVersion": 1
+      },
+      {
+        "command": "toolchain-lock",
+        "implementation": "ai_tools/toolchain_lock.py",
+        "guide": "ai_tools/tools/toolchain-lock/README.md",
+        "purpose": "Capture/compare resolved PATH order and executable identity (SHA-256, PE architecture) without executing the tools",
+        "parameters": [
+          "--capture",
+          "--compare",
+          "--tool",
+          "--json",
+          "--text"
+        ],
+        "writes": [
+          "Capture only: one explicit new lock file; existing paths are refused"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "userscript-metadata-checker",
+        "implementation": "ai_tools/userscript_metadata_checker.py",
+        "guide": "ai_tools/tools/userscript-metadata-checker/README.md",
+        "purpose": "Userscript metadata validation with privilege, DOM-injection and CSP hazard checks",
+        "parameters": [
+          "target",
+          "--max-files",
+          "--json",
+          "--text"
+        ],
+        "writes": [],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "wow-addon-packager",
+        "implementation": "ai_tools/wow_addon_packager.py",
+        "guide": "ai_tools/tools/wow-addon-packager/README.md",
+        "purpose": "Plan-first local WoW addon ZIP packaging from a validated TOC load graph; writes only with --apply",
+        "parameters": [
+          "addon",
+          "--interface",
+          "--toc",
+          "--addon-name",
+          "--include",
+          "--output",
+          "--apply",
+          "--json",
+          "--text"
+        ],
+        "writes": [
+          "Plan-only by default; explicit --apply creates one new ZIP at --output; existing archives are never overwritten"
+        ],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
       }
     ],
     "validation": "tests/test_ai_tools.py",
     "validationCommand": "python -m unittest -v tests.test_ai_tools",
     "fixtureRoot": "tests/fixtures/ai_tools",
-    "fixtureCoverage": 33,
+    "fixtureCoverage": 36,
     "optionalExternalExecutables": [
       {
         "name": "Blender",
