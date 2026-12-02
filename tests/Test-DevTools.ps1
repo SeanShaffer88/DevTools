@@ -1,6 +1,8 @@
 #requires -Version 7.0
+# Default -WorkRoot: $env:TEMP\DevTools-tests (override for another local scratch directory).
+# The suite creates a unique fixture folder under it and retains fixtures/evidence; no recursive cleanup occurs. Prune old evidence with tools/prune-runs.ps1.
 [CmdletBinding()]
-param([string]$WorkRoot='C:\Users\Sean Shaffer\Documents\Codex\2026-11-03\a\work', [string]$EvidenceDirectory)
+param([string]$WorkRoot=(Join-Path $env:TEMP 'DevTools-tests'), [string]$EvidenceDirectory)
 $ErrorActionPreference='Stop'
 $evidencePath=& (Join-Path $PSScriptRoot 'Resolve-SuiteEvidencePath.ps1') 'validation.json' $EvidenceDirectory ($PSBoundParameters.ContainsKey('EvidenceDirectory'))
 $toolRoot=Split-Path $PSScriptRoot -Parent
