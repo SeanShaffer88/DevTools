@@ -44,12 +44,12 @@
     },
     {
       "path": "README.md",
-      "bytes": 10697,
+      "bytes": 10729,
       "summary": "WowDev — World of Warcraft Addon Development Knowledge Base"
     },
     {
       "path": "SOURCES.md",
-      "bytes": 22230,
+      "bytes": 23279,
       "summary": "SOURCES.md — The seed list, verified"
     },
     {
@@ -144,7 +144,7 @@
     },
     {
       "path": "docs/16-resource-event-reconciliation.md",
-      "bytes": 21926,
+      "bytes": 27046,
       "summary": "Reconciling unordered resource events in WoW addons"
     },
     {
