@@ -1714,7 +1714,7 @@
     {
       "path": "godot/docs/07-asset-store.md",
       "domain": "godot",
-      "bytes": 1659,
+      "bytes": 5152,
       "summary": "07 — The Asset Store (and the Asset Library it replaced)"
     },
     {
@@ -9666,6 +9666,24 @@
       "domain": "godot",
       "bytes": 1554,
       "summary": "3D-to-2D pipeline tools — section index for the three copied tools"
+    },
+    {
+      "path": "godot/assets/README.md",
+      "domain": "godot",
+      "bytes": 5069,
+      "summary": "Free Godot Game Assets"
+    },
+    {
+      "path": "godot/assets/ASSET_SOURCES.md",
+      "domain": "godot",
+      "bytes": 21831,
+      "summary": "Game Asset Sources and Licenses"
+    },
+    {
+      "path": "godot/assets/manifest.json",
+      "domain": "godot",
+      "bytes": 76425,
+      "summary": ""
     }
   ]
 }

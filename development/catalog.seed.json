@@ -3744,6 +3744,83 @@
       "origin": "Original DevTools content, 2026-11-29",
       "license": "MIT; development/LICENSE",
       "officialSources": []
+    },
+    {
+      "id": "game-assets-guide",
+      "title": "Free Godot Game Assets (CC0/MIT)",
+      "domains": [
+        "pc-games",
+        "android-games"
+      ],
+      "kind": "guide",
+      "path": "godot/assets/README.md",
+      "summary": "Curated 100% free Godot game assets: 3D models, animations, sprites, tilesets, textures, VFX and audio under CC0-1.0/MIT.",
+      "tags": [
+        "offline",
+        "game-assets",
+        "cc0",
+        "mit",
+        "godot",
+        "game-assets-guide"
+      ],
+      "status": "original",
+      "verification": "Offline SHA-256/format/license-presence checks (development/tests/test_game_assets.py); assets not imported or runtime-tested in Godot.",
+      "origin": "Curated third-party free game asset acquisition, 2026-12-03 (Kenney Starter Kits; Godot Demo Projects).",
+      "license": "Guide MIT (development/LICENSE); vendored payloads CC0-1.0 (Kenney) / MIT (Godot demos), each pack retains upstream LICENSE; see godot/assets/ASSET_SOURCES.md.",
+      "officialSources": [
+        "https://kenney.nl/starter-kits",
+        "https://github.com/godotengine/godot-demo-projects"
+      ]
+    },
+    {
+      "id": "game-assets-sources",
+      "title": "Game Asset Sources And License Ledger",
+      "domains": [
+        "pc-games",
+        "android-games"
+      ],
+      "kind": "reference",
+      "path": "godot/assets/ASSET_SOURCES.md",
+      "summary": "Per-asset original source, commit, license and attribution for the curated free Godot asset pack, plus excluded candidates and reasons.",
+      "tags": [
+        "offline",
+        "game-assets",
+        "provenance",
+        "cc0",
+        "mit",
+        "game-assets-sources"
+      ],
+      "status": "original",
+      "verification": "License terms read from each original source 2026-12-03; provenance pinned by commit and SHA-256.",
+      "origin": "Curated third-party free game asset acquisition, 2026-12-03.",
+      "license": "Ledger MIT (development/LICENSE); listed payloads CC0-1.0/MIT per upstream LICENSE files.",
+      "officialSources": [
+        "https://github.com/KenneyNL",
+        "https://github.com/godotengine/godot-demo-projects"
+      ]
+    },
+    {
+      "id": "game-assets-manifest",
+      "title": "Game Asset Hash And Provenance Inventory",
+      "domains": [
+        "pc-games",
+        "android-games"
+      ],
+      "kind": "reference",
+      "path": "godot/assets/manifest.json",
+      "summary": "Exact path/category/size/SHA-256 and commit-pinned upstream provenance for all 226 vendored game asset files.",
+      "tags": [
+        "offline",
+        "game-assets",
+        "provenance",
+        "hashes",
+        "game-assets-manifest"
+      ],
+      "status": "original",
+      "verification": "All listed files re-hashed offline; manifest is not a substitute for engine import or rights review of later modifications.",
+      "origin": "Curated third-party free game asset acquisition, 2026-12-03.",
+      "license": "Inventory MIT (development/LICENSE); listed payloads CC0-1.0/MIT per upstream LICENSE files.",
+      "officialSources": []
     }
   ]
 }

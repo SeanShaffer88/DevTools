@@ -1,0 +1,3 @@
+# Preserve exact upstream payload bytes (hash-pinned provenance) across platforms.
+* text eol=lf
+vendor/** -text -whitespace

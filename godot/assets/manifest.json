@@ -1,0 +1,1916 @@
+{
+  "schemaVersion": 1,
+  "pack": "godot-game-assets",
+  "generated": "2026-12-03",
+  "description": "Curated 100% free Godot game assets (CC0-1.0 / MIT). Exact upstream bytes pinned by commit and SHA-256. No executable/project code included; nothing was run or imported into Godot.",
+  "licenseSummary": {
+    "kenney": "Repository MIT; 2D sprites, 3D models and sound effects CC0-1.0 per each source README.",
+    "godotDemoProjects": "MIT (Godot Engine contributors)."
+  },
+  "sources": [
+    {
+      "pack": "kenney-racing",
+      "repo": "KenneyNL/Starter-Kit-Racing",
+      "commit": "2f2e5f2646dda89cb21d4e8539bab60c6e955dc8",
+      "url": "https://github.com/KenneyNL/Starter-Kit-Racing/tree/2f2e5f2646dda89cb21d4e8539bab60c6e955dc8",
+      "licenseFile": "LICENSE",
+      "assetLicense": "CC0-1.0",
+      "notes": "3D track/vehicle models, colormap texture, smoke VFX sprite and engine/impact/skid audio. The skid sound (audio/skid.ogg) was made by Landeplage and is CC0. FBX collision meshes (proprietary format) and branding images excluded."
+    },
+    {
+      "pack": "kenney-match3",
+      "repo": "KenneyNL/Starter-Kit-Match-3",
+      "commit": "4ddb3d2a50cbf247c79cafe9e7884d7d8f99c012",
+      "url": "https://github.com/KenneyNL/Starter-Kit-Match-3/tree/4ddb3d2a50cbf247c79cafe9e7884d7d8f99c012",
+      "licenseFile": "LICENSE",
+      "assetLicense": "CC0-1.0",
+      "notes": "2D gem/grass/spikes tiles, hand cursors, sparkle VFX, background and tile sound effects. Brand-logo tiles tile-godot.png (Godot logo by Kay Lousberg) and tile-kenney.png excluded to avoid Godot-logo CC-BY/trademark ambiguity."
+    },
+    {
+      "pack": "kenney-platformer",
+      "repo": "KenneyNL/Starter-Kit-3D-Platformer",
+      "commit": "3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0",
+      "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/tree/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0",
+      "licenseFile": "LICENSE",
+      "assetLicense": "CC0-1.0",
+      "notes": "Platforms, bricks, coins, cloud, flag, grass; character.glb carries 4 animation clips (static/idle/walk/jump); dust/brick-particle VFX meshes; particle/blob-shadow/coin sprites; jump/coin/land/walking/break/fall audio. Lilita One font (OFL) and 3.9 MB skybox excluded."
+    },
+    {
+      "pack": "kenney-city",
+      "repo": "KenneyNL/Starter-Kit-City-Builder",
+      "commit": "4535092b740b378b700efd9df9e27a631815b84a",
+      "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder/tree/4535092b740b378b700efd9df9e27a631815b84a",
+      "licenseFile": "LICENSE",
+      "assetLicense": "CC0-1.0",
+      "notes": "Buildings, roads, pavement, grass/trees 3D models; selector/coin sprites; ambience loop plus placement/removal/rotate/toggle audio. Lilita One font (OFL), instructions overlay and branding excluded."
+    },
+    {
+      "pack": "kenney-arena",
+      "repo": "KenneyNL/Starter-Kit-Basic-Scene",
+      "commit": "a6927e66ff8dd8e173660ce4825abe773c65f683",
+      "url": "https://github.com/KenneyNL/Starter-Kit-Basic-Scene/tree/a6927e66ff8dd8e173660ce4825abe773c65f683",
+      "licenseFile": "LICENSE",
+      "assetLicense": "CC0-1.0",
+      "notes": "Mini Arena medieval kit: walls, columns, stairs, statue, tree, trophy, weapons and banner. character-soldier.glb carries 32 animation clips (idle/walk/sprint/jump/fall/crouch/sit/drive/die/pick-up/emotes/holding and more)."
+    },
+    {
+      "pack": "kenney-fps",
+      "repo": "KenneyNL/Starter-Kit-FPS",
+      "commit": "185fd2326d74a5cf858cffc616f87cf9696f9cc0",
+      "url": "https://github.com/KenneyNL/Starter-Kit-FPS/tree/185fd2326d74a5cf858cffc616f87cf9696f9cc0",
+      "licenseFile": "LICENSE",
+      "assetLicense": "CC0-1.0",
+      "notes": "Blaster weapons, flying enemy and wall models; crosshair/hit/burst sprites; blaster/enemy/weapon-change audio. Lilita One font (OFL), skybox and environment models duplicated from other kits excluded."
+    },
+    {
+      "pack": "godot-demo-platformer",
+      "repo": "godotengine/godot-demo-projects",
+      "commit": "281a99f02178db944bcddef39aa694e3bfbe354a",
+      "url": "https://github.com/godotengine/godot-demo-projects/tree/281a99f02178db944bcddef39aa694e3bfbe354a/2d/platformer",
+      "licenseFile": "LICENSE",
+      "assetLicense": "MIT",
+      "subdir": "2d/platformer",
+      "notes": "Pixel-art tileset (tiles.webp), robot/enemy/coin/bullet sprites, platforms, props, backgrounds, touch-button UI and jump/shoot/coin/explode/hit sound effects. Music \"Pompy\" by Hubert Lamontagne (third-party) and kenney_mini_square.ttf font excluded."
+    },
+    {
+      "pack": "godot-demo-isometric",
+      "repo": "godotengine/godot-demo-projects",
+      "commit": "281a99f02178db944bcddef39aa694e3bfbe354a",
+      "url": "https://github.com/godotengine/godot-demo-projects/tree/281a99f02178db944bcddef39aa694e3bfbe354a/2d/isometric",
+      "licenseFile": "LICENSE",
+      "assetLicense": "MIT",
+      "subdir": "2d/isometric",
+      "notes": "Isometric tileset (isotiles.png) and dungeon decorations (fire/glow/sparkle VFX among them). The 3 MB goblin.png player spritesheet excluded to keep the pack lean."
+    },
+    {
+      "pack": "godot-demo-hex",
+      "repo": "godotengine/godot-demo-projects",
+      "commit": "281a99f02178db944bcddef39aa694e3bfbe354a",
+      "url": "https://github.com/godotengine/godot-demo-projects/tree/281a99f02178db944bcddef39aa694e3bfbe354a/2d/hexagonal_map",
+      "licenseFile": "LICENSE",
+      "assetLicense": "MIT",
+      "subdir": "2d/hexagonal_map",
+      "notes": "26 hexagon terrain tiles (WWT-01..26) and a troll character sprite."
+    },
+    {
+      "pack": "godot-demo-particles",
+      "repo": "godotengine/godot-demo-projects",
+      "commit": "281a99f02178db944bcddef39aa694e3bfbe354a",
+      "url": "https://github.com/godotengine/godot-demo-projects/tree/281a99f02178db944bcddef39aa694e3bfbe354a/2d/particles",
+      "licenseFile": "LICENSE",
+      "assetLicense": "MIT",
+      "subdir": "2d/particles",
+      "notes": "Particle/VFX textures: fire, smoke, spark, an explosion flipbook and a mask."
+    }
+  ],
+  "files": [
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/LICENSE",
+      "pack": "godot-demo-hex",
+      "category": "license",
+      "sizeBytes": 1134,
+      "sha256": "0339177149b474f7ff676d32218ecb3a8f2538955610023c3769763720d09e4c",
+      "sourcePath": "LICENSE.md"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/SOURCE-README.md",
+      "pack": "godot-demo-hex",
+      "category": "doc",
+      "sizeBytes": 288,
+      "sha256": "2f7e14e36326cefea7dc850e696923a7e7f86356632bf252cf5aa2e9d57f0bb9",
+      "sourcePath": "2d/hexagonal_map/README.md"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-01.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 18818,
+      "sha256": "3e8d07d70eb3d3924263f8536a09dd22b4f30dd781df50bb1ddb60d22c1d21fe",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-01.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-02.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20256,
+      "sha256": "4779befbe390c6cc589cf6ec0ddd7fa2caa8c1965ccf70afa4bde3c5835a4ca0",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-02.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-03.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20761,
+      "sha256": "b7517a023bc8ee13dce68104092a2520742319f17b60787268db60b30cd1f18c",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-03.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-04.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19069,
+      "sha256": "2b3b23f01fb050f14fc29703fc5637baefcf03e86745fc87539bf9f5c7c1cbd1",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-04.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-05.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20513,
+      "sha256": "cd5c7844b66669cb51bb7bdbd174c6343a651c5ea1dcfce27636ba17c35cc375",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-05.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-06.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20986,
+      "sha256": "35d76cdca3a110e6b3fa82f475b40921c7d481d829b9493e3019c28f7302ab3a",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-06.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-07.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20629,
+      "sha256": "d9cd5e827cdbd7dd577eb92f8299cb1a35590ec31ae89607efc5807a83989776",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-07.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-08.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20525,
+      "sha256": "3efb7db1879e03aec156f7386241fae081a8b4666184763d2246f31f8d46a252",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-08.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-09.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20476,
+      "sha256": "f6bb3ea1514907fb480801a8f0d850ee6ce3f2690f3a26248f6dc27c558ad023",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-09.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-10.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20584,
+      "sha256": "7b8e9bff05b5fc0dcfc53b2572741f55b4077452a3545f25a78ff1908a4ca464",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-10.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-11.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20076,
+      "sha256": "4fc270c2f3a4b082ec6a6d4bbe52fd32e8fbf92d607ebb1754578abb1b8a24a4",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-11.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-12.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20131,
+      "sha256": "c7efa68917f91b6eb25970e0b7d3c2ade17cf211c4aa340d57c12a4ebc5825ab",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-12.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-13.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 18330,
+      "sha256": "878403183772616a8ba26adb3222cc50304b60e1bd04f04a6ed5fa7cc28d0ca7",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-13.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-14.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 18928,
+      "sha256": "e78f13f0f35d9ac25bbcfe44b575af5b7f9b5caf7a9a1af0a64f6a6965acc9d1",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-14.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-15.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19825,
+      "sha256": "55af4d0b743b5de11aea3d29edcf09c4b981f7b0f2c40b1faffdf84afbc0618a",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-15.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-16.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19175,
+      "sha256": "3159d494ae888295cef68e68e2f29f6f2b03bd601fbe4b47866c0ae07bd7a56a",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-16.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-17.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19156,
+      "sha256": "780a32aa6343a3c40074db04cc05644f029f4ebbf3d2fd767c0fe2c5f040ce6b",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-17.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-18.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 20600,
+      "sha256": "e3edad40210e8ff57c1dd30c3db14b83ab44ae52f9846f4c606e71ccca786fda",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-18.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-19.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19941,
+      "sha256": "9100f50a57b17dc07a2681ea167de65bda93c89f9b577795de5659e8a22a1c58",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-19.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-20.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19510,
+      "sha256": "adb870174a7ea87ac3383bd4d0afc8bc4195a6bcdbf071de47d9332594a7b102",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-20.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-21.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19593,
+      "sha256": "1939806665e0ce27a9234d03e3463c0e570fea562ec9141e8288c58ea028a08a",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-21.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-22.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19622,
+      "sha256": "1642cde55048ee52451281e8a01c27e51f989df886d1acf32b90cb688f91ed11",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-22.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-23.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19269,
+      "sha256": "8c8825497595459e7819e7babb7f28992b629ed6f00c7c7227d079a6e4985466",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-23.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-24.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 18315,
+      "sha256": "fb787ca02a668b14cfa0877b8c639a7959efa5fb3e6cb652a1a202c6de6ea851",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-24.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-25.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19399,
+      "sha256": "0d757e0234ecfbe184637400454995ce0bdc52434a93dada3448741d21ef5693",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-25.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/tiles/WWT-26.png",
+      "pack": "godot-demo-hex",
+      "category": "tileset",
+      "sizeBytes": 19779,
+      "sha256": "51858a3356ad720f8425a5956b30430940338718610dfb048fdbd3d59b86b127",
+      "sourcePath": "2d/hexagonal_map/tiles/WWT-26.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-hex/troll.png",
+      "pack": "godot-demo-hex",
+      "category": "sprite",
+      "sizeBytes": 7056,
+      "sha256": "621dc91757a3df4cbb9b26309727583ce431b476866f6850742666bdfb1a3089",
+      "sourcePath": "2d/hexagonal_map/troll.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/LICENSE",
+      "pack": "godot-demo-isometric",
+      "category": "license",
+      "sizeBytes": 1134,
+      "sha256": "0339177149b474f7ff676d32218ecb3a8f2538955610023c3769763720d09e4c",
+      "sourcePath": "LICENSE.md"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/SOURCE-README.md",
+      "pack": "godot-demo-isometric",
+      "category": "doc",
+      "sizeBytes": 1227,
+      "sha256": "501c84b5254500940250c699b6a0cae2b34ce7ba75d7abc55a3ad8451fc77621",
+      "sourcePath": "2d/isometric/README.md"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/banner.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 11751,
+      "sha256": "5767c4cb7aed1b5bcbdd8eac83f8213dd0ea1e0df4bd37ad0d58cdbf9ad26c13",
+      "sourcePath": "2d/isometric/decorations/banner.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/bone_pile_1.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 4616,
+      "sha256": "83e2928a92097008afcbb930c9db7d10462278a061fb98b1dda86bdfbc0bbc06",
+      "sourcePath": "2d/isometric/decorations/bone_pile_1.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/bone_pile_2.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 4275,
+      "sha256": "5a731162b0e8b4954b224158e1c4cdd9525d59ce95f03b6ad72bf9fd02154ab4",
+      "sourcePath": "2d/isometric/decorations/bone_pile_2.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/candle.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 4008,
+      "sha256": "682205f49363378136ec6453a4bf100d79b4aa8ccfa4483f4f697511408d1afb",
+      "sourcePath": "2d/isometric/decorations/candle.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/coin_pile.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 5132,
+      "sha256": "72ad36176397ce69b1dc3f5fa78313164d3df25913fcc19aa5eaecbb18180af0",
+      "sourcePath": "2d/isometric/decorations/coin_pile.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/crow_looking.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 79267,
+      "sha256": "c825acba0f4081fed92640d53a0461a7254d78e274033cd2afec39327a33c9eb",
+      "sourcePath": "2d/isometric/decorations/crow_looking.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/crow_sleep.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 51784,
+      "sha256": "a8a0aabb78c8b6a4f379334d944d6a20949081ffcda372b7d7643662cb52f029",
+      "sourcePath": "2d/isometric/decorations/crow_sleep.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/drape_1.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 9403,
+      "sha256": "a958ce7dc135a9e01d0e7b95007d6f6ff255a5f366c0fbbf5fe68a3b8cc31b91",
+      "sourcePath": "2d/isometric/decorations/drape_1.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/fire.png",
+      "pack": "godot-demo-isometric",
+      "category": "vfx",
+      "sizeBytes": 5204,
+      "sha256": "6d61aa365940ce1deb0bc3fab6c4c4ebd418a3dc23e2ba953f2c264846b71353",
+      "sourcePath": "2d/isometric/decorations/fire.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/glow.png",
+      "pack": "godot-demo-isometric",
+      "category": "vfx",
+      "sizeBytes": 2307,
+      "sha256": "3b83840ee3aa2383a2f2ed23821ac8cf27fee781e13a8f7ae55d0dc6a4bffb75",
+      "sourcePath": "2d/isometric/decorations/glow.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/paw_prints.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 6974,
+      "sha256": "7d0dab76c91426e481214d4dbdea046bb58e7d416b873a4c0c0593d94a733015",
+      "sourcePath": "2d/isometric/decorations/paw_prints.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/rug_1.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 35132,
+      "sha256": "39cd9c075e2b5a0f4e756d1f43ae3a8577c30c3d2e558a94c5e32e00a5f2dc20",
+      "sourcePath": "2d/isometric/decorations/rug_1.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/shadow_gradient.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 5244,
+      "sha256": "6ebe6838d8ece2c1d60f4e6992d450e93ac48bd85e99fe5905654a91dab7fd14",
+      "sourcePath": "2d/isometric/decorations/shadow_gradient.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/sparkle.png",
+      "pack": "godot-demo-isometric",
+      "category": "vfx",
+      "sizeBytes": 6741,
+      "sha256": "aa0b9f451e7a9eee9839162a34dcd71e0b2af25753765742a1840694ad137f18",
+      "sourcePath": "2d/isometric/decorations/sparkle.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/vase_1.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 6262,
+      "sha256": "f1b9e4e09fdd51e93bd2c5efc5aeb4f62476616313b80843b81bc1f287622b08",
+      "sourcePath": "2d/isometric/decorations/vase_1.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/vase_2.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 4081,
+      "sha256": "a440da908e9c399fdee7009f568ebea63a7196dd01f94ff5725622e10b3acd06",
+      "sourcePath": "2d/isometric/decorations/vase_2.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/decorations/wall_skull.png",
+      "pack": "godot-demo-isometric",
+      "category": "sprite",
+      "sizeBytes": 14174,
+      "sha256": "56feaf507041f9dfa5f63effd20914733ca201e82b5ba7125be5a8860d0d3925",
+      "sourcePath": "2d/isometric/decorations/wall_skull.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-isometric/tileset/isotiles.png",
+      "pack": "godot-demo-isometric",
+      "category": "tileset",
+      "sizeBytes": 227977,
+      "sha256": "c8e987cca2c6eb9928ecfe089dfe5e977f8fc1a4ccb07878db8c601ccbee9ed4",
+      "sourcePath": "2d/isometric/tileset/isotiles.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-particles/LICENSE",
+      "pack": "godot-demo-particles",
+      "category": "license",
+      "sizeBytes": 1134,
+      "sha256": "0339177149b474f7ff676d32218ecb3a8f2538955610023c3769763720d09e4c",
+      "sourcePath": "LICENSE.md"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-particles/SOURCE-README.md",
+      "pack": "godot-demo-particles",
+      "category": "doc",
+      "sizeBytes": 682,
+      "sha256": "652950895da41e48dfaa0db4eb72490cd9bbbc41aab3037fc3a18ba19505939f",
+      "sourcePath": "2d/particles/README.md"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-particles/fire_particle.png",
+      "pack": "godot-demo-particles",
+      "category": "vfx",
+      "sizeBytes": 1722,
+      "sha256": "5fdf048e1db6abb11c61fa65609f8084d179165ba86920c573fafd865efe4e26",
+      "sourcePath": "2d/particles/fire_particle.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-particles/flipbook.png",
+      "pack": "godot-demo-particles",
+      "category": "vfx",
+      "sizeBytes": 16846,
+      "sha256": "ca520a3b2a47566f7e11b385bce8ebc94d148ad10095a122d2e71bdef8118a4b",
+      "sourcePath": "2d/particles/flipbook.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-particles/mask.png",
+      "pack": "godot-demo-particles",
+      "category": "vfx",
+      "sizeBytes": 2929,
+      "sha256": "a794aa8d7bfa4fb72534a1802eace65d7fb40ea5490d7fa1b2dbb2dcd50a3e98",
+      "sourcePath": "2d/particles/mask.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-particles/smoke_particle.png",
+      "pack": "godot-demo-particles",
+      "category": "vfx",
+      "sizeBytes": 3463,
+      "sha256": "f155b514196779110d1b82daf1df5f94cf91319323b1ae578d754155110f3d45",
+      "sourcePath": "2d/particles/smoke_particle.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-particles/spark_particle2.png",
+      "pack": "godot-demo-particles",
+      "category": "vfx",
+      "sizeBytes": 211,
+      "sha256": "56c8790dae2ca82df95a5ad3a7930a8f8582cf5b6f645ad080bea8bf57cce23d",
+      "sourcePath": "2d/particles/spark_particle2.png"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/LICENSE",
+      "pack": "godot-demo-platformer",
+      "category": "license",
+      "sizeBytes": 1134,
+      "sha256": "0339177149b474f7ff676d32218ecb3a8f2538955610023c3769763720d09e4c",
+      "sourcePath": "LICENSE.md"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/SOURCE-README.md",
+      "pack": "godot-demo-platformer",
+      "category": "doc",
+      "sizeBytes": 1607,
+      "sha256": "0bea2336f460e14c14c9c27991e893d0406272d140ffdc3e0c7c497ad286b681",
+      "sourcePath": "2d/platformer/README.md"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/enemy/enemy.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 9930,
+      "sha256": "c23ca72e28665ea32fcc852d6ea2ff10d640b009542b5ce3fc4d590e01ed2c70",
+      "sourcePath": "2d/platformer/enemy/enemy.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/enemy/explode.wav",
+      "pack": "godot-demo-platformer",
+      "category": "audio",
+      "sizeBytes": 75832,
+      "sha256": "0f3a9bf8df89ad427112af96a4e239045678bb373c626c7ea60d96ee9dcdb16b",
+      "sourcePath": "2d/platformer/enemy/explode.wav"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/enemy/hit.wav",
+      "pack": "godot-demo-platformer",
+      "category": "audio",
+      "sizeBytes": 71932,
+      "sha256": "1f99a57d134296273ece891ec3e557920cf371545b89acafc434f1265d9502f5",
+      "sourcePath": "2d/platformer/enemy/hit.wav"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/gui/touch_button_fire.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 670,
+      "sha256": "93bdf6cf2b7278f954fb8e454014b2bd13125442ed6a358f1923f319f056c57a",
+      "sourcePath": "2d/platformer/gui/touch_button_fire.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/gui/touch_button_jump.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 560,
+      "sha256": "e278ac174f9f0f0474c12e98b2b9626823da2d8e20beb3544f752d21dd791de3",
+      "sourcePath": "2d/platformer/gui/touch_button_jump.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/gui/touch_button_left.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 532,
+      "sha256": "78ffebc6375dfb87165418542526ecf68fdf841a3ca627d9b93a3d38b0e68047",
+      "sourcePath": "2d/platformer/gui/touch_button_left.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/gui/touch_button_right.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 536,
+      "sha256": "a5a54d050b414987ca50b1743478ed0e0775e9826b6eb9d177ed90f423b4728e",
+      "sourcePath": "2d/platformer/gui/touch_button_right.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/background/cloud_1.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 830,
+      "sha256": "4492b3fdc9ddc394089266dd49fe55fb5593298b8062f5b418bfe51a8da2a9f7",
+      "sourcePath": "2d/platformer/level/background/cloud_1.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/background/cloud_2.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 7808,
+      "sha256": "fb06e59006ad11b958fe134f41e9dffd034943508f0dfb6850138d5ee4381a8b",
+      "sourcePath": "2d/platformer/level/background/cloud_2.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/background/cloud_3.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 1064,
+      "sha256": "c2e154e5ca4a493548e86c546211e57a656c3cb5a24f72a480df74a4711494b4",
+      "sourcePath": "2d/platformer/level/background/cloud_3.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/background/distant_platforms_1.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 9810,
+      "sha256": "257721d65a4b7f56db0154437a8a99e8cbe944579a480b3e11ca06d89a5d8325",
+      "sourcePath": "2d/platformer/level/background/distant_platforms_1.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/background/distant_platforms_2.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 9116,
+      "sha256": "ba2cb030ebccb03872b4d8733e8006b1da6291f2e92a8596df26d2a565714713",
+      "sourcePath": "2d/platformer/level/background/distant_platforms_2.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/background/sky.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 26934,
+      "sha256": "a252e8ab08e1457c5e59955849ac63f0e7339ab947d5f13a144399c56821729d",
+      "sourcePath": "2d/platformer/level/background/sky.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/coin.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 1318,
+      "sha256": "a8feb58b6206b2cf002228e80ef3f8599e066c894f51af2e30d6b24686bb5450",
+      "sourcePath": "2d/platformer/level/coin.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/platforms/moving_platform.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 1404,
+      "sha256": "79596ce1c55addad775e5daea7085ff3c99a1671bbbfb7ea6fd57f1373ca9e5e",
+      "sourcePath": "2d/platformer/level/platforms/moving_platform.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/platforms/one_way_platform.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 1324,
+      "sha256": "94ca60c4cca878461a20942a055129bace3ff88b818d0aeb3b3e69d88ff615fe",
+      "sourcePath": "2d/platformer/level/platforms/one_way_platform.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/bush_1.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 726,
+      "sha256": "7026ec117b281d34a00fc7ceea955a3148676c21fc6efaa096bd7c1f524c31a6",
+      "sourcePath": "2d/platformer/level/props/bush_1.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/fern_1.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 850,
+      "sha256": "ad8fd02fc1f9b6b96e5baf5bed07ef3d2d285fd0950786eb29691988ab608797",
+      "sourcePath": "2d/platformer/level/props/fern_1.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/flower_1.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 190,
+      "sha256": "7c5080a106d8010e6e7f7dcb801e3bb27ed1d1fba7ed23665df304a36c9d89c8",
+      "sourcePath": "2d/platformer/level/props/flower_1.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/grass_1.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 294,
+      "sha256": "9e82fbb010488a33611fd9a2cb5b67fb00cbfa4dd96e407fe87a6edc8db9a513",
+      "sourcePath": "2d/platformer/level/props/grass_1.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/grass_2.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 276,
+      "sha256": "f1314eb16a07029642925d113df5a06d170687eb9ae52ed31c4e1dd13cd66229",
+      "sourcePath": "2d/platformer/level/props/grass_2.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/grass_3.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 294,
+      "sha256": "11f057808588e613a2097ba199b2b221ecc496a17ec72193550157ccb6f4dc69",
+      "sourcePath": "2d/platformer/level/props/grass_3.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/ground_flowers_1.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 90,
+      "sha256": "4c2226da81ccf7b559901301d39c068054211646be5124375bf4f172308fed15",
+      "sourcePath": "2d/platformer/level/props/ground_flowers_1.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/rock_1.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 656,
+      "sha256": "5b51a031af3eaa5b1a565968a2eeb8dce5729c1358826a1977384051923df4fe",
+      "sourcePath": "2d/platformer/level/props/rock_1.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/tree_1.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 2474,
+      "sha256": "44fe515cb05bf98495e27cddb2b52d709e8e86ca2a61d3c92ccb4984d6c672d7",
+      "sourcePath": "2d/platformer/level/props/tree_1.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/tree_2.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 2472,
+      "sha256": "2255ad7646128badee835985a2d2d1f168f298999b57bdd4de13b5827cf9bf2e",
+      "sourcePath": "2d/platformer/level/props/tree_2.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/vine_1.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 156,
+      "sha256": "21e8988758316a43e32d3d3db9a395c8657b3f4c9c63643290542d005792ef12",
+      "sourcePath": "2d/platformer/level/props/vine_1.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/props/vine_2.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 178,
+      "sha256": "16aba34cf66475f2780ea4fd8db49228daa23307b56b9eb4413ee4fc445f2595",
+      "sourcePath": "2d/platformer/level/props/vine_2.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/level/tiles.webp",
+      "pack": "godot-demo-platformer",
+      "category": "tileset",
+      "sizeBytes": 10654,
+      "sha256": "14ec18086584ca5a01105d49e92ebda59fc64933a2a289b4a10ecfffbae12e8c",
+      "sourcePath": "2d/platformer/level/tiles.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/player/bullet.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 154,
+      "sha256": "7c3d368edc104263f7e6e01c6c535f21bb30c8e244c8f9bf407584d6fc1f1f6e",
+      "sourcePath": "2d/platformer/player/bullet.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/player/coin_pickup.wav",
+      "pack": "godot-demo-platformer",
+      "category": "audio",
+      "sizeBytes": 63952,
+      "sha256": "67127dc5ada29ccf808dd6175f3c727177f0fe603ac33f3eae3592343fdb8e85",
+      "sourcePath": "2d/platformer/player/coin_pickup.wav"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/player/jump.wav",
+      "pack": "godot-demo-platformer",
+      "category": "audio",
+      "sizeBytes": 82076,
+      "sha256": "724e1b40e135b7e560aef8f70e6a76a9dfe639b0f093ab62480897cd54e4e056",
+      "sourcePath": "2d/platformer/player/jump.wav"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/player/robot.webp",
+      "pack": "godot-demo-platformer",
+      "category": "sprite",
+      "sizeBytes": 13070,
+      "sha256": "8b542410d2487dbfd0576a3422aa0030e6ae3189946121ff2c75448f74960549",
+      "sourcePath": "2d/platformer/player/robot.webp"
+    },
+    {
+      "path": "godot/assets/vendor/godot-demo-platformer/player/shoot.wav",
+      "pack": "godot-demo-platformer",
+      "category": "audio",
+      "sizeBytes": 78888,
+      "sha256": "8e1ff937aa3441a12f8b7f76ae0453fa6a57ca57616b3c8f8acc5e1f5b087ab1",
+      "sourcePath": "2d/platformer/player/shoot.wav"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/LICENSE",
+      "pack": "kenney-arena",
+      "category": "license",
+      "sizeBytes": 1063,
+      "sha256": "a1b860d3d4348ec91c134645716e4cabc374313e017353420d57b44e49d56874",
+      "sourcePath": "LICENSE.md"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/SOURCE-README.md",
+      "pack": "kenney-arena",
+      "category": "doc",
+      "sizeBytes": 1505,
+      "sha256": "43d0420aa8455168bc9a430f89ba17511af7e482272a5834cd0d415fe5202622",
+      "sourcePath": "README.md"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/Textures/colormap.png",
+      "pack": "kenney-arena",
+      "category": "texture",
+      "sizeBytes": 10306,
+      "sha256": "cdc845e1c8704c69d87dbf872c9004b470fc838f4b2830fb7e4fc4a530c80e10",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/Textures/colormap.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/banner.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 22108,
+      "sha256": "96e1cf7924fcc871be0e7e182c9b918de381b9783ca9e96922f8db62af384056",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/banner.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/block.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 2804,
+      "sha256": "656e07f0a3e7d0620892aca6fc40683b4266ff6b9672ecf89f3553e5ed85a1fb",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/block.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/border-corner.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 11124,
+      "sha256": "120ce330ca50fe50e51bf693eadb957abaca972c42d573a07d8e8e404560bc3c",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/border-corner.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/border-straight.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 6520,
+      "sha256": "76ef69e8858f3d17c652d92033a553db58296135a5810d1bd5e54f47b5aa40c4",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/border-straight.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/bricks.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 13192,
+      "sha256": "fd1d2c033c7db8b7352ac1becdab447d09cabcc11c73adf9bb6790f9680eaa86",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/bricks.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/character-soldier.glb",
+      "pack": "kenney-arena",
+      "category": "animation",
+      "sizeBytes": 215704,
+      "sha256": "b0410b4a34068e56ac1af3a2571f4497f84f1e481cced895b618d1fe8136529c",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/character-soldier.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/column-damaged.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 14308,
+      "sha256": "442a6856e7e2d042c9e3af155dabf6d394f7ba91b2e271ee6392da22555a072c",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/column-damaged.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/column.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 17140,
+      "sha256": "5c815b5fd43d613a21afddaaa90dc2f90b80e31f03dbdde98921cb7424e836c0",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/column.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/floor-detail.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 6484,
+      "sha256": "804224caf3008fcdbd57d7ccc2c4734320c58ca880895699307670d2443e324b",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/floor-detail.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/floor.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 1796,
+      "sha256": "15512c5ca6e9d3eb60efd237bbbf5b8010fdea63e0d8e6623f72b59de20279ab",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/floor.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/stairs-corner-inner.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 7584,
+      "sha256": "2e232cecda1d633acc1b78707ee50089fd40a167293c173536d61ef064697a5c",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/stairs-corner-inner.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/stairs-corner.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 8752,
+      "sha256": "af8eb87dc8826e184f585ebccf0592c909da7370559cd840b218593f4b1c8a38",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/stairs-corner.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/stairs.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 5244,
+      "sha256": "54a3f12c720f9cb83027b5429e330d7c50578f70771fd1bf9a2e521fe131ca6f",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/stairs.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/statue.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 51012,
+      "sha256": "5ba8ecba963f6b3ec974809e2bf0b615da7e2701cd0efc6a3c0e946efb147397",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/statue.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/tree.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 34164,
+      "sha256": "f8632c9758a78f60aa4ca68bf0e5ac972770167a5608e179293a12552d8fc2ef",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/tree.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/trophy.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 23752,
+      "sha256": "253f6d5f321ab20f8f505dfe35b7404c98d2d492728e6df5f69dd29e936b8be5",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/trophy.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/wall-corner.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 22476,
+      "sha256": "4dc0e770106a122885f41be0bb4024466a7f58bc29a13f07b6600c4babbeb777",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/wall-corner.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/wall-gate.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 31064,
+      "sha256": "f70a86344f202b3a8057e3a6ee9cd632ba51a5c16795cfde34cd10e906f14697",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/wall-gate.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/wall.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 16000,
+      "sha256": "b05ab8645136cc26e761ae2189f660a585dca88c11721771bca3fb4c1f7a807f",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/wall.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/weapon-rack.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 20056,
+      "sha256": "bb95da3746098e36f3d87a1e1036ca70ead7fe95860191871e02f7c58ff1efe5",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/weapon-rack.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/weapon-spear.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 7152,
+      "sha256": "9634e12abce01a07d40d5156454bfa1123eba72af6449fccf577980e331adbeb",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/weapon-spear.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-arena/models/weapon-sword.glb",
+      "pack": "kenney-arena",
+      "category": "3d-model",
+      "sizeBytes": 9340,
+      "sha256": "e4d2219d954148dd8b04fccc7602726c34eafad58c0dc5a45268155fcf6cc8c4",
+      "sourcePath": "sample/Mini Arena/Models/GLB format/weapon-sword.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/LICENSE",
+      "pack": "kenney-city",
+      "category": "license",
+      "sizeBytes": 1062,
+      "sha256": "8e99e4045f71bb96d77a1765c815511c63c9f9185bfada2b8917e041ced00754",
+      "sourcePath": "LICENSE.md"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/SOURCE-README.md",
+      "pack": "kenney-city",
+      "category": "doc",
+      "sizeBytes": 3353,
+      "sha256": "0d6f9a90d2177658b56c47d4cbc4d759b151f8c3a09b24586da450c969de697d",
+      "sourcePath": "README.md"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/Textures/colormap.png",
+      "pack": "kenney-city",
+      "category": "texture",
+      "sizeBytes": 10108,
+      "sha256": "106cf02e0d6dccded6d9f90c2ae6a51eb94c6301645fea159e834c44ed4708a3",
+      "sourcePath": "models/Textures/colormap.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/building-garage.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 19204,
+      "sha256": "7373b558fc9b1e27e60b60ca1ce53000af7e132d7304eeb6d49b47528a3b6806",
+      "sourcePath": "models/building-garage.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/building-small-a.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 39660,
+      "sha256": "22ce989013bd16b1732e81798e343cf85f947e92b6c93825b18131feded48e07",
+      "sourcePath": "models/building-small-a.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/building-small-b.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 49764,
+      "sha256": "0bc8459045975158524753d6b648ff77e5f91fe8c033bc4886930b6d55543a2b",
+      "sourcePath": "models/building-small-b.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/building-small-c.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 70088,
+      "sha256": "3ea0f46fbed4e0acba7fda365cd968b3f23a6e02b9fee79dd54c99c42ffadf2f",
+      "sourcePath": "models/building-small-c.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/building-small-d.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 39348,
+      "sha256": "0ab476fbd7956cea52e590a8e68e351ce2f6fc04df158aa3f5a76b7744bf37a0",
+      "sourcePath": "models/building-small-d.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/grass-trees-tall.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 47016,
+      "sha256": "d23e3b722453236bf6f4f8922b7bf64f81a7f3f804848a89c4b100ccbf13abef",
+      "sourcePath": "models/grass-trees-tall.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/grass-trees.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 38160,
+      "sha256": "cb06d03cc1c64ca7e7692c0aef3628d8e7cd4afee69093025f9ddd668653a4ce",
+      "sourcePath": "models/grass-trees.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/grass.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 4604,
+      "sha256": "3e3ec91132ad8519967aa2e4c0bedbab2aeed39b5714d66068bb75648ae73a52",
+      "sourcePath": "models/grass.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/pavement-fountain.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 14076,
+      "sha256": "ea2996089e90a79ba13d764106d374486bb8137666cf1cdbaebd1927ef365185",
+      "sourcePath": "models/pavement-fountain.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/pavement.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 3620,
+      "sha256": "60152776325d436761a13eb0c2ec9368b393bc82cf754b63cab810d79639ade9",
+      "sourcePath": "models/pavement.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/road-corner.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 11096,
+      "sha256": "85aec60d66c5084bb658274a1468139a5def1e9e9575c01286ed6c2069916789",
+      "sourcePath": "models/road-corner.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/road-intersection.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 13140,
+      "sha256": "0212ffe9945b933535503372855c54dee20d54ddfc07e1c72963e67558a14183",
+      "sourcePath": "models/road-intersection.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/road-split.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 9400,
+      "sha256": "31bf582953db8315edfade4ba49d81145a78bda9757b6442dc417e14cc84b5ff",
+      "sourcePath": "models/road-split.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/road-straight-lightposts.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 18216,
+      "sha256": "fc5340621fefdd43ab0bbf4bdaa41de9822dc545ce787fbfd92b75ce85d51e62",
+      "sourcePath": "models/road-straight-lightposts.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/models/road-straight.glb",
+      "pack": "kenney-city",
+      "category": "3d-model",
+      "sizeBytes": 6148,
+      "sha256": "008a6305de778439d1a99be78a3e0945c72a9bc9cc0bade1b51a666d5db01d0b",
+      "sourcePath": "models/road-straight.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/ambience.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 1197592,
+      "sha256": "35697cbfde073f92df06e828fe2c8676a1f98c07404193e6477ca9202213f80a",
+      "sourcePath": "sounds/ambience.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/placement-a.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 7021,
+      "sha256": "55e3bad35a443c0a7cc3e0079ae2d2aaae89277495e5b7f8a9c29ca312c0585f",
+      "sourcePath": "sounds/placement-a.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/placement-b.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 7030,
+      "sha256": "5313810e1bb9705634da0a4f07524a7abbe65015cbad8dc630d32947cf3ecc87",
+      "sourcePath": "sounds/placement-b.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/placement-c.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 6773,
+      "sha256": "afff7bb2fdb634c91acb90b6848e752de7eccaaecb3e5dfc5720980ac8608c52",
+      "sourcePath": "sounds/placement-c.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/placement-d.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 6762,
+      "sha256": "1d51fb31658bed131ebc3df59e94f8ae6dfc4336a493f60ff052c9bf80de1302",
+      "sourcePath": "sounds/placement-d.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/removal-a.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 11203,
+      "sha256": "76301d3fccd52dca0344c63e4b56995eead7e6bc88b430d31497d58c82350f64",
+      "sourcePath": "sounds/removal-a.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/removal-b.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 10397,
+      "sha256": "3b83d3870d7c23442b59ec1afd2d19eab15fed8539665b00d8448cf9cd85b68b",
+      "sourcePath": "sounds/removal-b.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/removal-c.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 10543,
+      "sha256": "b6f10f86781463c05f3fbe5de29fddbc3e941ebdc76cf3e46e1457d23ae366d9",
+      "sourcePath": "sounds/removal-c.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/removal-d.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 10781,
+      "sha256": "c6bfc126f509926ff1a031c9e573e05595c546976221ccf06e80a1b1d5951f86",
+      "sourcePath": "sounds/removal-d.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/rotate.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 4350,
+      "sha256": "a155b5c3300477e5a515d795328e8737cd09b2acf887ecd460c32f292cd49f95",
+      "sourcePath": "sounds/rotate.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sounds/toggle.ogg",
+      "pack": "kenney-city",
+      "category": "audio",
+      "sizeBytes": 4180,
+      "sha256": "5acba303b9adfb15fc3445801ad2501dd2b7ba57917ec797184b98e4b1c6797f",
+      "sourcePath": "sounds/toggle.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sprites/coin.png",
+      "pack": "kenney-city",
+      "category": "sprite",
+      "sizeBytes": 5062,
+      "sha256": "c1e6c0689e5c67010dd7f24125b1c13b01472b65bda97adbc53c7ae4e0c95e29",
+      "sourcePath": "sprites/coin.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-city/sprites/selector.png",
+      "pack": "kenney-city",
+      "category": "sprite",
+      "sizeBytes": 791,
+      "sha256": "2c2caa8c9cc6ed47d9cc47d37f8a9de98689343f63f432a365517293601d2fc1",
+      "sourcePath": "sprites/selector.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/LICENSE",
+      "pack": "kenney-fps",
+      "category": "license",
+      "sizeBytes": 1062,
+      "sha256": "8e99e4045f71bb96d77a1765c815511c63c9f9185bfada2b8917e041ced00754",
+      "sourcePath": "LICENSE.md"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/SOURCE-README.md",
+      "pack": "kenney-fps",
+      "category": "doc",
+      "sizeBytes": 2219,
+      "sha256": "69d77c39c3c05692b6a0ddbc626615d403421ab3c7b884b0a5ad4ae90368c02a",
+      "sourcePath": "README.md"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/models/Textures/colormap.png",
+      "pack": "kenney-fps",
+      "category": "texture",
+      "sizeBytes": 9265,
+      "sha256": "a20683dde0ed575bf6242d68934743ccf954b28f1fc3af9ad781c94b08188f8e",
+      "sourcePath": "models/Textures/colormap.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/models/blaster-repeater.glb",
+      "pack": "kenney-fps",
+      "category": "3d-model",
+      "sizeBytes": 66288,
+      "sha256": "e76220e5ad3877d879e70fe21bd5bc76a5988b8682aa5f7976739e71caf70e05",
+      "sourcePath": "models/blaster-repeater.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/models/blaster.glb",
+      "pack": "kenney-fps",
+      "category": "3d-model",
+      "sizeBytes": 59552,
+      "sha256": "9c2110d94c1bd7e01bfe6827a3d87e14962a1f721d8b300c67bdd36f492140a1",
+      "sourcePath": "models/blaster.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/models/enemy-flying.glb",
+      "pack": "kenney-fps",
+      "category": "3d-model",
+      "sizeBytes": 57828,
+      "sha256": "e4868f6d8cac2a8f728430229789206841ca64727d94de2d808b468e4f182f8c",
+      "sourcePath": "models/enemy-flying.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/models/wall-high.glb",
+      "pack": "kenney-fps",
+      "category": "3d-model",
+      "sizeBytes": 20492,
+      "sha256": "946a0f875bd515323afd883553729a29ac764b405e382bf9a30d6527dac74589",
+      "sourcePath": "models/wall-high.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/models/wall-low.glb",
+      "pack": "kenney-fps",
+      "category": "3d-model",
+      "sizeBytes": 17456,
+      "sha256": "c42c89dead3835fde97d1ede232bf1a69d297cd41e1d6bfe7e25c87b233a2ec0",
+      "sourcePath": "models/wall-low.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/sounds/blaster.ogg",
+      "pack": "kenney-fps",
+      "category": "audio",
+      "sizeBytes": 14032,
+      "sha256": "9ddb14d878e6af60941f7e7f7c97563c16b1c6cb1471658bb5211fcde1897783",
+      "sourcePath": "sounds/blaster.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/sounds/blaster_repeater.ogg",
+      "pack": "kenney-fps",
+      "category": "audio",
+      "sizeBytes": 13024,
+      "sha256": "cba57117005b2ebe355dc67c2c72f92ba390a24a89ef28facf23814779d0cb0d",
+      "sourcePath": "sounds/blaster_repeater.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/sounds/enemy_attack.ogg",
+      "pack": "kenney-fps",
+      "category": "audio",
+      "sizeBytes": 8989,
+      "sha256": "fdbd0e559acd5c01122f47cac2fda1ed24460a2bc130aeec91734ab67acb0411",
+      "sourcePath": "sounds/enemy_attack.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/sounds/enemy_destroy.ogg",
+      "pack": "kenney-fps",
+      "category": "audio",
+      "sizeBytes": 17737,
+      "sha256": "3205e84c18ab40eabdb70fa8a779489b666f1e452e3815b3c2b3b71fb418d006",
+      "sourcePath": "sounds/enemy_destroy.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/sounds/enemy_hurt.ogg",
+      "pack": "kenney-fps",
+      "category": "audio",
+      "sizeBytes": 6135,
+      "sha256": "59e4ed89a582a03e96086ce031ae30b46630d371fc02d2c566059bd4e0d1dab8",
+      "sourcePath": "sounds/enemy_hurt.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/sounds/weapon_change.ogg",
+      "pack": "kenney-fps",
+      "category": "audio",
+      "sizeBytes": 11694,
+      "sha256": "0b39e0f0d733cae3c44a838d67ab8c8510cf3b245016e398a7eb9ab13cda1449",
+      "sourcePath": "sounds/weapon_change.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/sprites/burst.png",
+      "pack": "kenney-fps",
+      "category": "vfx",
+      "sizeBytes": 6292,
+      "sha256": "7f9ff158ca312b8366f3fa07e487f47a9830e9d67f8a6e45932d1361c59af9a0",
+      "sourcePath": "sprites/burst.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/sprites/crosshair-repeater.png",
+      "pack": "kenney-fps",
+      "category": "sprite",
+      "sizeBytes": 3165,
+      "sha256": "bea7d27ead2f058017fd38cee5a5b7cde9e2a4f5da0ad7469e9b789d3bb528b1",
+      "sourcePath": "sprites/crosshair-repeater.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/sprites/crosshair.png",
+      "pack": "kenney-fps",
+      "category": "sprite",
+      "sizeBytes": 3512,
+      "sha256": "ff56263fad0c1b54bcbe9ac84b2fe0432b336ccb069701d525a34f73ccae7e3d",
+      "sourcePath": "sprites/crosshair.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-fps/sprites/hit.png",
+      "pack": "kenney-fps",
+      "category": "vfx",
+      "sizeBytes": 3808,
+      "sha256": "bac5f33cd4fc16a3e29d9e91ab28e5d2f742c32ffe484a62e789e6b350fdffc0",
+      "sourcePath": "sprites/hit.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/LICENSE",
+      "pack": "kenney-match3",
+      "category": "license",
+      "sizeBytes": 1063,
+      "sha256": "00e5cd803d4d48086b0e698597aa17e3cceb2020be3fe5c7baf24cb8a92d44af",
+      "sourcePath": "LICENSE"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/SOURCE-README.md",
+      "pack": "kenney-match3",
+      "category": "doc",
+      "sizeBytes": 2014,
+      "sha256": "c1e10c2f603c7cd44180ac3a0107961b300d413c1572c0c6653a88253d1fe271",
+      "sourcePath": "README.md"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/sounds/tile-land.ogg",
+      "pack": "kenney-match3",
+      "category": "audio",
+      "sizeBytes": 5720,
+      "sha256": "9048ee833a92969a26d1bc7c0d2d9b5c923b3e744d8a87915da75f4c1c95f36c",
+      "sourcePath": "sounds/tile-land.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/sounds/tile-match.ogg",
+      "pack": "kenney-match3",
+      "category": "audio",
+      "sizeBytes": 6785,
+      "sha256": "d13852fa1f425fdaaf03cb1b17aecc572a8081f8be2a1ee5f105756c9fdae5d5",
+      "sourcePath": "sounds/tile-match.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/sounds/tile-swap.ogg",
+      "pack": "kenney-match3",
+      "category": "audio",
+      "sizeBytes": 6669,
+      "sha256": "22bd40757a519c3e561c2143da775c36328e46273c7cab02d6f22982395fb5e5",
+      "sourcePath": "sounds/tile-swap.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/sprites/backgrounds/background.png",
+      "pack": "kenney-match3",
+      "category": "sprite",
+      "sizeBytes": 347500,
+      "sha256": "20ef58767f26203237acd487211801dc13cdeddcd93bb452af4bde841b64f8db",
+      "sourcePath": "sprites/backgrounds/background.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/sprites/cursors/cursor-hand-closed.png",
+      "pack": "kenney-match3",
+      "category": "sprite",
+      "sizeBytes": 743,
+      "sha256": "057704ca8354c42f4bcf2278b224b4d6ffb96de8f2e4157f3a8f70ab62d1b422",
+      "sourcePath": "sprites/cursors/cursor-hand-closed.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/sprites/cursors/cursor-hand-open.png",
+      "pack": "kenney-match3",
+      "category": "sprite",
+      "sizeBytes": 986,
+      "sha256": "dc517699b25b135c8953ab4a251d7eab2e01fd535ad27d3a681b0520f0ad9cc7",
+      "sourcePath": "sprites/cursors/cursor-hand-open.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/sprites/particles/sparkle.png",
+      "pack": "kenney-match3",
+      "category": "vfx",
+      "sizeBytes": 2147,
+      "sha256": "fd5fb7146720fb140237a611b41368b2a270a84964e6af0d9f7e725829794955",
+      "sourcePath": "sprites/particles/sparkle.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/sprites/tiles/tile-gem.png",
+      "pack": "kenney-match3",
+      "category": "sprite",
+      "sizeBytes": 2718,
+      "sha256": "40e70dd7fd6a0a951d309bdf6a2063e6593f52e753195bde3799dce3d1e74e30",
+      "sourcePath": "sprites/tiles/tile-gem.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/sprites/tiles/tile-grass.png",
+      "pack": "kenney-match3",
+      "category": "sprite",
+      "sizeBytes": 5448,
+      "sha256": "37c55da1941948f7542a93af7c558797c7d903cb40de388f767ef76e7520e788",
+      "sourcePath": "sprites/tiles/tile-grass.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-match3/sprites/tiles/tile-spikes.png",
+      "pack": "kenney-match3",
+      "category": "sprite",
+      "sizeBytes": 10455,
+      "sha256": "e5f29c977a98b805a8a89634080f73db985d56b103a05fe80f28f0290952f2a9",
+      "sourcePath": "sprites/tiles/tile-spikes.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/LICENSE",
+      "pack": "kenney-platformer",
+      "category": "license",
+      "sizeBytes": 1062,
+      "sha256": "f755bf8f21002f8d5baedaf75564141d363971f3f7bc8c4062956b0b15a6f04f",
+      "sourcePath": "LICENSE.md"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/SOURCE-README.md",
+      "pack": "kenney-platformer",
+      "category": "doc",
+      "sizeBytes": 1688,
+      "sha256": "d8f51d172d58e62d289105a5a1561e02e54cccc4c6d1215472169bc50ff2f91f",
+      "sourcePath": "README.md"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/Textures/colormap.png",
+      "pack": "kenney-platformer",
+      "category": "texture",
+      "sizeBytes": 10108,
+      "sha256": "106cf02e0d6dccded6d9f90c2ae6a51eb94c6301645fea159e834c44ed4708a3",
+      "sourcePath": "models/Textures/colormap.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/block-coin.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 66092,
+      "sha256": "ebe3a7be051566513039e6ba7d83d976fb3bf3e363fc8ee0633bdb872bb2d501",
+      "sourcePath": "models/block-coin.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/brick-particle.glb",
+      "pack": "kenney-platformer",
+      "category": "vfx",
+      "sizeBytes": 6648,
+      "sha256": "981a84073e1dfa745a93db4ba550210049a144a4ac2c6cd333f289ff95630a72",
+      "sourcePath": "models/brick-particle.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/brick.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 22408,
+      "sha256": "c9011dd30254c7a5dfdb29c61c22b6b3b4ad82186a096b90b824ab0b8dd58db8",
+      "sourcePath": "models/brick.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/character.glb",
+      "pack": "kenney-platformer",
+      "category": "animation",
+      "sizeBytes": 87624,
+      "sha256": "7112f6a08400914f9da546f3e6029e947cc9eab2b4a6da5eb99776111289efb1",
+      "sourcePath": "models/character.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/cloud.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 23788,
+      "sha256": "09c6f071d3a9ab64993248ee5c8d50debcd9c6cc4369236a01155ff7ff87f30a",
+      "sourcePath": "models/cloud.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/coin.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 22124,
+      "sha256": "a3fb8f779a6af1cd75e5a02da77a87546ca8a59f6fe52f79f25179c4a68fd0e5",
+      "sourcePath": "models/coin.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/dust.glb",
+      "pack": "kenney-platformer",
+      "category": "vfx",
+      "sizeBytes": 34372,
+      "sha256": "2f2ce449aca7791829bf2d93a7af534549f0bad1ee904d1a00df8d5329fc31dc",
+      "sourcePath": "models/dust.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/flag.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 13276,
+      "sha256": "0ba84ff43f0fea0a9f0b080cfa1be54ebda36c8c35174d1ac2553ae6da9f65ae",
+      "sourcePath": "models/flag.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/grass-small.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 9048,
+      "sha256": "4b94e8dd9cbdc3eedff99cbf614fe828f0c2342d21a7d0edb125b129d0422d51",
+      "sourcePath": "models/grass-small.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/grass.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 9028,
+      "sha256": "acb29df8a75b08e985e27a0ed8170b8f3d135abd24ccf5aa4d631cb2cd15cfda",
+      "sourcePath": "models/grass.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/platform-falling.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 17048,
+      "sha256": "d6dc9baba80af659e6d0fffc435bd1f08b1a7945942ccbb85dd9bb103b7a574d",
+      "sourcePath": "models/platform-falling.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/platform-grass-large-round.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 11316,
+      "sha256": "73c2b66eca6a36df6b5c25bb2c0594cf870066627275993a3a7857acc5a844bc",
+      "sourcePath": "models/platform-grass-large-round.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/platform-large.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 24064,
+      "sha256": "d01f4eae24c895dfe467ef71c2ea510ca6bd6d8462f319741537936eae0b3f65",
+      "sourcePath": "models/platform-large.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/platform-medium.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 17908,
+      "sha256": "64f81c8bd8bf07cc450dfcb25d18eedcc122d690028cca098bcdd48b00a02e46",
+      "sourcePath": "models/platform-medium.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/models/platform.glb",
+      "pack": "kenney-platformer",
+      "category": "3d-model",
+      "sizeBytes": 13352,
+      "sha256": "78c5ed4da30c5a97f0747a54248bc9de05ba1b3fb6b94be527dd48599f5ef44c",
+      "sourcePath": "models/platform.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/sounds/break.ogg",
+      "pack": "kenney-platformer",
+      "category": "audio",
+      "sizeBytes": 10784,
+      "sha256": "51157b7441fca84fea95d4e93d6a9a3b91efa870b602e5c56a76e3ab639686a7",
+      "sourcePath": "sounds/break.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/sounds/coin.ogg",
+      "pack": "kenney-platformer",
+      "category": "audio",
+      "sizeBytes": 6620,
+      "sha256": "df55e931e6b78e5aecc015922e873a0e8bfa4e97cfb19abc64149d54afe89216",
+      "sourcePath": "sounds/coin.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/sounds/fall.ogg",
+      "pack": "kenney-platformer",
+      "category": "audio",
+      "sizeBytes": 11313,
+      "sha256": "e5d4c5b36e738eeb55ee9c8deffd526af313623e50580a096302021c4e138268",
+      "sourcePath": "sounds/fall.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/sounds/jump.ogg",
+      "pack": "kenney-platformer",
+      "category": "audio",
+      "sizeBytes": 5805,
+      "sha256": "f090c16689e9ec04c4bef80bfcbf68bc4b63ab4ce29f7fbb5cee05a5641d5694",
+      "sourcePath": "sounds/jump.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/sounds/land.ogg",
+      "pack": "kenney-platformer",
+      "category": "audio",
+      "sizeBytes": 5885,
+      "sha256": "145a1c17125dc4d344ac135bc5073e35ea12e19700ca30ee6e1e477010b4dca0",
+      "sourcePath": "sounds/land.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/sounds/walking.ogg",
+      "pack": "kenney-platformer",
+      "category": "audio",
+      "sizeBytes": 10929,
+      "sha256": "e4043660b7bc15bd1ec208c4193838da5a2618bde6f35e3d76654557268aa221",
+      "sourcePath": "sounds/walking.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/sprites/blob_shadow.png",
+      "pack": "kenney-platformer",
+      "category": "sprite",
+      "sizeBytes": 15168,
+      "sha256": "a8866d755bac9f3115439d362a56050cd1b9a1b57d2d5cffc6f9afaf66908c3e",
+      "sourcePath": "sprites/blob_shadow.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/sprites/coin.png",
+      "pack": "kenney-platformer",
+      "category": "sprite",
+      "sizeBytes": 5062,
+      "sha256": "c1e6c0689e5c67010dd7f24125b1c13b01472b65bda97adbc53c7ae4e0c95e29",
+      "sourcePath": "sprites/coin.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-platformer/sprites/particle.png",
+      "pack": "kenney-platformer",
+      "category": "vfx",
+      "sizeBytes": 1750,
+      "sha256": "5d650f2299f846d2c54f32af252da5c59c54bfb1e44fb6fcef79ae17b97cc60a",
+      "sourcePath": "sprites/particle.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/LICENSE",
+      "pack": "kenney-racing",
+      "category": "license",
+      "sizeBytes": 1063,
+      "sha256": "db2c350e96739247706b6b395aae08ac335395eda9cfe2bc80b79636934ecdc2",
+      "sourcePath": "LICENSE"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/SOURCE-README.md",
+      "pack": "kenney-racing",
+      "category": "doc",
+      "sizeBytes": 2810,
+      "sha256": "b37aa56ea98519356514dd0a45d86cf847d3f62144470250c174eeb44e0d9710",
+      "sourcePath": "README.md"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/audio/engine-motorcycle.ogg",
+      "pack": "kenney-racing",
+      "category": "audio",
+      "sizeBytes": 104279,
+      "sha256": "aed3b357bf885d5390a517ee6da2a55f3a17307d8d094175215fb60669f98ef7",
+      "sourcePath": "audio/engine-motorcycle.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/audio/engine.ogg",
+      "pack": "kenney-racing",
+      "category": "audio",
+      "sizeBytes": 111411,
+      "sha256": "6d665dfc961e2d522c866bdcf12fc0ac56c885c0c7117e830df84ba8eecd655c",
+      "sourcePath": "audio/engine.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/audio/impact.ogg",
+      "pack": "kenney-racing",
+      "category": "audio",
+      "sizeBytes": 11616,
+      "sha256": "964c5fcfb91e7710e2af25c2243c8b7160756b223b0984bacc9eb25bfeea057b",
+      "sourcePath": "audio/impact.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/audio/skid.ogg",
+      "pack": "kenney-racing",
+      "category": "audio",
+      "sizeBytes": 42919,
+      "sha256": "e62a42c0a4af29ed69b37cfc80d088a6808c59f8f725285ebcc3f409267965a0",
+      "sourcePath": "audio/skid.ogg"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/Textures/colormap.png",
+      "pack": "kenney-racing",
+      "category": "texture",
+      "sizeBytes": 10219,
+      "sha256": "02bb3fb87365927d16e265d27caae405aeef5819b6bde5a989ff5e435318de4d",
+      "sourcePath": "models/Textures/colormap.png"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/decoration-empty.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 55764,
+      "sha256": "3815b26a5274173934d37cf605e320450efad4e0034040868b6aea761cfd74bc",
+      "sourcePath": "models/decoration-empty.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/decoration-forest.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 189784,
+      "sha256": "664a53f0f709fef9096af3bbfb1aa76536527a616b05170c0cf4e27e33358a00",
+      "sourcePath": "models/decoration-forest.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/decoration-tents.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 168004,
+      "sha256": "19dbf2a778ad75f95c7d61f12866ef7174ab69cad169d3749c5400f5e14db8a3",
+      "sourcePath": "models/decoration-tents.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/track-bump.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 17888,
+      "sha256": "6db020edc53532ebc0971c9d4ad9afb11c4de67c510649ca843db4616514f43c",
+      "sourcePath": "models/track-bump.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/track-corner.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 103480,
+      "sha256": "0ffb3d83b60456fc5a2962447111a1a64bfe943f4ad95462e1edba107be81c80",
+      "sourcePath": "models/track-corner.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/track-finish.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 24544,
+      "sha256": "2fec3b681658d6e77e20c4342d1e3ceeaab3e8d2fbf340942cde25cc2b21975b",
+      "sourcePath": "models/track-finish.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/track-straight.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 11080,
+      "sha256": "2d8080df1fe27e39981480809f36eba7f239e814f96bff61bb4c99793221b701",
+      "sourcePath": "models/track-straight.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/track-tents.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 167988,
+      "sha256": "eaf68bbb44e362e291b71d13015fbafc4ce22a9102bda029614972d6cc843c7f",
+      "sourcePath": "models/track-tents.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/vehicle-motorcycle.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 97172,
+      "sha256": "c97911b8dbc2d5dd9d1961b46eb4d1f132b67a6c5a84f45593fea44e0595dd92",
+      "sourcePath": "models/vehicle-motorcycle.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/vehicle-truck-green.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 104228,
+      "sha256": "df362d027a09b19395be0e96abd7cc2dc54608dfb920b592e64357b589f9fcd6",
+      "sourcePath": "models/vehicle-truck-green.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/vehicle-truck-purple.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 78552,
+      "sha256": "03e32f5abcbbd03da3591f42fdaae2cf7d27ed379df7ce0d1f233bea02998565",
+      "sourcePath": "models/vehicle-truck-purple.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/vehicle-truck-red.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 92436,
+      "sha256": "eca99bd9ab0a2b02125f915e65d1ec8f1c5a93be7c6d4840efdac6633f47772c",
+      "sourcePath": "models/vehicle-truck-red.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/models/vehicle-truck-yellow.glb",
+      "pack": "kenney-racing",
+      "category": "3d-model",
+      "sizeBytes": 93480,
+      "sha256": "1ebd83174eab6d2fdf69eb5d8e32bd06a23a86d9edc4fe915a4160430a7c36a5",
+      "sourcePath": "models/vehicle-truck-yellow.glb"
+    },
+    {
+      "path": "godot/assets/vendor/kenney-racing/sprites/smoke.png",
+      "pack": "kenney-racing",
+      "category": "vfx",
+      "sizeBytes": 3655,
+      "sha256": "371590cb06875916ee1ab783217a2b8680ef792fbc358937e917afdfa413a1f1",
+      "sourcePath": "sprites/smoke.png"
+    }
+  ]
+}
