@@ -1022,6 +1022,24 @@ Additional observations, December 3, 2026, on the same Godot 4.7.2 host:
 
 Observed isolated verification at this stage: 102 import/fault/filesystem assertions, 31 save assertions, and 48 checks consuming the actual packed module in an independent Godot project (47 codec checks plus a no-source-fallback assertion), all with zero failures and process exit 0. The earlier failed live-save harness remains a separate failed result, not superseded by these passes. These observations do not establish arbitrary concurrency safety, multi-file power-loss atomicity, Android device behavior or commercial results. No private save bytes or project implementation are included here.
 
+## Runtime NavMesh Rebakes, New Classes and Scene-Text Transforms
+
+Observed in a Godot 4.7.2 3D greybox prototype (December 2, 2026), Mobile renderer, headless runs on Windows.
+
+- Rebaking a `NavigationRegion3D` at runtime over `CSGBox3D` geometry logs a warning that RenderingServer meshes had to be parsed at runtime, even with `geometry_parsed_geometry_type` set to static colliders. Replacing the CSG boxes with `StaticBody3D` + `BoxShape3D` + `MeshInstance3D` and parsing static colliders removed it; that also avoids runtime CSG work on phones. To make a door change the navmesh, remove the blocker node from the tree (`remove_child`) before the rebake call; a pending `queue_free` is still parsed.
+- Set `agent_radius`, `agent_height` and `agent_max_climb` to multiples of the mesh's `cell_size` / `cell_height`, or every bake warns about rounding.
+- A script that adds a new `class_name` is unknown to other scripts until the global class cache is refreshed. Running a test scene straight after adding one gave `Could not find type` parse errors and the run waited forever. Run `--headless --import` first, and give headless test runners a watchdog timer that quits with a failure code.
+- `Transform3D(...)` in `.tscn` text lists the basis row by row. A hand-written spotlight tilt meant to point down actually pointed up; a test that reads `-global_transform.basis.z` caught it. Check camera and light directions in a test rather than by reading numbers.
+- Kenney Blocky Characters 2.0 GLBs report a head mesh AABB of 8 units, so a merged mesh AABB overstates the model height (about 2.7 instead of about 2). Judge scale from a render, not the AABB.
+
+## Android Debug Export: Stale JDK Path and aapt2 Badging
+
+Observed exporting a Godot 4.7.2 Mobile-renderer project to an arm64 debug APK with the pre-built template (December 2, 2026).
+
+- A JDK patch update (`jdk-21.0.13.102` to `.103`) left `export/android/java_sdk_path` in `editor_settings-4.7.tres` pointing at a deleted folder. Headless export then failed only with "Invalid Java SDK path in Editor Settings. Missing 'bin' directory!". Check that the configured JDK folder exists before blaming the preset.
+- Without `application/config/icon`, the export still succeeds but logs `ERROR: No project icon specified`. Set an icon so the log stays clean.
+- `Test-AndroidArtifact.ps1` passed manifest, alignment, signature and permissions, but the `badging` step exited 1: `aapt2 dump badging` reported `failed to read attribute 'android:required': attribute is not an integer value` on the template's `glEsVersion` `uses-feature`, after printing full badging output. This comes from the stock template's binary manifest, not project settings. The same APK then installed and ran on an Android phone (shelter, expedition, death and night cycle all played), so this finding did not block installation on that device. It is still a tooling finding, not proof for every device or for Play review.
+
 ## Reference Links
 
 - [Godot 4.7 Windows export](https://docs.godotengine.org/en/4.7/tutorials/export/exporting_for_windows.html).
