@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-12-01",
+  "generated": "2026-12-03",
   "purpose": "Godot Android development — knowledge base",
   "startHere": [
     "AGENTS.md",
@@ -39,7 +39,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 6353,
+      "bytes": 6373,
       "summary": "Godot Android development — knowledge base"
     },
     {
@@ -309,7 +309,7 @@
     },
     {
       "path": "docs/prototype-verification-lessons.md",
-      "bytes": 9137,
+      "bytes": 14841,
       "summary": "Godot Prototype Verification Lessons"
     },
     {
