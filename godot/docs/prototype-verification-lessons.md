@@ -63,7 +63,7 @@ Observed exporting a Godot 4.7.2 Mobile-renderer project to an arm64 debug APK w
 
 - A JDK patch update (`jdk-21.0.13.102` to `.103`) left `export/android/java_sdk_path` in `editor_settings-4.7.tres` pointing at a deleted folder. Headless export then failed only with "Invalid Java SDK path in Editor Settings. Missing 'bin' directory!". Check that the configured JDK folder exists before blaming the preset.
 - Without `application/config/icon`, the export still succeeds but logs `ERROR: No project icon specified`. Set an icon so the log stays clean.
-- `Test-AndroidArtifact.ps1` passed manifest, alignment, signature and permissions, but the `badging` step exited 1: `aapt2 dump badging` reported `failed to read attribute 'android:required': attribute is not an integer value` on the template's `glEsVersion` `uses-feature`, after printing full badging output. This comes from the stock template's binary manifest, not project settings. It is unverified whether a device installer cares; treat it as a known tooling finding until an install test settles it.
+- `Test-AndroidArtifact.ps1` passed manifest, alignment, signature and permissions, but the `badging` step exited 1: `aapt2 dump badging` reported `failed to read attribute 'android:required': attribute is not an integer value` on the template's `glEsVersion` `uses-feature`, after printing full badging output. This comes from the stock template's binary manifest, not project settings. The same APK then installed and ran on an Android phone (shelter, expedition, death and night cycle all played), so this finding did not block installation on that device. It is still a tooling finding, not proof for every device or for Play review.
 
 ## Reference Links
 
