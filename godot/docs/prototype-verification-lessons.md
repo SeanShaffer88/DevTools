@@ -47,6 +47,16 @@ A subsequent Android-only UI pass used the same Godot 4.7.2 host/toolchain. The 
 Observed verification: the final host UI harness executed 2,605 assertions with zero failures, and a separate legal campaign/Continue/pause/speed smoke completed; both exited 0 with empty stderr. An ARM64 debug APK exported successfully and passed offline manifest, alignment, signature, version and permission checks. These results do not qualify physical multitouch comfort, density, Android lifecycle, accessibility, frame rate or store eligibility. A valid APK can still retain a nonfatal template themed-icon reference diagnostic; preserve it rather than treating helper success as absence of warnings.
 
 Sources: [Godot 4.7 touch indices and cancellation](https://docs.godotengine.org/en/4.7/classes/class_inputeventscreentouch.html), [input dispatch](https://docs.godotengine.org/en/4.7/tutorials/inputs/inputevent.html), [display safe area](https://docs.godotengine.org/en/4.7/classes/class_displayserver.html), and [the inspected engine source](https://github.com/godotengine/godot/blob/ed1daf0bf/scene/main/viewport.cpp). This is an original operational note; no project code, private content or test recordings are copied here.
+## Runtime NavMesh Rebakes, New Classes and Scene-Text Transforms
+
+Observed in a Godot 4.7.2 3D greybox prototype (December 2, 2026), Mobile renderer, headless runs on Windows.
+
+- Rebaking a `NavigationRegion3D` at runtime over `CSGBox3D` geometry logs a warning that RenderingServer meshes had to be parsed at runtime, even with `geometry_parsed_geometry_type` set to static colliders. Replacing the CSG boxes with `StaticBody3D` + `BoxShape3D` + `MeshInstance3D` and parsing static colliders removed it; that also avoids runtime CSG work on phones. To make a door change the navmesh, remove the blocker node from the tree (`remove_child`) before the rebake call; a pending `queue_free` is still parsed.
+- Set `agent_radius`, `agent_height` and `agent_max_climb` to multiples of the mesh's `cell_size` / `cell_height`, or every bake warns about rounding.
+- A script that adds a new `class_name` is unknown to other scripts until the global class cache is refreshed. Running a test scene straight after adding one gave `Could not find type` parse errors and the run waited forever. Run `--headless --import` first, and give headless test runners a watchdog timer that quits with a failure code.
+- `Transform3D(...)` in `.tscn` text lists the basis row by row. A hand-written spotlight tilt meant to point down actually pointed up; a test that reads `-global_transform.basis.z` caught it. Check camera and light directions in a test rather than by reading numbers.
+- Kenney Blocky Characters 2.0 GLBs report a head mesh AABB of 8 units, so a merged mesh AABB overstates the model height (about 2.7 instead of about 2). Judge scale from a render, not the AABB.
+
 ## Reference Links
 
 - [Godot 4.7 Windows export](https://docs.godotengine.org/en/4.7/tutorials/export/exporting_for_windows.html).
