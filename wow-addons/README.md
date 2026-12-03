@@ -109,7 +109,7 @@ needs a server, an account, or this repository's website.
 | [05-libraries-and-frameworks.md](docs/05-libraries-and-frameworks.md) | LibStub, Ace3 (full module list), RGX-Framework, LibMasterAddons, Foundry, WeakAuras' real role, embedding via .pkgmeta |
 | [06-tools-and-editors.md](docs/06-tools-and-editors.md) | VS Code (Septh vs Ketho — read the corrections), AddOn Studio, ZeroBrane, IntelliJ stubs, in-game dev tools, wowless, game-data tools |
 | [07-textures-and-art.md](docs/07-textures-and-art.md) | The BLP format and the three different tools named BLPConverter, Blpc, texture paths |
-| [08-testing-and-debugging.md](docs/08-testing-and-debugging.md) | /dump, script errors, DevTool, WowLua, headless testing with wowless, taint hunting |
+| [08-testing-and-debugging.md](docs/08-testing-and-debugging.md) | /dump, script errors, strict widget mocks, native font/text ownership, local keyboard boundaries and native qualification limits |
 | [09-packaging-and-distribution.md](docs/09-packaging-and-distribution.md) | BigWigs packager (.pkgmeta, release.sh, GitHub Action), distribution sites, Blizzard's 8-rule addon policy |
 | [10-communities-and-learning.md](docs/10-communities-and-learning.md) | WoWUIDev Discord, forums (with their correct names), Reddit, tutorials, videos, and the three books with correct editions |
 | [11-ai-assisted-development.md](docs/11-ai-assisted-development.md) | AI skill packs (Xerrion, liuwu0623), the ground-truth discipline, and how AI help goes wrong on WoW code |
@@ -117,7 +117,7 @@ needs a server, an account, or this repository's website.
 | [13-performance-and-memory.md](docs/13-performance-and-memory.md) | The frame budget, events over polling, bucket events, measuring memory/CPU, SavedVariables hygiene |
 | [14-localization.md](docs/14-localization.md) | The L-table pattern, AceLocale-3.0, locale file layout, rules that keep translations working |
 | [15-radar-hud-patterns.md](docs/15-radar-hud-patterns.md) | Forever radar HUD recipes: facing/scaling, pooled icons, guarded native text measurement and Focus bounds, independent layer opacity, inert sharing, Undo, profiling and replay limits |
-| [16-resource-event-reconciliation.md](docs/16-resource-event-reconciliation.md) | Original ForeverPulse lessons: resource reconciliation, secret-value guards, bounded callbacks, recovery coverage, local import/CSV safety and conditional benchmark inference |
+| [16-resource-event-reconciliation.md](docs/16-resource-event-reconciliation.md) | Original ForeverPulse lessons: resource reconciliation, per-capability coverage/scoped gaps, nullable exports, shared cadence fixtures, bounded callbacks and conditional benchmark inference |
 | [SOURCES.md](SOURCES.md) | The original resource list this repo was built from, entry by entry, with verification status and corrections |
 
 ## Working material
