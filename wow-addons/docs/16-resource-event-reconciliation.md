@@ -106,7 +106,7 @@ On the actual build 71139 client, player mana remained secret outside combat; th
 
 ## Cast-first capability provenance and portable review — 2026-12-03
 
-Follow-up to the published 1.2.0 lessons above, prepared from [ForeverPulse PR #5](https://github.com/SeanShaffer88/ForeverPulse/pull/5), reviewed immutable head [`3a8606763532f4a56af0b74e1825f0612f1286d1`](https://github.com/SeanShaffer88/ForeverPulse/commit/3a8606763532f4a56af0b74e1825f0612f1286d1). Its source project owns the version-2 schema, shared inert cadence fixtures and final verification record. Candidate tests are recorded below; the source PR remains unmerged at this preparation, and merged-source/release anchors plus a fresh natural fight are pending. No 1.3 release publication is claimed. This section is original reusable guidance, not copied implementation or player data.
+Follow-up to the published 1.2.0 lessons above, prepared from [ForeverPulse PR #5](https://github.com/SeanShaffer88/ForeverPulse/pull/5), reviewed immutable head [`3a8606763532f4a56af0b74e1825f0612f1286d1`](https://github.com/SeanShaffer88/ForeverPulse/commit/3a8606763532f4a56af0b74e1825f0612f1286d1). Its source project owns the version-2 schema, shared inert cadence fixtures and final verification record. Candidate tests are recorded below; ForeverPulse PR #5 merged as [`b0da3a21fad56fc0e112ac18d371e4dd806f6cb2`](https://github.com/SeanShaffer88/ForeverPulse/commit/b0da3a21fad56fc0e112ac18d371e4dd806f6cb2) after its CI passed. A fresh natural fight and release reconciliation remain pending. No 1.3 release publication is claimed. This section is original reusable guidance, not copied implementation or player data.
 
 ### Separate evidence by dimension
 

@@ -49,7 +49,7 @@
     },
     {
       "path": "SOURCES.md",
-      "bytes": 22084,
+      "bytes": 22230,
       "summary": "SOURCES.md — The seed list, verified"
     },
     {
@@ -144,7 +144,7 @@
     },
     {
       "path": "docs/16-resource-event-reconciliation.md",
-      "bytes": 21797,
+      "bytes": 21926,
       "summary": "Reconciling unordered resource events in WoW addons"
     },
     {
