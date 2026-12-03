@@ -159,7 +159,7 @@ Repeatable suites: tests/Test-QualityFoundations.ps1, tests/Test-QualityNative.p
 
 ## Workflow Tools
 
-Two standalone Python CLIs for local project workflows live in [`workflow_tools/`](workflow_tools/README.md): [GateRunner](workflow_tools/gaterunner/README.md) runs a reviewed `gate.toml`; [FieldVerify](workflow_tools/fieldverify/README.md) runs a reviewed machine-checklist and writes a local evidence bundle. GateRunner requires Python 3.11+; FieldVerify requires Python 3.10+. Both use the standard library at runtime. These commands execute user-configured checks—review their configuration first. FieldVerify reports stay local; review logs before sharing.
+Two standalone Python CLIs for local project workflows live in [`workflow_tools/`](../workflow_tools/README.md): [GateRunner](../workflow_tools/gaterunner/README.md) runs a reviewed `gate.toml`; [FieldVerify](../workflow_tools/fieldverify/README.md) runs a reviewed machine-checklist and writes a local evidence bundle. GateRunner requires Python 3.11+; FieldVerify requires Python 3.10+. Both use the standard library at runtime. These commands execute user-configured checks—review their configuration first. FieldVerify reports stay local; review logs before sharing.
 
 From the repository root on Windows 11 x64:
 
@@ -170,7 +170,7 @@ py -3 .\workflow_tools\fieldverify\fieldverify.py init --out "$env:TEMP\fieldver
 
 ## AI-native Developer Utilities
 
-The Python 3.10+ standard-library suite adds 36 offline CLI tools for Godot, WoW addons, Rust projects, userscripts, toolchain identity, export profiles, and game-art pipelines. It includes scene/resource validators, palette and atlas tools, audio processing and bus contracts, Blender preflight, asset batching, dependency/orphan review, SpriteFrames generation and synchronization, shader/material audits, artifact-size reporting, headless Godot probes, userscript metadata checks, PATH/toolchain drift locks, and plan-first local WoW addon packaging. It has no added package dependencies or telemetry. Optional Blender, ffmpeg, oxipng, and Godot integrations require an explicitly selected local executable path; none are downloaded or auto-installed. Start with [AGENT_GUIDE.md](AGENT_GUIDE.md) for cross-domain routing, then use [ai_tools/README.md](ai_tools/README.md) for Python command details, schemas, limits, and safety notes.
+The Python 3.10+ standard-library suite adds 36 offline CLI tools for Godot, WoW addons, Rust projects, userscripts, toolchain identity, export profiles, and game-art pipelines. It includes scene/resource validators, palette and atlas tools, audio processing and bus contracts, Blender preflight, asset batching, dependency/orphan review, SpriteFrames generation and synchronization, shader/material audits, artifact-size reporting, headless Godot probes, userscript metadata checks, PATH/toolchain drift locks, and plan-first local WoW addon packaging. It has no added package dependencies or telemetry. Optional Blender, ffmpeg, oxipng, and Godot integrations require an explicitly selected local executable path; none are downloaded or auto-installed. Start with [AGENT_GUIDE.md](../AGENT_GUIDE.md) for cross-domain routing, then use [ai_tools/README.md](../ai_tools/README.md) for Python command details, schemas, limits, and safety notes.
 
 ### Example: plan a local WoW addon ZIP
 
@@ -184,7 +184,7 @@ py -3 -m ai_tools wow-addon-packager "$Addon" --interface 110200 --include 'art/
 py -3 -m ai_tools wow-addon-packager "$Addon" --interface 110200 --include 'art/icon.tga' --output "$Output" --apply
 ```
 
-It includes only the selected TOC, its statically listed/XML-loaded files, and exact `--include` paths. It does not execute Lua, fetch `.pkgmeta` externals, install into a client folder, or publish. See the [packager guide](ai_tools/tools/wow-addon-packager/README.md) and the [shared report schema](schemas/agent-tool-result-v1.schema.json) for details.
+It includes only the selected TOC, its statically listed/XML-loaded files, and exact `--include` paths. It does not execute Lua, fetch `.pkgmeta` externals, install into a client folder, or publish. See the [packager guide](../ai_tools/tools/wow-addon-packager/README.md) and the [shared report schema](../schemas/agent-tool-result-v1.schema.json) for details.
 
 ## PowerShell and .NET version matrix
 
