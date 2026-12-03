@@ -29,6 +29,8 @@ py -3 -m ai_tools --json userscript-metadata-checker .\development\samples\users
 py -3 -m ai_tools godot-test-harness --help
 ```
 
+The machine-readable index of every `ai_tools` command — command name, module, guide, purpose, and the shared envelope/exit-code contract — is [`ai_tools/manifest.json`](ai_tools/manifest.json); `tests/test_toolkit_contract.py` guards it against the dispatcher registry, `toolkit.json`, and `VERSION` drift.
+
 The unified `ai_tools` dispatcher emits JSON by default and accepts `--json` before or after a command. `--text` behavior is tool-specific: consult that command's guide; some legacy helpers render text while others pretty-print JSON. Supplying `--json` and `--text` together is an error. Each command supports `--help`; use its linked guide for required arguments, scope limits, and execution acknowledgements.
 
 Agent-facing JSON reports use the envelope in [`schemas/agent-tool-result-v1.schema.json`](schemas/agent-tool-result-v1.schema.json):

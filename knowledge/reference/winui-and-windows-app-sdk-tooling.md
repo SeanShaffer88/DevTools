@@ -55,7 +55,7 @@ All four are covered by one Microsoft Learn page: [XAML runtime design tools for
 ## AI assistance and samples
 
 - **GitHub Copilot WinUI 3 Development Plugin:** Enhances your AI coding agent with Windows-specific context, helping you build and modify WinUI apps more intelligently. Distributed through the WinAppCli plugin marketplace, shared by Copilot and Claude Code: `copilot plugin marketplace add microsoft/WinAppCli`, then `copilot plugin install winui@winappcli` (the `winappcli@winappcli` plugin covers the CLI itself). Source: [WinApp CLI on Microsoft Learn](https://learn.microsoft.com/en-us/windows/apps/dev-tools/winapp-cli/)
-- **Code Samples (WinUI 3 Gallery, Windows App SDK samples):** A browsable collection of sample apps that demonstrate Windows features, API usage patterns, and end-to-end scenarios to accelerate your learning. Repositories: `microsoft/WinUI-Gallery` (WinUI control demonstrations) and `microsoft/WindowsAppSDK-Samples` (Windows App SDK examples) — both already catalogued in [forai/categories/windows-resources.md](../../../forai/categories/windows-resources.md). `winapp find-ui` searches these samples from the terminal.
+- **Code Samples (WinUI 3 Gallery, Windows App SDK samples):** A browsable collection of sample apps that demonstrate Windows features, API usage patterns, and end-to-end scenarios to accelerate your learning. Repositories: `microsoft/WinUI-Gallery` (WinUI control demonstrations) and `microsoft/WindowsAppSDK-Samples` (Windows App SDK examples) — both already catalogued in [forai/categories/windows-resources.md](../../forai/categories/windows-resources.md). `winapp find-ui` searches these samples from the terminal.
 
 ## Starter workflow (checked 2026-12-01)
 

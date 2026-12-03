@@ -1,10 +1,13 @@
 # Exit codes
 
-Two conventions exist in this repo. They are named once here and used consistently:
+Three conventions exist in this repo. They are named once here and used consistently:
 
 - **Legacy helpers** — the original toolkit wave. They keep their original codes.
 - **Runtime-wave helpers** — the newer runtime, dependency, execution and quality tools.
   They add `3` for "required evidence is unavailable or unknown".
+- **Python tools** — the `ai_tools` dispatcher and the `workflow_tools` CLIs.
+  New utilities use `0`/`1`/`2`; older Python utilities preserve their published
+  legacy codes (see the Python section below).
 
 ## Legacy helpers
 
@@ -43,3 +46,22 @@ process success only. Hashes establish file identity, not correctness or freshne
 
 A passing fixture test whose expected result is Unknown is not host or runtime
 certification.
+
+## Python tools (`ai_tools`, `workflow_tools`)
+
+New agent-facing Python utilities use:
+
+| Code | Meaning |
+| --- | --- |
+| `0` | Pass — warnings may still be present in the report |
+| `1` | Invalid input, runtime, or IO error — the check itself could not run |
+| `2` | Error-severity finding, or a policy/drift failure |
+
+Older Python utilities preserve their published exit codes for compatibility:
+commonly `0`/`2`/`125`, with some commands also using `3` for unknown or
+not-performed and `124` for timeout. Read the individual command guide before
+automating a legacy Python command; for legacy setup failures the JSON error
+object may be written to stderr, so inspect both output streams and always
+check the process exit code. The machine-readable command index is
+`ai_tools/manifest.json`; the shared report envelope is
+`schemas/agent-tool-result-v1.schema.json`.
