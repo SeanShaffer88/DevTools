@@ -57,6 +57,14 @@ Observed in a Godot 4.7.2 3D greybox prototype (December 2, 2026), Mobile render
 - `Transform3D(...)` in `.tscn` text lists the basis row by row. A hand-written spotlight tilt meant to point down actually pointed up; a test that reads `-global_transform.basis.z` caught it. Check camera and light directions in a test rather than by reading numbers.
 - Kenney Blocky Characters 2.0 GLBs report a head mesh AABB of 8 units, so a merged mesh AABB overstates the model height (about 2.7 instead of about 2). Judge scale from a render, not the AABB.
 
+## Android Debug Export: Stale JDK Path and aapt2 Badging
+
+Observed exporting a Godot 4.7.2 Mobile-renderer project to an arm64 debug APK with the pre-built template (December 2, 2026).
+
+- A JDK patch update (`jdk-21.0.13.102` to `.103`) left `export/android/java_sdk_path` in `editor_settings-4.7.tres` pointing at a deleted folder. Headless export then failed only with "Invalid Java SDK path in Editor Settings. Missing 'bin' directory!". Check that the configured JDK folder exists before blaming the preset.
+- Without `application/config/icon`, the export still succeeds but logs `ERROR: No project icon specified`. Set an icon so the log stays clean.
+- `Test-AndroidArtifact.ps1` passed manifest, alignment, signature and permissions, but the `badging` step exited 1: `aapt2 dump badging` reported `failed to read attribute 'android:required': attribute is not an integer value` on the template's `glEsVersion` `uses-feature`, after printing full badging output. This comes from the stock template's binary manifest, not project settings. It is unverified whether a device installer cares; treat it as a known tooling finding until an install test settles it.
+
 ## Reference Links
 
 - [Godot 4.7 Windows export](https://docs.godotengine.org/en/4.7/tutorials/export/exporting_for_windows.html).
