@@ -53,7 +53,7 @@ needs a server, an account, or this repository's website.
 
 ## Contents
 
-- [Prototype verification lessons](docs/prototype-verification-lessons.md) — observed Godot 4.7.2 wrapper fallback, Android texture prerequisites, actual framebuffer sizes, audio cleanup, and deterministic policy-test pitfalls; host-specific verification limits included.
+- [Prototype verification lessons](docs/prototype-verification-lessons.md) — observed Godot 4.7.2 wrapper fallback, Android texture prerequisites, framebuffer sizes, touch ownership, recovery transactions and isolated save-test safeguards; host-specific results and failures remain explicit.
 
 - [docs/01-engine-and-versions.md](docs/01-engine-and-versions.md) — Godot today: 4.7.2 current, support windows, the 3.x situation, versioning rules.
 - [docs/02-project-anatomy.md](docs/02-project-anatomy.md) — project.godot, scenes, addons/, .godot/, and the version-control rules.
