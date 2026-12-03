@@ -103,9 +103,12 @@ py -3 -m ai_tools autoload-signal-graph-validator "$GodotProject" --json
 py -3 -m ai_tools godot-test-harness "$GodotProject" --inspect --json
 py -3 -m ai_tools atlas-bleed-checker --help
 py -3 -m ai_tools spriteframes-sync-validator --help
+py -3 -m ai_tools translation-csv-auditor "$GodotProject" --check-usage --json
+py -3 -m ai_tools collision-layer-auditor "$GodotProject" --json
+py -3 -m ai_tools animation-track-auditor "$GodotProject" --json
 ```
 
-Use `scene-diff` for text scene/resource deltas, `signal-flow-spy` and `input-map-auditor` for static checks, `scene-prefab-sweeper` for reference/orphan analysis, `godot-uid-cache-auditor` for report-only import-cache candidates, and `headless-determinism-auditor`/`node-leak-snapshotter` for explicit engine probes. For a detected Godot project orphan, this is a plan-only quarantine followed by an explicitly reviewed apply (use the exact relative candidate path from the first report):
+Use `scene-diff` for text scene/resource deltas, `signal-flow-spy` and `input-map-auditor` for static checks, `scene-prefab-sweeper` for reference/orphan analysis, `godot-uid-cache-auditor` for report-only import-cache candidates, and `headless-determinism-auditor`/`node-leak-snapshotter` for explicit engine probes. For localization handoffs use `translation-csv-auditor` (CSV structure, placeholder drift, registration); for silent collision wiring use `collision-layer-auditor` (2D/3D layer/mask matrix); for broken animation tracks use `animation-track-auditor` (track paths, Godot 3→4 property renames, method tracks, requested animation names). All three are read-only static scanners. For a detected Godot project orphan, this is a plan-only quarantine followed by an explicitly reviewed apply (use the exact relative candidate path from the first report):
 
 ```powershell
 $Quarantine = Join-Path $env:TEMP 'godot-orphan-review'

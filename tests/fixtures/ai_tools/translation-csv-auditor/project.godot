@@ -1,0 +1,10 @@
+config_version=5
+
+[application]
+
+config/name="TranslationCsvAuditor Fixture"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://strings.en.translation")

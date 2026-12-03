@@ -52,6 +52,9 @@ from ai_tools.build_artifact_size_reporter import main as artifact_size_main, pa
 from ai_tools.spriteframes_sync_validator import main as sprite_sync_main
 from ai_tools.audio_bus_contract_checker import main as audio_bus_main
 from ai_tools.material_default_auditor import main as material_auditor_main
+from ai_tools.translation_csv_auditor import main as translation_csv_main
+from ai_tools.collision_layer_auditor import main as collision_layer_main
+from ai_tools.animation_track_auditor import main as animation_track_main
 
 
 def run_json(main, argv):
@@ -76,8 +79,8 @@ def run_json(main_fn, args):
     return code, json.loads(output.getvalue())
 
 class AiToolsTests(unittest.TestCase):
-    def test_dispatcher_has_thirty_six_tools(self):
-        self.assertEqual(len(COMMANDS), 36)
+    def test_dispatcher_has_thirty_nine_tools(self):
+        self.assertEqual(len(COMMANDS), 39)
 
     def test_scene_diff_parser_records_nodes_properties(self):
         with tempfile.TemporaryDirectory() as d:
@@ -698,6 +701,134 @@ class AiToolsTests(unittest.TestCase):
             self.assertIn("albedo_color = Color(1, 0, 0, 1)", text)
             self.assertIn("metallic = 0.25", text)
             self.assertTrue((output / "material-overrides-manifest.json").is_file())
+
+    def test_translation_csv_auditor_fixture_flags_structure_and_placeholders(self):
+        fixture = FIXTURES / "translation-csv-auditor"
+        code, payload = run_json(translation_csv_main, [fixture])
+        self.assertEqual(code, 2)
+        codes = {f["code"] for f in payload["findings"]}
+        self.assertIn("CsvPlaceholderMismatch", codes)
+        self.assertIn("CsvDuplicateKey", codes)
+        self.assertIn("CsvEmptyTranslation", codes)
+        self.assertIn("CsvUnregistered", codes)
+        # Matching {name} braces must not be flagged.
+        greet = [f for f in payload["findings"] if f.get("key") == "GREET"]
+        self.assertEqual(greet, [])
+        self.assertEqual(payload["files"][0]["sourceLocale"], "en")
+
+    def test_translation_csv_auditor_usage_and_require_complete(self):
+        fixture = FIXTURES / "translation-csv-auditor"
+        code, payload = run_json(translation_csv_main, [fixture, "--check-usage"])
+        codes = {f["code"] for f in payload["findings"]}
+        self.assertIn("CsvMissingKey", codes)   # tr("ABSENT_KEY")
+        self.assertIn("CsvUnusedKey", codes)    # SCORE/EMPTY/DUP not referenced
+        # --require-complete escalates the empty fr cell to an error.
+        code2, payload2 = run_json(translation_csv_main, [fixture / "strings.csv", "--require-complete"])
+        empty = [f for f in payload2["findings"] if f["code"] == "CsvEmptyTranslation"]
+        self.assertTrue(empty and all(f["severity"] == "error" for f in empty))
+
+    def test_translation_csv_auditor_clean_file_passes_and_bom_is_error(self):
+        with tempfile.TemporaryDirectory() as d:
+            clean = Path(d) / "clean.csv"
+            clean.write_text("keys,en,de\nA,Hello %s,Hallo %s\n", encoding="utf-8")
+            code, payload = run_json(translation_csv_main, [clean])
+            self.assertEqual(code, 0)
+            self.assertEqual(payload["findings"], [])
+            bom = Path(d) / "bom.csv"
+            bom.write_bytes(b"\xef\xbb\xbfkeys,en\nA,Hi\n")
+            code2, payload2 = run_json(translation_csv_main, [bom])
+            self.assertEqual(code2, 2)
+            self.assertIn("CsvBom", {f["code"] for f in payload2["findings"]})
+
+    def test_collision_layer_auditor_fixture_matrix_and_dead_wiring(self):
+        fixture = FIXTURES / "collision-layer-auditor"
+        code, payload = run_json(collision_layer_main, [fixture])
+        self.assertEqual(code, 0)  # warnings/info only, no errors
+        codes = {f["code"] for f in payload["findings"]}
+        self.assertIn("MaskTargetsEmptyLayer", codes)   # Ghost masks layer 5, nothing there
+        self.assertIn("CastMissesAreas", codes)         # Detector masks only the Pickup area
+        self.assertIn("AreaMonitoringOff", codes)       # Pickup monitoring=false + body_entered
+        layers = {l["bit"]: l for l in payload["dimensions"]["2d"]["layers"]}
+        self.assertEqual(layers[1]["name"], "Player")
+        self.assertTrue(layers[1]["occupants"] and layers[1]["scanners"])
+        self.assertFalse(layers[5]["occupants"])
+
+    def test_collision_layer_auditor_scenes_only_and_named_layers(self):
+        fixture = FIXTURES / "collision-layer-auditor"
+        code, payload = run_json(collision_layer_main, [fixture, "--require-named-layers"])
+        unnamed = [f for f in payload["findings"] if f["code"] == "UnnamedLayerInUse"]
+        self.assertTrue(unnamed and all(f["severity"] == "warning" for f in unnamed))
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "project.godot").write_text("config_version=5\n", encoding="utf-8")
+            (root / "m.tscn").write_text(
+                '[gd_scene format=3]\n[node name="R" type="Node2D"]\n'
+                '[node name="B" type="CharacterBody2D" parent="."]\ncollision_layer = 1\ncollision_mask = 1\n',
+                encoding="utf-8")
+            (root / "b.gd").write_text("extends Area2D\nfunc _r():\n\tcollision_mask = 4\n", encoding="utf-8")
+            code2, payload2 = run_json(collision_layer_main, [root, "--scenes-only"])
+            self.assertNotIn("MaskTargetsEmptyLayer", {f["code"] for f in payload2["findings"]})
+            code3, payload3 = run_json(collision_layer_main, [root])
+            self.assertIn("MaskTargetsEmptyLayer", {f["code"] for f in payload3["findings"]})
+
+    def test_animation_track_auditor_fixture_flags_broken_tracks(self):
+        fixture = FIXTURES / "animation-track-auditor"
+        code, payload = run_json(animation_track_main, [fixture])
+        self.assertEqual(code, 2)
+        codes = {f["code"] for f in payload["findings"]}
+        self.assertIn("TrackNodeMissing", codes)        # MissingNode
+        self.assertIn("TrackPropertyLegacy", codes)     # rect_position
+        self.assertIn("MethodTrackMissing", codes)      # no_such_method
+        self.assertIn("AutoplayMissing", codes)         # ghost_anim
+        self.assertIn("ScriptAnimationMissing", codes)  # play("ghost")
+        # The valid Sprite2D:position track and the defined hit() method are not flagged.
+        legacy = [f for f in payload["findings"] if f["code"] == "TrackPropertyLegacy"]
+        self.assertEqual(legacy[0]["replacement"], "position")
+        players = payload["scenes"][0]["players"]
+        self.assertEqual(players[0]["animations"], ["walk"])
+
+    def test_animation_track_auditor_ignores_non_animationplayer_play_calls(self):
+        # AnimatedSprite2D.play() is a SpriteFrames animation, not an AnimationPlayer
+        # animation; it must not be reported as ScriptAnimationMissing.
+        fixture = FIXTURES / "spriteframes-sync-validator"
+        code, payload = run_json(animation_track_main, [fixture])
+        self.assertEqual(code, 0)
+        self.assertNotIn("ScriptAnimationMissing", {f["code"] for f in payload["findings"]})
+
+    def test_animation_track_auditor_resolves_instances_unique_names_and_external_libraries(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "project.godot").write_text("config_version=5\n", encoding="utf-8")
+            (root / "anim").mkdir()
+            (root / "anim" / "lib.tres").write_text(
+                '[gd_resource type="AnimationLibrary" format=3]\n'
+                '[ext_resource type="Animation" path="res://anim/a.tres" id="1"]\n'
+                '_data = {"fade": ExtResource("1")}\n', encoding="utf-8")
+            (root / "anim" / "a.tres").write_text(
+                '[gd_resource type="Animation" format=3]\nresource_name = "fade"\n'
+                'tracks/0/type = "value"\ntracks/0/path = NodePath("Child/Sprite2D:modulate")\n'
+                'tracks/0/keys = {"times": PackedFloat32Array(0), "values": [Color(1,1,1,1)]}\n'
+                'tracks/1/type = "value"\ntracks/1/path = NodePath("%Sprite2D:modulate")\n'
+                'tracks/1/keys = {"times": PackedFloat32Array(0), "values": [Color(1,1,1,1)]}\n'
+                'tracks/2/type = "value"\ntracks/2/path = NodePath("Child/Gone:modulate")\n'
+                'tracks/2/keys = {"times": PackedFloat32Array(0), "values": [Color(1,1,1,1)]}\n',
+                encoding="utf-8")
+            (root / "child.tscn").write_text(
+                '[gd_scene format=3]\n[node name="Child" type="Node2D"]\n'
+                '[node name="Sprite2D" type="Sprite2D" parent="."]\nunique_name_in_owner = true\n',
+                encoding="utf-8")
+            (root / "main.tscn").write_text(
+                '[gd_scene load_steps=3 format=3]\n'
+                '[ext_resource type="AnimationLibrary" path="res://anim/lib.tres" id="1_lib"]\n'
+                '[ext_resource type="PackedScene" path="res://child.tscn" id="2_child"]\n'
+                '[node name="Main" type="Node2D"]\n'
+                '[node name="Child" parent="." instance=ExtResource("2_child")]\n'
+                '[node name="AnimationPlayer" type="AnimationPlayer" parent="."]\n'
+                'root_node = NodePath("..")\nlibraries = {"": ExtResource("1_lib")}\n', encoding="utf-8")
+            code, payload = run_json(animation_track_main, [root, "--scene", "res://main.tscn"])
+            missing = [f for f in payload["findings"] if f["code"] == "TrackNodeMissing"]
+            # Only Child/Gone is unresolved; the instance path and %Unique both resolve.
+            self.assertEqual([f["target"] for f in missing], ["Child/Gone:modulate"])
 
     def test_godot_runner_scripts_are_checked_in_and_user_args_are_static(self):
         scripts = Path("ai_tools/godot_scripts")
