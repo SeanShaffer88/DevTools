@@ -117,7 +117,7 @@ needs a server, an account, or this repository's website.
 | [13-performance-and-memory.md](docs/13-performance-and-memory.md) | The frame budget, events over polling, bucket events, measuring memory/CPU, SavedVariables hygiene |
 | [14-localization.md](docs/14-localization.md) | The L-table pattern, AceLocale-3.0, locale file layout, rules that keep translations working |
 | [15-radar-hud-patterns.md](docs/15-radar-hud-patterns.md) | Forever radar HUD recipes: facing/scaling, pooled icons, guarded native text measurement and Focus bounds, independent layer opacity, inert sharing, Undo, profiling and replay limits |
-| [16-resource-event-reconciliation.md](docs/16-resource-event-reconciliation.md) | Original ForeverPulse lessons: unordered resource events, residual credits, observed FSR timestamps, group boundaries and layered offline verification |
+| [16-resource-event-reconciliation.md](docs/16-resource-event-reconciliation.md) | Original ForeverPulse lessons: resource reconciliation, secret-value guards, bounded callbacks, recovery coverage, local import/CSV safety and conditional benchmark inference |
 | [SOURCES.md](SOURCES.md) | The original resource list this repo was built from, entry by entry, with verification status and corrections |
 
 ## Working material

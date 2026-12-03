@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-11-29",
+  "generated": "2026-12-03",
   "purpose": "WowDev — World of Warcraft Addon Development Knowledge Base",
   "startHere": [
     "AGENTS.md",
@@ -25,6 +25,7 @@
     "docs/13-performance-and-memory.md",
     "docs/14-localization.md",
     "docs/15-radar-hud-patterns.md",
+    "docs/16-resource-event-reconciliation.md",
     "reference/common-events.md",
     "reference/interface-numbers.md",
     "reference/library-directory.md",
@@ -43,12 +44,12 @@
     },
     {
       "path": "README.md",
-      "bytes": 10375,
+      "bytes": 10636,
       "summary": "WowDev — World of Warcraft Addon Development Knowledge Base"
     },
     {
       "path": "SOURCES.md",
-      "bytes": 18329,
+      "bytes": 20524,
       "summary": "SOURCES.md — The seed list, verified"
     },
     {
@@ -103,7 +104,7 @@
     },
     {
       "path": "docs/08-testing-and-debugging.md",
-      "bytes": 2993,
+      "bytes": 8212,
       "summary": "08 — Testing and Debugging"
     },
     {
@@ -140,6 +141,11 @@
       "path": "docs/15-radar-hud-patterns.md",
       "bytes": 21679,
       "summary": "Radar HUD Patterns And Verification Boundaries"
+    },
+    {
+      "path": "docs/16-resource-event-reconciliation.md",
+      "bytes": 15638,
+      "summary": "Reconciling unordered resource events in WoW addons"
     },
     {
       "path": "examples/01-hello-world/HelloWorld.lua",
