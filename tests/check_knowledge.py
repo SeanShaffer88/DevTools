@@ -63,7 +63,8 @@ def check_manifest(root, manifest, problems):
             target = domain_root.joinpath(*candidate.parts)
             boundary = domain_root
         resolved = target.resolve(strict=False)
-        if resolved != boundary and boundary not in resolved.parents:
+        resolved_boundary = boundary.resolve(strict=False)
+        if resolved != resolved_boundary and resolved_boundary not in resolved.parents:
             problems.append(f"{manifest.relative_to(root).as_posix()} path escapes its domain: {rel}")
         elif not target.is_file():
             problems.append(f"{manifest.relative_to(root).as_posix()} lists missing file: {rel}")
