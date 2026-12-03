@@ -89,7 +89,7 @@
     },
     {
       "path": "docs/07-asset-store.md",
-      "bytes": 3977,
+      "bytes": 5152,
       "summary": "07 — The Asset Store (and the Asset Library it replaced)"
     },
     {
@@ -666,6 +666,21 @@
       "path": "3d-to-2d/impostor-billboard-bake-builder/README.md",
       "bytes": 310,
       "summary": "[3D-to-2D pipeline, copied from SeanShaffer88/Impostor-Billboard-Bake-Builder] Impostor-Billboard-Bake-Builder"
+    },
+    {
+      "path": "assets/README.md",
+      "bytes": 5069,
+      "summary": "Free Godot Game Assets"
+    },
+    {
+      "path": "assets/ASSET_SOURCES.md",
+      "bytes": 21831,
+      "summary": "Game Asset Sources and Licenses"
+    },
+    {
+      "path": "assets/manifest.json",
+      "bytes": 76425,
+      "summary": ""
     }
   ],
   "domain": "godot",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "d8a007685267811bf185f2106decdbf38e5ba70e4ae9562d5898a9a9585df844",
+  "catalogSha256": "9684dd1eb7cb5e51c9e76a9a0cd25473a48e864d00f9fae5fcde9bbb55100a9c",
   "files": [
     {
       "id": "windows-windows-md",
@@ -1008,6 +1008,27 @@
       "path": "development/VERIFICATION-STATUS.md",
       "sizeBytes": 12832,
       "sha256": "9ff2c7eade219ab11431de4eb9ddcae1d94fb54b16fa761b89312533acb722d4",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "game-assets-guide",
+      "path": "godot/assets/README.md",
+      "sizeBytes": 5069,
+      "sha256": "c3d868b154cf82dc4e315752fbc6dcaa2562dcf69d83c5d3187aba282d540724",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "game-assets-sources",
+      "path": "godot/assets/ASSET_SOURCES.md",
+      "sizeBytes": 21831,
+      "sha256": "386147ed6f5d20f0ab27f8898c9d4b5f1305233bbe076792473e156ff9ee4ff5",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "game-assets-manifest",
+      "path": "godot/assets/manifest.json",
+      "sizeBytes": 76425,
+      "sha256": "b5cdebcc9c1f1b9048a2140029666ed5e7d56c5c73a1bae000df9433c4ebc9b0",
       "identityEncoding": "raw-bytes"
     },
     {
