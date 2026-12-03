@@ -5,6 +5,31 @@ in `toolkit.json` (`version`); both read **0.4.0**.
 
 ## [Unreleased]
 
+- Added `ai_tools/manifest.json`: a machine-readable index of all 36 `ai_tools`
+  dispatcher commands (command, module, guide, purpose) plus the shared report
+  envelope and exit-code contract, generated from the `ai_tools/__main__.py`
+  registry.
+- Added `tests/test_toolkit_contract.py`: cross-platform drift guards tying
+  `toolkit.json` helper paths to the root `*.ps1` files present, `VERSION` to
+  `toolkit.json`, `ai_tools/manifest.json` and `toolkit.json` `aiUtilities`
+  to the dispatcher registry, and the `schemas/*.example.json` files to any
+  sibling schema's required fields. Its first run exposed pre-existing drift,
+  since fixed in `toolkit.json`: the five root helpers
+  (`Get-PolicyDiagnostics.ps1`, `Get-SandboxReport.ps1`,
+  `Manage-CrashSymbolVault.ps1`, `New-SandboxJob.ps1`,
+  `Register-SandboxInboxTask.ps1`) are now listed in `helpers[]` with
+  parameters, write scopes and exit codes taken from each script's own help;
+  the three dispatcher commands missing from `aiUtilities`
+  (`toolchain-lock`, `userscript-metadata-checker`, `wow-addon-packager`) are
+  now listed there too, `aiUtilities.fixtureCoverage` reads 36, and
+  `requires.powerShellByHelper` records the `>=7.4` minimum of the three
+  sandbox scripts. `Get-SandboxReport.ps1` and
+  `Register-SandboxInboxTask.ps1` emit no schema-1 JSON result, so their
+  entries carry no `resultSchemaVersion`. The contract suite is green.
+- `docs/EXIT-CODES.md` now documents the Python tools convention as a third
+  named convention (`0` pass, `1` invalid input/runtime/IO error, `2`
+  error-severity finding or policy/drift failure; legacy Python utilities keep
+  `0`/`2`/`125`, some also `3` and `124`), matching `AGENT_GUIDE.md`.
 - Split the README: per-helper reference moved to `docs/HELPERS.md`, exit codes to
   `docs/EXIT-CODES.md`, and all trust/security warnings consolidated into
   `docs/THREAT-MODEL.md`. The README is now the quickstart only.
