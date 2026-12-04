@@ -157,7 +157,7 @@ needs a server, an account, or this repository's website.
 | [api-levels.md](reference/api-levels.md) | Every Android API level 1–37 with codenames and `VERSION_CODE` constants |
 | [library-directory.md](reference/library-directory.md) | Categorized library table: purpose, coordinates, license, when to use / avoid |
 | [gradle-and-versions-cheatsheet.md](reference/gradle-and-versions-cheatsheet.md) | Sample `libs.versions.toml` + `build.gradle.kts` snippets at the verified snapshot versions |
-| [adb-and-tooling-commands.md](reference/adb-and-tooling-commands.md) | adb, emulator, bundletool, apkanalyzer, lint, and scrcpy command cheatsheet |
+| [adb-and-tooling-commands.md](reference/adb-and-tooling-commands.md) | adb, emulator, bundletool, apkanalyzer, lint, scrcpy, and an observed standalone Java/D8 compatibility case |
 | [play-requirements-and-deadlines.md](reference/play-requirements-and-deadlines.md) | Target API timeline, Billing 8+, 16 KB page size enforcement, AAB, data safety |
 | [permissions-table.md](reference/permissions-table.md) | Dangerous permissions by API level, foreground service types, special permissions |
 | [game-route-comparison.md](reference/game-route-comparison.md) | The game-route matrix from doc 23 in table form |

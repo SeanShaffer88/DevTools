@@ -128,6 +128,8 @@ jobs:
           New-Item -ItemType Directory -Force -Path $work, $evidence, (Join-Path $env:GITHUB_WORKSPACE 'work/devtools-reliability-wave/scenarios') | Out-Null
           "DEVTOOLS_CI_WORK=$work" >> $env:GITHUB_ENV
           "DEVTOOLS_CI_EVIDENCE=$evidence" >> $env:GITHUB_ENV
+          # Clear MSVC Platform so managed fixture outputs keep bin/Release paths.
+          "Platform=" >> $env:GITHUB_ENV
           # The runner image also ships newer SDKs (e.g. 11.0.x), and dotnet picks
           # the newest by default. Generated fixtures target net10.0 and build
           # offline with NuGet sources cleared, which needs the matching .NET 10

@@ -179,6 +179,53 @@
       "id": "quality-media-attribution"
     },
     {
+      "id": "system-snapshot-evidence",
+      "title": "System Snapshot Comparison Evidence",
+      "category": "Packaging",
+      "path": "docs/v1/snapshot-comparison-evidence.md",
+      "source": "Original StateLens engineering notes; local-only development work",
+      "capturedUtc": "2026-12-03T23:14:53.7807678Z",
+      "versionScope": "StateLens 0.1.0-alpha.1 / Windows x64 / .NET SDK 10.0.404",
+      "verification": "Initial 21-check suite and independent consumer passed; copied-source coverage mutation detected. Live VM, junction and writable registry limits remain explicit; final StateLens report owns later evidence.",
+      "tags": ["snapshot", "comparison", "registry", "filesystem", "coverage", "MCP", "VM", "packaging"]
+    },
+    {
+      "id": "browser-game-lifecycle",
+      "title": "Browser Game Lifecycle And Portable Verification",
+      "category": "Quality",
+      "path": "quality/v1/browser-game-lifecycle.md",
+      "source": "Original local browser-game engineering notes",
+      "capturedUtc": "2026-12-04T00:00:00Z",
+      "versionScope": "Node.js 26.14.0 / Three.js 0.187.0 / Vite 8.4.1 / Playwright 1.65.2 / Chrome 158 on Windows",
+      "verification": "Historical local browser-game observations; lifecycle, resource bounds and portable staging checks. No universal compatibility guarantee.",
+      "tags": [
+        "browser",
+        "game",
+        "lifecycle",
+        "audio",
+        "storage",
+        "portable"
+      ]
+    },
+    {
+      "id": "seeded-endless-world",
+      "title": "Seeded Endless Worlds And Save Isolation",
+      "category": "Quality",
+      "path": "quality/v1/seeded-endless-world.md",
+      "source": "Original local browser-game engineering notes",
+      "capturedUtc": "2026-12-04T00:00:00Z",
+      "versionScope": "Original local Three.js browser-game lessons captured December 2026",
+      "verification": "Historical deterministic-world, landmark visibility, bounded-resource and save-isolation observations; source note retains limits.",
+      "tags": [
+        "game",
+        "seed",
+        "endless",
+        "world",
+        "save",
+        "migration"
+      ]
+    },
+    {
       "id": "github-resource-library",
       "title": "Local GitHub Tool And Resource Library",
       "category": "Toolkit",
