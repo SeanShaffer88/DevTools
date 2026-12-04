@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "purpose": "Godot Android development — knowledge base",
   "startHere": [
     "AGENTS.md",
@@ -22,6 +22,7 @@
     "docs/10-renderers.md",
     "docs/physics-resources.md",
     "reference/android-preset-options.md",
+    "reference/github-godot-tools.md",
     "reference/version-matrix.md",
     "checklists/first-export-checklist.md",
     "checklists/play-release-checklist.md",
@@ -39,7 +40,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 6373,
+      "bytes": 6441,
       "summary": "Godot Android development — knowledge base"
     },
     {
@@ -89,7 +90,7 @@
     },
     {
       "path": "docs/07-asset-store.md",
-      "bytes": 3977,
+      "bytes": 4153,
       "summary": "07 — The Asset Store (and the Asset Library it replaced)"
     },
     {
@@ -116,6 +117,11 @@
       "path": "reference/android-preset-options.md",
       "bytes": 1348,
       "summary": "Android export preset — option groups"
+    },
+    {
+      "path": "reference/github-godot-tools.md",
+      "bytes": 32997,
+      "summary": "GitHub tools for Godot development"
     },
     {
       "path": "reference/version-matrix.md",
