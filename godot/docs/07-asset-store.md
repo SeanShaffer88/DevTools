@@ -38,6 +38,8 @@ Whichever storefront you use, the mechanics are the same:
 
 ## Shared Asset Discovery References
 
+For GitHub tools and add-ons, see the [Godot tools catalog](../reference/github-godot-tools.md). Use it when the built-in engine and local asset library do not cover the job.
+
 For Sean's local game projects, start with the canonical shared index at
 `C:/Users/Sean Shaffer/Repo/GodotAssets/ASSET-REFERENCES.md`. It records selected
 local archive inspections, provenance gaps and external discovery sources. Keep

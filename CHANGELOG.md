@@ -5,6 +5,7 @@ in `toolkit.json` (`version`); both read **0.4.0**.
 
 ## [Unreleased]
 
+- Added 108 GitHub references to the Godot guide so developers can find tools for making assets, building levels, and testing Android games without starting from scratch.
 - Added `ai_tools/manifest.json`: a machine-readable index of all 36 `ai_tools`
   dispatcher commands (command, module, guide, purpose) plus the shared report
   envelope and exit-code contract, generated from the `ai_tools/__main__.py`
