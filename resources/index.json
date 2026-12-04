@@ -192,7 +192,7 @@
     {
       "id": "browser-game-lifecycle",
       "title": "Browser Game Lifecycle And Portable Verification",
-      "category": "Quality",
+      "category": "Desktop",
       "path": "quality/v1/browser-game-lifecycle.md",
       "source": "Original local browser-game engineering notes",
       "capturedUtc": "2026-12-04T00:00:00Z",
@@ -210,7 +210,7 @@
     {
       "id": "seeded-endless-world",
       "title": "Seeded Endless Worlds And Save Isolation",
-      "category": "Quality",
+      "category": "Desktop",
       "path": "quality/v1/seeded-endless-world.md",
       "source": "Original local browser-game engineering notes",
       "capturedUtc": "2026-12-04T00:00:00Z",
