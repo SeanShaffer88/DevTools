@@ -171,3 +171,9 @@ the [accessible local web reference](development/examples/accessible-web/README.
 and a [real minimal OCI image](development/container-images/README.md) add runnable
 starting points. Source capture is not a complete SDK, package registry, security
 or accessibility qualification; the coverage map and each resource retain gaps.
+
+## Translation tasks
+
+Start with the [offline translation pack](development/translation/README.md) for
+software UI, documents/Markdown and subtitles. Original templates and bounded CSV
+QA support review; tools and models remain optional, separately prepared resources.

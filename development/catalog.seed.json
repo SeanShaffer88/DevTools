@@ -3684,11 +3684,21 @@
     {
       "id": "blender-unity-real-editor-integration",
       "title": "Blender And Unity Real Editor Integration",
-      "domains": ["pc-games", "dependencies"],
+      "domains": [
+        "pc-games",
+        "dependencies"
+      ],
       "kind": "guide",
       "path": "development/dcc-resources/editor-integration/README.md",
       "summary": "Original opt-in real Editor harnesses consuming hash-verified extension/DSP packages in disposable profiles and projects.",
-      "tags": ["blender", "unity", "editor", "testing", "audio", "rendering"],
+      "tags": [
+        "blender",
+        "unity",
+        "editor",
+        "testing",
+        "audio",
+        "rendering"
+      ],
       "status": "original",
       "verification": "Blender 5.3 extension, undo/redo, CPU render, OBJ and blend reopen, plus RTX 5050 CUDA render and original cube GLB separate-process reimport; Unity 6000.6 C#/shader, PlayMode, actual native Mixer DSP, Windows Mono build and player checks passed. Hardware session routing/process capture and realtime DSP core budgets have a separate gate; host execution is not network-denied evidence.",
       "origin": "Original DevTools content, 2026-11-28",
@@ -3702,11 +3712,22 @@
     {
       "id": "unity-hardware-realtime-audio",
       "title": "Unity Hardware Output And Realtime DSP",
-      "domains": ["pc-games", "dependencies", "windows"],
+      "domains": [
+        "pc-games",
+        "dependencies",
+        "windows"
+      ],
       "kind": "guide",
       "path": "development/dcc-resources/editor-integration/REALTIME-AUDIO.md",
       "summary": "Original opt-in quiet playback, process-only WASAPI capture, hardware session routing and bounded native DSP core timing.",
-      "tags": ["unity", "audio", "wasapi", "realtime", "performance", "testing"],
+      "tags": [
+        "unity",
+        "audio",
+        "wasapi",
+        "realtime",
+        "performance",
+        "testing"
+      ],
       "status": "original",
       "verification": "Actual Unity 6000.6 Windows player and selected NVIDIA HDMI session; exact native DLL package, process identity, signal ratio, immutable endpoint state and per-run core timing budgets recorded. The earlier automated gate used process-only capture. On 2026-11-29 the user confirmed hearing one Soundcore Boom 2 playback. Acoustic latency is on hold, without an accepted estimate; broad hard realtime certification remains unverified.",
       "origin": "Original DevTools content, 2026-11-29",
@@ -3743,6 +3764,292 @@
       "verification": "Named Windows native, Godot, Chrome, Blender and closed Gradle/Java/Dart fixture subsets have actual receipts. Restricted build failures and explicit host fallbacks remain distinct; equipment, service, license and arbitrary dependency graphs remain separately scoped.",
       "origin": "Original DevTools content, 2026-11-29",
       "license": "MIT; development/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-readme-md",
+      "title": "Offline translation: README.md",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "guide",
+      "path": "development/translation/README.md",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-workflow-md",
+      "title": "Offline translation: workflow.md",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "guide",
+      "path": "development/translation/workflow.md",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-formats-and-tools-md",
+      "title": "Offline translation: formats-and-tools.md",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "guide",
+      "path": "development/translation/formats-and-tools.md",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-brief-md",
+      "title": "Offline translation: brief.md",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "template",
+      "path": "development/translation/templates/brief.md",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-glossary-csv",
+      "title": "Offline translation: glossary.csv",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "template",
+      "path": "development/translation/templates/glossary.csv",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-segments-csv",
+      "title": "Offline translation: segments.csv",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "template",
+      "path": "development/translation/templates/segments.csv",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-memory-tmx",
+      "title": "Offline translation: memory.tmx",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "template",
+      "path": "development/translation/templates/memory.tmx",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-interchange-xlf",
+      "title": "Offline translation: interchange.xlf",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "template",
+      "path": "development/translation/templates/interchange.xlf",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-messages-po",
+      "title": "Offline translation: messages.po",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "template",
+      "path": "development/translation/templates/messages.po",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-captions-srt",
+      "title": "Offline translation: captions.srt",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "template",
+      "path": "development/translation/templates/captions.srt",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
+      "officialSources": []
+    },
+    {
+      "id": "translation-translation-qa-py",
+      "title": "Offline translation: translation_qa.py",
+      "domains": [
+        "windows",
+        "android-apps",
+        "websites",
+        "pc-games"
+      ],
+      "kind": "example",
+      "path": "development/tools/translation_qa.py",
+      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "tags": [
+        "translation",
+        "localization",
+        "glossary",
+        "subtitles",
+        "documents",
+        "offline"
+      ],
+      "status": "original",
+      "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
+      "origin": "Original DevTools content, 2026-12-04",
+      "license": "MIT; development/translation/LICENSE",
       "officialSources": []
     }
   ]

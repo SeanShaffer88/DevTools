@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tmx version="1.4"><header creationtool="DevToolsOriginalExample" creationtoolversion="1" segtype="sentence" o-tmf="DevToolsCSV" adminlang="en" srclang="en" datatype="PlainText"/><body>
+<tu tuid="welcome"><tuv xml:lang="en"><seg>Welcome, {name}.</seg></tuv><tuv xml:lang="de"><seg>Willkommen, {name}.</seg></tuv></tu>
+<tu tuid="lantern"><tuv xml:lang="en"><seg>Bring a lantern.
+The trail is quiet.</seg></tuv><tuv xml:lang="de"><seg>Bring eine Laterne mit.
+Der Weg ist ruhig.</seg></tuv></tu>
+</body></tmx>

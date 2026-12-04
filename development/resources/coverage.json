@@ -591,16 +591,22 @@
         "development/resources/templates/accessibility/checklist.md",
         "development/examples/accessible-web/README.md",
         "development/tools/localization.py",
-        "development/vendor/wai-aria-patterns/content/patterns/tabs/tabs-pattern.html"
+        "development/vendor/wai-aria-patterns/content/patterns/tabs/tabs-pattern.html",
+        "development/translation/README.md",
+        "development/translation/workflow.md",
+        "development/translation/formats-and-tools.md",
+        "development/translation/templates/segments.csv",
+        "development/tools/translation_qa.py"
       ],
       "status": "partial",
       "gaps": [
-        "Four example dictionaries and simple placeholders, not comprehensive language data/ICU or professional translation review. Physical keyboard, screen-reader and full browser/device matrix remain unverified."
+        "Four example dictionaries and simple placeholders, not comprehensive language data/ICU or professional translation review. Physical keyboard, screen-reader and full browser/device matrix remain unverified.",
+        "Translation formats are minimal original examples; CSV QA checks simple placeholders and supplied review status, not linguistic quality, CAT interoperability, OCR, subtitles, layout or RTL rendering."
       ],
       "maintainer": "DevTools maintainers",
       "upstream": "Canonical local resource; selected files retain exact upstream identities",
       "version": "Current DevTools checkout; upstream pins remain separate",
-      "checkedDate": "2026-11-28",
+      "checkedDate": "2026-12-04",
       "reviewCadenceDays": 90,
       "supportedPlatforms": [
         "Windows",
