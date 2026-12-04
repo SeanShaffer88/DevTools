@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.1" srcLang="en" trgLang="de"><file id="trail">
+<unit id="welcome"><segment><source>Welcome, {name}.</source><target>Willkommen, {name}.</target></segment></unit>
+<unit id="lantern"><segment><source>Bring a lantern.
+The trail is quiet.</source><target>Bring eine Laterne mit.
+Der Weg ist ruhig.</target></segment></unit>
+</file></xliff>

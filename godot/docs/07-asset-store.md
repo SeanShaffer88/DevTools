@@ -62,3 +62,48 @@ applicable license/attribution, import settings and actual runtime evidence in t
 consuming project's provenance record. A repository name, license string or
 catalog entry does not establish trust, compatibility or permission for every
 linked file. These reference-only links add no runtime dependencies.
+
+## Separate Asset Data, Authoring Tools And Runtime Plugins
+
+Observed on 2026-12-03 while preparing a Godot 4.7.2 Android prototype. The
+canonical inventory remains in the external GodotAssets library; these are
+selection lessons, not a second asset catalog.
+
+- A catalog can lag newly added ZIPs. Read a bounded ZIP member list and the
+  selected member's source/license notices as data before choosing an import.
+  Do not run bundled editors, scripts or plugins merely to inspect art.
+- The local `Effekseer x64.zip` contained 875 members under
+  `Effekseer1.80.8Win/`: a Windows authoring distribution, with no member path
+  containing `Godot`, ending in `.gdextension`, or ending in `.so` in the
+  inspected inventory. Its presence does not supply an Android runtime plugin.
+  `Sample/readme.txt` declares the bundled sample effects CC0 and requests
+  optional Effekseer/contributor credit. `Sample/00_Basic/Texture/Burst01.png`
+  and `Cloud01.png` are candidates for a native Godot particle material after
+  visual/import checks; that is separate from playing authored Effekseer effects.
+- [EffekseerForGodot4](https://github.com/effekseer/EffekseerForGodot4) is the
+  separate upstream runtime integration. Its README describes native Android
+  builds using SCons and an Android NDK on macOS/Linux. The README was read;
+  no plugin was installed, built or run, and Godot 4.7.2/Mobile/Android
+  compatibility, exported dependencies and performance remain untested.
+- Small data-only candidates were also identified: a 1K Aarfontein Dawn 2 HDR
+  with Dario Barresi/Poly Haven source credit and CC0 notice, plus selected
+  Kenney Factory Kit GLBs and Sci-Fi Sounds OGGs with their bundled CC0 notices.
+  Retain the selected notices and hashes in the consuming game. Discovery and
+  license-text inspection do not establish final import/render/audio behavior.
+- A GLB need not be self-contained: the selected Factory Kit models referenced
+  `Textures/colormap.png`. Copying only the GLBs produced white surfaces;
+  retaining that relative texture dependency restored their palette.
+- The selected Effekseer Burst01/Cloud01 PNGs were RGB without alpha. Default
+  Sprite3D rendering showed dark quads; a native additive StandardMaterial3D
+  removed the black backdrop in the reviewed desktop captures.
+- An HDR sky can be imported yet visually hidden by fog. In this case,
+  `fog_sky_affect=1` obscured it; reducing sky fog influence exposed the HDR.
+
+Evidence: PowerShell 7 `System.IO.Compression.ZipFile.OpenRead` member/notice
+reads and the local catalog search returned exit 0. No authoring editor was
+launched during this inspection. A subsequent Godot 4.7.2 `ed1daf0bf` desktop
+render check reported 104 geometry assertions, 10 runtime assertions, zero
+errors and eight captures in
+`runs/20261204T012033234Z-cbe82eb0ffe4405b9d43483c9e8ef02e/`.
+Those desktop observations do not establish native Android behavior or device
+performance; both remain unperformed.

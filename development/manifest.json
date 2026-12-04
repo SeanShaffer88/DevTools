@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "d8a007685267811bf185f2106decdbf38e5ba70e4ae9562d5898a9a9585df844",
+  "catalogSha256": "33a0d28fad53dc433e92e38780386f1ff7258505774f1e45fb830105f2cd4eb4",
   "files": [
     {
       "id": "windows-windows-md",
@@ -47,8 +47,8 @@
     {
       "id": "websites-websites-md",
       "path": "development/guides/websites.md",
-      "sizeBytes": 3166,
-      "sha256": "0e0cef05b7fe40cebdfef9087a120e75b4c88c699bc1ef0b5b003605d1d8de57",
+      "sizeBytes": 10102,
+      "sha256": "2711496721a058d1f3628bece7e2192c510801c7ceda1c68604e9d5c752c9d98",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -257,8 +257,8 @@
     {
       "id": "canonical-kotlin-docs-16-testing-strategy-md",
       "path": "kotlin/docs/16-testing-strategy.md",
-      "sizeBytes": 10136,
-      "sha256": "f19af18705959c58a78c49c00b45200e6b2f58a8203d078b9077666498954d72",
+      "sizeBytes": 14412,
+      "sha256": "04fe5f4b2ec8d5b73ddda2fb6779ebbc4dcf92d8ed8ae0164d0db068f08db0d2",
       "identityEncoding": "utf8-lf"
     },
     {
@@ -313,8 +313,8 @@
     {
       "id": "canonical-godot-docs-03-export-pipeline-md",
       "path": "godot/docs/03-export-pipeline.md",
-      "sizeBytes": 3684,
-      "sha256": "76f0ced0c5a65eb132e68768d7670883cd62380da2985fac364fd743a6a57ddd",
+      "sizeBytes": 5232,
+      "sha256": "2d53646328cb93acdf67d49244c82affef935a8cd89890d6635e84e38ef91a0e",
       "identityEncoding": "utf8-lf"
     },
     {
@@ -537,8 +537,8 @@
     {
       "id": "resource-pack-development-resources-coverage-json",
       "path": "development/resources/coverage.json",
-      "sizeBytes": 43381,
-      "sha256": "48e3c33077c2a4b7e2b484ccfd4b29db477e6d79b7ad73b6b642d26ef3a8ebf5",
+      "sizeBytes": 43845,
+      "sha256": "c719ca7db6ddbe486fa7fd6762bd4eec84a164ae7b514910725bb26f3e85b128",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -551,8 +551,8 @@
     {
       "id": "resource-pack-development-resources-readme-md",
       "path": "development/resources/README.md",
-      "sizeBytes": 1592,
-      "sha256": "f5695f3b44b23087c0feaaaaa2affc57bb1f4a495bd319e3fa1cd5d33474357f",
+      "sizeBytes": 1915,
+      "sha256": "cfa5e79401e478306d0bfd250bdddca252cc21e4e7eb5d74445e6a745781d8b2",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -1006,8 +1006,85 @@
     {
       "id": "development-verification-status",
       "path": "development/VERIFICATION-STATUS.md",
-      "sizeBytes": 12832,
-      "sha256": "9ff2c7eade219ab11431de4eb9ddcae1d94fb54b16fa761b89312533acb722d4",
+      "sizeBytes": 14416,
+      "sha256": "e1573bcf4dcb6e812d7e832bdd265a165a0ed31f855fc5da92bb3c262769606f",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-readme-md",
+      "path": "development/translation/README.md",
+      "sizeBytes": 2683,
+      "sha256": "79b32271254e8d4ee73882850b467a6aaac9e7f8db55381909f3513cdba2142a",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-workflow-md",
+      "path": "development/translation/workflow.md",
+      "sizeBytes": 3529,
+      "sha256": "e1d6882a11b7cf841426ca0878e0a0337917ad66a6e405397f520fa6e728ecf4",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-formats-and-tools-md",
+      "path": "development/translation/formats-and-tools.md",
+      "sizeBytes": 3639,
+      "sha256": "6d219d7a36a9ad8c0135c68368cf073a2d3a769447560d7370c3f08cbb24dd28",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-brief-md",
+      "path": "development/translation/templates/brief.md",
+      "sizeBytes": 690,
+      "sha256": "03f7fa09f8fceb7bf2cb0200b49962b4e62bba42d9152e1ca3d517f5e0dc6411",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-glossary-csv",
+      "path": "development/translation/templates/glossary.csv",
+      "sizeBytes": 110,
+      "sha256": "e17fe71593d17101423f644b7e05b5380c3951eabb266e8761932e822ba403dd",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-segments-csv",
+      "path": "development/translation/templates/segments.csv",
+      "sizeBytes": 253,
+      "sha256": "cc9893b86e8c7679ab74cdbf7c44b3aceb13f9b4d21e58ec6063dea8de982e32",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-memory-tmx",
+      "path": "development/translation/templates/memory.tmx",
+      "sizeBytes": 546,
+      "sha256": "03d50382198006539c3957463cc2a539b2b4d9d92c5456ee2791b43ebb0cb3a7",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-interchange-xlf",
+      "path": "development/translation/templates/interchange.xlf",
+      "sizeBytes": 439,
+      "sha256": "2f8a2258d2493982ddf84afc821841e92f4adf4fb5adb6cfb1e851c851122a37",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-messages-po",
+      "path": "development/translation/templates/messages.po",
+      "sizeBytes": 370,
+      "sha256": "33c1562f6a0372a3fa2d6e1786f2e8fcb9db7a1531da8fb610587372bb8b2994",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-captions-srt",
+      "path": "development/translation/templates/captions.srt",
+      "sizeBytes": 121,
+      "sha256": "d061e909d10e769a8d25f68c5df827d51bec5714122a5e61e2e8fb0587ab4dda",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-translation-qa-py",
+      "path": "development/tools/translation_qa.py",
+      "sizeBytes": 4538,
+      "sha256": "99aa6091da9d32ab0bcad9036038ce89d717f9f661e2f6a215a2534bb7ab3e35",
       "identityEncoding": "raw-bytes"
     },
     {

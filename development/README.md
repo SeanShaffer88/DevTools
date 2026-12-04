@@ -131,3 +131,9 @@ see the [compatibility record](dcc-resources/compatibility.json).
 reused baseline evidence, pending toolchain receipts and remaining equipment,
 service, license and project-graph requirements. It is not an all-version or
 universal dependency guarantee.
+
+## Translation tasks
+
+Use the [offline translation pack](translation/README.md) for UI strings, documents,
+Markdown and subtitles: briefs, glossary, memory/interchange examples and bounded CSV
+QA. Structural checks remain separate from linguistic review and actual rendering.

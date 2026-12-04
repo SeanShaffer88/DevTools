@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-11-18",
+  "generated": "2026-12-04",
   "purpose": "KotlinDev — Android App and Game Development in Kotlin Knowledge Base",
   "startHere": [
     "AGENTS.md",
@@ -73,7 +73,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 16232,
+      "bytes": 16521,
       "summary": "KotlinDev — Android App and Game Development Knowledge Base (Kotlin)"
     },
     {
@@ -188,7 +188,7 @@
     },
     {
       "path": "docs/16-testing-strategy.md",
-      "bytes": 10136,
+      "bytes": 14412,
       "summary": "Testing Strategy for Android Apps"
     },
     {
@@ -398,7 +398,7 @@
     },
     {
       "path": "reference/adb-and-tooling-commands.md",
-      "bytes": 5322,
+      "bytes": 6808,
       "summary": "Reference — adb and Tooling Commands"
     },
     {
@@ -711,8 +711,5 @@
       "bytes": 826,
       "summary": ""
     }
-  ],
-  "domain": "kotlin",
-  "mergedFrom": "SeanShaffer88/KotlinDev",
-  "location": "kotlin/"
+  ]
 }
