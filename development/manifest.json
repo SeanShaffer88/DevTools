@@ -47,8 +47,8 @@
     {
       "id": "websites-websites-md",
       "path": "development/guides/websites.md",
-      "sizeBytes": 3166,
-      "sha256": "0e0cef05b7fe40cebdfef9087a120e75b4c88c699bc1ef0b5b003605d1d8de57",
+      "sizeBytes": 10102,
+      "sha256": "2711496721a058d1f3628bece7e2192c510801c7ceda1c68604e9d5c752c9d98",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -257,8 +257,8 @@
     {
       "id": "canonical-kotlin-docs-16-testing-strategy-md",
       "path": "kotlin/docs/16-testing-strategy.md",
-      "sizeBytes": 10136,
-      "sha256": "f19af18705959c58a78c49c00b45200e6b2f58a8203d078b9077666498954d72",
+      "sizeBytes": 14412,
+      "sha256": "04fe5f4b2ec8d5b73ddda2fb6779ebbc4dcf92d8ed8ae0164d0db068f08db0d2",
       "identityEncoding": "utf8-lf"
     },
     {
@@ -313,8 +313,8 @@
     {
       "id": "canonical-godot-docs-03-export-pipeline-md",
       "path": "godot/docs/03-export-pipeline.md",
-      "sizeBytes": 3684,
-      "sha256": "76f0ced0c5a65eb132e68768d7670883cd62380da2985fac364fd743a6a57ddd",
+      "sizeBytes": 5232,
+      "sha256": "2d53646328cb93acdf67d49244c82affef935a8cd89890d6635e84e38ef91a0e",
       "identityEncoding": "utf8-lf"
     },
     {

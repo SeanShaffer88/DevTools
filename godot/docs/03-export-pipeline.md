@@ -82,3 +82,24 @@ Environment app.)
 - A default APK bundles both ARMv7 and ARMv8 libraries; uncheck
   an architecture in the preset to trim it. For AAB this is
   unnecessary — Google splits the bundle on their side.
+
+## Preserve Manifest Failures After A Successful Export
+
+Observed on 2026-12-03 with Godot 4.7.2 `ed1daf0bf`, Mobile rendering and the
+pre-built APK route: export returned 0, but SDK 36 `aapt2 dump badging` returned
+1 with `failed to read attribute 'android:required': attribute is not an integer value`.
+The raw manifest tree represented Vulkan feature `required="false"` as a
+string, while the base GLES feature's required flag was a typed boolean.
+SDK 34's badging command returned 0; that did not resolve the SDK 36 failure.
+
+The pinned exporter's [feature manifest rewrite](https://github.com/godotengine/godot/blob/ed1daf0bf/platform/android/export/export_plugin.cpp#L1399-L1416)
+writes feature values through strings. Its [Vulkan feature selection](https://github.com/godotengine/godot/blob/ed1daf0bf/platform/android/export/export_plugin.cpp#L942-L958)
+adds these entries for Vulkan. A separate [authority rewrite](https://github.com/godotengine/godot/blob/ed1daf0bf/platform/android/export/export_plugin.cpp#L1282-L1283)
+gave both FileProvider and InitializationProvider the `.fileprovider` suffix
+in the inspected APK. Preserve both findings in artifact evidence rather than
+equating exporter exit 0 with manifest correctness or device compatibility.
+
+The selected corrective path was a normal Gradle export preserving Mobile
+rendering, not a manual binary-manifest patch. That export and its manifest,
+signature and device checks were still pending when this note was written;
+neither a workaround nor a fixed artifact is claimed here.

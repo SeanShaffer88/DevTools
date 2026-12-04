@@ -62,7 +62,7 @@ needs a server, an account, or this repository's website.
 - [docs/05-google-play.md](docs/05-google-play.md) — the hard requirements in force: AAB, target API 36, 16 KB pages, Billing Library 8+.
 - [docs/06-plugins.md](docs/06-plugins.md) — the v2 Android plugin system, Play Billing, AdMob, Play Games Services, Firebase/analytics options, and Java interop without a plugin.
 - [docs/07-asset-store.md](docs/07-asset-store.md) — the Asset Store (and the deprecated Asset Library), how addons land in a project.
-- [Shared asset references](docs/07-asset-store.md#shared-asset-discovery-references) — canonical local GodotAssets index and three pinned discovery repositories, with per-source license and untested compatibility limits.
+- [Shared asset references](docs/07-asset-store.md#shared-asset-discovery-references) — canonical local GodotAssets index and pinned discovery repositories; [asset data versus runtime plugins](docs/07-asset-store.md#separate-asset-data-authoring-tools-and-runtime-plugins) records bounded Effekseer authoring/sample inspection and untested Android integration limits.
 - [GitHub tools for Godot development](reference/github-godot-tools.md) — 111 source-checked references for asset creation, maps, gameplay, and Android testing.
 - [docs/08-testing-and-ci.md](docs/08-testing-and-ci.md) — one-click deploy, GUT and GdUnit4 headless, the godot-ci route.
 - [docs/09-permissions.md](docs/09-permissions.md) — Android permissions in the export preset and at runtime.
