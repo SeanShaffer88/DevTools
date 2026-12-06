@@ -161,3 +161,14 @@ Local provenance within `BackyardTestLab`: `yard.gd`, `driving_feedback.gd`, `ma
 - Local helpers: `Invoke-DevBuild.ps1`, `Test-AndroidArtifact.ps1`, `ai_tools/tools/godot-test-harness/README.md` in this repository; read current help before use.
 
 Original note uses the DevTools repository license. No third-party implementation was copied. Results are limited to the recorded engine/host and specific checks; no universal compatibility, power-loss durability, accessibility certification, or Android runtime qualification is claimed.
+
+## Transparent Shader Bakes Need A Fractional-Alpha RGB Check
+
+Observed December 4, 2026: Windows-hosted Godot `4.7.2.stable.official.ed1daf0bf`, Compatibility renderer using OpenGL 3.3. A transparent CanvasItem shader capture preserved alpha but returned premultiplied RGB. Saving that capture as an ordinary straight-alpha PNG without conversion darkened translucent edges when the PNG was blended again.
+
+- Alpha equality alone does not establish correct color. Fully opaque and binary-alpha fixtures also miss this defect. Include a no-op bake with a known colored pixel whose alpha is strictly between zero and one, and compare both RGB and alpha after PNG round-trip.
+- Keep normal runtime shader blending separate from file export. In this tested capture path, convert premultiplied RGB to straight RGB exactly once at the PNG boundary; handle zero alpha without division. Converting twice or also changing the runtime shader introduces a different error. Recheck the representation when the renderer or capture path changes rather than assuming this conversion applies everywhere.
+- The GPU fixture used source RGBA `(0.8, 0.4, 0.2, 0.498)` and returned `(0.8039, 0.4, 0.1961, 0.498)`: alpha unchanged and RGB within one 8-bit step. This is a bounded quantization tolerance, not exact floating-point identity.
+- Recorded authoring verification included 12 passing art-resource checks and 13 passing Python batch-boundary tests. An independently extracted toolkit archive was imported successfully and batch-rendered seven selected PNG derivatives from an explicit manifest, with wrapper and engine exits 0. Seven is the output image count, not a test count. The separate fractional-alpha GPU check also exited 0.
+
+This is an original lesson from inspected host shader-bake and extracted-artifact results; no private project names, paths, source README material, assets or raw logs are copied here. The result does not qualify another GPU/driver, Mobile/Forward+ rendering, Android runtime, display color management or physical-device performance. The canonical note is already linked by the Godot domain README and manifest; no competing helper or catalog was added.
