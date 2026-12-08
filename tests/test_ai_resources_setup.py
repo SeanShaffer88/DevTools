@@ -234,33 +234,38 @@ class TestAiResourcesSetup(unittest.TestCase):
             self.skipTest("PowerShell 7 is not installed in this environment")
         with tempfile.TemporaryDirectory() as tmp:
             project = Path(tmp)
-            args = [
-                pwsh,
-                "-NoProfile",
-                "-File",
-                str(AI_RES / "scripts" / "Install-AiProjectStack.ps1"),
-                "-ProjectPath",
-                str(project),
-                "-Stack",
-                "godot-gamedev",
-                "-LocalResource",
-                "skill-local-godot-gamedev,rule-local-godot-gamedev",
-            ]
+            installer = AI_RES / "scripts" / "Install-AiProjectStack.ps1"
+            runner = project / "run-installer.ps1"
+
+            def ps_quote(value):
+                return "'" + str(value).replace("'", "''") + "'"
+
+            def invoke(copy=False):
+                command = (
+                    f"& {ps_quote(installer)} -ProjectPath {ps_quote(project)} "
+                    "-Stack @('godot-gamedev') "
+                    "-LocalResource @('skill-local-godot-gamedev','rule-local-godot-gamedev')"
+                )
+                if copy:
+                    command += " -ApplyLocalResources"
+                runner.write_text(command + "\n", encoding="utf-8")
+                return subprocess.run(
+                    [pwsh, "-NoProfile", "-File", str(runner)],
+                    capture_output=True,
+                    text=True,
+                    check=False,
+                )
+
             skill_dest = project / ".agents" / "skills" / "godot-gamedev" / "SKILL.md"
             rule_dest = project / ".agents" / "rules" / "DevTools" / "AGENTS.godot-gamedev.md"
 
-            preview = subprocess.run(args, capture_output=True, text=True, check=False)
+            preview = invoke()
             self.assertEqual(preview.returncode, 0, msg=preview.stdout + preview.stderr)
             self.assertIn("[DRY-RUN] Would copy", preview.stdout)
             self.assertFalse(skill_dest.exists())
             self.assertFalse(rule_dest.exists())
 
-            applied = subprocess.run(
-                args + ["-ApplyLocalResources"],
-                capture_output=True,
-                text=True,
-                check=False,
-            )
+            applied = invoke(copy=True)
             self.assertEqual(applied.returncode, 0, msg=applied.stdout + applied.stderr)
             self.assertIn("[COPIED]", applied.stdout)
             self.assertFalse((project / ".mcp.json").exists())
