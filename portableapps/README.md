@@ -91,6 +91,7 @@ needs a server, an account, or this repository's website.
 | [18-security-privacy-and-abuse.md](docs/18-security-privacy-and-abuse.md) | Threat model, security rules for packagers, privacy limits of the format (plaintext `Data`, OS-level traces), and abuse cases |
 | [19-accessibility.md](docs/19-accessibility.md) | Accessibility of a package: language chain, help.html discipline, icons, splash and elevation choices, packager checklist |
 | [20-common-recipes.md](docs/20-common-recipes.md) | The recurring app shapes as recipes: already-portable, registry settings, %APPDATA%, Java, Qt, online installer, stored absolute paths, admin, single-instance |
+| [21-lessons-from-real-projects.md](docs/21-lessons-from-real-projects.md) | What actually went wrong packaging real apps as .paf.exe: the wizard branding trap, generated launchers, Windows path semantics, upgrade wipes, %LOCALAPPDATA% leaks, and the release preflight they produced |
 
 ### Templates (`templates/`)
 

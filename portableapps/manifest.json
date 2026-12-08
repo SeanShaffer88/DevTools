@@ -30,6 +30,7 @@
     "docs/18-security-privacy-and-abuse.md",
     "docs/19-accessibility.md",
     "docs/20-common-recipes.md",
+    "docs/21-lessons-from-real-projects.md",
     "reference/environment-variables.md",
     "reference/installer-keys.md",
     "reference/launcher-keys.md",
@@ -165,6 +166,11 @@
       "path": "docs/20-common-recipes.md",
       "bytes": 5449,
       "summary": "20 — Common Recipes"
+    },
+    {
+      "path": "docs/21-lessons-from-real-projects.md",
+      "bytes": 10565,
+      "summary": "21 — Lessons From Real Projects"
     },
     {
       "path": "examples/01-natively-portable-app.md",
