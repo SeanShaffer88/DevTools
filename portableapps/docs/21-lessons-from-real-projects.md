@@ -75,7 +75,7 @@ here once; the per-project sections below show where each one bit.
 - Lesson: pin the installer version. "Latest" moves, and a moved
   installer changes the package under you.
 
-## AppWrap (November 2026)
+## AppWrap (November–December 2026)
 
 - First sighting of the bitmap trap: the official Installer 3.9.24
   wizard deletes package-side bitmaps, so a sidebar image placed
@@ -84,6 +84,11 @@ here once; the per-project sections below show where each one bit.
   builder tree, not in loose files inside the package. This one
   observation would have saved three later projects a failed
   build each.
+- The v1.3.0 release added a custom Rust portable launcher, native
+  descendant-cleanup fixture, readable Windows version metadata,
+  and an end-to-end PAF build with Installer 3.9.26. The detailed
+  field notes and reusable preflight are in
+  [docs/22-appwrap-portable-launcher-lessons.md](22-appwrap-portable-launcher-lessons.md).
 
 ## MuseDesktop (v2.6.0, December 2026)
 
