@@ -2,7 +2,7 @@
 
 Model Context Protocol: the standard way to give an AI tools and data. Start at the spec, use official SDKs, and treat every server as code that runs with real permissions — verify source, scope, and maintainer before connecting one.
 
-**116 resources.**
+**114 resources.**
 
 - **[Model Context Protocol — modelcontextprotocol.io](https://modelcontextprotocol.io/)** — _Spec / official docs._ Protocol spec, concepts (tools/resources/prompts), transports, and security guidance. Read this first.
 - **[MCP specification (GitHub)](https://github.com/modelcontextprotocol/modelcontextprotocol)** — _Repo._ Spec source, schemas, and proposals.
@@ -85,8 +85,6 @@ Model Context Protocol: the standard way to give an AI tools and data. Start at 
 - **[Browser Use](https://github.com/browser-use/browser-use)** — _Repo / server._ AI browser automation framework with MCP mode for autonomous web navigation and testing.
 - **[Blender MCP](https://github.com/ahujasid/blender-mcp)** — _Repo / server._ Two-way Blender addon + MCP server for creating, inspecting, and modifying 3D scenes, materials, and Poly Haven assets.
 - **[Godot MCP (Coding-Solo)](https://github.com/Coding-Solo/godot-mcp)** — _Repo / server._ MCP server for launching Godot editor/projects, inspecting scenes/nodes, running debug sessions, and reading logs.
-- **[Unity MCP (CoplayDev)](https://github.com/CoplayDev/unity-mcp)** — _Repo / server._ Unity Editor bridge MCP server for manipulating scenes, GameObjects, assets, scripts, and Console logs.
-- **[Unreal Engine MCP (chongdashu)](https://github.com/chongdashu/unreal-mcp)** — _Repo / server._ Unreal Engine 5 plugin + MCP server for Blueprint, actor, level, and editor automation.
 - **[Android / Mobile MCP (mobile-next)](https://github.com/mobile-next/mobile-mcp)** — _Repo / server._ ADB and iOS simulator automation MCP server for inspecting UI trees, tapping, screenshots, and app testing.
 - **[GitLab MCP Server](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/)** — _Official docs / server._ Official GitLab MCP server for merge requests, issues, CI pipelines, and repository search.
 - **[Linear MCP Server](https://linear.app/docs/mcp)** — _Official docs / server._ Official Linear remote MCP server for issues, projects, cycles, comments, and team triage.

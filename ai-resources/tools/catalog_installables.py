@@ -127,10 +127,6 @@ MCP_EXTRA_ENTRIES = [
      "Two-way Blender addon + MCP server for creating, inspecting, and modifying 3D scenes, materials, and Poly Haven assets."),
     ("Godot MCP (Coding-Solo)", "https://github.com/Coding-Solo/godot-mcp", "Repo / server",
      "MCP server for launching Godot editor/projects, inspecting scenes/nodes, running debug sessions, and reading logs."),
-    ("Unity MCP (CoplayDev)", "https://github.com/CoplayDev/unity-mcp", "Repo / server",
-     "Unity Editor bridge MCP server for manipulating scenes, GameObjects, assets, scripts, and Console logs."),
-    ("Unreal Engine MCP (chongdashu)", "https://github.com/chongdashu/unreal-mcp", "Repo / server",
-     "Unreal Engine 5 plugin + MCP server for Blueprint, actor, level, and editor automation."),
     ("Android / Mobile MCP (mobile-next)", "https://github.com/mobile-next/mobile-mcp", "Repo / server",
      "ADB and iOS simulator automation MCP server for inspecting UI trees, tapping, screenshots, and app testing."),
 

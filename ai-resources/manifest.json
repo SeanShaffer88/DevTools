@@ -34,7 +34,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 6553,
+      "bytes": 6534,
       "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "path": "categories/mcp-servers.md",
-      "bytes": 22081,
+      "bytes": 21696,
       "summary": "MCP servers, SDKs, and directories"
     },
     {
@@ -154,12 +154,12 @@
     },
     {
       "path": "resources.csv",
-      "bytes": 79126,
+      "bytes": 78669,
       "summary": ""
     },
     {
       "path": "resources.json",
-      "bytes": 117826,
+      "bytes": 117159,
       "summary": ""
     },
     {
@@ -194,7 +194,7 @@
     },
     {
       "path": "tools/catalog_installables.py",
-      "bytes": 40842,
+      "bytes": 40443,
       "summary": ""
     },
     {
