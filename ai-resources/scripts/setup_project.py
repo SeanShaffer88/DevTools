@@ -129,7 +129,7 @@ def collect_recommendations(profile_ids, needs, items, by_id, profiles, include_
     return selected_profiles, [by_id[i] for i in ordered_ids]
 
 
-def build_mcp_json(recommended):
+def build_mcp_json(recommended, client="all"):
     servers = {}
     for entry in recommended:
         if entry["kind"] != "mcp-server":
@@ -138,7 +138,8 @@ def build_mcp_json(recommended):
         if cfg:
             key = entry["id"].removeprefix("mcp-")
             servers[key] = cfg
-    return {"mcpServers": servers}
+    top_key = "servers" if client == "vscode" else "mcpServers"
+    return {top_key: servers}
 
 
 def format_text(selected_profiles, recommended, reasons, client):
@@ -239,7 +240,7 @@ def main(argv=None):
     )
 
     if args.emit_mcp_json:
-        print(json.dumps(build_mcp_json(recommended), indent=2))
+        print(json.dumps(build_mcp_json(recommended, client=args.client), indent=2))
         return 0
 
     if args.json:

@@ -137,6 +137,31 @@ class TestAiResourcesSetup(unittest.TestCase):
         self.assertIn("plugin-claude-rust-analyzer-lsp", ids)
         self.assertIn("mcp-semgrep", ids)
 
+    def test_vscode_mcp_json_uses_servers_key_and_ps1_guards_dry_run(self):
+        proc = subprocess.run(
+            [
+                sys.executable,
+                str(SETUP_CLI),
+                "--stack",
+                "windows-dotnet-winui",
+                "--client",
+                "vscode",
+                "--emit-mcp-json",
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        cfg = json.loads(proc.stdout)
+        self.assertIn("servers", cfg)
+        self.assertNotIn("mcpServers", cfg)
+        self.assertIn("microsoft-learn", cfg["servers"])
+
+        ps1 = (AI_RES / "scripts" / "Install-AiProjectStack.ps1").read_text(encoding="utf-8")
+        self.assertIn("if ($Client -eq 'vscode') { 'servers' } else { 'mcpServers' }", ps1)
+        self.assertIn("if (-not $Apply)", ps1)
+        self.assertIn("[DRY-RUN] Would write MCP config", ps1)
+
 
 if __name__ == "__main__":
     unittest.main()

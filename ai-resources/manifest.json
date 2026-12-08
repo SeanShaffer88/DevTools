@@ -170,7 +170,7 @@
     },
     {
       "path": "scripts/Install-AiProjectStack.ps1",
-      "bytes": 10848,
+      "bytes": 11681,
       "summary": ""
     },
     {
@@ -180,7 +180,7 @@
     },
     {
       "path": "scripts/setup_project.py",
-      "bytes": 10364,
+      "bytes": 10457,
       "summary": ""
     },
     {

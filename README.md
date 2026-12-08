@@ -170,4 +170,4 @@ history: [`CHANGELOG.md`](CHANGELOG.md).
 
 This repo is under the MIT License — see [`LICENSE`](LICENSE). Bundled Lua 5.1.5
 keeps its own upstream MIT license and COPYRIGHT notice under `tools/lua-5.1.5/`.
-Current version: **0.6.0**, recorded in [`VERSION`](VERSION) and in `toolkit.json`.
+Current version: **0.6.1**, recorded in [`VERSION`](VERSION) and in `toolkit.json`.

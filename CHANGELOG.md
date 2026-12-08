@@ -1,7 +1,12 @@
 # Changelog
 
 All notable changes to this repo. The current version is in [`VERSION`](VERSION) and
-in `toolkit.json` (`version`); both read **0.6.0**.
+in `toolkit.json` (`version`); both read **0.6.1**.
+
+## [0.6.1] - 2026-12-07
+
+- Fixed `ai-resources/scripts/Install-AiProjectStack.ps1` so `-WriteMcpJson` strictly honors dry-run mode (never creates folders or writes files unless `-Apply` is also passed).
+- Fixed VS Code `.vscode\mcp.json` schema handling in `Install-AiProjectStack.ps1` and `setup_project.py --emit-mcp-json --client vscode`: uses top-level `"servers"` instead of `"mcpServers"`, and `Install-AiProjectStack.ps1` now preserves all existing top-level keys (such as `"inputs"` and `"$schema"`) plus existing server entries when merging.
 
 ## [0.6.0] - 2026-12-07
 
