@@ -1,7 +1,13 @@
 # Changelog
 
 All notable changes to this repo. The current version is in [`VERSION`](VERSION) and
-in `toolkit.json` (`version`); both read **0.7.1**.
+in `toolkit.json` (`version`); both read **0.7.2**.
+
+## [0.7.2] - 2026-12-07
+
+- Added Vex's vector-art skill to the Godot profile; its `--godot` export produces Godot SpriteFrames.
+- Added Shader Skills and Sprite Stack Animation as scoped references, not default Godot recommendations.
+- Expanded the catalog to 378 resources and 122 installables.
 
 ## [0.7.1] - 2026-12-07
 

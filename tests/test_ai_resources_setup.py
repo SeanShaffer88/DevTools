@@ -58,6 +58,7 @@ class TestAiResourcesSetup(unittest.TestCase):
 
         self.assertIn("mcp-devtools-local", by_id)
         self.assertIn("mcp-devtools-local", profile_refs)
+
         for skill_id in (
             "skill-local-windows-x64-desktop",
             "skill-local-godot-gamedev",
@@ -81,6 +82,42 @@ class TestAiResourcesSetup(unittest.TestCase):
             item = by_id[rule_id]
             self.assertIn(rule_id, profile_refs)
             self.assertTrue((REPO_ROOT / item["install"]["source_path"]).is_file())
+
+    def test_curated_game_art_resources_are_scoped(self):
+        resources = json.loads((AI_RES / "resources.json").read_text(encoding="utf-8"))
+        installables = json.loads((AI_RES / "installables.json").read_text(encoding="utf-8"))["items"]
+        profiles = json.loads((AI_RES / "profiles.json").read_text(encoding="utf-8"))["profiles"]
+        resource_urls = {entry["url"] for entry in resources}
+        by_id = {entry["id"]: entry for entry in installables}
+        godot = next(profile for profile in profiles if profile["id"] == "godot-gamedev")
+
+        self.assertIn("https://github.com/gokayfem/shader-skills", resource_urls)
+        self.assertIn("https://github.com/loktar00/sprite-stack-animation", resource_urls)
+        self.assertNotIn("https://github.com/mixel-games/mixel-desktop", resource_urls)
+        self.assertNotIn("https://github.com/jtydhr88/ComfyUI-UnlimitedSVG", resource_urls)
+        self.assertIn("skill-vex-vector-art", by_id)
+        self.assertIn("skill-vex-vector-art", godot["skills"])
+        self.assertIn("skill-shader-art-coding", by_id)
+        self.assertNotIn("skill-shader-art-coding", godot["skills"])
+
+        godot_plan = subprocess.run(
+            [sys.executable, str(SETUP_CLI), "--stack", "godot-gamedev", "--json"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        godot_ids = {entry["id"] for entry in json.loads(godot_plan.stdout)["recommended"]}
+        self.assertIn("skill-vex-vector-art", godot_ids)
+        self.assertNotIn("skill-shader-art-coding", godot_ids)
+
+        shader_plan = subprocess.run(
+            [sys.executable, str(SETUP_CLI), "--need", "procedural-shaders", "--json"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        shader_ids = {entry["id"] for entry in json.loads(shader_plan.stdout)["recommended"]}
+        self.assertIn("skill-shader-art-coding", shader_ids)
 
     def test_local_mcp_stdio_tools_work(self):
         server = AI_RES / "local-mcps" / "devtools_mcp_server.py"

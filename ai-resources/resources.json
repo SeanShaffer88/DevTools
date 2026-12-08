@@ -2392,6 +2392,30 @@
     "note": "Skills and patterns for structured reasoning, spec refinement, and context hygiene in coding agents."
   },
   {
+    "name": "Shader Skills (gokayfem)",
+    "url": "https://github.com/gokayfem/shader-skills",
+    "kind": "MIT skill pack",
+    "category": "Agent skills, SKILL.md packs, and marketplaces",
+    "category_slug": "agent-skills",
+    "note": "Procedural GLSL, WebGL2, and Shadertoy guidance with examples and validation helpers. Scoped to GLSL/WebGL; not Godot's shader language."
+  },
+  {
+    "name": "Sprite Stack Animation (loktar00)",
+    "url": "https://github.com/loktar00/sprite-stack-animation",
+    "kind": "MIT skill / tutorial",
+    "category": "Agent skills, SKILL.md packs, and marketplaces",
+    "category_slug": "agent-skills",
+    "note": "Agent skill and runnable Canvas/Node kit for sprite stacking, gait, and two-bone IK. Treat as a technique reference; it is not a Godot implementation."
+  },
+  {
+    "name": "Vex Vector Art",
+    "url": "https://github.com/uilianks/vex",
+    "kind": "MIT skill / tool",
+    "category": "Agent skills, SKILL.md packs, and marketplaces",
+    "category_slug": "agent-skills",
+    "note": "Agent skill and Node DSL for 2D vector game art, animation strips, and atlases; its --godot export writes Godot SpriteFrames. Requires Node.js 22.18 or newer."
+  },
+  {
     "name": "DevTools Windows 11 x64 Desktop Skill",
     "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/windows-x64-desktop",
     "kind": "First-party local skill",

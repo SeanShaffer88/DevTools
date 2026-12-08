@@ -35,12 +35,12 @@
     },
     {
       "path": "README.md",
-      "bytes": 7991,
+      "bytes": 8003,
       "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
     },
     {
       "path": "ai-bundle.md",
-      "bytes": 113009,
+      "bytes": 114306,
       "summary": "AI Resources & Project Auto-Setup — Single-File AI Bundle"
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "path": "categories/agent-skills.md",
-      "bytes": 7798,
+      "bytes": 8545,
       "summary": "Agent skills, SKILL.md packs, and marketplaces"
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "path": "installables.json",
-      "bytes": 88515,
+      "bytes": 90015,
       "summary": ""
     },
     {
@@ -225,17 +225,17 @@
     },
     {
       "path": "profiles.json",
-      "bytes": 15662,
+      "bytes": 15694,
       "summary": ""
     },
     {
       "path": "resources.csv",
-      "bytes": 83063,
+      "bytes": 83957,
       "summary": ""
     },
     {
       "path": "resources.json",
-      "bytes": 122918,
+      "bytes": 124127,
       "summary": ""
     },
     {
@@ -275,7 +275,7 @@
     },
     {
       "path": "tools/catalog_installables.py",
-      "bytes": 44310,
+      "bytes": 45108,
       "summary": ""
     },
     {
@@ -285,7 +285,7 @@
     },
     {
       "path": "tools/generate_installables.py",
-      "bytes": 74597,
+      "bytes": 75747,
       "summary": ""
     }
   ]
