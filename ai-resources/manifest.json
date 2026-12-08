@@ -34,7 +34,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 6202,
+      "bytes": 6553,
       "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
     },
     {
@@ -124,12 +124,12 @@
     },
     {
       "path": "llms.txt",
-      "bytes": 2604,
+      "bytes": 2783,
       "summary": ""
     },
     {
       "path": "playbooks/auto-setup-for-project.md",
-      "bytes": 3769,
+      "bytes": 4459,
       "summary": "Auto-Setup Playbook: Equipping an AI for Any Project"
     },
     {
@@ -160,6 +160,11 @@
     {
       "path": "resources.json",
       "bytes": 117826,
+      "summary": ""
+    },
+    {
+      "path": "scripts/Install-AiProjectStack.ps1",
+      "bytes": 10848,
       "summary": ""
     },
     {
@@ -194,7 +199,7 @@
     },
     {
       "path": "tools/generate.py",
-      "bytes": 5787,
+      "bytes": 5977,
       "summary": ""
     },
     {
