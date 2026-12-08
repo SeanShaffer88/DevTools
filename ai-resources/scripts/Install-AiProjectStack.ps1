@@ -6,8 +6,10 @@
 .DESCRIPTION
     Calls ai-resources/scripts/setup_project.py in read-only mode to detect the
     target project's stack (or uses explicit -Stack / -Need flags). By default,
-    prints the full dry-run plan without modifying the system. Pass -Apply and/or
-    -WriteMcpJson to execute the matched install commands and write MCP config.
+    runs in dry-run mode and makes NO filesystem or system changes (even if
+    -WriteMcpJson is specified). Pass -Apply to execute install commands and
+    (with -WriteMcpJson) merge/write the client's MCP JSON file while preserving
+    existing servers, inputs, and other top-level keys.
 
     Targets Windows 11 x64 only (no ARM64). Never writes secret values into config
     files; prints required environment variable names only.
@@ -277,17 +279,24 @@ if ($WriteMcpJson -and -not $SkipMcps) {
         throw 'Cannot use -WriteMcpJson without a valid -ProjectPath directory.'
     }
     $targetFile = Get-McpTargetPath -BaseDir $resolvedProject -ClientName $Client
-    $targetDir = Split-Path -Path $targetFile -Parent
-    if (-not (Test-Path -LiteralPath $targetDir)) {
-        New-Item -ItemType Directory -Path $targetDir -Force | Out-Null
-    }
+    $serversKey = if ($Client -eq 'vscode') { 'servers' } else { 'mcpServers' }
 
+    $outObj = [ordered]@{}
     $mergedServers = [ordered]@{}
-    if ((Test-Path -LiteralPath $targetFile) -and (-not $OverwriteMcpJson)) {
+    if (Test-Path -LiteralPath $targetFile) {
         $existing = (Get-Content -LiteralPath $targetFile -Raw -Encoding UTF8) | ConvertFrom-Json
-        if ($existing -and $existing.PSObject.Properties['mcpServers'] -and $existing.mcpServers) {
-            foreach ($prop in $existing.mcpServers.PSObject.Properties) {
-                $mergedServers[$prop.Name] = $prop.Value
+        if ($existing) {
+            foreach ($topProp in $existing.PSObject.Properties) {
+                if ($topProp.Name -eq $serversKey) {
+                    if ((-not $OverwriteMcpJson) -and $topProp.Value) {
+                        foreach ($srvProp in $topProp.Value.PSObject.Properties) {
+                            $mergedServers[$srvProp.Name] = $srvProp.Value
+                        }
+                    }
+                } else {
+                    # Preserve inputs, $schema, and any other top-level keys intact.
+                    $outObj[$topProp.Name] = $topProp.Value
+                }
             }
         }
     }
@@ -298,11 +307,19 @@ if ($WriteMcpJson -and -not $SkipMcps) {
         }
     }
 
-    $outObj = [ordered]@{ mcpServers = $mergedServers }
-    $outJson = $outObj | ConvertTo-Json -Depth 12
-    Set-Content -LiteralPath $targetFile -Value ($outJson + "`n") -Encoding UTF8 -NoNewline
+    $outObj[$serversKey] = $mergedServers
     Write-Host ''
-    Write-Host "Wrote MCP config ($($mergedServers.Count) server(s)): $targetFile" -ForegroundColor Green
+    if (-not $Apply) {
+        Write-Host "[DRY-RUN] Would write MCP config ($($mergedServers.Count) server(s) under '$serversKey', preserving existing keys): $targetFile" -ForegroundColor DarkGray
+    } else {
+        $targetDir = Split-Path -Path $targetFile -Parent
+        if (-not (Test-Path -LiteralPath $targetDir)) {
+            New-Item -ItemType Directory -Path $targetDir -Force | Out-Null
+        }
+        $outJson = $outObj | ConvertTo-Json -Depth 12
+        Set-Content -LiteralPath $targetFile -Value ($outJson + "`n") -Encoding UTF8 -NoNewline
+        Write-Host "Wrote MCP config ($($mergedServers.Count) server(s) under '$serversKey'): $targetFile" -ForegroundColor Green
+    }
 }
 
 Write-Host ''
