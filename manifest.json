@@ -70,11 +70,11 @@
       "id": "ai-resources",
       "folder": "ai-resources/",
       "title": "AI resources & project auto-setup hub",
-      "covers": "375 curated AI resources + 120 installables + 13 Windows 11 x64 stack profiles + first-party offline MCP server, six Agent Skills, six rule templates, and auto-setup CLI & PowerShell installer",
+      "covers": "375 curated AI resources + 120 installables + 13 Windows 11 x64 stack profiles + first-party offline MCP server, six Agent Skills, six rule templates, and safe local resource copying",
       "mergedFrom": "SeanShaffer88/ai-knowledge-vault",
       "manifest": "ai-resources/manifest.json",
       "bundle": "ai-resources/ai-bundle.md",
-      "files": 54
+      "files": 55
     },
     {
       "id": "forai",
@@ -1786,7 +1786,7 @@
     {
       "path": "INDEX.md",
       "domain": "root",
-      "bytes": 22895,
+      "bytes": 22925,
       "summary": "Master map: domain table + task routing for the whole library"
     },
     {
@@ -9484,7 +9484,7 @@
     {
       "path": "llms.txt",
       "domain": "root",
-      "bytes": 4259,
+      "bytes": 4309,
       "summary": "llms.txt — compact machine-readable map of the whole repo for AI ingestion"
     },
     {
@@ -9500,7 +9500,7 @@
     },
     {
       "path": "ai-resources/AGENTS.md",
-      "bytes": 2594,
+      "bytes": 2890,
       "summary": "Instructions for an AI consuming this vault"
     },
     {
@@ -9515,12 +9515,12 @@
     },
     {
       "path": "ai-resources/README.md",
-      "bytes": 7225,
+      "bytes": 7991,
       "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
     },
     {
       "path": "ai-resources/ai-bundle.md",
-      "bytes": 112379,
+      "bytes": 113009,
       "summary": "AI Resources & Project Auto-Setup — Single-File AI Bundle"
     },
     {
@@ -9610,7 +9610,7 @@
     },
     {
       "path": "ai-resources/llms.txt",
-      "bytes": 2905,
+      "bytes": 3144,
       "summary": ""
     },
     {
@@ -9685,7 +9685,7 @@
     },
     {
       "path": "ai-resources/playbooks/auto-setup-for-project.md",
-      "bytes": 4459,
+      "bytes": 5673,
       "summary": "Auto-Setup Playbook: Equipping an AI for Any Project"
     },
     {
@@ -9720,7 +9720,12 @@
     },
     {
       "path": "ai-resources/scripts/Install-AiProjectStack.ps1",
-      "bytes": 11681,
+      "bytes": 14563,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/scripts/copy_local_resources.py",
+      "bytes": 6228,
       "summary": ""
     },
     {
@@ -9755,7 +9760,7 @@
     },
     {
       "path": "ai-resources/tools/generate.py",
-      "bytes": 10467,
+      "bytes": 11430,
       "summary": ""
     },
     {
@@ -9765,7 +9770,7 @@
     },
     {
       "path": "ai-resources/manifest.json",
-      "bytes": 7333,
+      "bytes": 7436,
       "summary": "AI resources domain manifest"
     }
   ]

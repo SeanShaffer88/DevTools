@@ -1,7 +1,8 @@
 <#
 .SYNOPSIS
     Detects a project's tech stack and installs matched MCP servers, Agent Skills,
-    Claude Code plugins, VS Code extensions, and .mcp.json on Windows 11 x64.
+    Claude Code plugins, VS Code extensions, and optional local skill/rule files
+    on Windows 11 x64.
 
 .DESCRIPTION
     Calls ai-resources/scripts/setup_project.py in read-only mode to detect the
@@ -9,7 +10,10 @@
     runs in dry-run mode and makes NO filesystem or system changes (even if
     -WriteMcpJson is specified). Pass -Apply to execute install commands and
     (with -WriteMcpJson) merge/write the client's MCP JSON file while preserving
-    existing servers, inputs, and other top-level keys.
+    existing servers, inputs, and other top-level keys. Pass -ApplyLocalResources
+    to copy only matched first-party skills/rules into `.agents/`; this is
+    independent of -Apply and never overwrites existing files. Rules go under
+    `.agents/rules/DevTools/`; existing `AGENTS.md` files are never changed.
 
     Targets Windows 11 x64 only (no ARM64). Never writes secret values into config
     files; prints required environment variable names only.
@@ -22,6 +26,9 @@
 
 .EXAMPLE
     pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -Stack windows-dotnet-winui,database-backend -Client vscode -Apply -WriteMcpJson
+
+.EXAMPLE
+    pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyGame -Stack godot-gamedev -ApplyLocalResources
 #>
 [CmdletBinding()]
 param(
@@ -40,6 +47,12 @@ param(
 
     [Parameter()]
     [switch]$Apply,
+
+    [Parameter()]
+    [switch]$ApplyLocalResources,
+
+    [Parameter()]
+    [string[]]$LocalResource = @(),
 
     [Parameter()]
     [switch]$WriteMcpJson,
@@ -68,13 +81,13 @@ $ErrorActionPreference = 'Stop'
 
 function Resolve-PythonCommand {
     if (Get-Command python -ErrorAction SilentlyContinue) {
-        return @('python')
+        return ,@('python')
     }
     if (Get-Command python3 -ErrorAction SilentlyContinue) {
-        return @('python3')
+        return ,@('python3')
     }
     if (Get-Command py -ErrorAction SilentlyContinue) {
-        return @('py', '-3')
+        return ,@('py', '-3')
     }
     throw 'Python 3 was not found on PATH. Install Python 3.10+ (x64) first.'
 }
@@ -210,6 +223,32 @@ if ($LASTEXITCODE -ne 0) {
 }
 $plan = ($rawJson -join "`n") | ConvertFrom-Json
 
+$localItems = @($plan.recommended | Where-Object {
+    $_.install -and $_.install.PSObject.Properties['source_path'] -and
+    ([string]$_.kind -eq 'skill' -or [string]$_.kind -eq 'rules')
+})
+$matchedLocalIds = @($localItems | ForEach-Object { [string]$_.id })
+if ($LocalResource.Count -gt 0) {
+    $unknownLocalIds = @($LocalResource | Where-Object { $_ -notin $matchedLocalIds })
+    if ($unknownLocalIds.Count -gt 0) {
+        throw "Local resource(s) not matched by the selected project profiles: $($unknownLocalIds -join ', '). Add the matching -Stack or adjust -ProjectPath."
+    }
+    $localItems = @($localItems | Where-Object { $_.id -in $LocalResource })
+}
+if ($SkipSkills) {
+    $explicitSkills = @($localItems | Where-Object { [string]$_.kind -eq 'skill' })
+    if ($explicitSkills.Count -gt 0 -and $LocalResource.Count -gt 0) {
+        throw '-LocalResource selected a skill while -SkipSkills is set. Remove one of those options.'
+    }
+    $localItems = @($localItems | Where-Object { [string]$_.kind -ne 'skill' })
+}
+if ($ApplyLocalResources -and -not $resolvedProject) {
+    throw '-ApplyLocalResources requires a valid -ProjectPath directory.'
+}
+if ($ApplyLocalResources -and $localItems.Count -eq 0) {
+    throw 'No matched local skills or rules were selected to copy.'
+}
+
 Write-Host '=== DevTools AI Stack Installer (Windows 11 x64) ===' -ForegroundColor Green
 if ($resolvedProject) {
     Write-Host "Project : $resolvedProject"
@@ -331,6 +370,37 @@ if ($requiredEnvVars.Count -gt 0) {
         Write-Host "  - $ev ($status)"
     }
     Write-Host ''
+}
+
+if ($localItems.Count -gt 0) {
+    $copyScript = Join-Path $PSScriptRoot 'copy_local_resources.py'
+    if (-not (Test-Path -LiteralPath $copyScript)) {
+        throw "Local resource copier not found at: $copyScript"
+    }
+    if (-not $resolvedProject) {
+        throw 'A valid -ProjectPath directory is required to preview local resource copies.'
+    }
+
+    $copyArgs = [System.Collections.Generic.List[string]]::new()
+    if ($pyCmd.Length -gt 1) {
+        for ($i = 1; $i -lt $pyCmd.Length; $i++) { $copyArgs.Add($pyCmd[$i]) }
+    }
+    $copyArgs.Add($copyScript)
+    $copyArgs.Add('--project')
+    $copyArgs.Add($resolvedProject)
+    foreach ($item in $localItems) {
+        $copyArgs.Add('--resource')
+        $copyArgs.Add([string]$item.id)
+    }
+    if ($ApplyLocalResources) {
+        $copyArgs.Add('--apply')
+    }
+
+    $copyOutput = & $pyCmd[0] @copyArgs
+    if ($LASTEXITCODE -ne 0) {
+        throw "Local resource copy planner failed with exit code $LASTEXITCODE"
+    }
+    foreach ($line in $copyOutput) { Write-Host $line }
 }
 
 Write-Host "Done. Processed $appliedCount item(s), skipped/failed $skippedCount." -ForegroundColor Green

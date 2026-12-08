@@ -1,7 +1,13 @@
 # Changelog
 
 All notable changes to this repo. The current version is in [`VERSION`](VERSION) and
-in `toolkit.json` (`version`); both read **0.7.0**.
+in `toolkit.json` (`version`); both read **0.7.1**.
+
+## [0.7.1] - 2026-12-07
+
+- Added safe first-party skills/rules copy-install: dry-run by default, only selected or profile-matched local files, existing destination files are never overwritten, and existing project `AGENTS.md` is never modified.
+- Added a standalone `copy_local_resources.py` helper and an independent PowerShell `-ApplyLocalResources` switch that copies without running third-party installers or writing MCP config.
+- Skills copy under `.agents/skills/<skill-id>/`; rule templates stage under `.agents/rules/DevTools/` for review and manual adoption.
 
 ## [0.7.0] - 2026-12-07
 

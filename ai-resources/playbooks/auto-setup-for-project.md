@@ -42,6 +42,21 @@ pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPa
 
 Use `-Client cursor` or `-Client vscode` to write `.cursor\mcp.json` or `.vscode\mcp.json` instead (existing entries are preserved unless `-OverwriteMcpJson` is passed).
 
+### Copy first-party skills and rules safely
+
+The installer previews matched first-party local files without changing the project. To copy only these files, use `-ApplyLocalResources` (not `-Apply`); this does not run third-party installers or write MCP configuration. It copies skills to `.agents/skills/<skill-id>/SKILL.md` and rule templates to `.agents/rules/DevTools/`. Existing files are skipped, never overwritten. Rule templates are not merged into or substituted for an existing `AGENTS.md`.
+
+```powershell
+# Preview the local files matched to the Godot profile
+pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath "<path-to-target-project>" -Stack godot-gamedev
+
+# Copy one matched skill only; no external installer commands run
+pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath "<path-to-target-project>" -Stack godot-gamedev -LocalResource skill-local-godot-gamedev -ApplyLocalResources
+
+# Standalone helper: dry-run by default; repeat --resource to select multiple files
+python ai-resources/scripts/copy_local_resources.py --project "<path-to-target-project>" --resource skill-local-godot-gamedev --resource rule-local-godot-gamedev
+```
+
 If you only have web/GitHub access (no local clone):
 1. Read `ai-resources/profiles.json` and match the target project's files (`package.json`, `*.csproj`, `Cargo.toml`, `pyproject.toml`, `project.godot`, `pubspec.yaml`, `*.toc`, `Dockerfile`, etc.) to 1–3 profiles plus `universal-core`.
 2. Look up the matched IDs in `ai-resources/installables.json` for exact commands, `.mcp.json` blocks, and required environment variable names.

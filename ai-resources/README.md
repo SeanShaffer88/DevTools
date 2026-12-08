@@ -14,6 +14,7 @@ Point any coding agent here and it can inspect your project, pick the right MCPs
 - `local-skills/` — six reusable `SKILL.md` files for Windows x64 desktop, Godot, Kotlin/C++ game development, WoW addons, PortableApps, and Windows x64 security/reversing.
 - `local-rules/` — six drop-in `AGENTS.md` templates covering Godot, WoW addons, Rust/C++ x64, Python backend, database/DevOps, and Windows x64.
 - These local files require no third-party package or network access; the setup planner lists their paths for review and copying.
+- `scripts/copy_local_resources.py` safely copies selected local skills/rules; dry-run is the default, and existing files are never overwritten.
 
 ## Point your AI here
 
@@ -38,6 +39,13 @@ python ai-resources/scripts/setup_project.py --list-profiles
 # One-shot Windows 11 x64 PowerShell 7 installer (dry-run by default; add -Apply -WriteMcpJson to install)
 pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyApp
 pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyApp -Client claude-code -Apply -WriteMcpJson
+
+# Preview matched local skills/rules, then copy only one selected Godot skill
+pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyGame -Stack godot-gamedev
+pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyGame -Stack godot-gamedev -LocalResource skill-local-godot-gamedev -ApplyLocalResources
+
+# Standalone copier (dry-run by default; existing files are never overwritten)
+python ai-resources/scripts/copy_local_resources.py --project C:\Projects\MyGame --resource skill-local-godot-gamedev --resource rule-local-godot-gamedev
 ```
 
 ## Browse by category

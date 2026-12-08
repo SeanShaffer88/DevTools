@@ -20,7 +20,7 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 2594,
+      "bytes": 2890,
       "summary": "Instructions for an AI consuming this vault"
     },
     {
@@ -35,12 +35,12 @@
     },
     {
       "path": "README.md",
-      "bytes": 7225,
+      "bytes": 7991,
       "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
     },
     {
       "path": "ai-bundle.md",
-      "bytes": 112379,
+      "bytes": 113009,
       "summary": "AI Resources & Project Auto-Setup — Single-File AI Bundle"
     },
     {
@@ -130,7 +130,7 @@
     },
     {
       "path": "llms.txt",
-      "bytes": 2905,
+      "bytes": 3144,
       "summary": ""
     },
     {
@@ -205,7 +205,7 @@
     },
     {
       "path": "playbooks/auto-setup-for-project.md",
-      "bytes": 4459,
+      "bytes": 5673,
       "summary": "Auto-Setup Playbook: Equipping an AI for Any Project"
     },
     {
@@ -240,7 +240,12 @@
     },
     {
       "path": "scripts/Install-AiProjectStack.ps1",
-      "bytes": 11681,
+      "bytes": 14563,
+      "summary": ""
+    },
+    {
+      "path": "scripts/copy_local_resources.py",
+      "bytes": 6228,
       "summary": ""
     },
     {
@@ -275,7 +280,7 @@
     },
     {
       "path": "tools/generate.py",
-      "bytes": 10467,
+      "bytes": 11430,
       "summary": ""
     },
     {
