@@ -16,6 +16,13 @@ python ai-resources/scripts/setup_project.py --project C:\Projects\MyApp --emit-
 # 3. One-shot Windows 11 x64 PowerShell 7 installer (dry-run by default):
 pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyApp
 pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyApp -Client claude-code -Apply -WriteMcpJson
+
+# Copy only matched first-party local skills/rules (dry-run unless this switch is passed):
+pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyGame -Stack godot-gamedev
+pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyGame -Stack godot-gamedev -LocalResource skill-local-godot-gamedev -ApplyLocalResources
+
+# Standalone copier (dry-run by default; never overwrites existing files):
+python ai-resources/scripts/copy_local_resources.py --project C:\Projects\MyGame --resource skill-local-godot-gamedev --resource rule-local-godot-gamedev
 ```
 
 ## Stack Auto-Setup Profiles

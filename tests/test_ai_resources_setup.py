@@ -1,5 +1,6 @@
 """Unit tests for the expanded ai-resources catalog, validator, and setup_project CLI."""
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -10,6 +11,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 AI_RES = REPO_ROOT / "ai-resources"
 SETUP_CLI = AI_RES / "scripts" / "setup_project.py"
 VALIDATE_CLI = AI_RES / "scripts" / "validate.py"
+COPY_CLI = AI_RES / "scripts" / "copy_local_resources.py"
 
 
 class TestAiResourcesSetup(unittest.TestCase):
@@ -140,6 +142,131 @@ class TestAiResourcesSetup(unittest.TestCase):
         resource = json.loads(responses[5]["result"]["content"][0]["text"])
         self.assertIn("Godot 4.x Game Development", resource["content"])
 
+    def test_local_resource_copy_dry_run_and_never_overwrites(self):
+        skill_id = "skill-local-godot-gamedev"
+        rule_id = "rule-local-godot-gamedev"
+        with tempfile.TemporaryDirectory() as tmp:
+            project = Path(tmp) / "project"
+            project.mkdir()
+            skill_dest = project / ".agents" / "skills" / "godot-gamedev" / "SKILL.md"
+            rule_dest = project / ".agents" / "rules" / "DevTools" / "AGENTS.godot-gamedev.md"
+            args = [
+                sys.executable,
+                str(COPY_CLI),
+                "--project",
+                str(project),
+                "--resource",
+                skill_id,
+                "--resource",
+                rule_id,
+            ]
+
+            preview = subprocess.run(args, capture_output=True, text=True, check=True)
+            self.assertIn("[DRY-RUN] Would copy", preview.stdout)
+            self.assertFalse(skill_dest.exists())
+            self.assertFalse(rule_dest.exists())
+
+            applied = subprocess.run(args + ["--apply"], capture_output=True, text=True, check=True)
+            self.assertIn("[COPIED]", applied.stdout)
+            self.assertTrue(skill_dest.is_file())
+            self.assertTrue(rule_dest.is_file())
+            self.assertEqual(
+                skill_dest.read_bytes(),
+                (AI_RES / "local-skills" / "godot-gamedev" / "SKILL.md").read_bytes(),
+            )
+
+            skill_dest.write_text("Keep this user-owned file.", encoding="utf-8")
+            rerun = subprocess.run(args + ["--apply"], capture_output=True, text=True, check=True)
+            self.assertIn("[SKIP] Exists; left unchanged", rerun.stdout)
+            self.assertEqual(skill_dest.read_text(encoding="utf-8"), "Keep this user-owned file.")
+
+    def test_copy_helper_rejects_nonlocal_resources(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            project = Path(tmp)
+            proc = subprocess.run(
+                [
+                    sys.executable,
+                    str(COPY_CLI),
+                    "--project",
+                    str(project),
+                    "--resource",
+                    "mcp-devtools-local",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertNotEqual(proc.returncode, 0)
+            self.assertIn("only local skills and rules can be copied", proc.stderr)
+
+    def test_copy_helper_refuses_symlink_escape(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            project = root / "project"
+            outside = root / "outside"
+            project.mkdir()
+            outside.mkdir()
+            try:
+                (project / ".agents").symlink_to(outside, target_is_directory=True)
+            except (OSError, NotImplementedError):
+                self.skipTest("Directory symlinks are unavailable in this environment")
+            proc = subprocess.run(
+                [
+                    sys.executable,
+                    str(COPY_CLI),
+                    "--project",
+                    str(project),
+                    "--resource",
+                    "skill-local-godot-gamedev",
+                    "--apply",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertNotEqual(proc.returncode, 0)
+            self.assertIn("symbolic link", proc.stderr.lower())
+            self.assertFalse((outside / "skills" / "godot-gamedev" / "SKILL.md").exists())
+
+    def test_powershell_copy_switch_is_independent_and_safe(self):
+        pwsh = shutil.which("pwsh")
+        if not pwsh:
+            self.skipTest("PowerShell 7 is not installed in this environment")
+        with tempfile.TemporaryDirectory() as tmp:
+            project = Path(tmp)
+            args = [
+                pwsh,
+                "-NoProfile",
+                "-File",
+                str(AI_RES / "scripts" / "Install-AiProjectStack.ps1"),
+                "-ProjectPath",
+                str(project),
+                "-Stack",
+                "godot-gamedev",
+                "-LocalResource",
+                "skill-local-godot-gamedev,rule-local-godot-gamedev",
+            ]
+            skill_dest = project / ".agents" / "skills" / "godot-gamedev" / "SKILL.md"
+            rule_dest = project / ".agents" / "rules" / "DevTools" / "AGENTS.godot-gamedev.md"
+
+            preview = subprocess.run(args, capture_output=True, text=True, check=False)
+            self.assertEqual(preview.returncode, 0, msg=preview.stdout + preview.stderr)
+            self.assertIn("[DRY-RUN] Would copy", preview.stdout)
+            self.assertFalse(skill_dest.exists())
+            self.assertFalse(rule_dest.exists())
+
+            applied = subprocess.run(
+                args + ["-ApplyLocalResources"],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(applied.returncode, 0, msg=applied.stdout + applied.stderr)
+            self.assertIn("[COPIED]", applied.stdout)
+            self.assertFalse((project / ".mcp.json").exists())
+            self.assertTrue(skill_dest.is_file())
+            self.assertTrue(rule_dest.is_file())
+
     def test_detects_windows_dotnet_and_emits_mcp_json(self):
         with tempfile.TemporaryDirectory() as tmp:
             proj = Path(tmp)
@@ -263,6 +390,10 @@ class TestAiResourcesSetup(unittest.TestCase):
         self.assertIn("if ($Client -eq 'vscode') { 'servers' } else { 'mcpServers' }", ps1)
         self.assertIn("if (-not $Apply)", ps1)
         self.assertIn("[DRY-RUN] Would write MCP config", ps1)
+        self.assertIn("[switch]$ApplyLocalResources", ps1)
+        self.assertIn("copy_local_resources.py", ps1)
+        self.assertIn("$copyArgs.Add('--apply')", ps1)
+        self.assertIn("existing `AGENTS.md` files are never changed.", ps1)
 
 
 if __name__ == "__main__":
