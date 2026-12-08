@@ -27,7 +27,7 @@ LOCAL_RULES_DIR = AI_RESOURCES / "local-rules"
 
 SERVER_INFO = {
     "name": "devtools-local",
-    "version": "0.7.1",
+    "version": "0.7.2",
 }
 PROTOCOL_VERSION = "2024-11-05"
 

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platformTarget": "Windows 11 x64 (no ARM64)",
   "description": "Actionable catalog of installable MCP servers, Agent Skills, Claude Code plugins, VS Code extensions, AI rules, and utilities.",
-  "count": 120,
+  "count": 122,
   "items": [
     {
       "id": "mcp-devtools-local",
@@ -2201,6 +2201,49 @@
       "install": {
         "skills_cli": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill"
       }
+    },
+    {
+      "id": "skill-shader-art-coding",
+      "name": "Shader Art Coding Skill (GLSL / WebGL2)",
+      "kind": "skill",
+      "url": "https://github.com/gokayfem/shader-skills",
+      "description": "Procedural GLSL and Shadertoy/WebGL2 shader authoring, bundling, and visual-check workflow; not Godot shader-language instructions.",
+      "stacks": [],
+      "needs": [
+        "procedural-shaders",
+        "glsl",
+        "shadertoy"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add gokayfem/shader-skills"
+      },
+      "notes": "Opt-in via --need procedural-shaders, --need glsl, or --need shadertoy. Python 3 runs the bundled helpers; glslangValidator is optional."
+    },
+    {
+      "id": "skill-vex-vector-art",
+      "name": "Vex Vector Game Art Skill",
+      "kind": "skill",
+      "url": "https://github.com/uilianks/vex",
+      "description": "Creates 2D vector game art, animation strips, and atlases; --godot exports Godot SpriteFrames.",
+      "stacks": [
+        "godot",
+        "games"
+      ],
+      "needs": [
+        "vector-art",
+        "sprite-atlases",
+        "2d-art"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add uilianks/vex"
+      },
+      "notes": "Requires Node.js 22.18 or newer for the Vex CLI. MIT-licensed; includes portions adapted from claude-pxl."
     },
     {
       "id": "skill-local-windows-x64-desktop",

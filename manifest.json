@@ -70,7 +70,7 @@
       "id": "ai-resources",
       "folder": "ai-resources/",
       "title": "AI resources & project auto-setup hub",
-      "covers": "375 curated AI resources + 120 installables + 13 Windows 11 x64 stack profiles + first-party offline MCP server, six Agent Skills, six rule templates, and safe local resource copying",
+      "covers": "378 curated AI resources + 122 installables + 13 Windows 11 x64 stack profiles + first-party offline MCP server, six Agent Skills, six rule templates, and safe local resource copying",
       "mergedFrom": "SeanShaffer88/ai-knowledge-vault",
       "manifest": "ai-resources/manifest.json",
       "bundle": "ai-resources/ai-bundle.md",
@@ -9515,12 +9515,12 @@
     },
     {
       "path": "ai-resources/README.md",
-      "bytes": 7991,
+      "bytes": 8003,
       "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
     },
     {
       "path": "ai-resources/ai-bundle.md",
-      "bytes": 113009,
+      "bytes": 114306,
       "summary": "AI Resources & Project Auto-Setup — Single-File AI Bundle"
     },
     {
@@ -9530,7 +9530,7 @@
     },
     {
       "path": "ai-resources/categories/agent-skills.md",
-      "bytes": 7798,
+      "bytes": 8545,
       "summary": "Agent skills, SKILL.md packs, and marketplaces"
     },
     {
@@ -9605,7 +9605,7 @@
     },
     {
       "path": "ai-resources/installables.json",
-      "bytes": 88515,
+      "bytes": 90015,
       "summary": ""
     },
     {
@@ -9705,17 +9705,17 @@
     },
     {
       "path": "ai-resources/profiles.json",
-      "bytes": 15662,
+      "bytes": 15694,
       "summary": ""
     },
     {
       "path": "ai-resources/resources.csv",
-      "bytes": 83063,
+      "bytes": 83957,
       "summary": ""
     },
     {
       "path": "ai-resources/resources.json",
-      "bytes": 122918,
+      "bytes": 124127,
       "summary": ""
     },
     {
@@ -9755,7 +9755,7 @@
     },
     {
       "path": "ai-resources/tools/catalog_installables.py",
-      "bytes": 44310,
+      "bytes": 45108,
       "summary": ""
     },
     {
@@ -9765,7 +9765,7 @@
     },
     {
       "path": "ai-resources/tools/generate_installables.py",
-      "bytes": 74597,
+      "bytes": 75747,
       "summary": ""
     },
     {

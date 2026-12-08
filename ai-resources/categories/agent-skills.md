@@ -2,7 +2,7 @@
 
 Reusable SKILL.md instruction packages that teach coding agents domain workflows (TDD, security audits, frontend design, cloud deploys, framework idioms). Works across Claude Code, Codex CLI, Cursor, Windsurf, Cline, Roo Code, OpenCode, and Gemini CLI via the open Agent Skills spec.
 
-**34 resources.**
+**37 resources.**
 
 - **[Agent Skills Specification (agentskills.io)](https://agentskills.io/)** — _Open spec._ The open SKILL.md format adopted across coding agents for portable, progressive-disclosure agent capabilities.
 - **[Agent Skills Spec (GitHub)](https://github.com/agentskills/agentskills)** — _Repo / spec._ Canonical Agent Skills specification, reference validator (`skills-ref`), and authoring guidance.
@@ -32,6 +32,9 @@ Reusable SKILL.md instruction packages that teach coding agents domain workflows
 - **[Remotion Skills](https://github.com/remotion-dev/skills)** — _Official skill pack._ Official Remotion skills for programmatic React video and motion-graphics generation.
 - **[Tailwind / UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — _Community skill pack._ Design intelligence skill providing color palettes, typography pairings, and UI/UX checklists.
 - **[Context Engineering Kit (NeoLabHQ)](https://github.com/NeoLabHQ/context-engineering-kit)** — _Skill pack._ Skills and patterns for structured reasoning, spec refinement, and context hygiene in coding agents.
+- **[Shader Skills (gokayfem)](https://github.com/gokayfem/shader-skills)** — _MIT skill pack._ Procedural GLSL, WebGL2, and Shadertoy guidance with examples and validation helpers. Scoped to GLSL/WebGL; not Godot's shader language.
+- **[Sprite Stack Animation (loktar00)](https://github.com/loktar00/sprite-stack-animation)** — _MIT skill / tutorial._ Agent skill and runnable Canvas/Node kit for sprite stacking, gait, and two-bone IK. Treat as a technique reference; it is not a Godot implementation.
+- **[Vex Vector Art](https://github.com/uilianks/vex)** — _MIT skill / tool._ Agent skill and Node DSL for 2D vector game art, animation strips, and atlases; its --godot export writes Godot SpriteFrames. Requires Node.js 22.18 or newer.
 - **[DevTools Windows 11 x64 Desktop Skill](https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/windows-x64-desktop)** — _First-party local skill._ Offline SKILL.md for Windows 11 x64 desktop engineering, packaging, DPI/theme, and bounded DevTools checks.
 - **[DevTools Godot 4 Game Development Skill](https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/godot-gamedev)** — _First-party local skill._ Offline SKILL.md for Godot 4.x games, stable scene/resource UIDs, headless checks, and DevTools asset tools.
 - **[DevTools Kotlin + C++ Game Development Skill](https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/kotlin-cpp-gamedev)** — _First-party local skill._ Offline SKILL.md for Kotlin/C++ games, JNI boundaries, Android NDK, and Windows x64 native builds.

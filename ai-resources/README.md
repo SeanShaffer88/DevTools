@@ -51,7 +51,7 @@ python ai-resources/scripts/copy_local_resources.py --project C:\Projects\MyGame
 ## Browse by category
 
 - [MCP servers, SDKs, and directories](categories/mcp-servers.md) (115) — official reference servers, code intelligence (Context7, Serena, Repomix, DeepWiki), databases, cloud/DevOps, browser/UI/design, game dev (Godot, Blender), collaboration, Windows 11 x64 local tools, and first-party offline DevTools MCP
-- [Agent skills, SKILL.md packs, and marketplaces](categories/agent-skills.md) (34) — Agent Skills open spec, Vercel `skills` CLI, Anthropic/OpenAI/Vercel/Supabase/Cloudflare/Expo/Microsoft/Trail of Bits skills, first-party DevTools skills, Superpowers, and skill marketplaces
+- [Agent skills, SKILL.md packs, and marketplaces](categories/agent-skills.md) (37) — Agent Skills open spec, Vercel `skills` CLI, community shader/art skills, Godot-ready Vex exports, Anthropic/OpenAI/Vercel/Supabase/Cloudflare/Expo/Microsoft/Trail of Bits skills, and skill marketplaces
 - [AI coding plugins, marketplaces, and IDE extensions](categories/plugins-and-extensions.md) (32) — Claude Code official LSP & review plugins, community marketplaces, hooks, VS Code/Cursor/Windsurf/Zed/Neovim extensions
 - [AI rules, AGENTS.md, CLAUDE.md, and spec-driven workflows](categories/rules-and-instructions.md) (20) — AGENTS.md, llms.txt, Rulesync, Ruler, GitHub Spec Kit, OpenSpec, BMAD, Task Master, Cursor/Copilot rules, and first-party DevTools templates
 - [MCP managers, gateways, context packers, and AI dev CLIs](categories/ai-dev-utilities.md) (18) — MCP Inspector, FastMCP, Supergateway, MetaMCP, Docker MCP Gateway, LiteLLM, Repomix, Gitingest, ccusage, Vibe Kanban

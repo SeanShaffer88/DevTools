@@ -152,7 +152,7 @@ or the machine-readable [`manifest.json`](manifest.json).
 | World of Warcraft addon development | [`wow-addons/`](wow-addons/) | `wow-addons/manifest.json` |
 | Kotlin Android apps and games | [`kotlin/`](kotlin/) | `kotlin/manifest.json` |
 | Godot for Android games and apps | [`godot/`](godot/) | `godot/manifest.json` |
-| AI resources & project auto-setup hub (375 resources, 120 installables, 13 profiles, first-party offline MCP/skills/rules) | [`ai-resources/`](ai-resources/) | `ai-resources/manifest.json` |
+| AI resources & project auto-setup hub (378 resources, 122 installables, 13 profiles, first-party offline MCP/skills/rules) | [`ai-resources/`](ai-resources/) | `ai-resources/manifest.json` |
 | AV/EDR scrub-tool index | [`av-scrub-index/`](av-scrub-index/) | `av-scrub-index/dist/index.json` |
 | Prompt-engineering library | [`prompt-architect/`](prompt-architect/) | `prompt-architect/README.md` |
 | ForAI resource library | [`forai/`](forai/) | `forai/AI_INDEX.md` |
@@ -170,4 +170,4 @@ history: [`CHANGELOG.md`](CHANGELOG.md).
 
 This repo is under the MIT License — see [`LICENSE`](LICENSE). Bundled Lua 5.1.5
 keeps its own upstream MIT license and COPYRIGHT notice under `tools/lua-5.1.5/`.
-Current version: **0.7.1**, recorded in [`VERSION`](VERSION) and in `toolkit.json`.
+Current version: **0.7.2**, recorded in [`VERSION`](VERSION) and in `toolkit.json`.

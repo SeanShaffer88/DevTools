@@ -2,7 +2,7 @@
 
 > Curated, AI-readable index of MCP servers, Agent Skills (SKILL.md), IDE/CLI plugins and extensions, AI rules, toolchains, agent frameworks, local inference, RAG, evaluation, and learning resources — plus machine-readable Windows 11 x64 install commands and stack profiles.
 
-375 resources in 16 categories.
+378 resources in 16 categories.
 
 ## Start here
 
@@ -33,7 +33,7 @@
 - [ML / DL libraries and training toolchains](categories/ml-libraries.md) (12)
 - [Learning roadmaps and deep references](categories/learning.md) (10)
 - [Awesome lists and discovery indexes](categories/awesome-and-discovery.md) (9)
-- [Agent skills, SKILL.md packs, and marketplaces](categories/agent-skills.md) (34)
+- [Agent skills, SKILL.md packs, and marketplaces](categories/agent-skills.md) (37)
 - [AI coding plugins, marketplaces, and IDE extensions](categories/plugins-and-extensions.md) (32)
 - [AI rules, AGENTS.md, CLAUDE.md, and spec-driven workflows](categories/rules-and-instructions.md) (20)
 - [MCP managers, gateways, context packers, and AI dev CLIs](categories/ai-dev-utilities.md) (18)
