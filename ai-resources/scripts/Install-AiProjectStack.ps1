@@ -81,13 +81,13 @@ $ErrorActionPreference = 'Stop'
 
 function Resolve-PythonCommand {
     if (Get-Command python -ErrorAction SilentlyContinue) {
-        return @('python')
+        return ,@('python')
     }
     if (Get-Command python3 -ErrorAction SilentlyContinue) {
-        return @('python3')
+        return ,@('python3')
     }
     if (Get-Command py -ErrorAction SilentlyContinue) {
-        return @('py', '-3')
+        return ,@('py', '-3')
     }
     throw 'Python 3 was not found on PATH. Install Python 3.10+ (x64) first.'
 }
