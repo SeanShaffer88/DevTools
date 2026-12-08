@@ -1,7 +1,14 @@
 # Changelog
 
 All notable changes to this repo. The current version is in [`VERSION`](VERSION) and
-in `toolkit.json` (`version`); both read **0.5.2**.
+in `toolkit.json` (`version`); both read **0.6.0**.
+
+## [0.6.0] - 2026-12-07
+
+- Full AI-ingestion and documentation sync across the repository:
+  - Generated single-file `ai-resources/ai-bundle.md` combining the Windows 11 x64 auto-setup commands, all 12 stack profiles, all 107 actionable installables, and the full 362-resource directory for one-shot AI ingestion.
+  - Updated root `AGENTS.md`, `AGENT_GUIDE.md`, `README.md`, `INDEX.md`, `llms.txt`, and root `manifest.json` so any AI pointed at `SeanShaffer88/DevTools` immediately discovers `ai-resources/` auto-setup (`setup_project.py`, `Install-AiProjectStack.ps1`, `installables.json`, `profiles.json`, `ai-bundle.md`).
+  - Updated `ai-resources/playbooks/start-here-for-ai.md` and `ai-resources/CONTRIBUTING.md` to reflect the expanded catalog, Windows 11 x64 target (no ARM64), and Godot + Kotlin/C++ game-dev focus.
 
 ## [0.5.2] - 2026-12-07
 

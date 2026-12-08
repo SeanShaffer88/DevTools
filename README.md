@@ -14,6 +14,7 @@ no telemetry, no automatic downloads.
 | --- | --- |
 | The compact machine-readable map of the whole repo | [`llms.txt`](llms.txt) |
 | To route a task to the one best file or domain | [`INDEX.md`](INDEX.md) |
+| To auto-equip an AI with MCP servers, skills, plugins, and rules for a project | [`ai-resources/playbooks/auto-setup-for-project.md`](ai-resources/playbooks/auto-setup-for-project.md) (or single-file [`ai-resources/ai-bundle.md`](ai-resources/ai-bundle.md)) |
 | The machine-readable index of the root toolkit (helpers, parameters, evidence) | [`toolkit.json`](toolkit.json) |
 | Cross-domain routing for the Python tools | [`AGENT_GUIDE.md`](AGENT_GUIDE.md) |
 | The full per-helper reference manual | [`docs/HELPERS.md`](docs/HELPERS.md) |
@@ -151,7 +152,7 @@ or the machine-readable [`manifest.json`](manifest.json).
 | World of Warcraft addon development | [`wow-addons/`](wow-addons/) | `wow-addons/manifest.json` |
 | Kotlin Android apps and games | [`kotlin/`](kotlin/) | `kotlin/manifest.json` |
 | Godot for Android games and apps | [`godot/`](godot/) | `godot/manifest.json` |
-| AI development resource index | [`ai-resources/`](ai-resources/) | `ai-resources/manifest.json` |
+| AI resources & project auto-setup hub (362 resources, 107 installables, 12 profiles) | [`ai-resources/`](ai-resources/) | `ai-resources/manifest.json` |
 | AV/EDR scrub-tool index | [`av-scrub-index/`](av-scrub-index/) | `av-scrub-index/dist/index.json` |
 | Prompt-engineering library | [`prompt-architect/`](prompt-architect/) | `prompt-architect/README.md` |
 | ForAI resource library | [`forai/`](forai/) | `forai/AI_INDEX.md` |
@@ -169,4 +170,4 @@ history: [`CHANGELOG.md`](CHANGELOG.md).
 
 This repo is under the MIT License — see [`LICENSE`](LICENSE). Bundled Lua 5.1.5
 keeps its own upstream MIT license and COPYRIGHT notice under `tools/lua-5.1.5/`.
-Current version: **0.5.2**, recorded in [`VERSION`](VERSION) and in `toolkit.json`.
+Current version: **0.6.0**, recorded in [`VERSION`](VERSION) and in `toolkit.json`.

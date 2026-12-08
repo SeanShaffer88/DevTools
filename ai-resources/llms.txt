@@ -9,6 +9,7 @@
 - [README](README.md): what this is, point-your-AI prompt, and quickstart
 - [AGENTS](AGENTS.md): instructions for an AI consuming this vault
 - [Auto-setup playbook](playbooks/auto-setup-for-project.md): detect project stack and install needed MCPs, skills, plugins, and rules
+- [Single-file AI bundle](ai-bundle.md): entire AI setup hub, stack profiles, install commands, and directory in one file
 
 ## Actionable install catalogs (Windows 11 x64)
 

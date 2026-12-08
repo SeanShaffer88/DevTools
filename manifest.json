@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-12-01",
+  "generated": "2026-12-07",
   "purpose": "Offline AI development workflows, canonical domain libraries, and the local developer toolkit",
   "startHere": [
     "INDEX.md",
@@ -69,12 +69,12 @@
     {
       "id": "ai-resources",
       "folder": "ai-resources/",
-      "title": "AI development resource index",
-      "covers": "Curated pointers to toolchains, MCP servers, agent frameworks, local inference, models/providers, RAG, eval, coding agents, ML libraries, learning references",
+      "title": "AI resources & project auto-setup hub",
+      "covers": "362 AI resources (114 MCP servers, Agent Skills, Claude Code plugins & IDE extensions, AI rules/specs, dev utilities, toolchains, frameworks, RAG, eval) + 107 installables + 12 Windows 11 x64 stack profiles + auto-setup CLI & PowerShell installer",
       "mergedFrom": "SeanShaffer88/ai-knowledge-vault",
       "manifest": "ai-resources/manifest.json",
-      "bundle": "ai-resources/resources.json",
-      "files": 29
+      "bundle": "ai-resources/ai-bundle.md",
+      "files": 40
     },
     {
       "id": "forai",
@@ -1788,180 +1788,6 @@
       "domain": "root",
       "bytes": 16367,
       "summary": "Master map: domain table + task routing for the whole library"
-    },
-    {
-      "path": "ai-resources/.gitignore",
-      "domain": "ai-resources",
-      "bytes": 13,
-      "summary": ""
-    },
-    {
-      "path": "ai-resources/AGENTS.md",
-      "domain": "ai-resources",
-      "bytes": 2275,
-      "summary": "Instructions for an AI consuming this vault"
-    },
-    {
-      "path": "ai-resources/CONTRIBUTING.md",
-      "domain": "ai-resources",
-      "bytes": 880,
-      "summary": "Contributing"
-    },
-    {
-      "path": "ai-resources/LICENSE",
-      "domain": "ai-resources",
-      "bytes": 1069,
-      "summary": ""
-    },
-    {
-      "path": "ai-resources/README.md",
-      "domain": "ai-resources",
-      "bytes": 5425,
-      "summary": "AI Knowledge Vault"
-    },
-    {
-      "path": "ai-resources/categories/agent-frameworks.md",
-      "domain": "ai-resources",
-      "bytes": 2934,
-      "summary": "Agent frameworks and orchestration"
-    },
-    {
-      "path": "ai-resources/categories/awesome-and-discovery.md",
-      "domain": "ai-resources",
-      "bytes": 1836,
-      "summary": "Awesome lists and discovery indexes"
-    },
-    {
-      "path": "ai-resources/categories/coding-agents.md",
-      "domain": "ai-resources",
-      "bytes": 1832,
-      "summary": "AI coding tools and software-engineering agents"
-    },
-    {
-      "path": "ai-resources/categories/eval-and-observability.md",
-      "domain": "ai-resources",
-      "bytes": 2475,
-      "summary": "Evaluation, observability, and guardrails"
-    },
-    {
-      "path": "ai-resources/categories/learning.md",
-      "domain": "ai-resources",
-      "bytes": 1954,
-      "summary": "Learning roadmaps and deep references"
-    },
-    {
-      "path": "ai-resources/categories/local-inference.md",
-      "domain": "ai-resources",
-      "bytes": 1930,
-      "summary": "Local inference and model runners"
-    },
-    {
-      "path": "ai-resources/categories/mcp-servers.md",
-      "domain": "ai-resources",
-      "bytes": 4057,
-      "summary": "MCP servers, SDKs, and directories"
-    },
-    {
-      "path": "ai-resources/categories/ml-libraries.md",
-      "domain": "ai-resources",
-      "bytes": 1993,
-      "summary": "ML / DL libraries and training toolchains"
-    },
-    {
-      "path": "ai-resources/categories/models-and-providers.md",
-      "domain": "ai-resources",
-      "bytes": 2607,
-      "summary": "Models, hubs, and API providers"
-    },
-    {
-      "path": "ai-resources/categories/prompt-and-context.md",
-      "domain": "ai-resources",
-      "bytes": 2108,
-      "summary": "Prompt engineering and context engineering"
-    },
-    {
-      "path": "ai-resources/categories/rag-and-data.md",
-      "domain": "ai-resources",
-      "bytes": 2572,
-      "summary": "RAG, embeddings, vector databases, and search"
-    },
-    {
-      "path": "ai-resources/categories/toolchains.md",
-      "domain": "ai-resources",
-      "bytes": 4158,
-      "summary": "Toolchains by language and platform"
-    },
-    {
-      "path": "ai-resources/llms.txt",
-      "domain": "ai-resources",
-      "bytes": 1501,
-      "summary": ""
-    },
-    {
-      "path": "ai-resources/manifest.json",
-      "domain": "ai-resources",
-      "bytes": 3784,
-      "summary": ""
-    },
-    {
-      "path": "ai-resources/playbooks/selecting-a-stack.md",
-      "domain": "ai-resources",
-      "bytes": 1342,
-      "summary": "Selecting a stack for a new AI project"
-    },
-    {
-      "path": "ai-resources/playbooks/start-here-for-ai.md",
-      "domain": "ai-resources",
-      "bytes": 1663,
-      "summary": "Start here: how an AI should use this vault"
-    },
-    {
-      "path": "ai-resources/playbooks/verifying-a-resource.md",
-      "domain": "ai-resources",
-      "bytes": 1271,
-      "summary": "Verifying a resource before recommending it"
-    },
-    {
-      "path": "ai-resources/resources.csv",
-      "domain": "ai-resources",
-      "bytes": 33684,
-      "summary": ""
-    },
-    {
-      "path": "ai-resources/resources.json",
-      "domain": "ai-resources",
-      "bytes": 52855,
-      "summary": ""
-    },
-    {
-      "path": "ai-resources/scripts/search.py",
-      "domain": "ai-resources",
-      "bytes": 889,
-      "summary": ""
-    },
-    {
-      "path": "ai-resources/scripts/validate.py",
-      "domain": "ai-resources",
-      "bytes": 1293,
-      "summary": ""
-    },
-    {
-      "path": "ai-resources/tools/catalog.py",
-      "domain": "ai-resources",
-      "bytes": 15450,
-      "summary": ""
-    },
-    {
-      "path": "ai-resources/tools/catalog2.py",
-      "domain": "ai-resources",
-      "bytes": 14261,
-      "summary": ""
-    },
-    {
-      "path": "ai-resources/tools/generate.py",
-      "domain": "ai-resources",
-      "bytes": 2552,
-      "summary": ""
     },
     {
       "path": "godot/toolbox/.gitignore",
@@ -9666,6 +9492,211 @@
       "domain": "godot",
       "bytes": 1554,
       "summary": "3D-to-2D pipeline tools — section index for the three copied tools"
+    },
+    {
+      "path": "ai-resources/.gitignore",
+      "bytes": 13,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/AGENTS.md",
+      "bytes": 2247,
+      "summary": "Instructions for an AI consuming this vault"
+    },
+    {
+      "path": "ai-resources/CONTRIBUTING.md",
+      "bytes": 1361,
+      "summary": "Contributing"
+    },
+    {
+      "path": "ai-resources/LICENSE",
+      "bytes": 1069,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/README.md",
+      "bytes": 6534,
+      "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
+    },
+    {
+      "path": "ai-resources/ai-bundle.md",
+      "bytes": 98254,
+      "summary": "AI Resources & Project Auto-Setup — Single-File AI Bundle"
+    },
+    {
+      "path": "ai-resources/categories/agent-frameworks.md",
+      "bytes": 2934,
+      "summary": "Agent frameworks and orchestration"
+    },
+    {
+      "path": "ai-resources/categories/agent-skills.md",
+      "bytes": 6094,
+      "summary": "Agent skills, SKILL.md packs, and marketplaces"
+    },
+    {
+      "path": "ai-resources/categories/ai-dev-utilities.md",
+      "bytes": 3736,
+      "summary": "MCP managers, gateways, context packers, and AI dev CLIs"
+    },
+    {
+      "path": "ai-resources/categories/awesome-and-discovery.md",
+      "bytes": 1836,
+      "summary": "Awesome lists and discovery indexes"
+    },
+    {
+      "path": "ai-resources/categories/coding-agents.md",
+      "bytes": 1832,
+      "summary": "AI coding tools and software-engineering agents"
+    },
+    {
+      "path": "ai-resources/categories/eval-and-observability.md",
+      "bytes": 2475,
+      "summary": "Evaluation, observability, and guardrails"
+    },
+    {
+      "path": "ai-resources/categories/learning.md",
+      "bytes": 1954,
+      "summary": "Learning roadmaps and deep references"
+    },
+    {
+      "path": "ai-resources/categories/local-inference.md",
+      "bytes": 1930,
+      "summary": "Local inference and model runners"
+    },
+    {
+      "path": "ai-resources/categories/mcp-servers.md",
+      "bytes": 21696,
+      "summary": "MCP servers, SDKs, and directories"
+    },
+    {
+      "path": "ai-resources/categories/ml-libraries.md",
+      "bytes": 1993,
+      "summary": "ML / DL libraries and training toolchains"
+    },
+    {
+      "path": "ai-resources/categories/models-and-providers.md",
+      "bytes": 2607,
+      "summary": "Models, hubs, and API providers"
+    },
+    {
+      "path": "ai-resources/categories/plugins-and-extensions.md",
+      "bytes": 7097,
+      "summary": "AI coding plugins, marketplaces, and IDE extensions"
+    },
+    {
+      "path": "ai-resources/categories/prompt-and-context.md",
+      "bytes": 2108,
+      "summary": "Prompt engineering and context engineering"
+    },
+    {
+      "path": "ai-resources/categories/rag-and-data.md",
+      "bytes": 2572,
+      "summary": "RAG, embeddings, vector databases, and search"
+    },
+    {
+      "path": "ai-resources/categories/rules-and-instructions.md",
+      "bytes": 3278,
+      "summary": "AI rules, AGENTS.md, CLAUDE.md, and spec-driven workflows"
+    },
+    {
+      "path": "ai-resources/categories/toolchains.md",
+      "bytes": 4158,
+      "summary": "Toolchains by language and platform"
+    },
+    {
+      "path": "ai-resources/installables.json",
+      "bytes": 78817,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/llms.txt",
+      "bytes": 2905,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/playbooks/auto-setup-for-project.md",
+      "bytes": 4459,
+      "summary": "Auto-Setup Playbook: Equipping an AI for Any Project"
+    },
+    {
+      "path": "ai-resources/playbooks/selecting-a-stack.md",
+      "bytes": 1342,
+      "summary": "Selecting a stack for a new AI project"
+    },
+    {
+      "path": "ai-resources/playbooks/start-here-for-ai.md",
+      "bytes": 2383,
+      "summary": "Start here: how an AI should use this vault"
+    },
+    {
+      "path": "ai-resources/playbooks/verifying-a-resource.md",
+      "bytes": 1271,
+      "summary": "Verifying a resource before recommending it"
+    },
+    {
+      "path": "ai-resources/profiles.json",
+      "bytes": 14122,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/resources.csv",
+      "bytes": 78669,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/resources.json",
+      "bytes": 117159,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/scripts/Install-AiProjectStack.ps1",
+      "bytes": 10848,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/scripts/search.py",
+      "bytes": 889,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/scripts/setup_project.py",
+      "bytes": 10364,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/scripts/validate.py",
+      "bytes": 4217,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/tools/catalog.py",
+      "bytes": 15450,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/tools/catalog2.py",
+      "bytes": 14261,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/tools/catalog_installables.py",
+      "bytes": 40443,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/tools/generate.py",
+      "bytes": 10122,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/tools/generate_installables.py",
+      "bytes": 66332,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/manifest.json",
+      "bytes": 5433,
+      "summary": "AI resources domain manifest"
     }
   ]
 }

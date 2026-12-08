@@ -20,7 +20,7 @@
 | Kotlin Android apps and games | `kotlin/` | `kotlin/manifest.json` | `kotlin/ai-bundle.md` |
 | ForAI resource library | `forai/` | `forai/AI_INDEX.md` | `forai/llms-full.txt` |
 | WinDevKit shared development resources | `windevkit/` | `windevkit/docs/CATALOG.md` | `windevkit/README.md` |
-| AI development resource index | `ai-resources/` | `ai-resources/manifest.json` | `ai-resources/resources.json` |
+| AI resources & project auto-setup hub | `ai-resources/` | `ai-resources/manifest.json` | `ai-resources/ai-bundle.md` |
 | Godot for Android games and apps | `godot/` | `godot/manifest.json` | `godot/ai-bundle.md` |
 | Windows desktop development system | `knowledge/` | `knowledge/manifest.json` | `knowledge/ai-bundle.md` |
 | Flutter development pack | `flutter/` | `flutter/manifest.json` | `flutter/ai-bundle.md` |
