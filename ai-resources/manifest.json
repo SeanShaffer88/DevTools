@@ -9,7 +9,8 @@
     "AGENTS.md",
     "README.md",
     "llms.txt",
-    "playbooks/auto-setup-for-project.md"
+    "playbooks/auto-setup-for-project.md",
+    "ai-bundle.md"
   ],
   "files": [
     {
@@ -24,7 +25,7 @@
     },
     {
       "path": "CONTRIBUTING.md",
-      "bytes": 880,
+      "bytes": 1361,
       "summary": "Contributing"
     },
     {
@@ -36,6 +37,11 @@
       "path": "README.md",
       "bytes": 6534,
       "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
+    },
+    {
+      "path": "ai-bundle.md",
+      "bytes": 98254,
+      "summary": "AI Resources & Project Auto-Setup — Single-File AI Bundle"
     },
     {
       "path": "categories/agent-frameworks.md",
@@ -124,7 +130,7 @@
     },
     {
       "path": "llms.txt",
-      "bytes": 2783,
+      "bytes": 2905,
       "summary": ""
     },
     {
@@ -139,7 +145,7 @@
     },
     {
       "path": "playbooks/start-here-for-ai.md",
-      "bytes": 1663,
+      "bytes": 2383,
       "summary": "Start here: how an AI should use this vault"
     },
     {
@@ -199,7 +205,7 @@
     },
     {
       "path": "tools/generate.py",
-      "bytes": 5977,
+      "bytes": 10122,
       "summary": ""
     },
     {

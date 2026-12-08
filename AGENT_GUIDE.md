@@ -8,6 +8,7 @@ This repository already has established domain folders and manifest references. 
 
 | Task | Start here |
 | --- | --- |
+| Auto-equipping an AI with MCP servers, Agent Skills, plugins, IDE extensions, and rules | [`ai-resources/AGENTS.md`](ai-resources/AGENTS.md), [`ai-resources/playbooks/auto-setup-for-project.md`](ai-resources/playbooks/auto-setup-for-project.md), [`ai-resources/scripts/setup_project.py`](ai-resources/scripts/setup_project.py), [`ai-resources/scripts/Install-AiProjectStack.ps1`](ai-resources/scripts/Install-AiProjectStack.ps1), or single-file [`ai-resources/ai-bundle.md`](ai-resources/ai-bundle.md) |
 | Windows host, packaging, PE/DLL, SDK, runtime, diagnostics | [`README.md`](README.md), [`toolkit.json`](toolkit.json), PowerShell entry points in the repository root |
 | Godot project and game-art checks | [`ai_tools/README.md`](ai_tools/README.md), then [`godot/AGENTS.md`](godot/AGENTS.md) and [`godot/README.md`](godot/README.md) |
 | WoW addons and Lua | [`wow-addons/AGENTS.md`](wow-addons/AGENTS.md), [`wow-addons/README.md`](wow-addons/README.md), plus the TOC/XML/Lua checks and plan-first packager below |

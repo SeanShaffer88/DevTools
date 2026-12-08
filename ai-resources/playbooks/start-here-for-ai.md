@@ -11,7 +11,13 @@ You were pointed at this repo to gain working knowledge for a task. Do this, in 
 
 Fast routes by common task:
 
-- "Give my AI tools/data access" → `categories/mcp-servers.md`, starting with the spec and the official servers repo.
+- "Auto-equip my AI with MCPs, skills, plugins, and rules for this project" → `playbooks/auto-setup-for-project.md`, `scripts/setup_project.py`, `scripts/Install-AiProjectStack.ps1`, `profiles.json`, `installables.json`.
+- "Ingest everything in one file" → `ai-bundle.md`.
+- "Give my AI tools/data access" → `categories/mcp-servers.md` (114 MCP servers, SDKs, and directories).
+- "Add reusable SKILL.md agent workflows" → `categories/agent-skills.md` (28 skill packs & marketplaces).
+- "Add Claude Code plugins, LSPs, or IDE extensions" → `categories/plugins-and-extensions.md` (32 plugins & extensions).
+- "Set up AGENTS.md, CLAUDE.md, or spec-driven dev" → `categories/rules-and-instructions.md` (14 rule/spec tools).
+- "Debug or proxy MCP servers / pack repo context" → `categories/ai-dev-utilities.md` (18 CLI utilities).
 - "Build an agent/RAG app" → `categories/agent-frameworks.md` + `categories/rag-and-data.md`.
 - "Run models on my own machine" → `categories/local-inference.md` + the model cards in `categories/models-and-providers.md`.
 - "Which toolchain for this language?" → `categories/toolchains.md` — official docs and registries first.
