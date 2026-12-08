@@ -1,0 +1,2883 @@
+{
+  "schemaVersion": 1,
+  "platformTarget": "Windows 11 x64 (no ARM64)",
+  "description": "Actionable catalog of installable MCP servers, Agent Skills, Claude Code plugins, VS Code extensions, AI rules, and utilities.",
+  "count": 107,
+  "items": [
+    {
+      "id": "mcp-context7",
+      "name": "Context7 MCP (Upstash)",
+      "kind": "mcp-server",
+      "url": "https://github.com/upstash/context7",
+      "description": "Live, version-specific documentation and code examples for thousands of libraries.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "docs",
+        "libraries"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add context7 -- npx -y @upstash/context7-mcp",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@upstash/context7-mcp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-github",
+      "name": "GitHub MCP Server (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/github/github-mcp-server",
+      "description": "Official GitHub MCP server for repos, issues, PRs, code search, and GitHub Actions.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "git",
+        "github",
+        "ci",
+        "pr"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [
+        "GITHUB_PERSONAL_ACCESS_TOKEN"
+      ],
+      "install": {
+        "claude_code": "claude mcp add --transport http github https://api.githubcopilot.com/mcp/",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://api.githubcopilot.com/mcp/"
+        }
+      },
+      "notes": "Supports OAuth or Bearer token; Docker stdio alternative also available."
+    },
+    {
+      "id": "mcp-filesystem",
+      "name": "Filesystem MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "description": "Scoped local filesystem read/write/search operations restricted to allowed directories.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "files",
+        "local"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add filesystem -- npx -y @modelcontextprotocol/server-filesystem .",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-filesystem",
+            "."
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-git",
+      "name": "Git MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+      "description": "Local Git repository status, diff, log, branch, and commit inspection.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "git",
+        "local"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add git -- uvx mcp-server-git --repository .",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-git",
+            "--repository",
+            "."
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-fetch",
+      "name": "Fetch MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+      "description": "Fetches web pages and converts HTML into clean Markdown for agent reading.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "web",
+        "docs",
+        "research"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add fetch -- uvx mcp-server-fetch",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-fetch"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-memory",
+      "name": "Memory MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+      "description": "Persistent local knowledge-graph memory across sessions.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "memory",
+        "context"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add memory -- npx -y @modelcontextprotocol/server-memory",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-memory"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-sequential-thinking",
+      "name": "Sequential Thinking MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+      "description": "Structured multi-step reasoning, hypothesis revision, and architectural planning.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "planning",
+        "reasoning"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add sequential-thinking -- npx -y @modelcontextprotocol/server-sequential-thinking",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@modelcontextprotocol/server-sequential-thinking"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-serena",
+      "name": "Serena Semantic Code MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/oraios/serena",
+      "description": "LSP-powered symbol search, references, and semantic code editing across TS, Python, Rust, C#, Go, C++, Java.",
+      "stacks": [
+        "all",
+        "web",
+        "python",
+        "rust",
+        "cpp",
+        "dotnet"
+      ],
+      "needs": [
+        "code-intelligence",
+        "refactoring",
+        "lsp"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add serena -- uvx --from git+https://github.com/oraios/serena serena start-mcp-server --context ide-assistant --project .",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "--from",
+            "git+https://github.com/oraios/serena",
+            "serena",
+            "start-mcp-server",
+            "--context",
+            "ide-assistant",
+            "--project",
+            "."
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-repomix",
+      "name": "Repomix MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/yamadashy/repomix",
+      "description": "Packs local or remote repositories into AI-friendly structured digests with token metrics.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "code-intelligence",
+        "context"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add repomix -- npx -y repomix --mcp",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "repomix",
+            "--mcp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-deepwiki",
+      "name": "DeepWiki MCP (Devin)",
+      "kind": "mcp-server",
+      "url": "https://docs.devin.ai/work-with-devin/deepwiki-mcp",
+      "description": "Zero-auth remote MCP for querying architecture docs of any public GitHub repository.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "docs",
+        "research",
+        "github"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http deepwiki https://mcp.deepwiki.com/mcp",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://mcp.deepwiki.com/mcp"
+        }
+      }
+    },
+    {
+      "id": "mcp-tree-sitter",
+      "name": "Tree-sitter AST MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/wrale/mcp-server-tree-sitter",
+      "description": "AST-level syntax tree inspection and symbol queries across dozens of languages.",
+      "stacks": [
+        "all",
+        "rust",
+        "cpp",
+        "python",
+        "web"
+      ],
+      "needs": [
+        "code-intelligence",
+        "ast"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add tree-sitter -- uvx mcp-server-tree-sitter",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-tree-sitter"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-exa",
+      "name": "Exa Search MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/exa-labs/exa-mcp-server",
+      "description": "Neural web search and code search for current docs, papers, and API examples.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "search",
+        "research"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "EXA_API_KEY"
+      ],
+      "install": {
+        "claude_code": "claude mcp add exa -- npx -y exa-mcp-server",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "exa-mcp-server"
+          ],
+          "env": {
+            "EXA_API_KEY": "${EXA_API_KEY}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-tavily",
+      "name": "Tavily Search MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/tavily-ai/tavily-mcp",
+      "description": "Agent-tuned web search, extraction, and site crawling.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "search",
+        "research"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "TAVILY_API_KEY"
+      ],
+      "install": {
+        "claude_code": "claude mcp add tavily -- npx -y tavily-mcp@latest",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "tavily-mcp@latest"
+          ],
+          "env": {
+            "TAVILY_API_KEY": "${TAVILY_API_KEY}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-brave-search",
+      "name": "Brave Search MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/brave/brave-search-mcp-server",
+      "description": "Official Brave Search MCP server for web, local, and news search.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "search",
+        "research"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "BRAVE_API_KEY"
+      ],
+      "install": {
+        "claude_code": "claude mcp add brave-search -- npx -y @brave/brave-search-mcp-server",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@brave/brave-search-mcp-server"
+          ],
+          "env": {
+            "BRAVE_API_KEY": "${BRAVE_API_KEY}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-firecrawl",
+      "name": "Firecrawl MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "description": "Structured web scraping, crawling, and Markdown/JSON extraction.",
+      "stacks": [
+        "web",
+        "python",
+        "browser"
+      ],
+      "needs": [
+        "scraping",
+        "search",
+        "browser"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "FIRECRAWL_API_KEY"
+      ],
+      "install": {
+        "claude_code": "claude mcp add firecrawl -- npx -y firecrawl-mcp",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "firecrawl-mcp"
+          ],
+          "env": {
+            "FIRECRAWL_API_KEY": "${FIRECRAWL_API_KEY}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-duckduckgo",
+      "name": "DuckDuckGo Search MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/nickclyde/duckduckgo-mcp-server",
+      "description": "Zero-API-key web search and page fetching.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "search",
+        "research"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add duckduckgo -- uvx duckduckgo-mcp-server",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "duckduckgo-mcp-server"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-microsoft-learn",
+      "name": "Microsoft Learn MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/MicrosoftDocs/mcp",
+      "description": "Official Microsoft Learn remote MCP for Windows 11, WinUI 3, .NET, PowerShell, and Azure docs.",
+      "stacks": [
+        "windows",
+        "dotnet",
+        "winui",
+        "azure"
+      ],
+      "needs": [
+        "docs",
+        "windows",
+        "dotnet"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http microsoft-learn https://learn.microsoft.com/api/mcp",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://learn.microsoft.com/api/mcp"
+        }
+      }
+    },
+    {
+      "id": "mcp-markitdown",
+      "name": "MarkItDown MCP (Microsoft)",
+      "kind": "mcp-server",
+      "url": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
+      "description": "Converts PDFs, Word, Excel, PowerPoint, and URIs into Markdown.",
+      "stacks": [
+        "all",
+        "python",
+        "windows"
+      ],
+      "needs": [
+        "docs",
+        "parsing"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add markitdown -- uvx markitdown-mcp",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "markitdown-mcp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-playwright",
+      "name": "Playwright MCP (Microsoft Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "description": "Accessibility-tree browser automation, E2E verification, screenshots, and web debugging.",
+      "stacks": [
+        "web",
+        "browser",
+        "typescript",
+        "react"
+      ],
+      "needs": [
+        "browser-testing",
+        "e2e",
+        "ui",
+        "scraping"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add playwright -- npx -y @playwright/mcp@latest",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@playwright/mcp@latest"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-chrome-devtools",
+      "name": "Chrome DevTools MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Live Chrome DevTools inspection: console logs, network requests, performance traces, DOM.",
+      "stacks": [
+        "web",
+        "browser",
+        "typescript",
+        "react"
+      ],
+      "needs": [
+        "browser-testing",
+        "debugging",
+        "performance"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@latest",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "chrome-devtools-mcp@latest"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-shadcn",
+      "name": "shadcn/ui MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://ui.shadcn.com/docs/mcp",
+      "description": "Browse, inspect, and install shadcn/ui components and registry blocks.",
+      "stacks": [
+        "web",
+        "typescript",
+        "react"
+      ],
+      "needs": [
+        "ui",
+        "design",
+        "components"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add shadcn -- npx -y shadcn@latest mcp",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "shadcn@latest",
+            "mcp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-figma-remote",
+      "name": "Figma Official MCP Server",
+      "kind": "mcp-server",
+      "url": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server",
+      "description": "Official Figma remote MCP for design tokens, frames, variables, and code-connect context.",
+      "stacks": [
+        "web",
+        "design",
+        "ui",
+        "flutter"
+      ],
+      "needs": [
+        "design",
+        "ui"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http figma https://mcp.figma.com/mcp",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://mcp.figma.com/mcp"
+        }
+      }
+    },
+    {
+      "id": "mcp-figma-framelink",
+      "name": "Framelink Figma Context MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/GLips/Figma-Context-MCP",
+      "description": "Open-source Figma layout extractor turning Figma URLs into clean frontend context.",
+      "stacks": [
+        "web",
+        "design",
+        "ui"
+      ],
+      "needs": [
+        "design",
+        "ui"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "FIGMA_API_KEY"
+      ],
+      "install": {
+        "claude_code": "claude mcp add figma-framelink -- npx -y figma-developer-mcp --stdio",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "figma-developer-mcp",
+            "--stdio"
+          ],
+          "env": {
+            "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-storybook",
+      "name": "Storybook MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/storybookjs/mcp",
+      "description": "Exposes local Storybook component stories, props, and docs to coding agents.",
+      "stacks": [
+        "web",
+        "typescript",
+        "react"
+      ],
+      "needs": [
+        "ui",
+        "components",
+        "docs"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add storybook -- npx -y @storybook/mcp@latest",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@storybook/mcp@latest"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-browserbase",
+      "name": "Browserbase / Stagehand MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/browserbase/mcp-server-browserbase",
+      "description": "Managed cloud browser automation for resilient scraping and web workflows.",
+      "stacks": [
+        "browser",
+        "web"
+      ],
+      "needs": [
+        "browser-testing",
+        "scraping"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "BROWSERBASE_API_KEY",
+        "BROWSERBASE_PROJECT_ID"
+      ],
+      "install": {
+        "claude_code": "claude mcp add browserbase -- npx -y @browserbasehq/mcp-server-browserbase",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@browserbasehq/mcp-server-browserbase"
+          ],
+          "env": {
+            "BROWSERBASE_API_KEY": "${BROWSERBASE_API_KEY}",
+            "BROWSERBASE_PROJECT_ID": "${BROWSERBASE_PROJECT_ID}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-blender",
+      "name": "Blender MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/ahujasid/blender-mcp",
+      "description": "Two-way Blender bridge for 3D scene creation, materials, geometry, and asset export.",
+      "stacks": [
+        "godot",
+        "gamedev",
+        "3d"
+      ],
+      "needs": [
+        "3d",
+        "assets",
+        "gamedev"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add blender -- uvx blender-mcp",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "blender-mcp"
+          ]
+        }
+      },
+      "notes": "Requires the companion Blender addon enabled inside Blender on Windows 11 x64."
+    },
+    {
+      "id": "mcp-godot",
+      "name": "Godot MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/Coding-Solo/godot-mcp",
+      "description": "Launch Godot editor/projects, inspect scenes and node trees, capture debug output.",
+      "stacks": [
+        "godot",
+        "gamedev"
+      ],
+      "needs": [
+        "gamedev",
+        "debugging",
+        "scenes"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "GODOT_PATH"
+      ],
+      "install": {
+        "claude_code": "claude mcp add godot -- npx -y godot-mcp",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "godot-mcp"
+          ],
+          "env": {
+            "GODOT_PATH": "${GODOT_PATH}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-mobile",
+      "name": "Mobile MCP (Android ADB / iOS)",
+      "kind": "mcp-server",
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "description": "Automates Android emulators/devices via ADB: UI hierarchy, taps, typing, screenshots.",
+      "stacks": [
+        "android",
+        "kotlin",
+        "flutter"
+      ],
+      "needs": [
+        "mobile-testing",
+        "adb",
+        "ui"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add mobile-mcp -- npx -y @mobilenext/mobile-mcp@latest",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@mobilenext/mobile-mcp@latest"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-postgres",
+      "name": "PostgreSQL MCP Pro (Crystal DBA)",
+      "kind": "mcp-server",
+      "url": "https://github.com/crystaldba/postgres-mcp",
+      "description": "PostgreSQL schema inspection, safe restricted/unrestricted SQL, EXPLAIN plans, index advisor.",
+      "stacks": [
+        "database",
+        "web",
+        "python",
+        "dotnet"
+      ],
+      "needs": [
+        "database",
+        "postgres",
+        "sql"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [
+        "DATABASE_URI"
+      ],
+      "install": {
+        "claude_code": "claude mcp add postgres -- uvx postgres-mcp --access-mode=restricted",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "postgres-mcp",
+            "--access-mode=restricted"
+          ],
+          "env": {
+            "DATABASE_URI": "${DATABASE_URI}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-sqlite",
+      "name": "SQLite MCP Server",
+      "kind": "mcp-server",
+      "url": "https://github.com/jparkerweb/mcp-sqlite",
+      "description": "Inspect schemas and run SQL queries against local SQLite databases.",
+      "stacks": [
+        "database",
+        "python",
+        "windows",
+        "dotnet",
+        "android"
+      ],
+      "needs": [
+        "database",
+        "sqlite",
+        "local"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add sqlite -- npx -y mcp-sqlite ./app.db",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-sqlite",
+            "./app.db"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-supabase",
+      "name": "Supabase MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/supabase-community/supabase-mcp",
+      "description": "Official Supabase MCP for SQL, migrations, logs, branches, and Edge Functions.",
+      "stacks": [
+        "database",
+        "web",
+        "typescript"
+      ],
+      "needs": [
+        "database",
+        "postgres",
+        "backend"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "SUPABASE_ACCESS_TOKEN"
+      ],
+      "install": {
+        "claude_code": "claude mcp add supabase -- npx -y @supabase/mcp-server-supabase@latest",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@supabase/mcp-server-supabase@latest"
+          ],
+          "env": {
+            "SUPABASE_ACCESS_TOKEN": "${SUPABASE_ACCESS_TOKEN}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-neon",
+      "name": "Neon Serverless Postgres MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/neondatabase/mcp-server-neon",
+      "description": "Manage Neon Postgres projects, branches, SQL queries, and migrations.",
+      "stacks": [
+        "database",
+        "web",
+        "typescript"
+      ],
+      "needs": [
+        "database",
+        "postgres"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http neon https://mcp.neon.tech/mcp",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://mcp.neon.tech/mcp"
+        }
+      }
+    },
+    {
+      "id": "mcp-prisma",
+      "name": "Prisma MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://www.prisma.io/docs/orm/more/ai-tools/mcp-server",
+      "description": "Official Prisma CLI MCP server for migrations, schema introspection, and Prisma Postgres.",
+      "stacks": [
+        "database",
+        "web",
+        "typescript"
+      ],
+      "needs": [
+        "database",
+        "orm"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add prisma -- npx -y prisma mcp",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "prisma",
+            "mcp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-mongodb",
+      "name": "MongoDB MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "description": "Official MongoDB MCP server for collections, indexes, aggregations, and Atlas.",
+      "stacks": [
+        "database",
+        "web",
+        "python"
+      ],
+      "needs": [
+        "database",
+        "nosql"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "MDB_MCP_CONNECTION_STRING"
+      ],
+      "install": {
+        "claude_code": "claude mcp add mongodb -- npx -y mongodb-mcp-server",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mongodb-mcp-server"
+          ],
+          "env": {
+            "MDB_MCP_CONNECTION_STRING": "${MDB_MCP_CONNECTION_STRING}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-redis",
+      "name": "Redis MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/redis/mcp-redis",
+      "description": "Official Redis MCP server for keys, hashes, streams, JSON, and vector indexes.",
+      "stacks": [
+        "database",
+        "web",
+        "python",
+        "devops"
+      ],
+      "needs": [
+        "database",
+        "cache"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [
+        "REDIS_HOST",
+        "REDIS_PORT"
+      ],
+      "install": {
+        "claude_code": "claude mcp add redis -- uvx --from redis-mcp-server@latest redis-mcp-server",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "--from",
+            "redis-mcp-server@latest",
+            "redis-mcp-server"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-duckdb",
+      "name": "DuckDB / MotherDuck MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/motherduckdb/mcp-server-motherduck",
+      "description": "Query local DuckDB, Parquet, CSV, and JSON files with analytical SQL.",
+      "stacks": [
+        "database",
+        "python"
+      ],
+      "needs": [
+        "database",
+        "analytics",
+        "local"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add duckdb -- uvx mcp-server-motherduck --db-path :memory:",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-motherduck",
+            "--db-path",
+            ":memory:"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-qdrant",
+      "name": "Qdrant Vector MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/qdrant/mcp-server-qdrant",
+      "description": "Semantic vector memory and retrieval backed by Qdrant.",
+      "stacks": [
+        "database",
+        "python"
+      ],
+      "needs": [
+        "vector",
+        "rag",
+        "memory"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [
+        "QDRANT_URL",
+        "COLLECTION_NAME"
+      ],
+      "install": {
+        "claude_code": "claude mcp add qdrant -- uvx mcp-server-qdrant",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "mcp-server-qdrant"
+          ],
+          "env": {
+            "QDRANT_URL": "${QDRANT_URL}",
+            "COLLECTION_NAME": "${COLLECTION_NAME}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-dbhub",
+      "name": "DBHub Universal Database MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/bytebase/dbhub",
+      "description": "Single MCP gateway supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite.",
+      "stacks": [
+        "database",
+        "dotnet",
+        "windows"
+      ],
+      "needs": [
+        "database",
+        "sql"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "DSN"
+      ],
+      "install": {
+        "claude_code": "claude mcp add dbhub -- npx -y @bytebase/dbhub --transport stdio --dsn ${DSN}",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@bytebase/dbhub",
+            "--transport",
+            "stdio"
+          ],
+          "env": {
+            "DSN": "${DSN}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-azure",
+      "name": "Azure MCP Server (Microsoft Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/Azure/azure-mcp",
+      "description": "Official Microsoft Azure MCP for Storage, Key Vault, AKS, Monitor, Cosmos DB, and CLI.",
+      "stacks": [
+        "devops",
+        "dotnet",
+        "windows",
+        "azure"
+      ],
+      "needs": [
+        "cloud",
+        "azure",
+        "devops"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add azure -- npx -y @azure/mcp@latest server start",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@azure/mcp@latest",
+            "server",
+            "start"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-aws-docs",
+      "name": "AWS Documentation MCP (awslabs)",
+      "kind": "mcp-server",
+      "url": "https://github.com/awslabs/mcp",
+      "description": "Official AWS Labs MCP server for live AWS documentation and service guidance.",
+      "stacks": [
+        "devops",
+        "cloud"
+      ],
+      "needs": [
+        "cloud",
+        "aws",
+        "docs"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add aws-docs -- uvx awslabs.aws-documentation-mcp-server@latest",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "awslabs.aws-documentation-mcp-server@latest"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-cloudflare-docs",
+      "name": "Cloudflare Docs MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "description": "Official Cloudflare remote MCP for Workers, R2, D1, KV, Pages, and Agents SDK docs.",
+      "stacks": [
+        "devops",
+        "web",
+        "typescript"
+      ],
+      "needs": [
+        "cloud",
+        "cloudflare",
+        "docs"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http cloudflare-docs https://docs.mcp.cloudflare.com/mcp",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://docs.mcp.cloudflare.com/mcp"
+        }
+      }
+    },
+    {
+      "id": "mcp-kubernetes",
+      "name": "Kubernetes MCP Server",
+      "kind": "mcp-server",
+      "url": "https://github.com/containers/kubernetes-mcp-server",
+      "description": "Native Kubernetes/OpenShift MCP server for pods, logs, events, and manifests.",
+      "stacks": [
+        "devops",
+        "cloud"
+      ],
+      "needs": [
+        "kubernetes",
+        "containers",
+        "devops"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add kubernetes -- npx -y kubernetes-mcp-server@latest",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "kubernetes-mcp-server@latest"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-terraform",
+      "name": "Terraform MCP (HashiCorp Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/hashicorp/terraform-mcp-server",
+      "description": "Official HashiCorp MCP for Terraform Registry providers, modules, and policies.",
+      "stacks": [
+        "devops",
+        "cloud"
+      ],
+      "needs": [
+        "iac",
+        "terraform",
+        "devops"
+      ],
+      "windows_x64": "requires-docker-or-wsl",
+      "runtime": "docker",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add terraform -- docker run -i --rm hashicorp/terraform-mcp-server",
+        "mcp_json": {
+          "command": "docker",
+          "args": [
+            "run",
+            "-i",
+            "--rm",
+            "hashicorp/terraform-mcp-server"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-docker-gateway",
+      "name": "Docker MCP Gateway",
+      "kind": "mcp-server",
+      "url": "https://github.com/docker/mcp-gateway",
+      "description": "Runs containerized MCP servers through Docker Desktop's single secure gateway on Windows 11 x64.",
+      "stacks": [
+        "devops",
+        "all"
+      ],
+      "needs": [
+        "containers",
+        "mcp-manager",
+        "security"
+      ],
+      "windows_x64": "supported",
+      "runtime": "docker",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add docker-mcp-gateway -- docker mcp gateway run",
+        "mcp_json": {
+          "command": "docker",
+          "args": [
+            "mcp",
+            "gateway",
+            "run"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-vercel",
+      "name": "Vercel MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://vercel.com/docs/mcp/vercel-mcp",
+      "description": "Official Vercel remote MCP for deployments, build logs, domains, and docs.",
+      "stacks": [
+        "web",
+        "typescript",
+        "devops"
+      ],
+      "needs": [
+        "deployment",
+        "cloud"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http vercel https://mcp.vercel.com",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://mcp.vercel.com"
+        }
+      }
+    },
+    {
+      "id": "mcp-sentry",
+      "name": "Sentry MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/getsentry/sentry-mcp",
+      "description": "Official Sentry MCP for stack traces, production errors, releases, and root-cause analysis.",
+      "stacks": [
+        "web",
+        "python",
+        "dotnet",
+        "devops",
+        "android"
+      ],
+      "needs": [
+        "monitoring",
+        "debugging",
+        "errors"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http sentry https://mcp.sentry.dev/mcp",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://mcp.sentry.dev/mcp"
+        }
+      }
+    },
+    {
+      "id": "mcp-grafana",
+      "name": "Grafana MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/grafana/mcp-grafana",
+      "description": "Official Grafana MCP for dashboards, PromQL/LogQL queries, alerts, and incidents.",
+      "stacks": [
+        "devops"
+      ],
+      "needs": [
+        "monitoring",
+        "observability"
+      ],
+      "windows_x64": "requires-docker-or-wsl",
+      "runtime": "docker",
+      "transport": "stdio",
+      "env_vars": [
+        "GRAFANA_URL",
+        "GRAFANA_API_KEY"
+      ],
+      "install": {
+        "claude_code": "claude mcp add grafana -- docker run --rm -i -e GRAFANA_URL -e GRAFANA_API_KEY mcp/grafana -t stdio",
+        "mcp_json": {
+          "command": "docker",
+          "args": [
+            "run",
+            "--rm",
+            "-i",
+            "-e",
+            "GRAFANA_URL",
+            "-e",
+            "GRAFANA_API_KEY",
+            "mcp/grafana",
+            "-t",
+            "stdio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-linear",
+      "name": "Linear MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://linear.app/docs/mcp",
+      "description": "Official Linear remote MCP for issues, cycles, projects, and team triage.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "issues",
+        "planning"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http linear https://mcp.linear.app/mcp",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://mcp.linear.app/mcp"
+        }
+      }
+    },
+    {
+      "id": "mcp-notion",
+      "name": "Notion Official MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/makenotion/notion-mcp-server",
+      "description": "Official Notion remote MCP for searching, reading, and updating docs and databases.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "docs",
+        "notes",
+        "planning"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http notion https://mcp.notion.com/mcp",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://mcp.notion.com/mcp"
+        }
+      }
+    },
+    {
+      "id": "mcp-atlassian",
+      "name": "Atlassian Remote MCP (Jira & Confluence)",
+      "kind": "mcp-server",
+      "url": "https://github.com/atlassian/atlassian-mcp-server",
+      "description": "Official Atlassian remote MCP covering Jira tickets/boards and Confluence wikis.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "issues",
+        "docs"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http atlassian https://mcp.atlassian.com/v1/sse",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://mcp.atlassian.com/v1/sse"
+        }
+      }
+    },
+    {
+      "id": "mcp-stripe",
+      "name": "Stripe Official MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/stripe/ai",
+      "description": "Official Stripe MCP server for products, prices, customers, invoices, and API docs.",
+      "stacks": [
+        "web",
+        "python",
+        "dotnet"
+      ],
+      "needs": [
+        "payments",
+        "apis"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http stripe https://mcp.stripe.com",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://mcp.stripe.com"
+        }
+      }
+    },
+    {
+      "id": "mcp-posthog",
+      "name": "PostHog MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/PostHog/mcp",
+      "description": "Official PostHog MCP for product analytics, feature flags, and session insights.",
+      "stacks": [
+        "web",
+        "android",
+        "flutter"
+      ],
+      "needs": [
+        "analytics",
+        "monitoring"
+      ],
+      "windows_x64": "remote",
+      "runtime": "remote-http",
+      "transport": "streamable-http",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add --transport http posthog https://mcp.posthog.com/mcp",
+        "mcp_json": {
+          "type": "http",
+          "url": "https://mcp.posthog.com/mcp"
+        }
+      }
+    },
+    {
+      "id": "mcp-apify",
+      "name": "Apify Actors MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/apify/apify-mcp-server",
+      "description": "Official Apify MCP exposing thousands of web scraping and automation Actors.",
+      "stacks": [
+        "browser",
+        "python",
+        "web"
+      ],
+      "needs": [
+        "scraping",
+        "automation"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "APIFY_TOKEN"
+      ],
+      "install": {
+        "claude_code": "claude mcp add apify -- npx -y @apify/actors-mcp-server",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@apify/actors-mcp-server"
+          ],
+          "env": {
+            "APIFY_TOKEN": "${APIFY_TOKEN}"
+          }
+        }
+      }
+    },
+    {
+      "id": "mcp-desktop-commander",
+      "name": "Desktop Commander MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+      "description": "Local terminal, background processes, and surgical file diff editing on Windows 11 x64.",
+      "stacks": [
+        "windows",
+        "all"
+      ],
+      "needs": [
+        "windows",
+        "local",
+        "terminal"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add desktop-commander -- npx -y @wonderwhy-er/desktop-commander",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@wonderwhy-er/desktop-commander"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-win-cli",
+      "name": "Windows CLI MCP Server",
+      "kind": "mcp-server",
+      "url": "https://github.com/SimonB97/win-cli-mcp-server",
+      "description": "Windows-native controlled PowerShell / CMD / Git Bash execution with allowlists.",
+      "stacks": [
+        "windows",
+        "dotnet",
+        "winui"
+      ],
+      "needs": [
+        "windows",
+        "powershell",
+        "local"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add win-cli -- npx -y @simonb97/server-win-cli",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@simonb97/server-win-cli"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-windows-ui",
+      "name": "Windows MCP (UI Automation)",
+      "kind": "mcp-server",
+      "url": "https://github.com/CursorTouch/Windows-MCP",
+      "description": "Windows 11 UI Automation MCP server for window inspection, clicks, and desktop testing.",
+      "stacks": [
+        "windows",
+        "winui",
+        "dotnet"
+      ],
+      "needs": [
+        "windows",
+        "ui-testing",
+        "desktop"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add windows-mcp -- uvx windows-mcp",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "windows-mcp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-semgrep",
+      "name": "Semgrep SAST MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/semgrep/mcp",
+      "description": "Official Semgrep static security scanner MCP for catching vulnerabilities before commit.",
+      "stacks": [
+        "security",
+        "web",
+        "python",
+        "dotnet",
+        "rust"
+      ],
+      "needs": [
+        "security",
+        "sast",
+        "audit"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add semgrep -- uvx semgrep-mcp",
+        "mcp_json": {
+          "command": "uvx",
+          "args": [
+            "semgrep-mcp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-snyk",
+      "name": "Snyk Security MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://docs.snyk.io/integrations/developer-guardrails-for-agentic-workflows/quickstart-guides-for-mcp",
+      "description": "Official Snyk CLI MCP for code, open-source dependency, container, and IaC vulnerability scans.",
+      "stacks": [
+        "security",
+        "devops",
+        "web",
+        "python",
+        "dotnet"
+      ],
+      "needs": [
+        "security",
+        "dependencies",
+        "audit"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude mcp add snyk -- npx -y snyk@latest mcp -t stdio",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "snyk@latest",
+            "mcp",
+            "-t",
+            "stdio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mcp-ghidra",
+      "name": "Ghidra MCP (LaurieWired)",
+      "kind": "mcp-server",
+      "url": "https://github.com/LaurieWired/GhidraMCP",
+      "description": "Ghidra plugin + Python MCP bridge for AI-assisted binary reverse engineering and decompilation.",
+      "stacks": [
+        "security",
+        "cpp",
+        "rust",
+        "windows"
+      ],
+      "needs": [
+        "reverse-engineering",
+        "security",
+        "binary"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "shell": "git clone https://github.com/LaurieWired/GhidraMCP.git"
+      },
+      "notes": "Install the Ghidra extension zip in Ghidra on Windows 11 x64, then point MCP client to bridge_mcp_ghidra.py."
+    },
+    {
+      "id": "mcp-e2b",
+      "name": "E2B Sandbox MCP (Official)",
+      "kind": "mcp-server",
+      "url": "https://github.com/e2b-dev/mcp-server",
+      "description": "Executes untrusted Python/JS code inside isolated cloud microVM sandboxes.",
+      "stacks": [
+        "python",
+        "web",
+        "security"
+      ],
+      "needs": [
+        "sandbox",
+        "execution"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "transport": "stdio",
+      "env_vars": [
+        "E2B_API_KEY"
+      ],
+      "install": {
+        "claude_code": "claude mcp add e2b -- npx -y @e2b/mcp-server",
+        "mcp_json": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@e2b/mcp-server"
+          ],
+          "env": {
+            "E2B_API_KEY": "${E2B_API_KEY}"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill-superpowers",
+      "name": "Superpowers Engineering Skills (obra)",
+      "kind": "skill",
+      "url": "https://github.com/obra/superpowers",
+      "description": "TDD, systematic debugging, planning, git worktrees, subagent-driven dev, and code review skills.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "tdd",
+        "debugging",
+        "planning",
+        "code-review"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add obra/superpowers",
+        "claude_code": "claude plugin marketplace add obra/superpowers-marketplace && claude plugin install superpowers@superpowers-marketplace"
+      }
+    },
+    {
+      "id": "skill-anthropic-official",
+      "name": "Anthropic Official Skills Pack",
+      "kind": "skill",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Official skills for docx, pdf, pptx, xlsx, frontend-design, mcp-builder, webapp-testing, and skill-creator.",
+      "stacks": [
+        "all",
+        "web"
+      ],
+      "needs": [
+        "docs",
+        "frontend",
+        "mcp-authoring",
+        "testing"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add anthropics/skills",
+        "claude_code": "claude plugin marketplace add anthropics/skills"
+      }
+    },
+    {
+      "id": "skill-openai-codex",
+      "name": "OpenAI Official Codex Skills",
+      "kind": "skill",
+      "url": "https://github.com/openai/skills",
+      "description": "OpenAI's official curated Agent Skills catalog for Codex CLI and compatible agents.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "workflows",
+        "codex"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add openai/skills"
+      }
+    },
+    {
+      "id": "skill-vercel-react",
+      "name": "Vercel Agent Skills (React / Next.js / Web Design)",
+      "kind": "skill",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "description": "React & Next.js performance best practices, web design guidelines, and Vercel deployment skills.",
+      "stacks": [
+        "web",
+        "typescript",
+        "react"
+      ],
+      "needs": [
+        "frontend",
+        "performance",
+        "ui"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add vercel-labs/agent-skills"
+      }
+    },
+    {
+      "id": "skill-supabase",
+      "name": "Supabase Agent Skills (Postgres & RLS)",
+      "kind": "skill",
+      "url": "https://github.com/supabase/agent-skills",
+      "description": "Official Postgres query optimization, schema design, migrations, and Row-Level Security skills.",
+      "stacks": [
+        "database",
+        "web",
+        "typescript"
+      ],
+      "needs": [
+        "database",
+        "postgres",
+        "security"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add supabase/agent-skills"
+      }
+    },
+    {
+      "id": "skill-cloudflare",
+      "name": "Cloudflare Agent Skills",
+      "kind": "skill",
+      "url": "https://github.com/cloudflare/skills",
+      "description": "Official Cloudflare Workers, Durable Objects, D1, R2, and Agents SDK skills.",
+      "stacks": [
+        "devops",
+        "web",
+        "typescript"
+      ],
+      "needs": [
+        "cloud",
+        "cloudflare"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add cloudflare/skills"
+      }
+    },
+    {
+      "id": "skill-expo",
+      "name": "Expo & React Native Skills",
+      "kind": "skill",
+      "url": "https://github.com/expo/skills",
+      "description": "Official Expo Router, EAS Build/Submit, native module, and SDK upgrade skills.",
+      "stacks": [
+        "android",
+        "flutter",
+        "web"
+      ],
+      "needs": [
+        "mobile",
+        "expo"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add expo/skills"
+      }
+    },
+    {
+      "id": "skill-trailofbits-security",
+      "name": "Trail of Bits Security Audit Skills",
+      "kind": "skill",
+      "url": "https://github.com/trailofbits/skills",
+      "description": "Vulnerability hunting, threat modeling, static analysis, and security review skills.",
+      "stacks": [
+        "security",
+        "rust",
+        "cpp",
+        "web",
+        "python"
+      ],
+      "needs": [
+        "security",
+        "audit",
+        "code-review"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add trailofbits/skills"
+      }
+    },
+    {
+      "id": "skill-microsoft",
+      "name": "Microsoft Official Agent Skills (.NET / Azure)",
+      "kind": "skill",
+      "url": "https://github.com/microsoft/skills",
+      "description": "Official Microsoft skills for Azure SDKs, .NET, TypeScript, and Python cloud patterns.",
+      "stacks": [
+        "windows",
+        "dotnet",
+        "azure",
+        "python"
+      ],
+      "needs": [
+        "dotnet",
+        "azure",
+        "cloud"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add microsoft/skills"
+      }
+    },
+    {
+      "id": "skill-sentry",
+      "name": "Sentry Agent Skills",
+      "kind": "skill",
+      "url": "https://github.com/getsentry/skills",
+      "description": "Official Sentry SDK setup, error triage, code review, and PR workflow skills.",
+      "stacks": [
+        "web",
+        "python",
+        "dotnet",
+        "devops"
+      ],
+      "needs": [
+        "monitoring",
+        "debugging"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add getsentry/skills"
+      }
+    },
+    {
+      "id": "skill-huggingface",
+      "name": "Hugging Face ML & Eval Skills",
+      "kind": "skill",
+      "url": "https://github.com/huggingface/skills",
+      "description": "Official Hugging Face skills for datasets, Transformers fine-tuning, Hub, and evals.",
+      "stacks": [
+        "python"
+      ],
+      "needs": [
+        "ml",
+        "training",
+        "eval"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add huggingface/skills"
+      }
+    },
+    {
+      "id": "skill-better-auth",
+      "name": "Better Auth TypeScript Skills",
+      "kind": "skill",
+      "url": "https://github.com/better-auth/skills",
+      "description": "Official authentication, OAuth, session, and adapter implementation skills for TypeScript.",
+      "stacks": [
+        "web",
+        "typescript"
+      ],
+      "needs": [
+        "auth",
+        "security"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add better-auth/skills"
+      }
+    },
+    {
+      "id": "skill-ui-ux-pro-max",
+      "name": "UI/UX Pro Max Design Skill",
+      "kind": "skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "Curated color palettes, typography pairings, and UI/UX polish checklists.",
+      "stacks": [
+        "web",
+        "design",
+        "ui",
+        "winui",
+        "flutter"
+      ],
+      "needs": [
+        "design",
+        "ui"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "skills_cli": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    },
+    {
+      "id": "plugin-claude-typescript-lsp",
+      "name": "Claude Code TypeScript LSP Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Real-time TypeScript/JavaScript type diagnostics, go-to-definition, and references in Claude Code.",
+      "stacks": [
+        "web",
+        "typescript",
+        "react"
+      ],
+      "needs": [
+        "lsp",
+        "code-intelligence"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install typescript-lsp@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-claude-pyright-lsp",
+      "name": "Claude Code Pyright LSP Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Real-time Python type checking and symbol intelligence via Pyright inside Claude Code.",
+      "stacks": [
+        "python"
+      ],
+      "needs": [
+        "lsp",
+        "code-intelligence"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install pyright-lsp@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-claude-rust-analyzer-lsp",
+      "name": "Claude Code rust-analyzer LSP Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Real-time Rust compiler diagnostics, type info, and symbol navigation inside Claude Code.",
+      "stacks": [
+        "rust"
+      ],
+      "needs": [
+        "lsp",
+        "code-intelligence"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install rust-analyzer-lsp@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-claude-csharp-lsp",
+      "name": "Claude Code C# LSP Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "C# / .NET language server diagnostics and symbol navigation inside Claude Code.",
+      "stacks": [
+        "windows",
+        "dotnet",
+        "winui"
+      ],
+      "needs": [
+        "lsp",
+        "code-intelligence"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install csharp-lsp@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-claude-clangd-lsp",
+      "name": "Claude Code clangd C/C++ LSP Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "C and C++ compiler diagnostics, headers, and symbol navigation inside Claude Code.",
+      "stacks": [
+        "cpp",
+        "windows"
+      ],
+      "needs": [
+        "lsp",
+        "code-intelligence"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install clangd-lsp@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-claude-kotlin-lsp",
+      "name": "Claude Code Kotlin LSP Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Kotlin language server diagnostics and references inside Claude Code.",
+      "stacks": [
+        "android",
+        "kotlin"
+      ],
+      "needs": [
+        "lsp",
+        "code-intelligence"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install kotlin-lsp@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-claude-security-guidance",
+      "name": "Claude Code Security Guidance Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Pre-edit hook warning about injection, XSS, unsafe eval, and security pitfalls.",
+      "stacks": [
+        "all",
+        "security"
+      ],
+      "needs": [
+        "security",
+        "hooks"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install security-guidance@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-claude-pr-review-toolkit",
+      "name": "Claude Code PR Review Toolkit Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Specialized review agents for code quality, silent failures, test coverage, and type design.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "code-review",
+        "pr",
+        "testing"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install pr-review-toolkit@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-claude-commit-commands",
+      "name": "Claude Code Commit & PR Commands Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Slash commands for clean commits, push-and-PR workflows, and branch cleanup.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "git",
+        "pr"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install commit-commands@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-claude-feature-dev",
+      "name": "Claude Code Feature Dev Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Guided codebase exploration, architecture design, and feature implementation workflow.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "planning",
+        "architecture"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install feature-dev@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-claude-hookify",
+      "name": "Claude Code Hookify Plugin",
+      "kind": "plugin",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Creates custom Claude Code lifecycle hooks from plain-English rules to prevent repeated mistakes.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "hooks",
+        "guardrails"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin install hookify@claude-plugins-official"
+      }
+    },
+    {
+      "id": "plugin-wshobson-agents",
+      "name": "wshobson/agents Marketplace",
+      "kind": "plugin",
+      "url": "https://github.com/wshobson/agents",
+      "description": "Modular marketplace of 100+ domain subagents and orchestrators for Claude Code.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "subagents",
+        "orchestration"
+      ],
+      "windows_x64": "supported",
+      "runtime": "claude-code",
+      "env_vars": [],
+      "install": {
+        "claude_code": "claude plugin marketplace add wshobson/agents"
+      }
+    },
+    {
+      "id": "plugin-claude-code-templates",
+      "name": "Claude Code Templates CLI (davila7)",
+      "kind": "plugin",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "description": "One-command installer for curated Claude Code agents, hooks, commands, and MCP presets.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "templates",
+        "hooks",
+        "subagents"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "shell": "npx -y claude-code-templates@latest"
+      }
+    },
+    {
+      "id": "ext-vscode-csharp-devkit",
+      "name": "C# Dev Kit (VS Code)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit",
+      "description": "Official .NET/C# Roslyn LSP, Solution Explorer, and test runner on Windows 11 x64.",
+      "stacks": [
+        "windows",
+        "dotnet",
+        "winui"
+      ],
+      "needs": [
+        "lsp",
+        "dotnet",
+        "testing"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension ms-dotnettools.csdevkit"
+      }
+    },
+    {
+      "id": "ext-vscode-powershell",
+      "name": "PowerShell Extension (VS Code)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell",
+      "description": "Official PowerShell 7 editing, PSScriptAnalyzer, and debugging on Windows 11 x64.",
+      "stacks": [
+        "windows",
+        "dotnet"
+      ],
+      "needs": [
+        "powershell",
+        "windows"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension ms-vscode.PowerShell"
+      }
+    },
+    {
+      "id": "ext-vscode-rust-analyzer",
+      "name": "rust-analyzer (VS Code)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer",
+      "description": "Official Rust LSP providing inline types, diagnostics, and quick fixes.",
+      "stacks": [
+        "rust"
+      ],
+      "needs": [
+        "lsp",
+        "rust"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension rust-lang.rust-analyzer"
+      }
+    },
+    {
+      "id": "ext-vscode-ruff",
+      "name": "Ruff (VS Code)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff",
+      "description": "Fast Python linter and formatter extension.",
+      "stacks": [
+        "python"
+      ],
+      "needs": [
+        "lint",
+        "format"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension charliermarsh.ruff"
+      }
+    },
+    {
+      "id": "ext-vscode-flutter",
+      "name": "Flutter & Dart (VS Code)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter",
+      "description": "Official Flutter/Dart LSP, hot reload, widget inspector, and test runner.",
+      "stacks": [
+        "flutter",
+        "android"
+      ],
+      "needs": [
+        "lsp",
+        "mobile",
+        "flutter"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension Dart-Code.flutter"
+      }
+    },
+    {
+      "id": "ext-vscode-godot-tools",
+      "name": "Godot Tools (VS Code)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=geequlim.godot-tools",
+      "description": "GDScript LSP, scene tree viewer, and Godot 4 debugger integration.",
+      "stacks": [
+        "godot",
+        "gamedev"
+      ],
+      "needs": [
+        "lsp",
+        "gamedev"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension geequlim.godot-tools"
+      }
+    },
+    {
+      "id": "ext-vscode-lua-ls",
+      "name": "Lua Language Server (sumneko)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=sumneko.lua",
+      "description": "Lua LSP with World of Warcraft addon diagnostics and type annotations.",
+      "stacks": [
+        "wow-addon",
+        "lua"
+      ],
+      "needs": [
+        "lsp",
+        "lua",
+        "wow-addon"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension sumneko.lua"
+      }
+    },
+    {
+      "id": "ext-vscode-playwright",
+      "name": "Playwright Test (VS Code)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright",
+      "description": "Official Playwright test runner, locator picker, and trace viewer.",
+      "stacks": [
+        "web",
+        "browser",
+        "typescript"
+      ],
+      "needs": [
+        "browser-testing",
+        "e2e"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension ms-playwright.playwright"
+      }
+    },
+    {
+      "id": "ext-vscode-cline",
+      "name": "Cline AI Agent (VS Code)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev",
+      "description": "Autonomous VS Code coding agent with built-in MCP Marketplace.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "coding-agent",
+        "mcp"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension saoudrizwan.claude-dev"
+      }
+    },
+    {
+      "id": "ext-vscode-roo-code",
+      "name": "Roo Code AI Agent (VS Code)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline",
+      "description": "Multi-mode VS Code coding agent with custom modes and MCP support.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "coding-agent",
+        "mcp"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension RooVeterinaryInc.roo-cline"
+      }
+    },
+    {
+      "id": "ext-vscode-errorlens",
+      "name": "Error Lens (VS Code)",
+      "kind": "extension",
+      "url": "https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens",
+      "description": "Inline compiler and linter diagnostics right next to code.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "diagnostics",
+        "dx"
+      ],
+      "windows_x64": "supported",
+      "runtime": "vscode",
+      "env_vars": [],
+      "install": {
+        "vscode": "code --install-extension usernamehw.errorlens"
+      }
+    },
+    {
+      "id": "util-rulesync",
+      "name": "Rulesync (Cross-Agent Rules & MCP Sync)",
+      "kind": "rules",
+      "url": "https://github.com/dyoshikawa/rulesync",
+      "description": "Generates and syncs rules, skills, and MCP configs across Claude Code, Cursor, Copilot, Codex, Windsurf, Cline, and Gemini CLI.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "rules",
+        "config-sync"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "shell": "npx -y rulesync init"
+      }
+    },
+    {
+      "id": "util-ruler",
+      "name": "Ruler (Single-Source AI Rules)",
+      "kind": "rules",
+      "url": "https://github.com/intellectronica/ruler",
+      "description": "Propagates one `.ruler/` directory into AGENTS.md, CLAUDE.md, .cursor/rules, and copilot-instructions.md.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "rules",
+        "config-sync"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "shell": "npx -y @intellectronica/ruler apply"
+      }
+    },
+    {
+      "id": "util-spec-kit",
+      "name": "GitHub Spec Kit (Spec-Driven Dev)",
+      "kind": "rules",
+      "url": "https://github.com/github/spec-kit",
+      "description": "GitHub's official spec-driven workflow (`specify init`) for structured specs, plans, and tasks.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "planning",
+        "specs"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-uv",
+      "env_vars": [],
+      "install": {
+        "shell": "uvx --from git+https://github.com/github/spec-kit.git specify init ."
+      }
+    },
+    {
+      "id": "util-openspec",
+      "name": "OpenSpec",
+      "kind": "rules",
+      "url": "https://github.com/Fission-AI/OpenSpec",
+      "description": "Lightweight spec-driven change proposals and slash commands for coding agents.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "planning",
+        "specs"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "shell": "npx -y @fission-ai/openspec@latest init"
+      }
+    },
+    {
+      "id": "util-task-master",
+      "name": "Claude Task Master",
+      "kind": "rules",
+      "url": "https://github.com/eyaltoledano/claude-task-master",
+      "description": "PRD-to-task breakdown system with MCP integration for multi-step execution.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "planning",
+        "tasks"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "shell": "npx -y task-master-ai init",
+        "claude_code": "claude mcp add task-master -- npx -y --package=task-master-ai task-master-ai"
+      }
+    },
+    {
+      "id": "util-mcp-inspector",
+      "name": "MCP Inspector (Official Debugger)",
+      "kind": "cli-tool",
+      "url": "https://github.com/modelcontextprotocol/inspector",
+      "description": "Interactive web UI for testing and debugging any MCP server's tools, resources, and prompts.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "mcp-authoring",
+        "debugging"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "shell": "npx -y @modelcontextprotocol/inspector"
+      }
+    },
+    {
+      "id": "util-supergateway",
+      "name": "Supergateway (stdio <-> HTTP MCP Bridge)",
+      "kind": "cli-tool",
+      "url": "https://github.com/supercorp-ai/supergateway",
+      "description": "Bridges stdio MCP servers to SSE / Streamable HTTP and back.",
+      "stacks": [
+        "all",
+        "devops"
+      ],
+      "needs": [
+        "mcp-manager",
+        "networking"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "shell": "npx -y supergateway --help"
+      }
+    },
+    {
+      "id": "util-promptfoo",
+      "name": "promptfoo (LLM Eval & Red-Teaming)",
+      "kind": "cli-tool",
+      "url": "https://www.promptfoo.dev/docs/intro/",
+      "description": "CLI-first prompt/agent evaluation and security red-teaming in CI.",
+      "stacks": [
+        "python",
+        "web",
+        "security"
+      ],
+      "needs": [
+        "eval",
+        "security",
+        "testing"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "shell": "npx -y promptfoo@latest init"
+      }
+    },
+    {
+      "id": "util-repomix-cli",
+      "name": "Repomix CLI",
+      "kind": "cli-tool",
+      "url": "https://github.com/yamadashy/repomix",
+      "description": "Packs any repository into a single token-counted XML/Markdown file for long-context AI review.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "context",
+        "code-intelligence"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "shell": "npx -y repomix"
+      }
+    },
+    {
+      "id": "util-ccusage",
+      "name": "ccusage (Claude Code Usage & Cost Analyzer)",
+      "kind": "cli-tool",
+      "url": "https://github.com/ryoppippi/ccusage",
+      "description": "Reports daily and session Claude Code token usage and spend from local logs.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "observability",
+        "cost"
+      ],
+      "windows_x64": "supported",
+      "runtime": "node",
+      "env_vars": [],
+      "install": {
+        "shell": "npx -y ccusage@latest"
+      }
+    }
+  ]
+}

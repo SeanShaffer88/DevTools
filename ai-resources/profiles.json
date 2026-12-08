@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "platformTarget": "Windows 11 x64 (no ARM64)",
+  "description": "Stack-to-bundle profiles mapping project types to recommended MCP servers, skills, plugins, extensions, and rules.",
+  "count": 12,
+  "profiles": [
+    {
+      "id": "universal-core",
+      "title": "Universal Core (Every Project)",
+      "description": "Baseline MCP servers, engineering skills, review plugins, and cross-agent rule sync useful on almost any repository.",
+      "always_include": true,
+      "detect": {
+        "files": [
+          ".git"
+        ],
+        "extensions": [],
+        "keywords": []
+      },
+      "mcps": [
+        "mcp-context7",
+        "mcp-github",
+        "mcp-sequential-thinking",
+        "mcp-memory",
+        "mcp-deepwiki"
+      ],
+      "skills": [
+        "skill-superpowers",
+        "skill-anthropic-official"
+      ],
+      "plugins": [
+        "plugin-claude-security-guidance",
+        "plugin-claude-pr-review-toolkit",
+        "plugin-claude-commit-commands"
+      ],
+      "extensions": [
+        "ext-vscode-errorlens"
+      ],
+      "rules": [
+        "util-rulesync"
+      ],
+      "utilities": [
+        "util-mcp-inspector",
+        "util-repomix-cli"
+      ],
+      "windows_notes": "All commands run natively on Windows 11 x64 with Node.js (npx) and uv (uvx). No ARM64 builds needed."
+    },
+    {
+      "id": "windows-dotnet-winui",
+      "title": "Windows 11 x64 / .NET / WinUI 3 / WPF",
+      "description": "Windows desktop apps, C#/.NET solutions, PowerShell tooling, and WinUI 3 / Windows App SDK projects.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          "global.json",
+          "Directory.Build.props",
+          "Package.appxmanifest"
+        ],
+        "extensions": [
+          ".csproj",
+          ".sln",
+          ".slnx",
+          ".ps1",
+          ".psm1",
+          ".xaml"
+        ],
+        "keywords": [
+          "Microsoft.WindowsAppSDK",
+          "UseWPF",
+          "UseWindowsForms",
+          "WinUI"
+        ]
+      },
+      "mcps": [
+        "mcp-microsoft-learn",
+        "mcp-serena",
+        "mcp-desktop-commander",
+        "mcp-win-cli",
+        "mcp-windows-ui",
+        "mcp-sqlite"
+      ],
+      "skills": [
+        "skill-microsoft",
+        "skill-ui-ux-pro-max"
+      ],
+      "plugins": [
+        "plugin-claude-csharp-lsp"
+      ],
+      "extensions": [
+        "ext-vscode-csharp-devkit",
+        "ext-vscode-powershell"
+      ],
+      "rules": [
+        "util-spec-kit"
+      ],
+      "utilities": [],
+      "windows_notes": "Target x64 explicitly (`win-x64` / `x64`); omit ARM64 targets. Pair with DevTools root PowerShell helpers and `knowledge/`."
+    },
+    {
+      "id": "web-typescript-react",
+      "title": "Web / TypeScript / React / Next.js / Vite",
+      "description": "Modern frontend and full-stack TypeScript web apps with browser verification and UI component tooling.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          "package.json",
+          "tsconfig.json",
+          "next.config.js",
+          "next.config.mjs",
+          "next.config.ts",
+          "vite.config.ts",
+          "vite.config.js"
+        ],
+        "extensions": [
+          ".tsx",
+          ".jsx",
+          ".ts"
+        ],
+        "keywords": [
+          "react",
+          "next",
+          "vite",
+          "tailwindcss",
+          "svelte",
+          "vue"
+        ]
+      },
+      "mcps": [
+        "mcp-playwright",
+        "mcp-chrome-devtools",
+        "mcp-shadcn",
+        "mcp-figma-remote",
+        "mcp-serena",
+        "mcp-vercel"
+      ],
+      "skills": [
+        "skill-vercel-react",
+        "skill-ui-ux-pro-max",
+        "skill-better-auth"
+      ],
+      "plugins": [
+        "plugin-claude-typescript-lsp"
+      ],
+      "extensions": [
+        "ext-vscode-playwright"
+      ],
+      "rules": [
+        "util-openspec"
+      ],
+      "utilities": [],
+      "windows_notes": "Run `npx playwright install chromium` once on Windows 11 x64 for local browser verification."
+    },
+    {
+      "id": "python-backend-ai",
+      "title": "Python / FastAPI / Data / AI Engineering",
+      "description": "Python services, CLI utilities, data pipelines, RAG, and LLM evaluation workflows.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          "pyproject.toml",
+          "requirements.txt",
+          "setup.py",
+          "uv.lock",
+          "Pipfile"
+        ],
+        "extensions": [
+          ".py"
+        ],
+        "keywords": [
+          "fastapi",
+          "django",
+          "flask",
+          "pytest",
+          "pydantic",
+          "torch",
+          "transformers"
+        ]
+      },
+      "mcps": [
+        "mcp-serena",
+        "mcp-postgres",
+        "mcp-sqlite",
+        "mcp-duckdb",
+        "mcp-markitdown",
+        "mcp-fetch"
+      ],
+      "skills": [
+        "skill-huggingface",
+        "skill-sentry"
+      ],
+      "plugins": [
+        "plugin-claude-pyright-lsp"
+      ],
+      "extensions": [
+        "ext-vscode-ruff"
+      ],
+      "rules": [],
+      "utilities": [
+        "util-promptfoo"
+      ],
+      "windows_notes": "Prefer `uv` and `uvx` on Windows 11 x64 (`winget install astral-sh.uv`) for fast isolated Python MCP execution."
+    },
+    {
+      "id": "rust-cpp-native",
+      "title": "Rust / C / C++ Native Systems",
+      "description": "Systems programming, native Windows x64 libraries, DLLs, and performance-critical binaries.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          "Cargo.toml",
+          "CMakeLists.txt",
+          "vcpkg.json",
+          "meson.build",
+          "Makefile"
+        ],
+        "extensions": [
+          ".rs",
+          ".c",
+          ".cpp",
+          ".cc",
+          ".hpp",
+          ".h"
+        ],
+        "keywords": [
+          "windows-sys",
+          "cmake",
+          "vcpkg"
+        ]
+      },
+      "mcps": [
+        "mcp-serena",
+        "mcp-tree-sitter",
+        "mcp-desktop-commander",
+        "mcp-semgrep"
+      ],
+      "skills": [
+        "skill-trailofbits-security"
+      ],
+      "plugins": [
+        "plugin-claude-rust-analyzer-lsp",
+        "plugin-claude-clangd-lsp"
+      ],
+      "extensions": [
+        "ext-vscode-rust-analyzer"
+      ],
+      "rules": [],
+      "utilities": [],
+      "windows_notes": "Target `x86_64-pc-windows-msvc` / x64 MSVC toolchain on Windows 11 x64; skip ARM64 targets."
+    },
+    {
+      "id": "godot-gamedev",
+      "title": "Godot 4 & 2D/3D Game Development",
+      "description": "Godot Engine games and apps, GDScript, shaders, 3D-to-2D pipelines, and Blender asset workflows.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          "project.godot",
+          "export_presets.cfg"
+        ],
+        "extensions": [
+          ".gd",
+          ".tscn",
+          ".tres",
+          ".gdshader"
+        ],
+        "keywords": [
+          "godot"
+        ]
+      },
+      "mcps": [
+        "mcp-godot",
+        "mcp-blender",
+        "mcp-desktop-commander",
+        "mcp-filesystem"
+      ],
+      "skills": [
+        "skill-superpowers"
+      ],
+      "plugins": [],
+      "extensions": [
+        "ext-vscode-godot-tools"
+      ],
+      "rules": [],
+      "utilities": [],
+      "windows_notes": "Set `GODOT_PATH` to your Windows 11 x64 Godot executable. Pair with DevTools `godot/` and `ai_tools/`."
+    },
+    {
+      "id": "android-kotlin-flutter",
+      "title": "Android / Kotlin / Flutter / Expo Mobile",
+      "description": "Android apps and games in Kotlin/Compose, Flutter/Dart, or Expo with ADB device automation.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          "pubspec.yaml",
+          "build.gradle.kts",
+          "build.gradle",
+          "AndroidManifest.xml",
+          "app.json",
+          "eas.json"
+        ],
+        "extensions": [
+          ".kt",
+          ".kts",
+          ".dart"
+        ],
+        "keywords": [
+          "flutter",
+          "expo",
+          "androidx",
+          "com.android.application"
+        ]
+      },
+      "mcps": [
+        "mcp-mobile",
+        "mcp-sentry",
+        "mcp-figma-remote",
+        "mcp-sqlite"
+      ],
+      "skills": [
+        "skill-expo",
+        "skill-ui-ux-pro-max"
+      ],
+      "plugins": [
+        "plugin-claude-kotlin-lsp"
+      ],
+      "extensions": [
+        "ext-vscode-flutter"
+      ],
+      "rules": [],
+      "utilities": [],
+      "windows_notes": "Ensure Android SDK platform-tools (`adb.exe`) is on PATH on Windows 11 x64. Pair with DevTools `kotlin/` and `flutter/`."
+    },
+    {
+      "id": "wow-addons-lua",
+      "title": "World of Warcraft Addons (Lua 5.1.5)",
+      "description": "WoW addon development with LuaLS diagnostics and DevTools bundled Lua 5.1.5 / addon validators.",
+      "always_include": false,
+      "detect": {
+        "files": [],
+        "extensions": [
+          ".toc",
+          ".lua"
+        ],
+        "keywords": [
+          "## Interface:",
+          "AceAddon",
+          "SavedVariables"
+        ]
+      },
+      "mcps": [
+        "mcp-filesystem",
+        "mcp-git",
+        "mcp-memory"
+      ],
+      "skills": [
+        "skill-superpowers"
+      ],
+      "plugins": [],
+      "extensions": [
+        "ext-vscode-lua-ls"
+      ],
+      "rules": [],
+      "utilities": [],
+      "windows_notes": "Pair with DevTools `wow-addons/`, `Test-WowLua.ps1`, `Test-WowAddon.ps1`, and bundled `tools/lua-5.1.5/`."
+    },
+    {
+      "id": "database-backend",
+      "title": "Databases & Backend Data Layer",
+      "description": "PostgreSQL, SQLite, Supabase, Neon, Prisma, MongoDB, Redis, and analytical SQL workflows.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          "prisma/schema.prisma",
+          "supabase/config.toml",
+          "drizzle.config.ts",
+          "alembic.ini"
+        ],
+        "extensions": [
+          ".sql",
+          ".prisma"
+        ],
+        "keywords": [
+          "pg",
+          "psycopg",
+          "sqlalchemy",
+          "prisma",
+          "supabase",
+          "mongoose",
+          "redis",
+          "sqlite3"
+        ]
+      },
+      "mcps": [
+        "mcp-postgres",
+        "mcp-sqlite",
+        "mcp-supabase",
+        "mcp-neon",
+        "mcp-prisma",
+        "mcp-dbhub",
+        "mcp-redis"
+      ],
+      "skills": [
+        "skill-supabase"
+      ],
+      "plugins": [],
+      "extensions": [],
+      "rules": [],
+      "utilities": [],
+      "windows_notes": "Default to read-only / restricted MCP modes against production or shared databases; never commit connection strings."
+    },
+    {
+      "id": "devops-cloud",
+      "title": "DevOps, Containers, Cloud & Observability",
+      "description": "Docker, Kubernetes, Terraform, AWS, Azure, Cloudflare, CI/CD, and production error/metrics triage.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          "Dockerfile",
+          "docker-compose.yml",
+          "docker-compose.yaml",
+          "wrangler.toml",
+          "wrangler.jsonc",
+          "Chart.yaml",
+          "Pulumi.yaml"
+        ],
+        "extensions": [
+          ".tf",
+          ".tfvars"
+        ],
+        "keywords": [
+          "kubernetes",
+          "terraform",
+          "cloudflare",
+          "azure",
+          "aws-sdk"
+        ]
+      },
+      "mcps": [
+        "mcp-docker-gateway",
+        "mcp-kubernetes",
+        "mcp-terraform",
+        "mcp-azure",
+        "mcp-aws-docs",
+        "mcp-cloudflare-docs",
+        "mcp-sentry",
+        "mcp-grafana"
+      ],
+      "skills": [
+        "skill-cloudflare",
+        "skill-microsoft",
+        "skill-sentry"
+      ],
+      "plugins": [],
+      "extensions": [],
+      "rules": [],
+      "utilities": [
+        "util-supergateway"
+      ],
+      "windows_notes": "Docker Desktop x64 on Windows 11 supports `docker mcp gateway run` for isolated containerized MCPs."
+    },
+    {
+      "id": "security-reversing",
+      "title": "Security Auditing & Authorized Reverse Engineering",
+      "description": "SAST, dependency vulnerability checks, binary analysis, and security-focused code reviews.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          ".semgrep.yml",
+          "SECURITY.md",
+          "trivy.yaml"
+        ],
+        "extensions": [
+          ".yar",
+          ".yara"
+        ],
+        "keywords": [
+          "semgrep",
+          "snyk",
+          "ghidra",
+          "frida"
+        ]
+      },
+      "mcps": [
+        "mcp-semgrep",
+        "mcp-snyk",
+        "mcp-ghidra",
+        "mcp-e2b"
+      ],
+      "skills": [
+        "skill-trailofbits-security"
+      ],
+      "plugins": [
+        "plugin-claude-security-guidance"
+      ],
+      "extensions": [],
+      "rules": [],
+      "utilities": [
+        "util-promptfoo"
+      ],
+      "windows_notes": "Use security scanners and reversing tools only on code, binaries, and systems you own or are authorized to test."
+    },
+    {
+      "id": "browser-automation-scraping",
+      "title": "Browser Automation, E2E Testing & Web Research",
+      "description": "Playwright, Chrome DevTools, Firecrawl, Browserbase, Exa/Tavily, and Apify automation stacks.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          "playwright.config.ts",
+          "playwright.config.js",
+          "cypress.config.ts"
+        ],
+        "extensions": [],
+        "keywords": [
+          "playwright",
+          "puppeteer",
+          "selenium",
+          "scrapy",
+          "firecrawl",
+          "browser-use"
+        ]
+      },
+      "mcps": [
+        "mcp-playwright",
+        "mcp-chrome-devtools",
+        "mcp-firecrawl",
+        "mcp-browserbase",
+        "mcp-exa",
+        "mcp-tavily",
+        "mcp-duckduckgo",
+        "mcp-apify"
+      ],
+      "skills": [
+        "skill-anthropic-official"
+      ],
+      "plugins": [],
+      "extensions": [
+        "ext-vscode-playwright"
+      ],
+      "rules": [],
+      "utilities": [],
+      "windows_notes": "Playwright MCP and Chrome DevTools MCP run natively against Windows 11 x64 Chromium/Chrome."
+    }
+  ]
+}

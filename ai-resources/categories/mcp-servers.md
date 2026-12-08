@@ -2,7 +2,7 @@
 
 Model Context Protocol: the standard way to give an AI tools and data. Start at the spec, use official SDKs, and treat every server as code that runs with real permissions — verify source, scope, and maintainer before connecting one.
 
-**23 resources.**
+**116 resources.**
 
 - **[Model Context Protocol — modelcontextprotocol.io](https://modelcontextprotocol.io/)** — _Spec / official docs._ Protocol spec, concepts (tools/resources/prompts), transports, and security guidance. Read this first.
 - **[MCP specification (GitHub)](https://github.com/modelcontextprotocol/modelcontextprotocol)** — _Repo._ Spec source, schemas, and proposals.
@@ -27,5 +27,98 @@ Model Context Protocol: the standard way to give an AI tools and data. Start at 
 - **[Smithery](https://smithery.ai/)** — _Directory / registry._ Hosted MCP server discovery and connection service.
 - **[PulseMCP](https://www.pulsemcp.com/)** — _Directory._ MCP server directory and weekly newsletter tracking the ecosystem.
 - **[MCP clients list](https://modelcontextprotocol.io/clients)** — _Official docs._ Which clients support which MCP features — check before assuming a client supports resources/prompts/sampling.
+- **[Context7 MCP (Upstash)](https://github.com/upstash/context7)** — _Repo / server._ Fetches live, version-specific library documentation and code examples directly into agent context.
+- **[Serena (Oraios)](https://github.com/oraios/serena)** — _Repo / server._ Semantic code retrieval and LSP-backed symbol editing MCP server supporting TypeScript, Python, Rust, C#, Go, Java, C++, and more.
+- **[Repomix](https://github.com/yamadashy/repomix)** — _Repo / server._ Packs repositories into AI-friendly XML/Markdown/JSON with built-in MCP server mode for codebase analysis.
+- **[DeepWiki MCP (Devin)](https://docs.devin.ai/work-with-devin/deepwiki-mcp)** — _Remote MCP._ Remote MCP server providing structured architecture wikis and Q&A over public GitHub repositories.
+- **[Exa MCP Server](https://github.com/exa-labs/exa-mcp-server)** — _Repo / server._ Neural web search, code search, and company/research retrieval MCP server backed by Exa.
+- **[Tavily MCP Server](https://github.com/tavily-ai/tavily-mcp)** — _Repo / server._ Web search, extraction, and crawl MCP server tuned for AI agent research workflows.
+- **[Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server)** — _Repo / server._ Official Brave Search MCP server for web, local, news, and image search.
+- **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** — _Repo / server._ Official Firecrawl MCP server for scraping, crawling, and extracting structured Markdown/JSON from websites.
+- **[Perplexity MCP Server](https://github.com/perplexityai/modelcontextprotocol)** — _Repo / server._ Official Perplexity MCP server for grounded web search and deep research via Sonar models.
+- **[Jina AI MCP Tools](https://github.com/jina-ai/MCP)** — _Repo / server._ Remote/local MCP tools for reading web pages to clean Markdown, searching, and reranking.
+- **[DuckDuckGo MCP Server](https://github.com/nickclyde/duckduckgo-mcp-server)** — _Repo / server._ Zero-API-key web search and content fetching MCP server using DuckDuckGo.
+- **[MCP Tree-sitter Server](https://github.com/wrale/mcp-server-tree-sitter)** — _Repo / server._ AST-level code parsing, symbol queries, and structural inspection across dozens of languages via Tree-sitter.
+- **[Sourcegraph MCP](https://sourcegraph.com/docs/api/mcp)** — _Official docs / server._ Code search and cross-repository symbol navigation MCP interface for Sourcegraph instances.
+- **[Fetch MCP (Official)](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** — _Official server._ Reference MCP server converting web pages into clean Markdown for LLM consumption.
+- **[Git MCP (Official)](https://github.com/modelcontextprotocol/servers/tree/main/src/git)** — _Official server._ Reference MCP server for reading, searching, diffing, and inspecting local Git repositories.
+- **[Filesystem MCP (Official)](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** — _Official server._ Reference MCP server for scoped local file reading, writing, searching, and directory operations.
+- **[Memory MCP (Official)](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)** — _Official server._ Reference knowledge-graph persistent memory MCP server stored locally as JSONL.
+- **[Sequential Thinking MCP (Official)](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** — _Official server._ Reference MCP server for structured step-by-step reasoning, branching, and revision.
+- **[PostgreSQL MCP Pro (Crystal DBA)](https://github.com/crystaldba/postgres-mcp)** — _Repo / server._ PostgreSQL MCP server with read/write modes, EXPLAIN plans, index tuning, and database health checks.
+- **[SQLite MCP Server (mcp-alchemy / sqlite)](https://github.com/jparkerweb/mcp-sqlite)** — _Repo / server._ Local SQLite database inspection, schema discovery, and SQL query execution MCP server.
+- **[Supabase MCP Server](https://github.com/supabase-community/supabase-mcp)** — _Repo / server._ Official Supabase MCP server for Postgres queries, migrations, Edge Functions, logs, and project management.
+- **[Neon MCP Server](https://github.com/neondatabase/mcp-server-neon)** — _Repo / server._ Official Neon serverless Postgres MCP server for branches, SQL, migrations, and query tuning.
+- **[Prisma MCP Server](https://www.prisma.io/docs/orm/more/ai-tools/mcp-server)** — _Official docs / server._ Official Prisma CLI MCP server for Prisma Postgres, migrations, schema introspection, and Prisma Studio.
+- **[MongoDB MCP Server](https://github.com/mongodb-js/mongodb-mcp-server)** — _Repo / server._ Official MongoDB MCP server for Atlas clusters, collections, aggregations, and schema inspection.
+- **[Redis MCP Server](https://github.com/redis/mcp-redis)** — _Repo / server._ Official Redis MCP server for key-value operations, hashes, streams, JSON, and vector search.
+- **[MySQL MCP Server](https://github.com/benborla/mcp-server-mysql)** — _Repo / server._ Read-only by default MySQL MCP server with schema inspection and parameterized query execution.
+- **[ClickHouse MCP Server](https://github.com/ClickHouse/mcp-clickhouse)** — _Repo / server._ Official ClickHouse MCP server for analytical SQL queries and cluster introspection.
+- **[DuckDB MCP Server](https://github.com/motherduckdb/mcp-server-motherduck)** — _Repo / server._ Official MotherDuck / local DuckDB MCP server for querying Parquet, CSV, JSON, and DuckDB files.
+- **[Qdrant MCP Server](https://github.com/qdrant/mcp-server-qdrant)** — _Repo / server._ Official Qdrant MCP server providing semantic memory storage and vector retrieval.
+- **[Chroma MCP Server](https://github.com/chroma-core/chroma-mcp)** — _Repo / server._ Official Chroma MCP server for local/cloud collections, embeddings, and semantic search.
+- **[Elasticsearch MCP Server](https://github.com/elastic/mcp-server-elasticsearch)** — _Repo / server._ Official Elastic MCP server for indices, mappings, ES|QL, and search queries.
+- **[Snowflake MCP Server](https://github.com/Snowflake-Labs/mcp)** — _Repo / server._ Official Snowflake Labs MCP server for Cortex Analyst, Cortex Search, and SQL objects.
+- **[DBHub MCP Server](https://github.com/bytebase/dbhub)** — _Repo / server._ Universal database MCP gateway supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite.
+- **[Azure MCP Server (Microsoft)](https://github.com/Azure/azure-mcp)** — _Repo / server._ Official Microsoft Azure MCP server for Storage, Cosmos DB, AKS, Key Vault, Monitor, App Service, and Azure CLI.
+- **[Docker MCP Toolkit & Catalog](https://github.com/docker/mcp-gateway)** — _Repo / gateway._ Docker's official MCP gateway and containerized server catalog for running isolated MCP servers safely.
+- **[Kubernetes MCP Server (containers)](https://github.com/containers/kubernetes-mcp-server)** — _Repo / server._ Fast native Go Kubernetes/OpenShift MCP server for pods, logs, events, manifests, and Helm.
+- **[Terraform MCP Server (HashiCorp)](https://github.com/hashicorp/terraform-mcp-server)** — _Repo / server._ Official HashiCorp MCP server for Terraform Registry providers, modules, policies, and HCP Terraform.
+- **[Vercel MCP Server](https://vercel.com/docs/mcp/vercel-mcp)** — _Official docs / server._ Official Vercel remote MCP server for deployments, build logs, projects, domains, and docs.
+- **[Netlify MCP Server](https://github.com/netlify/netlify-mcp)** — _Repo / server._ Official Netlify MCP server for sites, deploys, env vars, and Netlify CLI workflows.
+- **[Render MCP Server](https://github.com/render-oss/render-mcp-server)** — _Repo / server._ Official Render MCP server for web services, Postgres instances, logs, and metrics.
+- **[Railway MCP Server](https://github.com/railwayapp/railway-mcp-server)** — _Repo / server._ Official Railway MCP server for services, deployments, variables, and logs.
+- **[DigitalOcean MCP Server](https://github.com/digitalocean/mcp)** — _Repo / server._ Official DigitalOcean MCP server for App Platform, Droplets, Databases, and Spaces.
+- **[Pulumi MCP Server](https://github.com/pulumi/mcp-server)** — _Repo / server._ Official Pulumi MCP server for infrastructure-as-code registry lookup, previews, and stack state.
+- **[Sentry MCP Server](https://github.com/getsentry/sentry-mcp)** — _Repo / server._ Official Sentry MCP server for inspecting stack traces, issues, releases, and Seer root-cause analysis.
+- **[Grafana MCP Server](https://github.com/grafana/mcp-grafana)** — _Repo / server._ Official Grafana MCP server for dashboards, Prometheus/Loki queries, alerts, and incidents.
+- **[Datadog MCP Server](https://docs.datadoghq.com/bits_ai/mcp_server/)** — _Official docs / server._ Official Datadog MCP server for logs, APM traces, metrics, monitors, and incident context.
+- **[PagerDuty MCP Server](https://github.com/PagerDuty/pagerduty-mcp-server)** — _Repo / server._ Official PagerDuty MCP server for incidents, services, on-call schedules, and escalation policies.
+- **[CircleCI MCP Server](https://github.com/CircleCI-Public/mcp-server-circleci)** — _Repo / server._ Official CircleCI MCP server for diagnosing failed CI pipelines, flaky tests, and build logs.
+- **[Buildkite MCP Server](https://github.com/buildkite/buildkite-mcp-server)** — _Repo / server._ Official Buildkite MCP server for pipelines, builds, job logs, and test analytics.
+- **[Figma Official MCP Server](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server)** — _Official docs / server._ Official Figma Dev Mode and remote MCP server exposing frames, tokens, variables, and layout specs.
+- **[Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP)** — _Repo / server._ Open-source Figma layout extractor MCP server for turning Figma links into clean frontend code context.
+- **[shadcn/ui MCP Server](https://ui.shadcn.com/docs/mcp)** — _Official docs / server._ Official shadcn/ui MCP server for browsing, searching, and installing components from registries.
+- **[21st.dev Magic MCP](https://github.com/21st-dev/magic-mcp)** — _Repo / server._ UI component generation and inspiration MCP server producing React/Tailwind components.
+- **[Storybook MCP](https://github.com/storybookjs/mcp)** — _Repo / server._ Official Storybook MCP server exposing component stories, props, and UI documentation to coding agents.
+- **[Browserbase / Stagehand MCP](https://github.com/browserbase/mcp-server-browserbase)** — _Repo / server._ Cloud browser automation MCP server powered by Browserbase and Stagehand.
+- **[Browser Use](https://github.com/browser-use/browser-use)** — _Repo / server._ AI browser automation framework with MCP mode for autonomous web navigation and testing.
+- **[Blender MCP](https://github.com/ahujasid/blender-mcp)** — _Repo / server._ Two-way Blender addon + MCP server for creating, inspecting, and modifying 3D scenes, materials, and Poly Haven assets.
+- **[Godot MCP (Coding-Solo)](https://github.com/Coding-Solo/godot-mcp)** — _Repo / server._ MCP server for launching Godot editor/projects, inspecting scenes/nodes, running debug sessions, and reading logs.
+- **[Unity MCP (CoplayDev)](https://github.com/CoplayDev/unity-mcp)** — _Repo / server._ Unity Editor bridge MCP server for manipulating scenes, GameObjects, assets, scripts, and Console logs.
+- **[Unreal Engine MCP (chongdashu)](https://github.com/chongdashu/unreal-mcp)** — _Repo / server._ Unreal Engine 5 plugin + MCP server for Blueprint, actor, level, and editor automation.
+- **[Android / Mobile MCP (mobile-next)](https://github.com/mobile-next/mobile-mcp)** — _Repo / server._ ADB and iOS simulator automation MCP server for inspecting UI trees, tapping, screenshots, and app testing.
+- **[GitLab MCP Server](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/)** — _Official docs / server._ Official GitLab MCP server for merge requests, issues, CI pipelines, and repository search.
+- **[Linear MCP Server](https://linear.app/docs/mcp)** — _Official docs / server._ Official Linear remote MCP server for issues, projects, cycles, comments, and team triage.
+- **[Atlassian Remote MCP Server](https://github.com/atlassian/atlassian-mcp-server)** — _Official server._ Official Atlassian MCP server covering Jira issues/boards and Confluence pages/search.
+- **[Notion Official MCP Server](https://github.com/makenotion/notion-mcp-server)** — _Repo / server._ Official Notion MCP server for searching, reading, and updating pages and databases.
+- **[Slack MCP Server](https://github.com/korotovsky/slack-mcp-server)** — _Repo / server._ Feature-rich Slack MCP server supporting channels, threads, search, and DMs with stdio/SSE.
+- **[Discord MCP Server](https://github.com/v-3/discordmcp)** — _Repo / server._ MCP server for reading channels, posting messages, and managing Discord servers via bot token.
+- **[Obsidian MCP Tools](https://github.com/jacksteamdev/obsidian-mcp-tools)** — _Repo / server._ Obsidian plugin + MCP server for searching, reading, and editing local Markdown knowledge vaults.
+- **[Microsoft Learn MCP Server](https://github.com/MicrosoftDocs/mcp)** — _Repo / server._ Official Microsoft Learn remote MCP server for up-to-date Windows, WinUI 3, .NET, and Azure documentation.
+- **[Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp)** — _Repo / server._ Comprehensive MCP server for Gmail, Google Drive, Docs, Sheets, Slides, Calendar, and Tasks.
+- **[Airtable MCP Server](https://github.com/domdomegg/airtable-mcp-server)** — _Repo / server._ MCP server for listing bases/tables and reading, searching, and updating Airtable records.
+- **[PostHog MCP Server](https://github.com/PostHog/mcp)** — _Repo / server._ Official PostHog MCP server for product analytics, feature flags, experiments, and error tracking.
+- **[HubSpot MCP Server](https://developers.hubspot.com/mcp)** — _Official docs / server._ Official HubSpot MCP server for CRM contacts, companies, deals, and tickets.
+- **[Clerk MCP](https://clerk.com/docs/guides/ai/mcp/overview)** — _Official docs / server._ Official Clerk MCP integration for authentication setup, user management, and SDK docs.
+- **[Auth0 MCP Server](https://github.com/auth0/auth0-mcp-server)** — _Repo / server._ Official Auth0 MCP server for applications, APIs, actions, logs, and tenant management.
+- **[Resend MCP Server](https://github.com/resend/mcp-send-email)** — _Repo / server._ Official Resend MCP server for sending transactional emails and managing domains/audiences.
+- **[Twilio MCP Server](https://github.com/twilio-labs/mcp)** — _Repo / server._ Official Twilio Labs MCP server wrapping Twilio SMS, Voice, Verify, and Lookup APIs.
+- **[PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit)** — _Repo / server._ Official PayPal MCP server and agent toolkit for invoices, orders, subscriptions, and disputes.
+- **[Shopify Dev MCP](https://github.com/Shopify/dev-mcp)** — _Repo / server._ Official Shopify developer MCP server for Admin GraphQL schemas, Liquid/Polaris docs, and validation.
+- **[Postman MCP Server](https://learning.postman.com/docs/postman-ai-developer-tools/mcp-requests/overview/)** — _Official docs / server._ Official Postman MCP server for workspaces, collections, environments, and API specifications.
+- **[Apify MCP Server](https://github.com/apify/apify-mcp-server)** — _Repo / server._ Official Apify MCP server exposing thousands of web scraping and automation Actors as tools.
+- **[n8n MCP Server](https://github.com/czlonkowski/n8n-mcp)** — _Repo / server._ MCP server giving agents deep knowledge of n8n nodes, workflow schemas, and automation validation.
+- **[OpenAPI MCP Server](https://github.com/snaggle-east/openapi-mcp)** — _Repo / server._ Turns any OpenAPI/Swagger specification into callable MCP tools automatically.
+- **[Desktop Commander MCP](https://github.com/wonderwhy-er/DesktopCommanderMCP)** — _Repo / server._ Local terminal, process management, surgical file diff editing, and search MCP server; works natively on Windows 11 x64.
+- **[Windows CLI MCP Server](https://github.com/SimonB97/win-cli-mcp-server)** — _Repo / server._ Windows-native MCP server for controlled PowerShell, CMD, and Git Bash command execution with allowlists.
+- **[Windows MCP (CursorTouch)](https://github.com/CursorTouch/Windows-MCP)** — _Repo / server._ Windows 11 desktop automation MCP server using UI Automation for window inspection, clicks, and typing.
+- **[Semgrep MCP Server](https://github.com/semgrep/mcp)** — _Repo / server._ Official Semgrep MCP server for static application security testing (SAST) and custom code-pattern scans.
+- **[Snyk MCP Server](https://docs.snyk.io/integrations/developer-guardrails-for-agentic-workflows/quickstart-guides-for-mcp)** — _Official docs / server._ Official Snyk CLI MCP server for vulnerability scanning across code, dependencies, containers, and IaC.
+- **[Ghidra MCP (LaurieWired)](https://github.com/LaurieWired/GhidraMCP)** — _Repo / server._ Ghidra plugin + MCP server for AI-assisted binary reverse engineering, decompilation, and symbol renaming.
+- **[Frida MCP](https://github.com/m0nkeyplay/frida-mcp)** — _Repo / server._ MCP server exposing Frida dynamic instrumentation for authorized process inspection and runtime analysis.
+- **[E2B MCP Server](https://github.com/e2b-dev/mcp-server)** — _Repo / server._ Official E2B MCP server for executing untrusted code inside isolated cloud microVM sandboxes.
+- **[MarkItDown MCP (Microsoft)](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp)** — _Official server._ Microsoft's MCP server converting PDFs, Office documents, images, and URIs into clean Markdown.
+- **[uv / PyPI Docs MCP (Context / Package)](https://github.com/p3n9/mcp-server-pypi)** — _Repo / server._ Inspect PyPI package metadata, releases, and dependency trees directly from an AI agent.
 
 _Part of [AI Knowledge Vault](../README.md). Verify every resource at its primary source before relying on it._
