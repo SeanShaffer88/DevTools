@@ -108,6 +108,7 @@ def main():
         "- [installables.json](installables.json): structured install commands, `.mcp.json` blocks, env var names, and stack tags",
         "- [profiles.json](profiles.json): 12 project-stack bundles mapping project files to MCPs, skills, plugins, extensions, and rules",
         "- [scripts/setup_project.py](scripts/setup_project.py): zero-dependency CLI to detect a project's stack and emit install commands or `.mcp.json`",
+        "- [scripts/Install-AiProjectStack.ps1](scripts/Install-AiProjectStack.ps1): Windows 11 x64 PowerShell 7 one-shot installer (dry-run by default; `-Apply -WriteMcpJson` to install)",
         "",
         "## Categories",
         "",

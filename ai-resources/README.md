@@ -27,6 +27,10 @@ python ai-resources/scripts/setup_project.py --project C:\Projects\MyApp --emit-
 python ai-resources/scripts/setup_project.py --stack windows-dotnet-winui --need database
 python ai-resources/scripts/setup_project.py --stack web-typescript-react --client claude-code
 python ai-resources/scripts/setup_project.py --list-profiles
+
+# One-shot Windows 11 x64 PowerShell 7 installer (dry-run by default; add -Apply -WriteMcpJson to install)
+pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyApp
+pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath C:\Projects\MyApp -Client claude-code -Apply -WriteMcpJson
 ```
 
 ## Browse by category

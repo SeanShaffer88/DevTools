@@ -1,7 +1,11 @@
 # Changelog
 
 All notable changes to this repo. The current version is in [`VERSION`](VERSION) and
-in `toolkit.json` (`version`); both read **0.5.0**.
+in `toolkit.json` (`version`); both read **0.5.1**.
+
+## [0.5.1] - 2026-12-07
+
+- Added `ai-resources/scripts/Install-AiProjectStack.ps1`: Windows 11 x64 PowerShell 7 one-shot installer that calls `setup_project.py`, previews matched MCP servers, Agent Skills, Claude Code plugins, and VS Code extensions in dry-run mode by default, and installs them + merges `.mcp.json` / `.cursor\mcp.json` / `.vscode\mcp.json` when invoked with `-Apply` / `-WriteMcpJson`.
 
 ## [0.5.0] - 2026-12-07
 

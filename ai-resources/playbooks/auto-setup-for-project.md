@@ -26,6 +26,22 @@ python ai-resources/scripts/setup_project.py --stack web-typescript-react --clie
 python ai-resources/scripts/setup_project.py --list-profiles
 ```
 
+### One-shot Windows 11 x64 installer (PowerShell 7)
+
+Preview the exact plan (dry-run by default):
+
+```powershell
+pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath "<path-to-target-project>"
+```
+
+Install matched MCP servers, Agent Skills, Claude Code plugins, VS Code extensions, and write `.mcp.json` in one shot:
+
+```powershell
+pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPath "<path-to-target-project>" -Client claude-code -Apply -WriteMcpJson
+```
+
+Use `-Client cursor` or `-Client vscode` to write `.cursor\mcp.json` or `.vscode\mcp.json` instead (existing entries are preserved unless `-OverwriteMcpJson` is passed).
+
 If you only have web/GitHub access (no local clone):
 1. Read `ai-resources/profiles.json` and match the target project's files (`package.json`, `*.csproj`, `Cargo.toml`, `pyproject.toml`, `project.godot`, `pubspec.yaml`, `*.toc`, `Dockerfile`, etc.) to 1–3 profiles plus `universal-core`.
 2. Look up the matched IDs in `ai-resources/installables.json` for exact commands, `.mcp.json` blocks, and required environment variable names.
