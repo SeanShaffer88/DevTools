@@ -125,7 +125,14 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | Godot addon: scene search | [godot/toolbox/addons/scene_search/README.md](godot/toolbox/addons/scene_search/README.md) |
 | Godot addon: time machine (session record/replay) | [godot/toolbox/addons/time_machine/README.md](godot/toolbox/addons/time_machine/README.md) |
 | Godot addon: visual regression | [godot/toolbox/addons/visual_regression/README.md](godot/toolbox/addons/visual_regression/README.md) |
-| AI resources: MCP servers and directories | [ai-resources/categories/mcp-servers.md](ai-resources/categories/mcp-servers.md) |
+| AI resources: auto-setup MCPs, skills, plugins, and rules for any project | [ai-resources/playbooks/auto-setup-for-project.md](ai-resources/playbooks/auto-setup-for-project.md) |
+| AI resources: actionable installables & stack profiles (JSON) | [ai-resources/installables.json](ai-resources/installables.json) |
+| AI resources: project stack auto-detector CLI | [ai-resources/scripts/setup_project.py](ai-resources/scripts/setup_project.py) |
+| AI resources: MCP servers and directories (116) | [ai-resources/categories/mcp-servers.md](ai-resources/categories/mcp-servers.md) |
+| AI resources: Agent Skills (SKILL.md packs & marketplaces) | [ai-resources/categories/agent-skills.md](ai-resources/categories/agent-skills.md) |
+| AI resources: AI coding plugins & IDE extensions | [ai-resources/categories/plugins-and-extensions.md](ai-resources/categories/plugins-and-extensions.md) |
+| AI resources: AI rules, AGENTS.md & spec-driven workflows | [ai-resources/categories/rules-and-instructions.md](ai-resources/categories/rules-and-instructions.md) |
+| AI resources: MCP managers, gateways & AI dev CLIs | [ai-resources/categories/ai-dev-utilities.md](ai-resources/categories/ai-dev-utilities.md) |
 | AI resources: agent frameworks | [ai-resources/categories/agent-frameworks.md](ai-resources/categories/agent-frameworks.md) |
 | AI resources: local inference runners | [ai-resources/categories/local-inference.md](ai-resources/categories/local-inference.md) |
 | AI resources: coding agents | [ai-resources/categories/coding-agents.md](ai-resources/categories/coding-agents.md) |

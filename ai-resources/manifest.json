@@ -3,12 +3,13 @@
   "domain": "ai-resources",
   "mergedFrom": "SeanShaffer88/ai-knowledge-vault",
   "location": "ai-resources/",
-  "generated": "2026-11-18",
-  "purpose": "AI development resource index: toolchains, MCP servers, agent frameworks, local inference, models/providers, RAG, eval, coding agents, ML libraries, learning references. Entries are pointers to primary sources, not copies.",
+  "generated": "2026-12-07",
+  "purpose": "AI development resource & auto-setup index: MCP servers, agent skills (SKILL.md), IDE/CLI plugins and extensions, AI rules/specs, stack auto-setup profiles, toolchains, agent frameworks, local inference, models/providers, RAG, eval, coding agents, and ML libraries.",
   "startHere": [
     "AGENTS.md",
     "README.md",
-    "llms.txt"
+    "llms.txt",
+    "playbooks/auto-setup-for-project.md"
   ],
   "files": [
     {
@@ -18,7 +19,7 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 2275,
+      "bytes": 2247,
       "summary": "Instructions for an AI consuming this vault"
     },
     {
@@ -33,13 +34,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 5425,
-      "summary": "AI Knowledge Vault"
+      "bytes": 6202,
+      "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
     },
     {
       "path": "categories/agent-frameworks.md",
       "bytes": 2934,
       "summary": "Agent frameworks and orchestration"
+    },
+    {
+      "path": "categories/agent-skills.md",
+      "bytes": 6094,
+      "summary": "Agent skills, SKILL.md packs, and marketplaces"
+    },
+    {
+      "path": "categories/ai-dev-utilities.md",
+      "bytes": 3736,
+      "summary": "MCP managers, gateways, context packers, and AI dev CLIs"
     },
     {
       "path": "categories/awesome-and-discovery.md",
@@ -68,7 +79,7 @@
     },
     {
       "path": "categories/mcp-servers.md",
-      "bytes": 4057,
+      "bytes": 22081,
       "summary": "MCP servers, SDKs, and directories"
     },
     {
@@ -82,6 +93,11 @@
       "summary": "Models, hubs, and API providers"
     },
     {
+      "path": "categories/plugins-and-extensions.md",
+      "bytes": 7097,
+      "summary": "AI coding plugins, marketplaces, and IDE extensions"
+    },
+    {
       "path": "categories/prompt-and-context.md",
       "bytes": 2108,
       "summary": "Prompt engineering and context engineering"
@@ -92,14 +108,29 @@
       "summary": "RAG, embeddings, vector databases, and search"
     },
     {
+      "path": "categories/rules-and-instructions.md",
+      "bytes": 3278,
+      "summary": "AI rules, AGENTS.md, CLAUDE.md, and spec-driven workflows"
+    },
+    {
       "path": "categories/toolchains.md",
       "bytes": 4158,
       "summary": "Toolchains by language and platform"
     },
     {
-      "path": "llms.txt",
-      "bytes": 1501,
+      "path": "installables.json",
+      "bytes": 78817,
       "summary": ""
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 2604,
+      "summary": ""
+    },
+    {
+      "path": "playbooks/auto-setup-for-project.md",
+      "bytes": 3769,
+      "summary": "Auto-Setup Playbook: Equipping an AI for Any Project"
     },
     {
       "path": "playbooks/selecting-a-stack.md",
@@ -117,13 +148,18 @@
       "summary": "Verifying a resource before recommending it"
     },
     {
+      "path": "profiles.json",
+      "bytes": 14122,
+      "summary": ""
+    },
+    {
       "path": "resources.csv",
-      "bytes": 33684,
+      "bytes": 79126,
       "summary": ""
     },
     {
       "path": "resources.json",
-      "bytes": 52855,
+      "bytes": 117826,
       "summary": ""
     },
     {
@@ -132,8 +168,13 @@
       "summary": ""
     },
     {
+      "path": "scripts/setup_project.py",
+      "bytes": 10364,
+      "summary": ""
+    },
+    {
       "path": "scripts/validate.py",
-      "bytes": 1293,
+      "bytes": 4217,
       "summary": ""
     },
     {
@@ -147,8 +188,18 @@
       "summary": ""
     },
     {
+      "path": "tools/catalog_installables.py",
+      "bytes": 40842,
+      "summary": ""
+    },
+    {
       "path": "tools/generate.py",
-      "bytes": 2552,
+      "bytes": 5787,
+      "summary": ""
+    },
+    {
+      "path": "tools/generate_installables.py",
+      "bytes": 66332,
       "summary": ""
     }
   ]

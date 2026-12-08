@@ -1,7 +1,16 @@
 # Changelog
 
 All notable changes to this repo. The current version is in [`VERSION`](VERSION) and
-in `toolkit.json` (`version`); both read **0.4.0**.
+in `toolkit.json` (`version`); both read **0.5.0**.
+
+## [0.5.0] - 2026-12-07
+
+- Massively expanded `ai-resources/` into an actionable AI Resource & Project Auto-Setup Hub for Windows 11 x64 (364 curated resources across 16 categories, up from 179 in 12):
+  - Expanded `categories/mcp-servers.md` from 23 to 116 MCP servers covering code intelligence (Context7, Serena, Repomix, DeepWiki, Tree-sitter), databases (PostgreSQL, SQLite, Supabase, Neon, Prisma, MongoDB, Redis, DuckDB, Qdrant, DBHub), cloud/DevOps (Azure, AWS, Cloudflare, Docker MCP Gateway, Kubernetes, Terraform, Vercel, Sentry, Grafana), browser/UI/design/game engines (Playwright, Chrome DevTools, shadcn/ui, Figma, Storybook, Godot, Blender, Unity, Unreal, Mobile ADB), collaboration, and Windows 11 x64 / security / reversing tools.
+  - Added four new categories: `categories/agent-skills.md` (28 Agent Skills / `SKILL.md` packs & marketplaces), `categories/plugins-and-extensions.md` (32 Claude Code plugins, LSP packs, hooks, and VS Code/Cursor/Neovim extensions), `categories/rules-and-instructions.md` (14 AI rules, `AGENTS.md`, Rulesync, Ruler, Spec Kit, OpenSpec, BMAD, Task Master), and `categories/ai-dev-utilities.md` (18 MCP managers, gateways, context packers, and AI CLIs).
+  - Added machine-readable `ai-resources/installables.json` (107 directly installable items with Windows 11 x64 commands, `.mcp.json` blocks, and env var names) and `ai-resources/profiles.json` (12 project-stack bundles).
+  - Added zero-dependency `ai-resources/scripts/setup_project.py` to detect any project's stack read-only and emit recommended MCPs, skills, plugins, extensions, rules, and ready-to-save `.mcp.json`.
+  - Added `ai-resources/playbooks/auto-setup-for-project.md`, extended `ai-resources/scripts/validate.py`, and added unit tests in `tests/test_ai_resources_setup.py`.
 
 ## [Unreleased]
 
