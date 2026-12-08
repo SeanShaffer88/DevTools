@@ -2,7 +2,7 @@
 
 Reusable SKILL.md instruction packages that teach coding agents domain workflows (TDD, security audits, frontend design, cloud deploys, framework idioms). Works across Claude Code, Codex CLI, Cursor, Windsurf, Cline, Roo Code, OpenCode, and Gemini CLI via the open Agent Skills spec.
 
-**28 resources.**
+**34 resources.**
 
 - **[Agent Skills Specification (agentskills.io)](https://agentskills.io/)** — _Open spec._ The open SKILL.md format adopted across coding agents for portable, progressive-disclosure agent capabilities.
 - **[Agent Skills Spec (GitHub)](https://github.com/agentskills/agentskills)** — _Repo / spec._ Canonical Agent Skills specification, reference validator (`skills-ref`), and authoring guidance.
@@ -32,5 +32,11 @@ Reusable SKILL.md instruction packages that teach coding agents domain workflows
 - **[Remotion Skills](https://github.com/remotion-dev/skills)** — _Official skill pack._ Official Remotion skills for programmatic React video and motion-graphics generation.
 - **[Tailwind / UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — _Community skill pack._ Design intelligence skill providing color palettes, typography pairings, and UI/UX checklists.
 - **[Context Engineering Kit (NeoLabHQ)](https://github.com/NeoLabHQ/context-engineering-kit)** — _Skill pack._ Skills and patterns for structured reasoning, spec refinement, and context hygiene in coding agents.
+- **[DevTools Windows 11 x64 Desktop Skill](https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/windows-x64-desktop)** — _First-party local skill._ Offline SKILL.md for Windows 11 x64 desktop engineering, packaging, DPI/theme, and bounded DevTools checks.
+- **[DevTools Godot 4 Game Development Skill](https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/godot-gamedev)** — _First-party local skill._ Offline SKILL.md for Godot 4.x games, stable scene/resource UIDs, headless checks, and DevTools asset tools.
+- **[DevTools Kotlin + C++ Game Development Skill](https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/kotlin-cpp-gamedev)** — _First-party local skill._ Offline SKILL.md for Kotlin/C++ games, JNI boundaries, Android NDK, and Windows x64 native builds.
+- **[DevTools WoW Addon Lua Skill](https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/wow-addon-lua)** — _First-party local skill._ Offline SKILL.md for Lua 5.1.5 World of Warcraft addons, interface metadata, static checks, and safe packaging.
+- **[DevTools PortableApps Packaging Skill](https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/portableapps-packaging)** — _First-party local skill._ Offline SKILL.md for PortableApps.com x64 package structure, launcher INI, and zero-residue checks.
+- **[DevTools Windows x64 Security & Reversing Skill](https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/windows-security-reversing)** — _First-party local skill._ Offline SKILL.md for bounded static analysis, authorized x64 reversing, and safe DevTools binary/privacy checks.
 
 _Part of [AI Knowledge Vault](../README.md). Verify every resource at its primary source before relying on it._

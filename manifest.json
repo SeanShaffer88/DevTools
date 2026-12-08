@@ -70,11 +70,11 @@
       "id": "ai-resources",
       "folder": "ai-resources/",
       "title": "AI resources & project auto-setup hub",
-      "covers": "362 AI resources (114 MCP servers, Agent Skills, Claude Code plugins & IDE extensions, AI rules/specs, dev utilities, toolchains, frameworks, RAG, eval) + 107 installables + 12 Windows 11 x64 stack profiles + auto-setup CLI & PowerShell installer",
+      "covers": "375 curated AI resources + 120 installables + 13 Windows 11 x64 stack profiles + first-party offline MCP server, six Agent Skills, six rule templates, and auto-setup CLI & PowerShell installer",
       "mergedFrom": "SeanShaffer88/ai-knowledge-vault",
       "manifest": "ai-resources/manifest.json",
       "bundle": "ai-resources/ai-bundle.md",
-      "files": 40
+      "files": 54
     },
     {
       "id": "forai",
@@ -532,19 +532,19 @@
     {
       "path": "wow-addons/README.md",
       "domain": "wow-addons",
-      "bytes": 9973,
+      "bytes": 10573,
       "summary": "WowDev — World of Warcraft Addon Development Knowledge Base"
     },
     {
       "path": "wow-addons/SOURCES.md",
       "domain": "wow-addons",
-      "bytes": 11900,
+      "bytes": 23083,
       "summary": "SOURCES.md — The seed list, verified"
     },
     {
       "path": "wow-addons/ai-bundle.md",
       "domain": "wow-addons",
-      "bytes": 98018,
+      "bytes": 166916,
       "summary": ""
     },
     {
@@ -610,7 +610,7 @@
     {
       "path": "wow-addons/docs/08-testing-and-debugging.md",
       "domain": "wow-addons",
-      "bytes": 2930,
+      "bytes": 11382,
       "summary": "08 — Testing and Debugging"
     },
     {
@@ -712,7 +712,7 @@
     {
       "path": "wow-addons/manifest.json",
       "domain": "wow-addons",
-      "bytes": 7289,
+      "bytes": 7688,
       "summary": ""
     },
     {
@@ -862,7 +862,7 @@
     {
       "path": "kotlin/README.md",
       "domain": "kotlin",
-      "bytes": 16489,
+      "bytes": 16521,
       "summary": "KotlinDev — Android App and Game Development Knowledge Base (Kotlin)"
     },
     {
@@ -874,7 +874,7 @@
     {
       "path": "kotlin/ai-bundle.md",
       "domain": "kotlin",
-      "bytes": 376384,
+      "bytes": 382435,
       "summary": ""
     },
     {
@@ -1006,7 +1006,7 @@
     {
       "path": "kotlin/docs/16-testing-strategy.md",
       "domain": "kotlin",
-      "bytes": 10136,
+      "bytes": 14412,
       "summary": "Testing Strategy for Android Apps"
     },
     {
@@ -1258,13 +1258,13 @@
     {
       "path": "kotlin/manifest.json",
       "domain": "kotlin",
-      "bytes": 19074,
+      "bytes": 18984,
       "summary": ""
     },
     {
       "path": "kotlin/reference/adb-and-tooling-commands.md",
       "domain": "kotlin",
-      "bytes": 5322,
+      "bytes": 6808,
       "summary": "Reference — adb and Tooling Commands"
     },
     {
@@ -1648,19 +1648,19 @@
     {
       "path": "godot/README.md",
       "domain": "godot",
-      "bytes": 5585,
+      "bytes": 6587,
       "summary": "Godot Android development — knowledge base"
     },
     {
       "path": "godot/SOURCES.md",
       "domain": "godot",
-      "bytes": 3044,
+      "bytes": 4073,
       "summary": "SOURCES.md — where the facts live"
     },
     {
       "path": "godot/ai-bundle.md",
       "domain": "godot",
-      "bytes": 38366,
+      "bytes": 138571,
       "summary": ""
     },
     {
@@ -1672,7 +1672,7 @@
     {
       "path": "godot/checklists/play-release-checklist.md",
       "domain": "godot",
-      "bytes": 1182,
+      "bytes": 1193,
       "summary": "Google Play release checklist"
     },
     {
@@ -1690,7 +1690,7 @@
     {
       "path": "godot/docs/03-export-pipeline.md",
       "domain": "godot",
-      "bytes": 3684,
+      "bytes": 5232,
       "summary": "03 — The Android export pipeline"
     },
     {
@@ -1702,19 +1702,19 @@
     {
       "path": "godot/docs/05-google-play.md",
       "domain": "godot",
-      "bytes": 2826,
+      "bytes": 2839,
       "summary": "05 — Google Play: the hard requirements in force"
     },
     {
       "path": "godot/docs/06-plugins.md",
       "domain": "godot",
-      "bytes": 2749,
+      "bytes": 7688,
       "summary": "06 — Android plugins"
     },
     {
       "path": "godot/docs/07-asset-store.md",
       "domain": "godot",
-      "bytes": 1659,
+      "bytes": 7120,
       "summary": "07 — The Asset Store (and the Asset Library it replaced)"
     },
     {
@@ -1738,7 +1738,7 @@
     {
       "path": "godot/manifest.json",
       "domain": "godot",
-      "bytes": 10815,
+      "bytes": 31222,
       "summary": ""
     },
     {
@@ -1750,7 +1750,7 @@
     {
       "path": "godot/reference/version-matrix.md",
       "domain": "godot",
-      "bytes": 1805,
+      "bytes": 1820,
       "summary": "Version matrix (checked 2026-11-17)"
     },
     {
@@ -1786,7 +1786,7 @@
     {
       "path": "INDEX.md",
       "domain": "root",
-      "bytes": 16367,
+      "bytes": 22895,
       "summary": "Master map: domain table + task routing for the whole library"
     },
     {
@@ -1816,7 +1816,7 @@
     {
       "path": "godot/toolbox/README.md",
       "domain": "godot-toolbox",
-      "bytes": 12682,
+      "bytes": 13079,
       "summary": ""
     },
     {
@@ -2392,7 +2392,7 @@
     {
       "path": "development/README.md",
       "domain": "development",
-      "bytes": 3271,
+      "bytes": 8002,
       "summary": "Offline development library"
     },
     {
@@ -2422,7 +2422,7 @@
     {
       "path": "development/acquisitions/README.md",
       "domain": "development",
-      "bytes": 7307,
+      "bytes": 8382,
       "summary": "Offline acquisition payload, original tool/fixture or retained license/provenance. See development/acquisitions/inventory.json and README for exact identity and limits."
     },
     {
@@ -2440,7 +2440,7 @@
     {
       "path": "development/acquisitions/inventory.json",
       "domain": "development",
-      "bytes": 336512,
+      "bytes": 434778,
       "summary": "Offline acquisition payload, original tool/fixture or retained license/provenance. See development/acquisitions/inventory.json and README for exact identity and limits."
     },
     {
@@ -8086,7 +8086,7 @@
     {
       "path": "development/acquisitions/recipes/node-npm.md",
       "domain": "development",
-      "bytes": 830,
+      "bytes": 997,
       "summary": "Offline acquisition payload, original tool/fixture or retained license/provenance. See development/acquisitions/inventory.json and README for exact identity and limits."
     },
     {
@@ -8098,13 +8098,13 @@
     {
       "path": "development/acquisitions/recipes/portableapps.md",
       "domain": "development",
-      "bytes": 2132,
+      "bytes": 2468,
       "summary": "Offline platform sample, saved development resource or provenance"
     },
     {
       "path": "development/acquisitions/recipes/python-wheels.md",
       "domain": "development",
-      "bytes": 971,
+      "bytes": 1071,
       "summary": "Offline acquisition payload, original tool/fixture or retained license/provenance. See development/acquisitions/inventory.json and README for exact identity and limits."
     },
     {
@@ -8116,7 +8116,7 @@
     {
       "path": "development/acquisitions/recipes/unity.md",
       "domain": "development",
-      "bytes": 1144,
+      "bytes": 1552,
       "summary": "Offline acquisition payload, original tool/fixture or retained license/provenance. See development/acquisitions/inventory.json and README for exact identity and limits."
     },
     {
@@ -8140,7 +8140,7 @@
     {
       "path": "development/acquisitions/recipes/webview2.md",
       "domain": "development",
-      "bytes": 784,
+      "bytes": 831,
       "summary": "Offline acquisition payload, original tool/fixture or retained license/provenance. See development/acquisitions/inventory.json and README for exact identity and limits."
     },
     {
@@ -8158,25 +8158,25 @@
     {
       "path": "development/acquisitions/tests/test_verify.py",
       "domain": "development",
-      "bytes": 6293,
+      "bytes": 6764,
       "summary": "Offline acquisition payload, original tool/fixture or retained license/provenance. See development/acquisitions/inventory.json and README for exact identity and limits."
     },
     {
       "path": "development/acquisitions/verify.py",
       "domain": "development",
-      "bytes": 17369,
+      "bytes": 17380,
       "summary": "Offline acquisition payload, original tool/fixture or retained license/provenance. See development/acquisitions/inventory.json and README for exact identity and limits."
     },
     {
       "path": "development/catalog.seed.json",
       "domain": "development",
-      "bytes": 80984,
+      "bytes": 163455,
       "summary": "Original offline development resource or validated fixture"
     },
     {
       "path": "development/catalog.vendor.json",
       "domain": "development",
-      "bytes": 36685,
+      "bytes": 273765,
       "summary": "Original offline development resource or validated fixture"
     },
     {
@@ -8194,7 +8194,7 @@
     {
       "path": "development/guides/android-games.md",
       "domain": "development",
-      "bytes": 3057,
+      "bytes": 7113,
       "summary": "Android games"
     },
     {
@@ -8230,7 +8230,7 @@
     {
       "path": "development/guides/websites.md",
       "domain": "development",
-      "bytes": 3166,
+      "bytes": 10102,
       "summary": "Websites"
     },
     {
@@ -8248,7 +8248,7 @@
     {
       "path": "development/manifest.json",
       "domain": "development",
-      "bytes": 29648,
+      "bytes": 100232,
       "summary": "Original offline development resource or validated fixture"
     },
     {
@@ -8266,7 +8266,7 @@
     {
       "path": "development/samples/Build-OfflineSamples.ps1",
       "domain": "development",
-      "bytes": 7285,
+      "bytes": 7392,
       "summary": "Offline platform sample, saved development resource or provenance"
     },
     {
@@ -8278,7 +8278,7 @@
     {
       "path": "development/samples/README.md",
       "domain": "development",
-      "bytes": 6589,
+      "bytes": 10515,
       "summary": "Offline platform sample, saved development resource or provenance"
     },
     {
@@ -8422,7 +8422,7 @@
     {
       "path": "development/samples/portableapps/OfflineSamplePortable/App/AppInfo/Launcher/OfflineSamplePortable.ini",
       "domain": "development",
-      "bytes": 164,
+      "bytes": 148,
       "summary": "Offline platform sample, saved development resource or provenance"
     },
     {
@@ -8458,7 +8458,7 @@
     {
       "path": "development/samples/portableapps/OfflineSamplePortable/Other/Source/Readme.txt",
       "domain": "development",
-      "bytes": 436,
+      "bytes": 1324,
       "summary": "Offline platform sample, saved development resource or provenance"
     },
     {
@@ -8476,13 +8476,13 @@
     {
       "path": "development/samples/tools/build.mjs",
       "domain": "development",
-      "bytes": 26078,
+      "bytes": 30409,
       "summary": "Offline platform sample, saved development resource or provenance"
     },
     {
       "path": "development/samples/tools/prepare.py",
       "domain": "development",
-      "bytes": 11656,
+      "bytes": 13433,
       "summary": "Offline platform sample, saved development resource or provenance"
     },
     {
@@ -8632,13 +8632,13 @@
     {
       "path": "development/vendor/README.md",
       "domain": "development",
-      "bytes": 2298,
+      "bytes": 7339,
       "summary": "Pinned upstream text subset; exact source, hash, license and attribution in development/vendor/SOURCES.json"
     },
     {
       "path": "development/vendor/SOURCES.json",
       "domain": "development",
-      "bytes": 25260,
+      "bytes": 122462,
       "summary": "Pinned upstream text subset; exact source, hash, license and attribution in development/vendor/SOURCES.json"
     },
     {
@@ -8753,7 +8753,7 @@
       "path": "godot/physics/.gitattributes",
       "domain": "godot",
       "summary": "Godot physics resources and pinned licensed offline provenance",
-      "bytes": 44
+      "bytes": 42
     },
     {
       "path": "godot/physics/README.md",
@@ -9011,7 +9011,7 @@
       "path": "development/examples/accessible-web/README.md",
       "domain": "development",
       "summary": "Accessible Local Web And Translation Reference",
-      "bytes": 3843
+      "bytes": 4074
     },
     {
       "path": "development/examples/accessible-web/index.html",
@@ -9041,7 +9041,7 @@
       "path": "development/container-images/README.md",
       "domain": "development",
       "summary": "Original Minimal Linux OCI Image",
-      "bytes": 5083
+      "bytes": 5268
     },
     {
       "path": "development/container-images/oci_fixture.py",
@@ -9484,7 +9484,7 @@
     {
       "path": "llms.txt",
       "domain": "root",
-      "bytes": 3924,
+      "bytes": 4259,
       "summary": "llms.txt — compact machine-readable map of the whole repo for AI ingestion"
     },
     {
@@ -9500,7 +9500,7 @@
     },
     {
       "path": "ai-resources/AGENTS.md",
-      "bytes": 2247,
+      "bytes": 2594,
       "summary": "Instructions for an AI consuming this vault"
     },
     {
@@ -9515,12 +9515,12 @@
     },
     {
       "path": "ai-resources/README.md",
-      "bytes": 6534,
+      "bytes": 7225,
       "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
     },
     {
       "path": "ai-resources/ai-bundle.md",
-      "bytes": 98254,
+      "bytes": 112379,
       "summary": "AI Resources & Project Auto-Setup — Single-File AI Bundle"
     },
     {
@@ -9530,7 +9530,7 @@
     },
     {
       "path": "ai-resources/categories/agent-skills.md",
-      "bytes": 6094,
+      "bytes": 7798,
       "summary": "Agent skills, SKILL.md packs, and marketplaces"
     },
     {
@@ -9565,7 +9565,7 @@
     },
     {
       "path": "ai-resources/categories/mcp-servers.md",
-      "bytes": 21696,
+      "bytes": 21982,
       "summary": "MCP servers, SDKs, and directories"
     },
     {
@@ -9595,7 +9595,7 @@
     },
     {
       "path": "ai-resources/categories/rules-and-instructions.md",
-      "bytes": 3278,
+      "bytes": 4932,
       "summary": "AI rules, AGENTS.md, CLAUDE.md, and spec-driven workflows"
     },
     {
@@ -9605,13 +9605,83 @@
     },
     {
       "path": "ai-resources/installables.json",
-      "bytes": 78817,
+      "bytes": 88515,
       "summary": ""
     },
     {
       "path": "ai-resources/llms.txt",
       "bytes": 2905,
       "summary": ""
+    },
+    {
+      "path": "ai-resources/local-mcps/README.md",
+      "bytes": 1477,
+      "summary": "Local First-Party MCP Servers"
+    },
+    {
+      "path": "ai-resources/local-mcps/devtools_mcp_server.py",
+      "bytes": 14044,
+      "summary": ""
+    },
+    {
+      "path": "ai-resources/local-rules/AGENTS.database-devops.md",
+      "bytes": 695,
+      "summary": "Database and DevOps Rules"
+    },
+    {
+      "path": "ai-resources/local-rules/AGENTS.godot-gamedev.md",
+      "bytes": 778,
+      "summary": "Godot 4 Game Development Rules"
+    },
+    {
+      "path": "ai-resources/local-rules/AGENTS.python-backend.md",
+      "bytes": 719,
+      "summary": "Python Backend Rules"
+    },
+    {
+      "path": "ai-resources/local-rules/AGENTS.rust-cpp-x64.md",
+      "bytes": 757,
+      "summary": "Rust and C/C++ Windows x64 Rules"
+    },
+    {
+      "path": "ai-resources/local-rules/AGENTS.windows-x64.md",
+      "bytes": 765,
+      "summary": "Windows 11 x64 Rules"
+    },
+    {
+      "path": "ai-resources/local-rules/AGENTS.wow-addons-lua.md",
+      "bytes": 711,
+      "summary": "World of Warcraft Addon Rules"
+    },
+    {
+      "path": "ai-resources/local-skills/godot-gamedev/SKILL.md",
+      "bytes": 1321,
+      "summary": "Godot 4.x Game Development"
+    },
+    {
+      "path": "ai-resources/local-skills/kotlin-cpp-gamedev/SKILL.md",
+      "bytes": 1271,
+      "summary": "Kotlin + C++ Game Development"
+    },
+    {
+      "path": "ai-resources/local-skills/portableapps-packaging/SKILL.md",
+      "bytes": 1354,
+      "summary": "PortableApps.com x64 Packaging"
+    },
+    {
+      "path": "ai-resources/local-skills/windows-security-reversing/SKILL.md",
+      "bytes": 1414,
+      "summary": "Windows x64 Security & Binary Analysis"
+    },
+    {
+      "path": "ai-resources/local-skills/windows-x64-desktop/SKILL.md",
+      "bytes": 1385,
+      "summary": "Windows 11 x64 Desktop Engineering"
+    },
+    {
+      "path": "ai-resources/local-skills/wow-addon-lua/SKILL.md",
+      "bytes": 1277,
+      "summary": "World of Warcraft Addon Development (Lua 5.1.5)"
     },
     {
       "path": "ai-resources/playbooks/auto-setup-for-project.md",
@@ -9625,7 +9695,7 @@
     },
     {
       "path": "ai-resources/playbooks/start-here-for-ai.md",
-      "bytes": 2383,
+      "bytes": 2804,
       "summary": "Start here: how an AI should use this vault"
     },
     {
@@ -9635,22 +9705,22 @@
     },
     {
       "path": "ai-resources/profiles.json",
-      "bytes": 14122,
+      "bytes": 15662,
       "summary": ""
     },
     {
       "path": "ai-resources/resources.csv",
-      "bytes": 78669,
+      "bytes": 83063,
       "summary": ""
     },
     {
       "path": "ai-resources/resources.json",
-      "bytes": 117159,
+      "bytes": 122918,
       "summary": ""
     },
     {
       "path": "ai-resources/scripts/Install-AiProjectStack.ps1",
-      "bytes": 10848,
+      "bytes": 11681,
       "summary": ""
     },
     {
@@ -9660,7 +9730,7 @@
     },
     {
       "path": "ai-resources/scripts/setup_project.py",
-      "bytes": 10364,
+      "bytes": 10820,
       "summary": ""
     },
     {
@@ -9680,22 +9750,22 @@
     },
     {
       "path": "ai-resources/tools/catalog_installables.py",
-      "bytes": 40443,
+      "bytes": 44310,
       "summary": ""
     },
     {
       "path": "ai-resources/tools/generate.py",
-      "bytes": 10122,
+      "bytes": 10467,
       "summary": ""
     },
     {
       "path": "ai-resources/tools/generate_installables.py",
-      "bytes": 66332,
+      "bytes": 74597,
       "summary": ""
     },
     {
       "path": "ai-resources/manifest.json",
-      "bytes": 5433,
+      "bytes": 7333,
       "summary": "AI resources domain manifest"
     }
   ]

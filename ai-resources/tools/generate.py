@@ -104,7 +104,9 @@ def write_ai_bundle(all_cats):
             cmd = inst.get("claude_code") or inst.get("skills_cli") or inst.get("vscode") or inst.get("shell") or ""
             env = f" | env: `{', '.join(it['env_vars'])}`" if it.get("env_vars") else ""
             cmd_part = f" | cmd: `{cmd}`" if cmd else ""
-            lines.append(f"- **`{it['id']}`** — [{it['name']}]({it['url']}): {it['description']}{cmd_part}{env}")
+            source = f" | local file: `{inst['source_path']}`" if inst.get("source_path") else ""
+            mcp_json = f" | MCP JSON: `{json.dumps(inst['mcp_json'], ensure_ascii=False)}`" if inst.get("mcp_json") else ""
+            lines.append(f"- **`{it['id']}`** — [{it['name']}]({it['url']}): {it['description']}{cmd_part}{mcp_json}{source}{env}")
         lines.append("")
 
     lines += ["## Full Resource Directory", ""]
@@ -167,7 +169,7 @@ def main():
         index_lines.append(f"- [{title}](categories/{slug}.md) ({len(entries)})")
     (ROOT / "resources.json").write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     with open(ROOT / "resources.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["name","url","kind","category","category_slug","note"])
+        w = csv.DictWriter(f, fieldnames=["name","url","kind","category","category_slug","note"], lineterminator="\r\n")
         w.writeheader(); w.writerows(rows)
     llms = [
         "# AI Knowledge Vault & Project Auto-Setup Hub",
@@ -186,7 +188,7 @@ def main():
         "## Actionable install catalogs (Windows 11 x64)",
         "",
         "- [installables.json](installables.json): structured install commands, `.mcp.json` blocks, env var names, and stack tags",
-        "- [profiles.json](profiles.json): 12 project-stack bundles mapping project files to MCPs, skills, plugins, extensions, and rules",
+        f"- [profiles.json](profiles.json): {len(json.loads((ROOT / 'profiles.json').read_text(encoding='utf-8'))['profiles'])} project-stack bundles mapping project files to MCPs, skills, plugins, extensions, and rules",
         "- [scripts/setup_project.py](scripts/setup_project.py): zero-dependency CLI to detect a project's stack and emit install commands or `.mcp.json`",
         "- [scripts/Install-AiProjectStack.ps1](scripts/Install-AiProjectStack.ps1): Windows 11 x64 PowerShell 7 one-shot installer (dry-run by default; `-Apply -WriteMcpJson` to install)",
         "",

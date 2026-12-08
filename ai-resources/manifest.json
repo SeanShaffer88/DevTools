@@ -20,7 +20,7 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 2247,
+      "bytes": 2594,
       "summary": "Instructions for an AI consuming this vault"
     },
     {
@@ -35,12 +35,12 @@
     },
     {
       "path": "README.md",
-      "bytes": 6534,
+      "bytes": 7225,
       "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
     },
     {
       "path": "ai-bundle.md",
-      "bytes": 98254,
+      "bytes": 112379,
       "summary": "AI Resources & Project Auto-Setup — Single-File AI Bundle"
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "path": "categories/agent-skills.md",
-      "bytes": 6094,
+      "bytes": 7798,
       "summary": "Agent skills, SKILL.md packs, and marketplaces"
     },
     {
@@ -85,7 +85,7 @@
     },
     {
       "path": "categories/mcp-servers.md",
-      "bytes": 21696,
+      "bytes": 21982,
       "summary": "MCP servers, SDKs, and directories"
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "path": "categories/rules-and-instructions.md",
-      "bytes": 3278,
+      "bytes": 4932,
       "summary": "AI rules, AGENTS.md, CLAUDE.md, and spec-driven workflows"
     },
     {
@@ -125,13 +125,83 @@
     },
     {
       "path": "installables.json",
-      "bytes": 78817,
+      "bytes": 88515,
       "summary": ""
     },
     {
       "path": "llms.txt",
       "bytes": 2905,
       "summary": ""
+    },
+    {
+      "path": "local-mcps/README.md",
+      "bytes": 1477,
+      "summary": "Local First-Party MCP Servers"
+    },
+    {
+      "path": "local-mcps/devtools_mcp_server.py",
+      "bytes": 14044,
+      "summary": ""
+    },
+    {
+      "path": "local-rules/AGENTS.database-devops.md",
+      "bytes": 695,
+      "summary": "Database and DevOps Rules"
+    },
+    {
+      "path": "local-rules/AGENTS.godot-gamedev.md",
+      "bytes": 778,
+      "summary": "Godot 4 Game Development Rules"
+    },
+    {
+      "path": "local-rules/AGENTS.python-backend.md",
+      "bytes": 719,
+      "summary": "Python Backend Rules"
+    },
+    {
+      "path": "local-rules/AGENTS.rust-cpp-x64.md",
+      "bytes": 757,
+      "summary": "Rust and C/C++ Windows x64 Rules"
+    },
+    {
+      "path": "local-rules/AGENTS.windows-x64.md",
+      "bytes": 765,
+      "summary": "Windows 11 x64 Rules"
+    },
+    {
+      "path": "local-rules/AGENTS.wow-addons-lua.md",
+      "bytes": 711,
+      "summary": "World of Warcraft Addon Rules"
+    },
+    {
+      "path": "local-skills/godot-gamedev/SKILL.md",
+      "bytes": 1321,
+      "summary": "Godot 4.x Game Development"
+    },
+    {
+      "path": "local-skills/kotlin-cpp-gamedev/SKILL.md",
+      "bytes": 1271,
+      "summary": "Kotlin + C++ Game Development"
+    },
+    {
+      "path": "local-skills/portableapps-packaging/SKILL.md",
+      "bytes": 1354,
+      "summary": "PortableApps.com x64 Packaging"
+    },
+    {
+      "path": "local-skills/windows-security-reversing/SKILL.md",
+      "bytes": 1414,
+      "summary": "Windows x64 Security & Binary Analysis"
+    },
+    {
+      "path": "local-skills/windows-x64-desktop/SKILL.md",
+      "bytes": 1385,
+      "summary": "Windows 11 x64 Desktop Engineering"
+    },
+    {
+      "path": "local-skills/wow-addon-lua/SKILL.md",
+      "bytes": 1277,
+      "summary": "World of Warcraft Addon Development (Lua 5.1.5)"
     },
     {
       "path": "playbooks/auto-setup-for-project.md",
@@ -145,7 +215,7 @@
     },
     {
       "path": "playbooks/start-here-for-ai.md",
-      "bytes": 2383,
+      "bytes": 2804,
       "summary": "Start here: how an AI should use this vault"
     },
     {
@@ -155,17 +225,17 @@
     },
     {
       "path": "profiles.json",
-      "bytes": 14122,
+      "bytes": 15662,
       "summary": ""
     },
     {
       "path": "resources.csv",
-      "bytes": 78669,
+      "bytes": 83063,
       "summary": ""
     },
     {
       "path": "resources.json",
-      "bytes": 117159,
+      "bytes": 122918,
       "summary": ""
     },
     {
@@ -180,7 +250,7 @@
     },
     {
       "path": "scripts/setup_project.py",
-      "bytes": 10457,
+      "bytes": 10820,
       "summary": ""
     },
     {
@@ -200,17 +270,17 @@
     },
     {
       "path": "tools/catalog_installables.py",
-      "bytes": 40443,
+      "bytes": 44310,
       "summary": ""
     },
     {
       "path": "tools/generate.py",
-      "bytes": 10122,
+      "bytes": 10467,
       "summary": ""
     },
     {
       "path": "tools/generate_installables.py",
-      "bytes": 66332,
+      "bytes": 74597,
       "summary": ""
     }
   ]

@@ -137,6 +137,11 @@ def build_mcp_json(recommended, client="all"):
         cfg = entry.get("install", {}).get("mcp_json")
         if cfg:
             key = entry["id"].removeprefix("mcp-")
+            if entry["id"] == "mcp-devtools-local":
+                cfg = {
+                    "command": sys.executable,
+                    "args": [str(ROOT / "local-mcps" / "devtools_mcp_server.py")],
+                }
             servers[key] = cfg
     top_key = "servers" if client == "vscode" else "mcpServers"
     return {top_key: servers}
@@ -180,6 +185,8 @@ def format_text(selected_profiles, recommended, reasons, client):
                 for k in ("claude_code", "skills_cli", "vscode", "shell"):
                     if inst.get(k):
                         lines.append(f"    {k}: {inst[k]}")
+            if inst.get("source_path"):
+                lines.append(f"    copy from DevTools: {inst['source_path']}")
         lines.append("")
 
     notes = [p["windows_notes"] for p in selected_profiles if p.get("windows_notes")]
@@ -249,7 +256,7 @@ def main(argv=None):
             "profiles": [p["id"] for p in selected_profiles],
             "reasons": reasons,
             "recommended": recommended,
-            "mcpJson": build_mcp_json(recommended),
+            "mcpJson": build_mcp_json(recommended, client=args.client),
         }
         print(json.dumps(out, indent=2))
         return 0

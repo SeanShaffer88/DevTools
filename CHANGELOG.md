@@ -1,7 +1,15 @@
 # Changelog
 
 All notable changes to this repo. The current version is in [`VERSION`](VERSION) and
-in `toolkit.json` (`version`); both read **0.6.1**.
+in `toolkit.json` (`version`); both read **0.7.0**.
+
+## [0.7.0] - 2026-12-07
+
+- Added the first-party, offline `ai-resources/local-mcps/devtools_mcp_server.py` MCP server with tools to list domains, search DevTools knowledge/resources, plan project setup, and read bundled skills/rules.
+- Added six reusable local `SKILL.md` resources for Windows x64 desktop, Godot, Kotlin/C++ games, WoW addons, PortableApps packaging, and authorized Windows x64 security/reversing.
+- Added six drop-in `AGENTS.md` rule templates for Godot, WoW addons, Rust/C++ x64, Python backend, database/DevOps, and Windows x64.
+- Registered the MCP, skills, and rules in the 375-resource directory, 120 installables, and relevant stack profiles; added a PortableApps profile and generated bundle paths.
+- Added MCP protocol/catalog tests and fixed VS Code MCP config planning to use the resolved local DevTools server path.
 
 ## [0.6.1] - 2026-12-07
 
