@@ -2,8 +2,36 @@
   "schemaVersion": 1,
   "platformTarget": "Windows 11 x64 (no ARM64)",
   "description": "Actionable catalog of installable MCP servers, Agent Skills, Claude Code plugins, VS Code extensions, AI rules, and utilities.",
-  "count": 107,
+  "count": 120,
   "items": [
+    {
+      "id": "mcp-devtools-local",
+      "name": "DevTools Local Knowledge & Setup MCP",
+      "kind": "mcp-server",
+      "url": "https://github.com/SeanShaffer88/DevTools",
+      "description": "First-party, offline, read-only MCP server for searching DevTools knowledge and AI resources, listing local skills/rules, and planning project setup.",
+      "stacks": [
+        "all"
+      ],
+      "needs": [
+        "local-knowledge",
+        "project-setup",
+        "offline"
+      ],
+      "windows_x64": "supported",
+      "runtime": "python-stdlib",
+      "transport": "stdio",
+      "env_vars": [],
+      "install": {
+        "mcp_json": {
+          "command": "python",
+          "args": [
+            "<DEVTOOLS_ROOT>/ai-resources/local-mcps/devtools_mcp_server.py"
+          ]
+        }
+      },
+      "notes": "The setup planner resolves <DEVTOOLS_ROOT> to the checked-out repository path when generating MCP JSON. Python 3 standard library only; no network or third-party packages."
+    },
     {
       "id": "mcp-context7",
       "name": "Context7 MCP (Upstash)",
@@ -2175,6 +2203,143 @@
       }
     },
     {
+      "id": "skill-local-windows-x64-desktop",
+      "name": "DevTools Windows 11 x64 Desktop Skill",
+      "kind": "skill",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/windows-x64-desktop",
+      "description": "First-party offline skill for Windows 11 x64 desktop engineering, packaging, DPI/theme, and bounded DevTools checks.",
+      "stacks": [
+        "windows",
+        "dotnet",
+        "winui"
+      ],
+      "needs": [
+        "windows-desktop",
+        "x64",
+        "packaging"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-skills/windows-x64-desktop/SKILL.md"
+      }
+    },
+    {
+      "id": "skill-local-godot-gamedev",
+      "name": "DevTools Godot 4 Game Development Skill",
+      "kind": "skill",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/godot-gamedev",
+      "description": "First-party offline skill for Godot 4.x games, stable scene/resource UIDs, headless checks, and DevTools asset tools.",
+      "stacks": [
+        "godot",
+        "games"
+      ],
+      "needs": [
+        "gamedev",
+        "godot",
+        "testing"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-skills/godot-gamedev/SKILL.md"
+      }
+    },
+    {
+      "id": "skill-local-kotlin-cpp-gamedev",
+      "name": "DevTools Kotlin + C++ Game Development Skill",
+      "kind": "skill",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/kotlin-cpp-gamedev",
+      "description": "First-party offline skill for Kotlin/C++ games, JNI boundaries, Android NDK, and Windows x64 native builds.",
+      "stacks": [
+        "android",
+        "kotlin",
+        "cpp",
+        "games"
+      ],
+      "needs": [
+        "gamedev",
+        "jni",
+        "native"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-skills/kotlin-cpp-gamedev/SKILL.md"
+      }
+    },
+    {
+      "id": "skill-local-wow-addon-lua",
+      "name": "DevTools WoW Addon Lua Skill",
+      "kind": "skill",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/wow-addon-lua",
+      "description": "First-party offline skill for Lua 5.1.5 World of Warcraft addons, interface metadata, static checks, and safe packaging.",
+      "stacks": [
+        "wow",
+        "lua",
+        "games"
+      ],
+      "needs": [
+        "wow-addon",
+        "lua",
+        "packaging"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-skills/wow-addon-lua/SKILL.md"
+      }
+    },
+    {
+      "id": "skill-local-portableapps-packaging",
+      "name": "DevTools PortableApps Packaging Skill",
+      "kind": "skill",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/portableapps-packaging",
+      "description": "First-party offline skill for PortableApps.com x64 package structure, launcher INI, and zero-residue checks.",
+      "stacks": [
+        "windows",
+        "portableapps"
+      ],
+      "needs": [
+        "packaging",
+        "portability"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-skills/portableapps-packaging/SKILL.md"
+      }
+    },
+    {
+      "id": "skill-local-windows-security-reversing",
+      "name": "DevTools Windows x64 Security & Reversing Skill",
+      "kind": "skill",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-skills/windows-security-reversing",
+      "description": "First-party offline skill for bounded static analysis, authorized x64 reversing, and safe DevTools binary/privacy checks.",
+      "stacks": [
+        "windows",
+        "security",
+        "rust",
+        "cpp"
+      ],
+      "needs": [
+        "reverse-engineering",
+        "binary",
+        "security"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-skills/windows-security-reversing/SKILL.md"
+      }
+    },
+    {
       "id": "plugin-claude-typescript-lsp",
       "name": "Claude Code TypeScript LSP Plugin",
       "kind": "plugin",
@@ -2773,6 +2938,136 @@
       "install": {
         "shell": "npx -y task-master-ai init",
         "claude_code": "claude mcp add task-master -- npx -y --package=task-master-ai task-master-ai"
+      }
+    },
+    {
+      "id": "rule-local-godot-gamedev",
+      "name": "DevTools Godot Game Development Rules",
+      "kind": "rules",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-rules/AGENTS.godot-gamedev.md",
+      "description": "First-party drop-in AGENTS.md rules for Godot 4, Windows x64, stable resource UIDs, and headless verification.",
+      "stacks": [
+        "godot",
+        "games"
+      ],
+      "needs": [
+        "rules",
+        "gamedev"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-rules/AGENTS.godot-gamedev.md"
+      }
+    },
+    {
+      "id": "rule-local-wow-addons-lua",
+      "name": "DevTools WoW Addon Rules",
+      "kind": "rules",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-rules/AGENTS.wow-addons-lua.md",
+      "description": "First-party drop-in AGENTS.md rules for WoW flavor/interface targeting, Lua 5.1.5, combat safety, and packaging.",
+      "stacks": [
+        "wow",
+        "lua"
+      ],
+      "needs": [
+        "rules",
+        "wow-addon"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-rules/AGENTS.wow-addons-lua.md"
+      }
+    },
+    {
+      "id": "rule-local-rust-cpp-x64",
+      "name": "DevTools Rust / C++ Windows x64 Rules",
+      "kind": "rules",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-rules/AGENTS.rust-cpp-x64.md",
+      "description": "First-party drop-in AGENTS.md rules for Windows x64 native targets, compiler hygiene, memory safety, and bounded tests.",
+      "stacks": [
+        "rust",
+        "cpp",
+        "windows"
+      ],
+      "needs": [
+        "rules",
+        "native",
+        "x64"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-rules/AGENTS.rust-cpp-x64.md"
+      }
+    },
+    {
+      "id": "rule-local-python-backend",
+      "name": "DevTools Python Backend Rules",
+      "kind": "rules",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-rules/AGENTS.python-backend.md",
+      "description": "First-party drop-in AGENTS.md rules for safe, observable Python services and bounded public endpoints.",
+      "stacks": [
+        "python"
+      ],
+      "needs": [
+        "rules",
+        "backend"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-rules/AGENTS.python-backend.md"
+      }
+    },
+    {
+      "id": "rule-local-database-devops",
+      "name": "DevTools Database & DevOps Rules",
+      "kind": "rules",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-rules/AGENTS.database-devops.md",
+      "description": "First-party drop-in AGENTS.md rules for production safety, migrations, least privilege, and deployment approval.",
+      "stacks": [
+        "database",
+        "devops"
+      ],
+      "needs": [
+        "rules",
+        "database",
+        "operations"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-rules/AGENTS.database-devops.md"
+      }
+    },
+    {
+      "id": "rule-local-windows-x64",
+      "name": "DevTools Windows 11 x64 Rules",
+      "kind": "rules",
+      "url": "https://github.com/SeanShaffer88/DevTools/tree/main/ai-resources/local-rules/AGENTS.windows-x64.md",
+      "description": "First-party drop-in AGENTS.md rules for Windows 11 x64-only builds, secret handling, bounded inspection, and release checks.",
+      "stacks": [
+        "windows",
+        "dotnet",
+        "winui"
+      ],
+      "needs": [
+        "rules",
+        "windows",
+        "x64"
+      ],
+      "windows_x64": "supported",
+      "runtime": "local-copy",
+      "env_vars": [],
+      "install": {
+        "source_path": "ai-resources/local-rules/AGENTS.windows-x64.md"
       }
     },
     {

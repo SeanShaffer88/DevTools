@@ -13,10 +13,12 @@ Fast routes by common task:
 
 - "Auto-equip my AI with MCPs, skills, plugins, and rules for this project" → `playbooks/auto-setup-for-project.md`, `scripts/setup_project.py`, `scripts/Install-AiProjectStack.ps1`, `profiles.json`, `installables.json`.
 - "Ingest everything in one file" → `ai-bundle.md`.
-- "Give my AI tools/data access" → `categories/mcp-servers.md` (114 MCP servers, SDKs, and directories).
-- "Add reusable SKILL.md agent workflows" → `categories/agent-skills.md` (28 skill packs & marketplaces).
+- "Use the local DevTools knowledge without network or third-party packages" → `local-mcps/README.md` and `local-mcps/devtools_mcp_server.py`.
+- "Find reusable first-party skills or project rules" → `local-skills/` and `local-rules/`; inspect the matching file before copying it into a project.
+- "Give my AI tools/data access" → `categories/mcp-servers.md` (115 MCP servers, SDKs, and directories, including the first-party offline DevTools server).
+- "Add reusable SKILL.md agent workflows" → `categories/agent-skills.md` (34 skill packs & marketplaces, including six first-party skills).
 - "Add Claude Code plugins, LSPs, or IDE extensions" → `categories/plugins-and-extensions.md` (32 plugins & extensions).
-- "Set up AGENTS.md, CLAUDE.md, or spec-driven dev" → `categories/rules-and-instructions.md` (14 rule/spec tools).
+- "Set up AGENTS.md, CLAUDE.md, or spec-driven dev" → `categories/rules-and-instructions.md` (20 rule/spec tools, including six first-party templates).
 - "Debug or proxy MCP servers / pack repo context" → `categories/ai-dev-utilities.md` (18 CLI utilities).
 - "Build an agent/RAG app" → `categories/agent-frameworks.md` + `categories/rag-and-data.md`.
 - "Run models on my own machine" → `categories/local-inference.md` + the model cards in `categories/models-and-providers.md`.

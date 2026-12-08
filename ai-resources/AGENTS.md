@@ -13,6 +13,7 @@ When the user points you here to add the MCP servers, Agent Skills, plugins, ext
 3. **Keep the active set lean**: choose the 3–6 MCP servers, 1–3 skill packs, and language-matching LSP/review plugins the project actually needs rather than loading everything at once.
 4. **Target Windows 11 x64**: all local commands assume Windows 11 x64 (`npx`, `uvx`, `pwsh`, `code`, `docker` x64). Do not recommend ARM64-only tooling.
 5. **Respect trust boundaries**: verify package names, maintainers, and scopes before installing or connecting any MCP server, skill, or plugin. Never store secrets in config files — use environment variable references (`${VAR}`) or OAuth.
+6. **Prefer bundled first-party resources when they fit**: `local-mcps/devtools_mcp_server.py` works offline with Python's standard library; `local-skills/` contains reusable `SKILL.md` files; `local-rules/` contains drop-in `AGENTS.md` templates. Review them with `scripts/setup_project.py --json` or the local MCP before copying into a project.
 
 ## General research workflow
 

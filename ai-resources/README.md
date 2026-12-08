@@ -4,9 +4,16 @@
 
 ## TL;DR
 
-An AI-readable, Windows 11 x64-ready hub of **362 AI resources across 16 categories** plus **107 directly installable MCP servers, Agent Skills (`SKILL.md`), Claude Code plugins, VS Code extensions, AI rules/spec frameworks, and utilities** mapped to **12 project-stack auto-setup profiles**.
+An AI-readable, Windows 11 x64-ready hub of curated AI resources plus first-party local MCP, skill, and rule resources, mapped to project-stack auto-setup profiles.
 
-Point any coding agent here and it can inspect your project, pick the right MCPs/skills/plugins/rules, and generate exact install commands or `.mcp.json` configs.
+Point any coding agent here and it can inspect your project, pick the right MCPs/skills/plugins/rules, generate client-specific MCP config, or use the offline first-party DevTools MCP server.
+
+## First-party offline resources
+
+- `local-mcps/devtools_mcp_server.py` — zero-dependency, read-only MCP server for local knowledge/resource search, project setup planning, and reading bundled resources. See [`local-mcps/README.md`](local-mcps/README.md).
+- `local-skills/` — six reusable `SKILL.md` files for Windows x64 desktop, Godot, Kotlin/C++ game development, WoW addons, PortableApps, and Windows x64 security/reversing.
+- `local-rules/` — six drop-in `AGENTS.md` templates covering Godot, WoW addons, Rust/C++ x64, Python backend, database/DevOps, and Windows x64.
+- These local files require no third-party package or network access; the setup planner lists their paths for review and copying.
 
 ## Point your AI here
 
@@ -35,10 +42,10 @@ pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPa
 
 ## Browse by category
 
-- [MCP servers, SDKs, and directories](categories/mcp-servers.md) (114) — official reference servers, code intelligence (Context7, Serena, Repomix, DeepWiki), databases, cloud/DevOps, browser/UI/design, game dev (Godot, Blender), collaboration, Windows 11 x64 local tools, and security/reversing
-- [Agent skills, SKILL.md packs, and marketplaces](categories/agent-skills.md) (28) — Agent Skills open spec, Vercel `skills` CLI, Anthropic/OpenAI/Vercel/Supabase/Cloudflare/Expo/Microsoft/Trail of Bits skills, Superpowers, and skill marketplaces
+- [MCP servers, SDKs, and directories](categories/mcp-servers.md) (115) — official reference servers, code intelligence (Context7, Serena, Repomix, DeepWiki), databases, cloud/DevOps, browser/UI/design, game dev (Godot, Blender), collaboration, Windows 11 x64 local tools, and first-party offline DevTools MCP
+- [Agent skills, SKILL.md packs, and marketplaces](categories/agent-skills.md) (34) — Agent Skills open spec, Vercel `skills` CLI, Anthropic/OpenAI/Vercel/Supabase/Cloudflare/Expo/Microsoft/Trail of Bits skills, first-party DevTools skills, Superpowers, and skill marketplaces
 - [AI coding plugins, marketplaces, and IDE extensions](categories/plugins-and-extensions.md) (32) — Claude Code official LSP & review plugins, community marketplaces, hooks, VS Code/Cursor/Windsurf/Zed/Neovim extensions
-- [AI rules, AGENTS.md, CLAUDE.md, and spec-driven workflows](categories/rules-and-instructions.md) (14) — AGENTS.md, llms.txt, Rulesync, Ruler, GitHub Spec Kit, OpenSpec, BMAD, Task Master, Cursor/Copilot rules
+- [AI rules, AGENTS.md, CLAUDE.md, and spec-driven workflows](categories/rules-and-instructions.md) (20) — AGENTS.md, llms.txt, Rulesync, Ruler, GitHub Spec Kit, OpenSpec, BMAD, Task Master, Cursor/Copilot rules, and first-party DevTools templates
 - [MCP managers, gateways, context packers, and AI dev CLIs](categories/ai-dev-utilities.md) (18) — MCP Inspector, FastMCP, Supergateway, MetaMCP, Docker MCP Gateway, LiteLLM, Repomix, Gitingest, ccusage, Vibe Kanban
 - [Toolchains by language and platform](categories/toolchains.md) (30) — Rust, Python, Node/TypeScript, .NET, Go, C/C++, Java, Git, Docker, Kubernetes, GitHub
 - [Agent frameworks and orchestration](categories/agent-frameworks.md) (18) — LangChain/LangGraph, LlamaIndex, Semantic Kernel, AutoGen, CrewAI, OpenAI Agents SDK, Claude Agent SDK, Google ADK, DSPy, Pydantic AI

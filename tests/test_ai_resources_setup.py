@@ -43,6 +43,103 @@ class TestAiResourcesSetup(unittest.TestCase):
         ):
             self.assertIn(required, categories)
 
+    def test_first_party_resources_are_catalogued_and_in_profiles(self):
+        installables = json.loads((AI_RES / "installables.json").read_text(encoding="utf-8"))["items"]
+        profiles = json.loads((AI_RES / "profiles.json").read_text(encoding="utf-8"))["profiles"]
+        by_id = {item["id"]: item for item in installables}
+        profile_refs = {
+            ref
+            for profile in profiles
+            for bucket in ("mcps", "skills", "plugins", "extensions", "rules", "utilities")
+            for ref in profile.get(bucket, [])
+        }
+
+        self.assertIn("mcp-devtools-local", by_id)
+        self.assertIn("mcp-devtools-local", profile_refs)
+        for skill_id in (
+            "skill-local-windows-x64-desktop",
+            "skill-local-godot-gamedev",
+            "skill-local-kotlin-cpp-gamedev",
+            "skill-local-wow-addon-lua",
+            "skill-local-portableapps-packaging",
+            "skill-local-windows-security-reversing",
+        ):
+            item = by_id[skill_id]
+            self.assertIn(skill_id, profile_refs)
+            self.assertTrue((REPO_ROOT / item["install"]["source_path"]).is_file())
+
+        for rule_id in (
+            "rule-local-godot-gamedev",
+            "rule-local-wow-addons-lua",
+            "rule-local-rust-cpp-x64",
+            "rule-local-python-backend",
+            "rule-local-database-devops",
+            "rule-local-windows-x64",
+        ):
+            item = by_id[rule_id]
+            self.assertIn(rule_id, profile_refs)
+            self.assertTrue((REPO_ROOT / item["install"]["source_path"]).is_file())
+
+    def test_local_mcp_stdio_tools_work(self):
+        server = AI_RES / "local-mcps" / "devtools_mcp_server.py"
+        requests = [
+            {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {}},
+            {"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}},
+            {
+                "jsonrpc": "2.0",
+                "id": 3,
+                "method": "tools/call",
+                "params": {"name": "list_local_resources", "arguments": {}},
+            },
+            {
+                "jsonrpc": "2.0",
+                "id": 4,
+                "method": "tools/call",
+                "params": {"name": "search_ai_resources", "arguments": {"query": "godot"}},
+            },
+            {
+                "jsonrpc": "2.0",
+                "id": 5,
+                "method": "tools/call",
+                "params": {
+                    "name": "plan_project_setup",
+                    "arguments": {"stacks": ["godot-gamedev"], "client": "vscode"},
+                },
+            },
+            {
+                "jsonrpc": "2.0",
+                "id": 6,
+                "method": "tools/call",
+                "params": {
+                    "name": "read_local_resource",
+                    "arguments": {"kind": "skill", "name": "godot-gamedev"},
+                },
+            },
+        ]
+        proc = subprocess.run(
+            [sys.executable, str(server)],
+            input="".join(json.dumps(req) + "\n" for req in requests),
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        responses = [json.loads(line) for line in proc.stdout.splitlines()]
+        self.assertEqual(responses[0]["result"]["serverInfo"]["name"], "devtools-local")
+        tools = {tool["name"] for tool in responses[1]["result"]["tools"]}
+        self.assertIn("plan_project_setup", tools)
+        self.assertIn("read_local_resource", tools)
+        local_resources = json.loads(responses[2]["result"]["content"][0]["text"])
+        self.assertGreaterEqual(len(local_resources["skills"]), 6)
+        self.assertGreaterEqual(len(local_resources["rules"]), 6)
+        matches = json.loads(responses[3]["result"]["content"][0]["text"])
+        self.assertGreater(len(matches["installables"]), 0)
+        plan = json.loads(responses[4]["result"]["content"][0]["text"])
+        self.assertIn("godot-gamedev", plan["profiles"])
+        self.assertIn("servers", plan["mcpJson"])
+        self.assertIn("devtools-local", plan["mcpJson"]["servers"])
+        resource = json.loads(responses[5]["result"]["content"][0]["text"])
+        self.assertIn("Godot 4.x Game Development", resource["content"])
+
     def test_detects_windows_dotnet_and_emits_mcp_json(self):
         with tempfile.TemporaryDirectory() as tmp:
             proj = Path(tmp)
@@ -156,6 +253,11 @@ class TestAiResourcesSetup(unittest.TestCase):
         self.assertIn("servers", cfg)
         self.assertNotIn("mcpServers", cfg)
         self.assertIn("microsoft-learn", cfg["servers"])
+        self.assertIn("devtools-local", cfg["servers"])
+        self.assertEqual(
+            cfg["servers"]["devtools-local"]["args"],
+            [str(AI_RES / "local-mcps" / "devtools_mcp_server.py")],
+        )
 
         ps1 = (AI_RES / "scripts" / "Install-AiProjectStack.ps1").read_text(encoding="utf-8")
         self.assertIn("if ($Client -eq 'vscode') { 'servers' } else { 'mcpServers' }", ps1)

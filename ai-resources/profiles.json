@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platformTarget": "Windows 11 x64 (no ARM64)",
   "description": "Stack-to-bundle profiles mapping project types to recommended MCP servers, skills, plugins, extensions, and rules.",
-  "count": 12,
+  "count": 13,
   "profiles": [
     {
       "id": "universal-core",
@@ -17,6 +17,7 @@
         "keywords": []
       },
       "mcps": [
+        "mcp-devtools-local",
         "mcp-context7",
         "mcp-github",
         "mcp-sequential-thinking",
@@ -79,6 +80,7 @@
         "mcp-sqlite"
       ],
       "skills": [
+        "skill-local-windows-x64-desktop",
         "skill-microsoft",
         "skill-ui-ux-pro-max"
       ],
@@ -90,7 +92,8 @@
         "ext-vscode-powershell"
       ],
       "rules": [
-        "util-spec-kit"
+        "util-spec-kit",
+        "rule-local-windows-x64"
       ],
       "utilities": [],
       "windows_notes": "Target x64 explicitly (`win-x64` / `x64`); omit ARM64 targets. Pair with DevTools root PowerShell helpers and `knowledge/`."
@@ -193,7 +196,9 @@
       "extensions": [
         "ext-vscode-ruff"
       ],
-      "rules": [],
+      "rules": [
+        "rule-local-python-backend"
+      ],
       "utilities": [
         "util-promptfoo"
       ],
@@ -233,7 +238,8 @@
         "mcp-semgrep"
       ],
       "skills": [
-        "skill-trailofbits-security"
+        "skill-trailofbits-security",
+        "skill-local-windows-security-reversing"
       ],
       "plugins": [
         "plugin-claude-rust-analyzer-lsp",
@@ -242,7 +248,9 @@
       "extensions": [
         "ext-vscode-rust-analyzer"
       ],
-      "rules": [],
+      "rules": [
+        "rule-local-rust-cpp-x64"
+      ],
       "utilities": [],
       "windows_notes": "Target `x86_64-pc-windows-msvc` / x64 MSVC toolchain on Windows 11 x64; skip ARM64 targets."
     },
@@ -273,13 +281,16 @@
         "mcp-filesystem"
       ],
       "skills": [
+        "skill-local-godot-gamedev",
         "skill-superpowers"
       ],
       "plugins": [],
       "extensions": [
         "ext-vscode-godot-tools"
       ],
-      "rules": [],
+      "rules": [
+        "rule-local-godot-gamedev"
+      ],
       "utilities": [],
       "windows_notes": "Set `GODOT_PATH` to your Windows 11 x64 Godot executable. Pair with DevTools `godot/` and `ai_tools/`."
     },
@@ -317,7 +328,8 @@
       ],
       "skills": [
         "skill-expo",
-        "skill-ui-ux-pro-max"
+        "skill-ui-ux-pro-max",
+        "skill-local-kotlin-cpp-gamedev"
       ],
       "plugins": [
         "plugin-claude-kotlin-lsp"
@@ -352,13 +364,16 @@
         "mcp-memory"
       ],
       "skills": [
+        "skill-local-wow-addon-lua",
         "skill-superpowers"
       ],
       "plugins": [],
       "extensions": [
         "ext-vscode-lua-ls"
       ],
-      "rules": [],
+      "rules": [
+        "rule-local-wow-addons-lua"
+      ],
       "utilities": [],
       "windows_notes": "Pair with DevTools `wow-addons/`, `Test-WowLua.ps1`, `Test-WowAddon.ps1`, and bundled `tools/lua-5.1.5/`."
     },
@@ -403,7 +418,9 @@
       ],
       "plugins": [],
       "extensions": [],
-      "rules": [],
+      "rules": [
+        "rule-local-database-devops"
+      ],
       "utilities": [],
       "windows_notes": "Default to read-only / restricted MCP modes against production or shared databases; never commit connection strings."
     },
@@ -451,7 +468,9 @@
       ],
       "plugins": [],
       "extensions": [],
-      "rules": [],
+      "rules": [
+        "rule-local-database-devops"
+      ],
       "utilities": [
         "util-supergateway"
       ],
@@ -486,13 +505,16 @@
         "mcp-e2b"
       ],
       "skills": [
-        "skill-trailofbits-security"
+        "skill-trailofbits-security",
+        "skill-local-windows-security-reversing"
       ],
       "plugins": [
         "plugin-claude-security-guidance"
       ],
       "extensions": [],
-      "rules": [],
+      "rules": [
+        "rule-local-windows-x64"
+      ],
       "utilities": [
         "util-promptfoo"
       ],
@@ -539,6 +561,39 @@
       "rules": [],
       "utilities": [],
       "windows_notes": "Playwright MCP and Chrome DevTools MCP run natively against Windows 11 x64 Chromium/Chrome."
+    },
+    {
+      "id": "portableapps-windows",
+      "title": "PortableApps.com Packaging (Windows x64)",
+      "description": "Portable Windows 11 x64 application packaging, Launcher INI, and zero-residue user-data handling.",
+      "always_include": false,
+      "detect": {
+        "files": [
+          "appinfo.ini"
+        ],
+        "extensions": [
+          ".portable"
+        ],
+        "keywords": [
+          "PortableApps.comFormat",
+          "[FilesMove]",
+          "[DirectoriesMove]"
+        ]
+      },
+      "mcps": [
+        "mcp-filesystem",
+        "mcp-git"
+      ],
+      "skills": [
+        "skill-local-portableapps-packaging"
+      ],
+      "plugins": [],
+      "extensions": [],
+      "rules": [
+        "rule-local-windows-x64"
+      ],
+      "utilities": [],
+      "windows_notes": "Package Windows x64 binaries only; validate data redirection and reviewed file contents before building."
     }
   ]
 }

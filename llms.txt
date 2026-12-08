@@ -30,7 +30,7 @@
 
 ## Notable sections
 
-- `ai-resources/` — AI resource & project auto-setup hub (362 resources in 16 categories, 107 directly installable MCP servers/skills/plugins/extensions/rules, 12 Windows 11 x64 stack profiles). Run `python ai-resources/scripts/setup_project.py --project <path>` (or read `ai-resources/playbooks/auto-setup-for-project.md`) to equip an AI for any project.
+- `ai-resources/` — AI resource & project auto-setup hub (375 resources, 120 installables, 13 Windows 11 x64 profiles) with a first-party offline MCP server, six local Agent Skills, and six drop-in rules. Start with `ai-resources/AGENTS.md`, `ai-resources/local-mcps/README.md`, or the single-file `ai-resources/ai-bundle.md`.
 - `godot/toolbox/` — nine Godot editor addons with a demo project (`godot/toolbox/README.md`).
 - `godot/3d-to-2d/` — 3D-to-2D sprite pipeline tools copied from their standalone repos (2026-12-01): anchor/pivot alignment (`anchor-pivot-alignment-utility/`), impostor billboard baking (`impostor-billboard-bake-builder/`), and bake diff/regression packing (`3d-to-2d-diff-regressions-packer/`). Start at `godot/3d-to-2d/README.md`.
 - `development/` — cross-domain offline library with a searchable index: `python development/tools/library.py search "<task terms>" --domain <domain>`, `plan --domain <domain>`, and `audit`.

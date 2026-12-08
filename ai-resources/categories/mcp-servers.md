@@ -2,7 +2,7 @@
 
 Model Context Protocol: the standard way to give an AI tools and data. Start at the spec, use official SDKs, and treat every server as code that runs with real permissions — verify source, scope, and maintainer before connecting one.
 
-**114 resources.**
+**115 resources.**
 
 - **[Model Context Protocol — modelcontextprotocol.io](https://modelcontextprotocol.io/)** — _Spec / official docs._ Protocol spec, concepts (tools/resources/prompts), transports, and security guidance. Read this first.
 - **[MCP specification (GitHub)](https://github.com/modelcontextprotocol/modelcontextprotocol)** — _Repo._ Spec source, schemas, and proposals.
@@ -27,6 +27,7 @@ Model Context Protocol: the standard way to give an AI tools and data. Start at 
 - **[Smithery](https://smithery.ai/)** — _Directory / registry._ Hosted MCP server discovery and connection service.
 - **[PulseMCP](https://www.pulsemcp.com/)** — _Directory._ MCP server directory and weekly newsletter tracking the ecosystem.
 - **[MCP clients list](https://modelcontextprotocol.io/clients)** — _Official docs._ Which clients support which MCP features — check before assuming a client supports resources/prompts/sampling.
+- **[DevTools Local Knowledge & Setup MCP](https://github.com/SeanShaffer88/DevTools)** — _First-party local MCP._ Offline, read-only stdio server for searching DevTools resources and knowledge, listing bundled skills/rules, and planning project setup with Python's standard library.
 - **[Context7 MCP (Upstash)](https://github.com/upstash/context7)** — _Repo / server._ Fetches live, version-specific library documentation and code examples directly into agent context.
 - **[Serena (Oraios)](https://github.com/oraios/serena)** — _Repo / server._ Semantic code retrieval and LSP-backed symbol editing MCP server supporting TypeScript, Python, Rust, C#, Go, Java, C++, and more.
 - **[Repomix](https://github.com/yamadashy/repomix)** — _Repo / server._ Packs repositories into AI-friendly XML/Markdown/JSON with built-in MCP server mode for codebase analysis.
