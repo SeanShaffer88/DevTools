@@ -4,7 +4,7 @@
 
 ## TL;DR
 
-An AI-readable, Windows 11 x64-ready hub of **364 AI resources across 16 categories** plus **107 directly installable MCP servers, Agent Skills (`SKILL.md`), Claude Code plugins, VS Code extensions, AI rules/spec frameworks, and utilities** mapped to **12 project-stack auto-setup profiles**.
+An AI-readable, Windows 11 x64-ready hub of **362 AI resources across 16 categories** plus **107 directly installable MCP servers, Agent Skills (`SKILL.md`), Claude Code plugins, VS Code extensions, AI rules/spec frameworks, and utilities** mapped to **12 project-stack auto-setup profiles**.
 
 Point any coding agent here and it can inspect your project, pick the right MCPs/skills/plugins/rules, and generate exact install commands or `.mcp.json` configs.
 
@@ -35,7 +35,7 @@ pwsh -NoProfile -File ai-resources/scripts/Install-AiProjectStack.ps1 -ProjectPa
 
 ## Browse by category
 
-- [MCP servers, SDKs, and directories](categories/mcp-servers.md) (116) — official reference servers, code intelligence (Context7, Serena, Repomix, DeepWiki), databases, cloud/DevOps, browser/UI/design, game engines (Godot, Blender, Unity, Unreal), collaboration, Windows 11 x64 local tools, and security/reversing
+- [MCP servers, SDKs, and directories](categories/mcp-servers.md) (114) — official reference servers, code intelligence (Context7, Serena, Repomix, DeepWiki), databases, cloud/DevOps, browser/UI/design, game dev (Godot, Blender), collaboration, Windows 11 x64 local tools, and security/reversing
 - [Agent skills, SKILL.md packs, and marketplaces](categories/agent-skills.md) (28) — Agent Skills open spec, Vercel `skills` CLI, Anthropic/OpenAI/Vercel/Supabase/Cloudflare/Expo/Microsoft/Trail of Bits skills, Superpowers, and skill marketplaces
 - [AI coding plugins, marketplaces, and IDE extensions](categories/plugins-and-extensions.md) (32) — Claude Code official LSP & review plugins, community marketplaces, hooks, VS Code/Cursor/Windsurf/Zed/Neovim extensions
 - [AI rules, AGENTS.md, CLAUDE.md, and spec-driven workflows](categories/rules-and-instructions.md) (14) — AGENTS.md, llms.txt, Rulesync, Ruler, GitHub Spec Kit, OpenSpec, BMAD, Task Master, Cursor/Copilot rules

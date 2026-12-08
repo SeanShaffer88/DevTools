@@ -129,7 +129,7 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | AI resources: actionable installables & stack profiles (JSON) | [ai-resources/installables.json](ai-resources/installables.json) |
 | AI resources: project stack auto-detector CLI | [ai-resources/scripts/setup_project.py](ai-resources/scripts/setup_project.py) |
 | AI resources: Windows 11 x64 one-shot PowerShell installer | [ai-resources/scripts/Install-AiProjectStack.ps1](ai-resources/scripts/Install-AiProjectStack.ps1) |
-| AI resources: MCP servers and directories (116) | [ai-resources/categories/mcp-servers.md](ai-resources/categories/mcp-servers.md) |
+| AI resources: MCP servers and directories (114) | [ai-resources/categories/mcp-servers.md](ai-resources/categories/mcp-servers.md) |
 | AI resources: Agent Skills (SKILL.md packs & marketplaces) | [ai-resources/categories/agent-skills.md](ai-resources/categories/agent-skills.md) |
 | AI resources: AI coding plugins & IDE extensions | [ai-resources/categories/plugins-and-extensions.md](ai-resources/categories/plugins-and-extensions.md) |
 | AI resources: AI rules, AGENTS.md & spec-driven workflows | [ai-resources/categories/rules-and-instructions.md](ai-resources/categories/rules-and-instructions.md) |

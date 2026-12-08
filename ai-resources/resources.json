@@ -888,22 +888,6 @@
     "note": "MCP server for launching Godot editor/projects, inspecting scenes/nodes, running debug sessions, and reading logs."
   },
   {
-    "name": "Unity MCP (CoplayDev)",
-    "url": "https://github.com/CoplayDev/unity-mcp",
-    "kind": "Repo / server",
-    "category": "MCP servers, SDKs, and directories",
-    "category_slug": "mcp-servers",
-    "note": "Unity Editor bridge MCP server for manipulating scenes, GameObjects, assets, scripts, and Console logs."
-  },
-  {
-    "name": "Unreal Engine MCP (chongdashu)",
-    "url": "https://github.com/chongdashu/unreal-mcp",
-    "kind": "Repo / server",
-    "category": "MCP servers, SDKs, and directories",
-    "category_slug": "mcp-servers",
-    "note": "Unreal Engine 5 plugin + MCP server for Blueprint, actor, level, and editor automation."
-  },
-  {
     "name": "Android / Mobile MCP (mobile-next)",
     "url": "https://github.com/mobile-next/mobile-mcp",
     "kind": "Repo / server",

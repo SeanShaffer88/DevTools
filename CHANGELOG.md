@@ -1,7 +1,11 @@
 # Changelog
 
 All notable changes to this repo. The current version is in [`VERSION`](VERSION) and
-in `toolkit.json` (`version`); both read **0.5.1**.
+in `toolkit.json` (`version`); both read **0.5.2**.
+
+## [0.5.2] - 2026-12-07
+
+- Removed Unity and Unreal Engine MCP entries from `ai-resources/` so game development resources focus on Godot and Kotlin/C++.
 
 ## [0.5.1] - 2026-12-07
 
