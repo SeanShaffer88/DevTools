@@ -93,6 +93,7 @@ needs a server, an account, or this repository's website.
 | [20-common-recipes.md](docs/20-common-recipes.md) | The recurring app shapes as recipes: already-portable, registry settings, %APPDATA%, Java, Qt, online installer, stored absolute paths, admin, single-instance |
 | [21-lessons-from-real-projects.md](docs/21-lessons-from-real-projects.md) | What actually went wrong packaging real apps as .paf.exe: the wizard branding trap, generated launchers, Windows path semantics, upgrade wipes, %LOCALAPPDATA% leaks, and the release preflight they produced |
 | [22-appwrap-portable-launcher-lessons.md](docs/22-appwrap-portable-launcher-lessons.md) | AppWrap v1.3.0 field notes: readable VERSIONINFO, `\\?\` path assertions, native process-tree fixtures, portable environment/session cleanup, MCP stdio, pinned PAF tooling, compiled-banner proof, and release preflight |
+| [23-external-lessons-and-resource-directory.md](docs/23-external-lessons-and-resource-directory.md) | Lessons from the wider portable-apps world — stale tool pins, dead manual keys, user-INI overrides, registry-restore and settings-persistence tests, Portable Freeware pre-checks, the Portapps wrapper model, the winPenPack portability test — plus the full external resource directory |
 
 ### Templates (`templates/`)
 

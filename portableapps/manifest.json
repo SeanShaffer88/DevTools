@@ -1,6 +1,6 @@
 {
   "repo": "portableapps",
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "purpose": "PafDev \u2014 PortableApps.com Development Knowledge Base",
   "startHere": [
     "AGENTS.md",
@@ -32,6 +32,7 @@
     "docs/20-common-recipes.md",
     "docs/21-lessons-from-real-projects.md",
     "docs/22-appwrap-portable-launcher-lessons.md",
+    "docs/23-external-lessons-and-resource-directory.md",
     "reference/environment-variables.md",
     "reference/installer-keys.md",
     "reference/launcher-keys.md",
@@ -50,7 +51,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 11173,
+      "bytes": 11566,
       "summary": "PafDev \u2014 PortableApps.com Development Knowledge Base"
     },
     {
@@ -177,6 +178,11 @@
       "path": "docs/22-appwrap-portable-launcher-lessons.md",
       "bytes": 12343,
       "summary": "22 \u2014 AppWrap v1.3.0: Custom Launcher and Real PAF Lessons"
+    },
+    {
+      "path": "docs/23-external-lessons-and-resource-directory.md",
+      "bytes": 15338,
+      "summary": "23 \u2014 External Lessons and Resource Directory"
     },
     {
       "path": "examples/01-natively-portable-app.md",
