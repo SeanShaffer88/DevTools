@@ -2,8 +2,10 @@
 
 ## Glossary
 
-- **AppID** — Globally unique identifier of a package; also its folder
-  name (`AppNamePortable`).
+- **AppID** — Globally unique package identifier. Official-style packages
+  commonly use it as the folder, PAL launcher EXE, and launcher INI name;
+  third-party packages append the publisher/username suffix defined in
+  `01`, and custom launchers may use a different Start filename.
 - **appinfo.ini** — `App\AppInfo\appinfo.ini`; metadata the Platform and
   Installer read (name, version, category, license, dependencies).
 - **Application Template** — Official skeleton package with commented
@@ -65,6 +67,21 @@
 **Do I need to write code to make a portable app?**
 Usually not. Most apps are made portable with only the launcher INI.
 NSIS custom code is the escape hatch for the rest.
+
+**Is `Custom.css` a standard PortableApps sidecar?**
+No documented PAF, PAL, or Installer feature loads a file by that name.
+An individual app or wrapper may use it, but that is app-specific; find and
+test its actual consumer. Do not confuse the package-root `<AppID>.ini`
+(end-user PAL preferences) with
+`App\AppInfo\Launcher\<AppID>.ini` (build-time PAL configuration). See
+[`23-advanced-extension-points-and-install-time-resources.md`](23-advanced-extension-points-and-install-time-resources.md).
+
+**Can a PAF installer download resources besides the base app?**
+Yes. `installer.ini` `[DownloadFiles]` supports the primary payload and a
+second `Download2*` payload, with hashes and extraction/copy options. See
+[`02-installer-and-installer-ini.md`](02-installer-and-installer-ini.md)
+and the multi-resource recipe in
+[`23-advanced-extension-points-and-install-time-resources.md`](23-advanced-extension-points-and-install-time-resources.md).
 
 **Can I just zip the folder instead of building a .paf.exe?**
 A zipped package folder works when extracted manually, but it is not a

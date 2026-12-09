@@ -208,8 +208,8 @@
     {
       "id": "canonical-portableapps-docs-07-end-to-end-workflow-md",
       "path": "portableapps/docs/07-end-to-end-workflow.md",
-      "sizeBytes": 8309,
-      "sha256": "c910c39011e88bee9652f0ecb5d031289df29b5e586c07500517e35de96a3676",
+      "sizeBytes": 8424,
+      "sha256": "7c6a45be8c93f6b22de2f53bc20edc563680396d4426389c8caa5368808bcefb",
       "identityEncoding": "utf8-lf"
     },
     {
@@ -495,8 +495,8 @@
     {
       "id": "sample-portableapps-guide",
       "path": "development/guides/portableapps.md",
-      "sizeBytes": 2090,
-      "sha256": "302d26e64fba781d72ffe267d9052902fa888e29cf52f1a7257d77c77f552936",
+      "sizeBytes": 2889,
+      "sha256": "e5bfe5461735ff0e22d30f93de91de429394606da1e3d113ea084537591d9cec",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -523,8 +523,8 @@
     {
       "id": "acquire-portableapps",
       "path": "development/acquisitions/recipes/portableapps.md",
-      "sizeBytes": 2468,
-      "sha256": "188805184cc0a40e859bafb44579e8f4fc798086d31c6cf460eab1641b3df9b2",
+      "sizeBytes": 2735,
+      "sha256": "822cdf60335f292f7783fb0d89361b211580b02c4db9205b1e6d7424ffe8c2e2",
       "identityEncoding": "raw-bytes"
     },
     {

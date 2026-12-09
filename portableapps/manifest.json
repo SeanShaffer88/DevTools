@@ -32,7 +32,9 @@
     "docs/20-common-recipes.md",
     "docs/21-lessons-from-real-projects.md",
     "docs/22-appwrap-portable-launcher-lessons.md",
+    "docs/23-advanced-extension-points-and-install-time-resources.md",
     "docs/23-external-lessons-and-resource-directory.md",
+    "docs/24-community-ecosystems-and-discovery-catalogs.md",
     "reference/environment-variables.md",
     "reference/installer-keys.md",
     "reference/launcher-keys.md",
@@ -46,17 +48,17 @@
   "files": [
     {
       "path": "AGENTS.md",
-      "bytes": 7342,
+      "bytes": 7967,
       "summary": "AGENTS.md \u2014 Instructions for AI agents building PortableApps.com packages"
     },
     {
       "path": "README.md",
-      "bytes": 11566,
+      "bytes": 12650,
       "summary": "PafDev \u2014 PortableApps.com Development Knowledge Base"
     },
     {
       "path": "SOURCES.md",
-      "bytes": 4300,
+      "bytes": 9596,
       "summary": "Sources"
     },
     {
@@ -76,7 +78,7 @@
     },
     {
       "path": "docs/02-installer-and-installer-ini.md",
-      "bytes": 15784,
+      "bytes": 15950,
       "summary": "02 \u2014 PortableApps.com Installer and installer.ini"
     },
     {
@@ -101,7 +103,7 @@
     },
     {
       "path": "docs/07-end-to-end-workflow.md",
-      "bytes": 8309,
+      "bytes": 8424,
       "summary": "07 \u2014 End-to-End Workflow: From Local App to .paf.exe"
     },
     {
@@ -121,17 +123,17 @@
     },
     {
       "path": "docs/11-tools-and-versions.md",
-      "bytes": 5505,
+      "bytes": 5721,
       "summary": "11 \u2014 Official Tools and Versions"
     },
     {
       "path": "docs/12-glossary-and-faq.md",
-      "bytes": 5772,
+      "bytes": 6902,
       "summary": "12 \u2014 Glossary and FAQ"
     },
     {
       "path": "docs/13-ecosystem-and-source-repositories.md",
-      "bytes": 6691,
+      "bytes": 8941,
       "summary": "13 \u2014 Ecosystem, Source Repositories, and Community Resources"
     },
     {
@@ -151,7 +153,7 @@
     },
     {
       "path": "docs/17-failure-mode-reference.md",
-      "bytes": 19293,
+      "bytes": 19833,
       "summary": "17 \u2014 Failure-Mode Reference"
     },
     {
@@ -176,13 +178,23 @@
     },
     {
       "path": "docs/22-appwrap-portable-launcher-lessons.md",
-      "bytes": 12343,
+      "bytes": 12728,
       "summary": "22 \u2014 AppWrap v1.3.0: Custom Launcher and Real PAF Lessons"
+    },
+    {
+      "path": "docs/23-advanced-extension-points-and-install-time-resources.md",
+      "bytes": 13622,
+      "summary": "23 \u2014 Advanced Extension Points, Sidecars, and Install-Time Resources"
     },
     {
       "path": "docs/23-external-lessons-and-resource-directory.md",
       "bytes": 23160,
       "summary": "23 \u2014 External Lessons and Resource Directory"
+    },
+    {
+      "path": "docs/24-community-ecosystems-and-discovery-catalogs.md",
+      "bytes": 19070,
+      "summary": "24 \u2014 Community Packaging Ecosystems and Portable-App Catalogs"
     },
     {
       "path": "examples/01-natively-portable-app.md",
@@ -346,7 +358,7 @@
     },
     {
       "path": "tools/README.md",
-      "bytes": 1821,
+      "bytes": 2055,
       "summary": "Tools"
     },
     {
@@ -356,17 +368,17 @@
     },
     {
       "path": "tools/check-package.py",
-      "bytes": 11817,
+      "bytes": 20133,
       "summary": ""
     },
     {
       "path": "tools/new-package.ps1",
-      "bytes": 2378,
+      "bytes": 3490,
       "summary": ""
     },
     {
       "path": "tools/new-package.sh",
-      "bytes": 2338,
+      "bytes": 2761,
       "summary": ""
     },
     {
@@ -376,7 +388,7 @@
     },
     {
       "path": "tools/paf-data.json",
-      "bytes": 2335,
+      "bytes": 12162,
       "summary": ""
     }
   ]

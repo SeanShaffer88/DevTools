@@ -1,1 +1,491 @@
-{"_comment":"Machine-readable PortableApps.com Format data for tooling. Versions checked 2026-11-16 (docs/11); section and key inventories drawn from docs/01, docs/02, docs/04 and AGENTS.md of this repo on 2026-11-17. Unknown INI keys fail silently in the Launcher, which is why check-package.py validates section names strictly.","appinfo":{"categories":["Accessibility","Development","Education","Games","Graphics & Pictures","Internet","Music & Video","Office","Security","Utilities"],"descriptionMaxChars":512,"formatType":"PortableApps.comFormat","formatVersion":"3.9","packageVersionPattern":"^\\d+\\.\\d+\\.\\d+\\.\\d+$","sections":["Format","Details","License","Version","Control"]},"installerIniSections":["CheckRunning","CopyLocalFiles","DirectoriesToPreserve","DownloadFiles","FilesToPreserve","Languages","LegacyVersions","MainDirectories","OptionalComponents","Source"],"launcherIni":{"activateKeys":["INI","Java","Registry","XML"],"launchKeys":["AdditionalParameters","CleanTemp","CloseEXE","CommandLineArguments","DirectoryMoveOK","DisableSplashScreen","HideCommandLineWindow","LaunchAppAfterSplash","MaxOS","MinOS","NoSpacesInPath","ProgramExecutable","ProgramExecutableWhenParameters","RefreshShellIcons","RunAsAdmin","RunAsAdminVista","RunAsAdminXP","RunLocally","SingleAppInstance","SinglePortableAppInstance","SplashTime","SupportsUNC","WaitForOtherInstances","WaitForProgram","WorkingDirectory"],"numberedSections":["FileWrite","Service"],"sections":["Activate","DirectoriesCleanupForce","DirectoriesCleanupIfEmpty","DirectoriesMove","Environment","FileWriteN","FilesMove","Language","LanguageFile","LanguageStrings","Launch","LiveMode","QtKeysCleanup","RegistryCleanupForce","RegistryCleanupIfEmpty","RegistryKeys","RegistryValueBackupDelete","RegistryValueWrite","ServiceN"]},"palEnvironmentVariables":["%PAL:AppDir%","%PAL:BinDir%","%PAL:Bits%","%PAL:CurrentDrive%","%PAL:DataDir%","%PAL:Drive%","%PAL:DriveHex%","%PAL:DriveLetter%","%PAL:FullAppDir%","%PAL:LanguageCustom%","%PAL:LastDrive%","%PAL:LastDriveHex%","%PAL:LastDriveLetter%","%PAL:LastPackagePartialDir%","%PAL:LastPortableAppsBaseDir%","%PAL:PackagePartialDir%","%PAL:PortableAppsBaseDir%","%PAL:PortableAppsBaseDirectory%","%PAL:PortableAppsDir%"],"versions":{"applicationTemplate":"3.9.2","format":"3.9","installer":"3.9.18","launcher":"2.2.9"}}
+{
+  "_comment": "Machine-readable PortableApps.com Format and INI schema. Current official versions checked against publisher pages on 2026-12-08; key inventories are mirrored from docs/01, docs/02, and docs/04. Unknown PAL keys fail silently. This schema supports static validation only; it does not prove runtime portability.",
+  "versions": {
+    "checked": "2026-12-08",
+    "applicationTemplate": "3.9.2",
+    "format": "3.9",
+    "installer": "3.9.26",
+    "launcher": "2.2.9"
+  },
+  "appinfo": {
+    "categories": [
+      "Accessibility",
+      "Development",
+      "Education",
+      "Games",
+      "Graphics & Pictures",
+      "Internet",
+      "Music & Video",
+      "Office",
+      "Security",
+      "Utilities"
+    ],
+    "languages": [
+      "Multilingual",
+      "Afrikaans",
+      "Albanian",
+      "Arabic",
+      "Armenian",
+      "Basque",
+      "Belarusian",
+      "Bosnian",
+      "Breton",
+      "Bulgarian",
+      "Catalan",
+      "Cibemba",
+      "Croatian",
+      "Czech",
+      "Danish",
+      "Dutch",
+      "Efik",
+      "English",
+      "EnglishGB",
+      "Esperanto",
+      "Estonian",
+      "Farsi",
+      "Finnish",
+      "French",
+      "Galician",
+      "Georgian",
+      "German",
+      "Greek",
+      "Hebrew",
+      "Hindi",
+      "Hungarian",
+      "Icelandic",
+      "Igbo",
+      "Indonesian",
+      "Irish",
+      "Italian",
+      "Japanese",
+      "Khmer",
+      "Korean",
+      "Kurdish",
+      "Latvian",
+      "Lithuanian",
+      "Luxembourgish",
+      "Macedonian",
+      "Malagasy",
+      "Malay",
+      "Mongolian",
+      "Norwegian",
+      "NorwegianNynorsk",
+      "Pashto",
+      "Polish",
+      "Portuguese",
+      "PortugueseBR",
+      "Romanian",
+      "Russian",
+      "Serbian",
+      "SerbianLatin",
+      "SimpChinese",
+      "Slovak",
+      "Slovenian",
+      "Spanish",
+      "SpanishInternational",
+      "Swahili",
+      "Swedish",
+      "Thai",
+      "TradChinese",
+      "Turkish",
+      "Ukrainian",
+      "Uzbek",
+      "Valencian",
+      "Vietnamese",
+      "Welsh",
+      "Yoruba"
+    ],
+    "descriptionMaxChars": 512,
+    "formatType": "PortableApps.comFormat",
+    "formatVersion": "3.9",
+    "packageVersionPattern": "^\\d+\\.\\d+\\.\\d+\\.\\d+$",
+    "sections": {
+      "Format": [
+        "Type",
+        "Version"
+      ],
+      "Details": [
+        "Name",
+        "AppID",
+        "BaseAppName",
+        "Publisher",
+        "Homepage",
+        "Donate",
+        "Category",
+        "Description",
+        "Language",
+        "Trademarks",
+        "InstallType"
+      ],
+      "License": [
+        "Shareable",
+        "OpenSource",
+        "Freeware",
+        "CommercialUse",
+        "EULAVersion"
+      ],
+      "Version": [
+        "PackageVersion",
+        "DisplayVersion"
+      ],
+      "SpecialPaths": [
+        "Plugins"
+      ],
+      "Dependencies": [
+        "UsesGhostscript",
+        "UsesJava",
+        "UsesDotNetVersion",
+        "Requires64bitOS",
+        "RequiresPortableApp",
+        "RequiresAdmin"
+      ],
+      "Control": [
+        "Icons",
+        "Start",
+        "ExtractIcon",
+        "ExtractName",
+        "BaseAppID",
+        "BaseAppID64",
+        "BaseAppIDARM64",
+        "ExitEXE",
+        "ExitParameters"
+      ],
+      "Associations": [
+        "FileTypes",
+        "FileTypeCommandLine",
+        "Protocols",
+        "ProtocolCommandLine",
+        "SendTo",
+        "SendToCommandLine",
+        "Shell",
+        "ShellCommand"
+      ],
+      "FileTypeIcons": []
+    },
+    "keyPatterns": {
+      "Control": [
+        "^(?:Start|Name|ExtractIcon)\\d+$"
+      ],
+      "Associations": [
+        "^(?:FileTypeCommandLine|ProtocolCommandLine)-[A-Za-z0-9.+_-]+$"
+      ]
+    },
+    "arbitraryKeySections": [
+      "FileTypeIcons"
+    ]
+  },
+  "installerIniSections": [
+    "CheckRunning",
+    "Source",
+    "MainDirectories",
+    "OptionalComponents",
+    "CopyLocalFiles",
+    "DownloadFiles",
+    "Languages",
+    "DirectoriesToPreserve",
+    "FilesToPreserve",
+    "DirectoriesToRemove",
+    "FilesToRemove",
+    "LegacyVersions"
+  ],
+  "installerIni": {
+    "sectionKeys": {
+      "CheckRunning": [
+        "CloseEXE",
+        "CloseName"
+      ],
+      "Source": [
+        "IncludeInstallerSource"
+      ],
+      "MainDirectories": [
+        "RemoveAppDirectory",
+        "RemoveDataDirectory",
+        "RemoveOtherDirectory"
+      ],
+      "OptionalComponents": [
+        "OptionalComponents",
+        "MainSectionTitle",
+        "MainSectionDescription",
+        "OptionalSectionTitle",
+        "OptionalSectionDescription",
+        "OptionalSectionSelectedInstallType",
+        "OptionalSectionNotSelectedInstallType",
+        "OptionalSectionPreSelectedIfNonEnglishInstall",
+        "OptionalSectionPreSelectedIfWindows32Bit",
+        "OptionalSectionPreSelectedIfLessThanWindows",
+        "OptionalSectionInstalledWhenSilent"
+      ],
+      "CopyLocalFiles": [
+        "CopyLocalFiles",
+        "CopyFromRegPath",
+        "CopyFromRegKey",
+        "CopyFromRegRemoveDirectories",
+        "CopyFromDirectory",
+        "CopyToDirectory"
+      ],
+      "DownloadFiles": [
+        "AdditionalInstallSize",
+        "DownloadURL",
+        "DownloadKnockURL",
+        "DownloadName",
+        "DownloadFilename",
+        "DownloadSHA256",
+        "DownloadTo",
+        "DownloadInnoExtractTo",
+        "DownloadInnoExtractFrom",
+        "DownloadCachedByPAc",
+        "DoubleExtractFilename",
+        "CustomCodeUses7zip",
+        "UseLightweight7Zip"
+      ],
+      "LegacyVersions": [
+        "Legacy32AppIDSuffix",
+        "Legacy32AppNameSuffix",
+        "Legacy32CutoffAppVersion",
+        "Legacy32RemoveAppSubDirectory",
+        "Legacy32CustomLegacyAppID",
+        "LegacyOSAppIDSuffix",
+        "LegacyOSAppNameSuffix",
+        "LegacyOSCutoffOSVersion",
+        "LegacyOSCutoffAppVersion",
+        "LegacyOSCustomLegacyAppID"
+      ]
+    },
+    "keyPatterns": {
+      "OptionalComponents": [
+        "^Optional(?:Directory|File)\\d+$"
+      ],
+      "DownloadFiles": [
+        "^Download2?(?:AdditionalInstallSize|URL|KnockURL|Name|Filename|SHA256|To|InnoExtractTo|InnoExtractFrom|CachedByPAc|DoubleExtractFilename)$",
+        "^AdvancedExtract(?:[1-9]|10)(?:To|Filter)$",
+        "^DoubleExtract(?:[1-9]|10)(?:To|Filter)$",
+        "^Download2AdvancedExtract(?:[1-9]|10)(?:To|Filter)$",
+        "^Download2DoubleExtract(?:[1-9]|10)(?:To|Filter)$"
+      ],
+      "Languages": [
+        "^(?:ENGLISH|ENGLISHGB|AFRIKAANS|ALBANIAN|ARABIC|ARMENIAN|ASTURIAN|BASQUE|BELARUSIAN|BENGALI|BOSNIAN|BRETON|BULGARIAN|CATALAN|CIBEMBA|CORSICAN|CROATIAN|CZECH|DANISH|DUTCH|EFIK|ESPERANTO|ESTONIAN|FARSI|FILIPINO|FINNISH|FRENCH|GALICIAN|GEORGIAN|GERMAN|GREEK|HEBREW|HINDI|HUNGARIAN|ICELANDIC|IGBO|INDONESIAN|IRISH|ITALIAN|JAPANESE|KHMER|KOREAN|KURDISH|LATVIAN|LITHUANIAN|LUXEMBOURGISH|MACEDONIAN|MALAGASY|MALAY|MONGOLIAN|NORWEGIAN|NORWEGIANNYNORSK|PASHTO|POLISH|PORTUGUESE|PORTUGUESEBR|ROMANIAN|RUSSIAN|SCOTSGAELIC|SERBIAN|SERBIANLATIN|SESOTHO|SIMPCHINESE|SLOVAK|SLOVENIAN|SPANISH|SPANISHINTERNATIONAL|SUNDANESE|SWAHILI|SWEDISH|TAMIL|TATAR|THAI|TRADCHINESE|TURKISH|TWI|UKRAINIAN|UYGHUR|UZBEK|VIETNAMESE|WELSH|YORUBA|ZULU)$"
+      ],
+      "DirectoriesToPreserve": [
+        "^PreserveDirectory(?:[1-9]|10)$"
+      ],
+      "FilesToPreserve": [
+        "^PreserveFile(?:[1-9]|10)$"
+      ],
+      "DirectoriesToRemove": [
+        "^RemoveDirectory(?:[1-9]|10)$"
+      ],
+      "FilesToRemove": [
+        "^RemoveFile(?:[1-9]|10)$"
+      ]
+    },
+    "numberedKeyGroups": {
+      "OptionalComponents": [
+        {
+          "prefix": "OptionalDirectory",
+          "pattern": "^OptionalDirectory(\\d+)$",
+          "max": 10
+        },
+        {
+          "prefix": "OptionalFile",
+          "pattern": "^OptionalFile(\\d+)$",
+          "max": 10
+        }
+      ],
+      "DownloadFiles": [
+        {
+          "prefix": "AdvancedExtract",
+          "pattern": "^AdvancedExtract(\\d+)(?:To|Filter)$",
+          "suffixes": [
+            "To",
+            "Filter"
+          ],
+          "max": 10
+        },
+        {
+          "prefix": "DoubleExtract",
+          "pattern": "^DoubleExtract(\\d+)(?:To|Filter)$",
+          "suffixes": [
+            "To",
+            "Filter"
+          ],
+          "max": 10
+        },
+        {
+          "prefix": "Download2AdvancedExtract",
+          "pattern": "^Download2AdvancedExtract(\\d+)(?:To|Filter)$",
+          "suffixes": [
+            "To",
+            "Filter"
+          ],
+          "max": 10
+        },
+        {
+          "prefix": "Download2DoubleExtract",
+          "pattern": "^Download2DoubleExtract(\\d+)(?:To|Filter)$",
+          "suffixes": [
+            "To",
+            "Filter"
+          ],
+          "max": 10
+        }
+      ],
+      "DirectoriesToPreserve": [
+        {
+          "prefix": "PreserveDirectory",
+          "pattern": "^PreserveDirectory(\\d+)$",
+          "max": 10
+        }
+      ],
+      "FilesToPreserve": [
+        {
+          "prefix": "PreserveFile",
+          "pattern": "^PreserveFile(\\d+)$",
+          "max": 10
+        }
+      ],
+      "DirectoriesToRemove": [
+        {
+          "prefix": "RemoveDirectory",
+          "pattern": "^RemoveDirectory(\\d+)$",
+          "max": 10
+        }
+      ],
+      "FilesToRemove": [
+        {
+          "prefix": "RemoveFile",
+          "pattern": "^RemoveFile(\\d+)$",
+          "max": 10
+        }
+      ]
+    }
+  },
+  "launcherIni": {
+    "sections": [
+      "Activate",
+      "DirectoriesCleanupForce",
+      "DirectoriesCleanupIfEmpty",
+      "DirectoriesMove",
+      "Environment",
+      "FilesMove",
+      "Language",
+      "LanguageFile",
+      "LanguageStrings",
+      "Launch",
+      "LiveMode",
+      "QtKeysCleanup",
+      "RegistryCleanupForce",
+      "RegistryCleanupIfEmpty",
+      "RegistryKeys",
+      "RegistryValueBackupDelete",
+      "RegistryValueWrite",
+      "FileWriteN",
+      "ServiceN"
+    ],
+    "sectionKeys": {
+      "Launch": [
+        "ProgramExecutable",
+        "ProgramExecutable64",
+        "ProgramExecutableWhenParameters",
+        "ProgramExecutableWhenParameters64",
+        "CommandLineArguments",
+        "WorkingDirectory",
+        "MinOS",
+        "MaxOS",
+        "RunAsAdmin",
+        "RunAsAdmin2000",
+        "RunAsAdminXP",
+        "RunAsAdmin2003",
+        "RunAsAdminVista",
+        "RunAsAdmin2008",
+        "RunAsAdmin7",
+        "RunAsAdmin2008R2",
+        "CleanTemp",
+        "SinglePortableAppInstance",
+        "SingleAppInstance",
+        "CloseEXE",
+        "SplashTime",
+        "LaunchAppAfterSplash",
+        "WaitForProgram",
+        "WaitForOtherInstances",
+        "RefreshShellIcons",
+        "HideCommandLineWindow",
+        "DirectoryMoveOK",
+        "NoSpacesInPath",
+        "SupportsUNC",
+        "AppName"
+      ],
+      "Activate": [
+        "Registry",
+        "Java",
+        "XML"
+      ],
+      "LiveMode": [
+        "CopyApp"
+      ],
+      "Language": [
+        "Base",
+        "Default",
+        "CheckIfExists",
+        "DefaultIfNotExists"
+      ],
+      "LanguageFile": [
+        "Type",
+        "File",
+        "Entry",
+        "Section",
+        "Key",
+        "Attribute",
+        "XPath",
+        "CaseSensitive",
+        "TrimRight"
+      ],
+      "FileWriteN": [
+        "Type",
+        "File",
+        "Entry",
+        "Section",
+        "Key",
+        "Value",
+        "Find",
+        "Replace",
+        "Attribute",
+        "XPath",
+        "CaseSensitive",
+        "Encoding"
+      ],
+      "ServiceN": [
+        "Name",
+        "Path",
+        "Type",
+        "User",
+        "Display",
+        "Dependencies",
+        "Description",
+        "IfExists"
+      ]
+    },
+    "keyPatterns": {
+      "Launch": [
+        "^WaitForEXE\\d+$"
+      ]
+    },
+    "arbitraryKeySections": [
+      "Environment",
+      "RegistryKeys",
+      "RegistryValueWrite",
+      "RegistryCleanupIfEmpty",
+      "RegistryCleanupForce",
+      "RegistryValueBackupDelete",
+      "QtKeysCleanup",
+      "FilesMove",
+      "DirectoriesMove",
+      "DirectoriesCleanupIfEmpty",
+      "DirectoriesCleanupForce",
+      "LanguageStrings"
+    ],
+    "numberedSections": {
+      "FileWriteN": "^FileWrite(\\d+)$",
+      "ServiceN": "^Service(\\d+)$"
+    }
+  }
+}

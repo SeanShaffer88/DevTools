@@ -228,14 +228,16 @@ Omit optional keys when the feature is absent. Empty values and
 fallback extraction settings make a package look more configured than it
 is and can hide missing assets.
 
-AppWrap v1.3.0 also exposed a checker mismatch worth recording rather
-than hiding: `appinfo.ini` uses the full AppID
+AppWrap v1.3.0 exposed a genuine exception to the PAL-only package
+assumption: `appinfo.ini` uses the third-party AppID
 `AppWrapPortable-SeanShaffer88`, while the package directory, Start-menu
-entry, and launcher executable use the shorter `AppWrapPortable` name.
-The official Installer 3.9.26 accepts that Start file and builds the PAF,
-but a strict PafDev AppID/folder-name checker can still reject it. Treat
-that as a known metadata issue with a reproducible check, not as a
-reason to rename launchers during a release without testing upgrades.
+entry, and custom launcher executable use `AppWrapPortable`. The official
+Installer 3.9.26 accepts that Start file and builds the PAF; that proves
+package construction only, not Platform discovery or update compatibility.
+The shared validator now has `--launcher-mode custom` for metadata/layout
+checks. That mode deliberately skips PAL INI validation and does not
+certify a custom launcher. Keep PAL as the default route; do not rename a
+working custom launcher merely to satisfy PAL-specific checks.
 
 ## 10. Prove the real packager before the release tag
 
@@ -289,6 +291,8 @@ Still unverified by that pipeline:
   Windows machine
 - WebView2 GUI behavior, services, firewall integration, plugins,
   rollback, and update flows under the packaged launcher
+- PortableApps Platform discovery/update behavior for the publisher-suffixed
+  AppID, short custom Start filename, and AppWrap-specific release asset name
 - Authenticode signing; Setup uses an embedded Ed25519 overlay signature
   and the PAF is unsigned
 
@@ -308,5 +312,6 @@ Before releasing a custom portable launcher plus `.paf.exe`:
 6. Verify persistent data survives and ephemeral state does not.
 7. Pin and hash the official installer; inspect the PAF inertly.
 8. Hash the compiled `$PLUGINSDIR/modern-wizard.bmp`.
-9. Preserve `Data` on upgrade and publish no portable ZIP.
-10. List interactive and native Windows behaviors that remain unverified.
+9. Test Platform discovery and update behavior for the custom AppID/name pair.
+10. Preserve `Data` on upgrade and publish no portable ZIP.
+11. List interactive and native Windows behaviors that remain unverified.

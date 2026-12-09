@@ -67,6 +67,10 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | PortableApps package layout | [portableapps/reference/package-layout.md](portableapps/reference/package-layout.md) |
 | Update an existing PortableApps package | [portableapps/docs/16-updating-a-package.md](portableapps/docs/16-updating-a-package.md) |
 | PortableApps failure / troubleshooting | [portableapps/docs/17-failure-mode-reference.md](portableapps/docs/17-failure-mode-reference.md) |
+| PortableApps real-project lessons / custom launcher exception | [portableapps/docs/22-appwrap-portable-launcher-lessons.md](portableapps/docs/22-appwrap-portable-launcher-lessons.md) |
+| PortableApps advanced extension points, `Custom.css`, and install-time resource downloads | [portableapps/docs/23-advanced-extension-points-and-install-time-resources.md](portableapps/docs/23-advanced-extension-points-and-install-time-resources.md) |
+| PortableApps community packagers, source repos, and app catalogs | [portableapps/docs/24-community-ecosystems-and-discovery-catalogs.md](portableapps/docs/24-community-ecosystems-and-discovery-catalogs.md) |
+| PortableApps current tools and offline acquisition limits | [portableapps/docs/11-tools-and-versions.md](portableapps/docs/11-tools-and-versions.md) |
 | Validate a PortableApps package | [portableapps/tools/check-package.py](portableapps/tools/check-package.py) |
 | Start a new PortableApps package | [portableapps/tools/new-package.sh](portableapps/tools/new-package.sh) |
 | WoW addon anatomy and .toc files | [wow-addons/docs/01-addon-anatomy.md](wow-addons/docs/01-addon-anatomy.md) |

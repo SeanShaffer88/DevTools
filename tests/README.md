@@ -4,7 +4,7 @@ Root-level GitHub Actions workflows are the active CI for this merged repository
 
 ## Active checks
 
-- `checks.yml` parses PowerShell scripts, runs AI utility and WinDevKit tests, audits/tests the development library and acquisition tools, checks resource coverage, and validates knowledge-library links/manifests.
+- `checks.yml` parses PowerShell scripts, runs AI utility, PortableApps package-tool, and WinDevKit tests, audits/tests the development library and acquisition tools, checks resource coverage, and validates knowledge-library links/manifests.
 - `repository-validation.yml` runs AI, repository-manifest/link, workflow-tool, Prompt Architect, dependency-free AV-Scrub-Index generated-file, ForAI, AI-resource, and WinDevKit checks on Windows and Ubuntu with Python 3.11 and 3.15, plus Windows PowerShell suites and minimum-version checks. A dedicated Ubuntu job installs AV's optional development requirements and runs the vendor schema validator and unit tests.
 - `resource-consumers.yml` exercises source bundles, localization, original assets, Node consumers, a native C++ consumer, and a restricted Docker fixture.
 - WinDevKit kits CI runs format, clippy, tests, release builds, and existing per-kit interop/E2E checks for all 36 Rust kits when kit or shared-crate files change. Existing EmbedKit/OCRKit CI fetches are pinned and SHA-256 verified.
@@ -45,3 +45,8 @@ AV-Scrub-Index generated-file checks are dependency-free. Its full schema/unit s
 On Windows 11 x64, run PowerShell suites from the repository root with PowerShell 7. CI installs .NET 10 for compiler-backed fixtures and initializes the x64 Visual C++ environment for the symbol-vault fixture. Most suites accept temporary work/evidence paths; the strict scenario test creates a unique temporary fixture and removes its own file and directory after checking valid input and duplicate-key rejection.
 
 Checks use synthetic fixtures and mock tools where possible. The AI utility suite covers all 36 commands with synthetic inputs; Blender invocations and optional audio measurements are mocked, and it does not launch Godot, Blender, or ffmpeg. These checks do not certify real-engine imports, real Blender exporter behavior, production loudness compliance, real-device behavior, production deployments, service access, accessibility, or external-resource suitability. Release publishing and the monthly issue-writing link check remain inactive because they publish artifacts or create/update repository issues; enable them only after separate review.
+
+`tests/test_portableapps_package_tools.py` covers PAL INI parsing with
+`%PAL%` tokens, schema/key rejection, installer sections and hashes,
+path-containment checks, and both scaffolders. The PowerShell 7 scaffold
+test skips where `pwsh` is unavailable.
