@@ -7,7 +7,7 @@ no project edits its copy. A fix here reaches every project at its
 next build.
 
 Usage:
-  python3 check-package.py [--release] [--no-launcher] path/to/AppNamePortable
+  python3 check-package.py [--release] [--no-launcher] [--launcher-mode pal|custom] path/to/AppNamePortable
   python3 check-package.py [--release] --check-output <file-or-dir> \\
       path/to/AppNamePortable
   python3 check-package.py --check-built path/to/App.paf.exe \\
@@ -84,6 +84,7 @@ import argparse
 import configparser
 import hashlib
 import json
+import ntpath
 import os
 import re
 import shutil
@@ -91,6 +92,7 @@ import struct
 import subprocess
 import sys
 import tempfile
+from urllib.parse import urlsplit
 
 FAIL = "FAIL"
 WARN = "WARN"
@@ -115,19 +117,76 @@ LAUNCH_KEYS = {
     "CommandLineArguments", "DirectoryMoveOK", "DisableSplashScreen",
     "HideCommandLineWindow", "LaunchAppAfterSplash", "MaxOS", "MinOS",
     "NoSpacesInPath", "ProgramExecutable",
-    "ProgramExecutableWhenParameters", "RefreshShellIcons",
-    "RunAsAdmin", "RunAsAdminVista", "RunAsAdminXP", "RunLocally",
+    "ProgramExecutable64", "ProgramExecutableWhenParameters",
+    "ProgramExecutableWhenParameters64", "RefreshShellIcons",
+    "RunAsAdmin", "RunAsAdmin2000", "RunAsAdminXP", "RunAsAdmin2003",
+    "RunAsAdminVista", "RunAsAdmin2008", "RunAsAdmin7",
+    "RunAsAdmin2008R2", "RunLocally",
     "SingleAppInstance", "SinglePortableAppInstance", "SplashTime",
     "SupportsUNC", "WaitForOtherInstances", "WaitForProgram",
     "WorkingDirectory",
 }
 ACTIVATE_KEYS = {"INI", "Java", "Registry", "XML"}
+FILE_WRITE_KEYS = {
+    "Type", "File", "Entry", "Section", "Key", "Value", "Find", "Replace",
+    "Attribute", "XPath", "CaseSensitive", "Encoding",
+}
+LANGUAGE_KEYS = {"Base", "Default", "CheckIfExists", "DefaultIfNotExists"}
+LANGUAGE_FILE_KEYS = {
+    "Type", "File", "Entry", "Section", "Key", "Attribute", "XPath",
+    "CaseSensitive", "TrimRight",
+}
+LIVE_MODE_KEYS = {"CopyApp"}
+SERVICE_KEYS = {
+    "Name", "Path", "Type", "User", "Display", "Dependencies",
+    "Description", "IfExists",
+}
 INSTALLER_SECTIONS = {
     "CheckRunning", "CopyLocalFiles", "DirectoriesToPreserve",
     "DirectoriesToRemove", "DownloadFiles", "FilesToPreserve",
     "FilesToRemove", "Languages", "LegacyVersions",
     "MainDirectories", "OptionalComponents", "Source",
 }
+INSTALLER_SECTION_KEYS = {
+    "CheckRunning": {"CloseEXE", "CloseName"},
+    "CopyLocalFiles": {
+        "CopyLocalFiles", "CopyFromRegPath", "CopyFromRegKey",
+        "CopyFromRegRemoveDirectories", "CopyFromDirectory", "CopyToDirectory",
+    },
+    "MainDirectories": {
+        "RemoveAppDirectory", "RemoveDataDirectory", "RemoveOtherDirectory",
+    },
+    "OptionalComponents": {
+        "OptionalComponents", "MainSectionTitle", "MainSectionDescription",
+        "OptionalSectionTitle", "OptionalSectionDescription",
+        "OptionalSectionSelectedInstallType",
+        "OptionalSectionNotSelectedInstallType",
+        "OptionalSectionPreSelectedIfNonEnglishInstall",
+        "OptionalSectionPreSelectedIfWindows32Bit",
+        "OptionalSectionPreSelectedIfLessThanWindows",
+        "OptionalSectionInstalledWhenSilent",
+    },
+    "Source": {"IncludeInstallerSource"},
+    "LegacyVersions": {
+        "Legacy32AppIDSuffix", "Legacy32AppNameSuffix",
+        "Legacy32CutoffAppVersion", "Legacy32RemoveAppSubDirectory",
+        "Legacy32CustomLegacyAppID", "LegacyOSAppIDSuffix",
+        "LegacyOSAppNameSuffix", "LegacyOSCutoffOSVersion",
+        "LegacyOSCutoffAppVersion", "LegacyOSCustomLegacyAppID",
+    },
+}
+INSTALLER_LANGUAGES = set("""
+ENGLISH ENGLISHGB AFRIKAANS ALBANIAN ARABIC ARMENIAN ASTURIAN BASQUE
+BELARUSIAN BENGALI BOSNIAN BRETON BULGARIAN CATALAN CIBEMBA CORSICAN
+CROATIAN CZECH DANISH DUTCH EFIK ESPERANTO ESTONIAN FARSI FILIPINO FINNISH
+FRENCH GALICIAN GEORGIAN GERMAN GREEK HEBREW HINDI HUNGARIAN ICELANDIC
+IGBO INDONESIAN IRISH ITALIAN JAPANESE KHMER KOREAN KURDISH LATVIAN
+LITHUANIAN LUXEMBOURGISH MACEDONIAN MALAGASY MALAY MONGOLIAN NORWEGIAN
+NORWEGIANNYNORSK PASHTO POLISH PORTUGUESE PORTUGUESEBR ROMANIAN RUSSIAN
+SCOTSGAELIC SERBIAN SERBIANLATIN SESOTHO SIMPCHINESE SLOVAK SLOVENIAN
+SPANISH SPANISHINTERNATIONAL SUNDANESE SWAHILI SWEDISH TAMIL TATAR THAI
+TRADCHINESE TURKISH TWI UKRAINIAN UYGHUR UZBEK VIETNAMESE WELSH YORUBA ZULU
+""".split())
 
 _failures = 0
 _release = False
@@ -150,7 +209,7 @@ def gate(msg):
 
 
 def read_ini(path):
-    parser = configparser.ConfigParser(strict=False)
+    parser = configparser.ConfigParser(strict=True, interpolation=None)
     parser.optionxform = str  # preserve key case
     with open(path, encoding="utf-8-sig", errors="replace") as fh:
         parser.read_file(fh)
@@ -172,6 +231,274 @@ def get(parser, section, key):
         if k.lower() == key.lower():
             return v.strip()
     return None
+
+
+def raw_items(parser, section):
+    return parser.items(section, raw=True)
+
+
+def safe_relative_path(value, allow_root=False, allow_wildcards=False):
+    """Reject rooted paths and traversal in package-relative INI paths."""
+    if not isinstance(value, str) or not value.strip():
+        return False
+    normalized = value.strip().replace("/", "\\")
+    drive, _tail = ntpath.splitdrive(normalized)
+    if (drive or normalized.startswith("\\") or "\x00" in normalized
+            or ":" in normalized
+            or (not allow_wildcards and any(ch in normalized for ch in "*?"))):
+        return False
+    parts = normalized.split("\\")
+    if any(part in ("", ".", "..") for part in parts):
+        return False
+    if "<ROOT>" in parts and (not allow_root or parts[0] != "<ROOT>"):
+        return False
+    return True
+
+
+def check_numbered_entries(numbers, label, maximum=None):
+    if not numbers:
+        return
+    ordered = sorted(numbers)
+    if ordered != list(range(1, ordered[-1] + 1)):
+        report(FAIL, f"{label} entries must be consecutive")
+    if maximum is not None and ordered[-1] > maximum:
+        report(FAIL, f"{label} entries may not exceed {maximum}")
+
+
+def validate_launcher_keys(parser):
+    """Reject keys that PAL silently ignores in sections with fixed keys."""
+    for section in parser.sections():
+        allowed = None
+        patterns = ()
+        if section == "Launch":
+            allowed = LAUNCH_KEYS
+            patterns = (r"WaitForEXE[1-9]\d*",)
+        elif section == "Activate":
+            allowed = ACTIVATE_KEYS
+        elif re.fullmatch(r"FileWrite[1-9]\d*", section):
+            allowed = FILE_WRITE_KEYS
+        elif section == "Language":
+            allowed = LANGUAGE_KEYS
+        elif section == "LanguageFile":
+            allowed = LANGUAGE_FILE_KEYS
+        elif section == "LiveMode":
+            allowed = LIVE_MODE_KEYS
+        elif re.fullmatch(r"Service[1-9]\d*", section):
+            allowed = SERVICE_KEYS
+        if allowed is None:
+            continue  # These sections use documented arbitrary key names.
+        for key, _value in raw_items(parser, section):
+            if key not in allowed and not any(
+                    re.fullmatch(pattern, key) for pattern in patterns):
+                report(FAIL, f"[{section}] key {key!r} is not a documented "
+                              "key (docs/04)")
+
+
+def download_key_allowed(key):
+    static = {
+        "AdditionalInstallSize", "DownloadURL", "DownloadKnockURL",
+        "DownloadName", "DownloadFilename", "DownloadSHA256", "DownloadTo",
+        "DownloadInnoExtractTo", "DownloadInnoExtractFrom",
+        "DownloadCachedByPAc", "DoubleExtractFilename",
+        "CustomCodeUses7zip", "UseLightweight7Zip",
+    }
+    numbered = (
+        r"AdvancedExtract(?:[1-9]|10)(?:To|Filter)",
+        r"DoubleExtract(?:[1-9]|10)(?:To|Filter)",
+        r"Download2(?:URL|KnockURL|Name|Filename|SHA256|To|"
+        r"InnoExtractTo|InnoExtractFrom|CachedByPAc|AdditionalInstallSize)",
+        r"Download2AdvancedExtract(?:[1-9]|10)(?:To|Filter)",
+        r"Download2DoubleExtractFilename",
+        r"Download2DoubleExtract(?:[1-9]|10)(?:To|Filter)",
+    )
+    return key in static or any(re.fullmatch(pattern, key)
+                                for pattern in numbered)
+
+
+def installer_key_allowed(section, key):
+    if section == "Languages":
+        return key in INSTALLER_LANGUAGES
+    if section == "DirectoriesToPreserve":
+        return re.fullmatch(r"PreserveDirectory[1-9]\d*", key) is not None
+    if section == "DirectoriesToRemove":
+        return re.fullmatch(r"RemoveDirectory[1-9]\d*", key) is not None
+    if section == "FilesToPreserve":
+        return re.fullmatch(r"PreserveFile[1-9]\d*", key) is not None
+    if section == "FilesToRemove":
+        return re.fullmatch(r"RemoveFile[1-9]\d*", key) is not None
+    if section == "OptionalComponents":
+        return (key in INSTALLER_SECTION_KEYS[section]
+                or re.fullmatch(r"Optional(?:Directory|File)[1-9]\d*", key)
+                is not None)
+    if section == "DownloadFiles":
+        return download_key_allowed(key)
+    allowed = INSTALLER_SECTION_KEYS.get(section)
+    return allowed is not None and key in allowed
+
+
+def validate_installer_ini(parser):
+    """Validate installer.ini sections, keys, path safety, and list structure."""
+    for section in parser.sections():
+        if section not in INSTALLER_SECTIONS:
+            report(FAIL, f"installer.ini section [{section}] is not a documented "
+                         "section (docs/02)")
+            continue
+        for key, _value in raw_items(parser, section):
+            if not installer_key_allowed(section, key):
+                report(FAIL, f"[{section}] key {key!r} is not documented "
+                             "(docs/02)")
+
+    section_names = set(parser.sections())
+    if section_names.issubset(INSTALLER_SECTIONS):
+        report(OK, "installer.ini sections all documented")
+
+    for section, pattern, label, maximum in (
+        ("OptionalComponents", r"OptionalDirectory([1-9]\d*)",
+         "OptionalDirectory", None),
+        ("OptionalComponents", r"OptionalFile([1-9]\d*)",
+         "OptionalFile", None),
+        ("DirectoriesToPreserve", r"PreserveDirectory([1-9]\d*)",
+         "PreserveDirectory", 10),
+        ("DirectoriesToRemove", r"RemoveDirectory([1-9]\d*)",
+         "RemoveDirectory", 10),
+        ("FilesToPreserve", r"PreserveFile([1-9]\d*)",
+         "PreserveFile", 10),
+        ("FilesToRemove", r"RemoveFile([1-9]\d*)",
+         "RemoveFile", 10),
+    ):
+        numbers = []
+        if section in section_names:
+            for key, value in raw_items(parser, section):
+                match = re.fullmatch(pattern, key)
+                if match:
+                    numbers.append(int(match.group(1)))
+                    allow_wildcards = section in {"FilesToPreserve",
+                                                  "FilesToRemove"} \
+                        or (section == "OptionalComponents"
+                            and key.startswith("OptionalFile"))
+                    if not safe_relative_path(value,
+                                              allow_wildcards=allow_wildcards):
+                        report(FAIL, f"{key} must be a safe relative path")
+        check_numbered_entries(numbers, label, maximum)
+
+    if "Languages" in section_names:
+        languages = dict(raw_items(parser, "Languages"))
+        if languages.get("ENGLISH", "").lower() != "true":
+            report(FAIL, "[Languages] requires ENGLISH=true")
+        for key, value in languages.items():
+            if value.lower() not in {"true", "false"}:
+                report(FAIL, f"[Languages] {key} must be true or false")
+
+    if "OptionalComponents" in section_names:
+        optional = dict(raw_items(parser, "OptionalComponents"))
+        if optional.get("OptionalComponents", "").lower() == "true":
+            if not any(re.fullmatch(r"Optional(?:Directory|File)[1-9]\d*", key)
+                       for key in optional):
+                report(FAIL, "[OptionalComponents] requires OptionalDirectory "
+                             "or OptionalFile entries")
+
+    if "DownloadFiles" in section_names:
+        downloads = dict(raw_items(parser, "DownloadFiles"))
+        for key, value in downloads.items():
+            if key.endswith(("URL", "KnockURL")):
+                if not value.strip():
+                    report(FAIL, f"{key} cannot be empty")
+                    continue
+                try:
+                    parsed = urlsplit(value)
+                    port = parsed.port
+                except ValueError:
+                    parsed = None
+                    port = None
+                if (parsed is None or parsed.scheme.lower() != "https"
+                        or not parsed.hostname or parsed.username is not None
+                        or parsed.password is not None):
+                    report(FAIL, f"{key} must be an HTTPS URL")
+                elif port is not None and not 1 <= port <= 65535:
+                    report(FAIL, f"{key} has an invalid HTTPS port")
+            if key.endswith("SHA256"):
+                if re.fullmatch(r"[0-9A-Fa-f]{64}", value) is None:
+                    report(FAIL, f"{key} must be a 64-character SHA-256")
+
+        for prefix in ("", "Download2"):
+            download_prefix = prefix or "Download"
+            url_key = f"{download_prefix}URL"
+            hash_key = f"{download_prefix}SHA256"
+            if downloads.get(url_key) and not downloads.get(hash_key):
+                report(FAIL, f"{url_key} requires a 64-character {hash_key}")
+            if downloads.get(hash_key) and not downloads.get(url_key):
+                report(FAIL, f"{hash_key} requires {url_key}")
+            destination_keys = (
+                f"{download_prefix}To",
+                f"{download_prefix}InnoExtractTo",
+                f"{download_prefix}InnoExtractFrom",
+            )
+            for key in destination_keys:
+                if key in downloads and not safe_relative_path(downloads[key]):
+                    report(FAIL, f"{key} must be a safe relative path")
+            extract_specs = (
+                (f"{prefix}AdvancedExtract", "AdvancedExtract"),
+                (f"{prefix}DoubleExtract", "DoubleExtract"),
+            )
+            for key, value in downloads.items():
+                if prefix and not key.startswith(prefix):
+                    continue
+                base_key = key[len(prefix):] if prefix else key
+                match = re.fullmatch(r"(AdvancedExtract|DoubleExtract)"
+                                     r"([1-9]\d*)(To|Filter)", base_key)
+                if not match:
+                    continue
+                kind, number, part = match.groups()
+                if part == "To" and not safe_relative_path(
+                        value, allow_root=True):
+                    report(FAIL, f"{key} must be a safe relative path")
+            for stem, label in extract_specs:
+                nums = set()
+                for key in downloads:
+                    match = re.fullmatch(re.escape(stem)
+                                         + r"([1-9]\d*)(?:To|Filter)", key)
+                    if match:
+                        nums.add(int(match.group(1)))
+                check_numbered_entries(nums, f"{prefix}{label}", 10)
+                for number in nums:
+                    to_key = f"{stem}{number}To"
+                    filter_key = f"{stem}{number}Filter"
+                    to_present = to_key in downloads
+                    filter_present = filter_key in downloads
+                    if to_present != filter_present:
+                        report(FAIL, f"{to_key} and {filter_key} must be paired")
+                    elif to_present and (
+                            not downloads[to_key].strip()
+                            or not downloads[filter_key].strip()):
+                        report(FAIL, f"{to_key} and {filter_key} cannot be empty")
+            inno_to_key = f"{download_prefix}InnoExtractTo"
+            inno_from_key = f"{download_prefix}InnoExtractFrom"
+            if inno_from_key in downloads and inno_to_key not in downloads:
+                report(FAIL, f"{download_prefix}InnoExtractFrom requires "
+                             f"{download_prefix}InnoExtractTo")
+            has_extraction = any(
+                key.startswith(prefix + "AdvancedExtract")
+                or key.startswith(prefix + "DoubleExtract")
+                or key in {inno_to_key, inno_from_key}
+                for key in downloads
+            )
+            if has_extraction and not downloads.get(url_key):
+                report(FAIL, f"extraction keys require {url_key}")
+            if (f"{download_prefix}To" in downloads
+                    and not downloads.get(url_key)):
+                report(FAIL, f"{download_prefix}To requires {url_key}")
+            if downloads.get(f"{download_prefix}To") and any(
+                    downloads.get(key) for key in downloads
+                    if key.startswith(prefix + "AdvancedExtract")
+                    or key.startswith(prefix + "DoubleExtract")
+                    or key == f"{download_prefix}InnoExtractTo"):
+                report(FAIL, f"{download_prefix}To cannot be combined with "
+                             "extraction keys")
+
+    rdd = get(parser, "MainDirectories", "RemoveDataDirectory")
+    if rdd and rdd.lower() == "true":
+        report(FAIL, "installer.ini sets RemoveDataDirectory=true "
+                     "— upgrades would delete user Data")
 
 
 def sha256_of(path):
@@ -442,7 +769,7 @@ def run_check_built(paf_path, banner_path, sevenzip):
 # Tree check
 # ------------------------------------------------------------------
 
-def tree_check(root, no_launcher=False):
+def tree_check(root, no_launcher=False, launcher_mode="pal"):
     """Run the static tree checks. Returns (appid, display_version)
     for the output-name check, either of which may be None.
     With no_launcher, the package has no PAL launcher: [Control]
@@ -481,11 +808,20 @@ def tree_check(root, no_launcher=False):
                 if not get(info, "Details", key):
                     report(FAIL, f"[Details] {key} missing or empty")
             appid = get(info, "Details", "AppID")
-            if appid and appid != folder:
+            custom_appid = (
+                launcher_mode == "custom"
+                and appid
+                and appid.startswith(folder + "-")
+                and re.fullmatch(r"[A-Za-z0-9._+-]+", appid) is not None
+            )
+            if appid and appid != folder and not custom_appid:
                 report(FAIL, f"AppID {appid!r} does not equal the folder "
                              f"name {folder!r}")
             elif appid:
-                report(OK, f"AppID matches folder name ({appid})")
+                if appid == folder:
+                    report(OK, f"AppID matches folder name ({appid})")
+                else:
+                    report(OK, f"third-party AppID uses publisher suffix ({appid})")
             cat = get(info, "Details", "Category")
             if cat and cat not in CATEGORIES:
                 report(FAIL, f"Category {cat!r} is not one of the 10 fixed values")
@@ -505,19 +841,22 @@ def tree_check(root, no_launcher=False):
             if not display_version:
                 report(FAIL, "[Version] DisplayVersion missing")
             start = get(info, "Control", "Start")
-            if no_launcher:
+            if no_launcher or launcher_mode == "custom":
                 if not start:
-                    report(FAIL, "[Control] Start missing (launcher-less "
-                                 "package: Start must name the payload exe)")
+                    report(FAIL, "[Control] Start missing (must name the "
+                                 "launcher or payload executable)")
+                elif not safe_relative_path(start):
+                    report(FAIL, "[Control] Start must be a safe relative path")
                 else:
                     target = os.path.join(root, *start.split("\\"))
                     if os.path.exists(target):
+                        kind = ("custom launcher" if launcher_mode == "custom"
+                                else "launcher-less payload")
                         report(OK, f"[Control] Start = {start} "
-                                   "(launcher-less: payload exe exists)")
+                                   f"({kind} exists)")
                     else:
                         report(FAIL, f"[Control] Start {start!r} names no "
-                                     "file in the tree (launcher-less "
-                                     "package: Start must name the payload exe)")
+                                     "file in the package tree")
             elif appid and start != f"{appid}.exe":
                 report(FAIL, f"[Control] Start must be {appid}.exe (found: {start!r})")
             elif start:
@@ -545,6 +884,9 @@ def tree_check(root, no_launcher=False):
     if no_launcher:
         report(OK, "launcher-less package: no PAL launcher "
                    "(Start names the payload exe)")
+    elif launcher_mode == "custom":
+        report(OK, "custom launcher mode: PAL INI and launcher runtime "
+                   "behavior are not validated")
     elif appid:
         launcher_path = os.path.join(launcher_dir, appid + ".ini")
         if os.path.isdir(launcher_dir):
@@ -565,6 +907,7 @@ def tree_check(root, no_launcher=False):
                 report(FAIL, f"launcher INI does not parse: {exc}")
                 lc = None
             if lc is not None:
+                validate_launcher_keys(lc)
                 for s in lc.sections():
                     base = re.match(r"^([A-Za-z]+?)(\d+)$", s)
                     if s in LAUNCHER_SECTIONS:
@@ -577,44 +920,41 @@ def tree_check(root, no_launcher=False):
                 if ls is None:
                     report(FAIL, "launcher INI has no [Launch] section")
                 else:
-                    for k, _v in lc.items(ls):
-                        if k not in LAUNCH_KEYS:
-                            report(FAIL, f"[Launch] key {k!r} is not a documented "
-                                         "key — unknown keys fail silently (docs/04)")
                     prog = get(lc, "Launch", "ProgramExecutable")
                     if not prog:
                         report(FAIL, "[Launch] ProgramExecutable missing")
                     else:
-                        target = os.path.join(root, "App", prog.replace("\\", os.sep))
-                        if os.path.exists(target):
-                            report(OK, f"ProgramExecutable target exists: {prog}")
+                        if not safe_relative_path(prog):
+                            report(FAIL, "ProgramExecutable must be a safe "
+                                         f"relative path: {prog}")
                         else:
-                            report(WARN, f"ProgramExecutable target not in the tree "
-                                         f"yet: {prog}")
+                            target = os.path.join(
+                                root, "App",
+                                *prog.replace("/", "\\").split("\\"))
+                            if os.path.exists(target):
+                                report(OK, f"ProgramExecutable target exists: {prog}")
+                            else:
+                                report(WARN, f"ProgramExecutable target not in the tree "
+                                             f"yet: {prog}")
+                    for path_key in (
+                            "ProgramExecutable64",
+                            "ProgramExecutableWhenParameters",
+                            "ProgramExecutableWhenParameters64"):
+                        path_value = get(lc, "Launch", path_key)
+                        if path_value and not safe_relative_path(path_value):
+                            report(FAIL, f"{path_key} must be a safe relative path: "
+                                         f"{path_value}")
                 act = section_of(lc, "Activate")
-                if act is not None:
-                    for k, _v in lc.items(act):
-                        if k not in ACTIVATE_KEYS:
-                            report(FAIL, f"[Activate] key {k!r} is not a documented "
-                                         "key (docs/04)")
 
     # ---------- installer.ini ----------
     inst_path = os.path.join(root, "App", "AppInfo", "installer.ini")
     if os.path.exists(inst_path):
         try:
             inst = read_ini(inst_path)
-            for s in inst.sections():
-                if s not in INSTALLER_SECTIONS:
-                    report(FAIL, f"installer.ini section [{s}] is not a documented "
-                                 "section (docs/02)")
-            else:
-                report(OK, "installer.ini sections all documented")
-            rdd = get(inst, "MainDirectories", "RemoveDataDirectory")
-            if rdd and rdd.lower() == "true":
-                report(FAIL, "installer.ini sets RemoveDataDirectory=true "
-                             "— upgrades would delete user Data")
         except configparser.Error as exc:
             report(FAIL, f"installer.ini does not parse: {exc}")
+        else:
+            validate_installer_ini(inst)
 
     # ---------- Layout ----------
     if not os.path.exists(os.path.join(root, "help.html")):
@@ -687,6 +1027,11 @@ def main() -> int:
                     help="launcher-less package: [Control] Start names "
                          "the payload exe directly and there is no "
                          "App/AppInfo/Launcher directory")
+    ap.add_argument("--launcher-mode", choices=("pal", "custom"),
+                    default="pal",
+                    help="pal (default) validates the PAL launcher; custom "
+                         "checks metadata/layout but does not certify a "
+                         "custom launcher")
     ap.add_argument("--manifest",
                     help="path to tools-manifest.json (default: the "
                          "one next to this script)")
@@ -721,6 +1066,9 @@ def main() -> int:
 
     if args.rename_output and not args.check_output:
         ap.error("--rename-output needs --check-output")
+    if args.no_launcher and args.launcher_mode != "pal":
+        ap.error("--no-launcher cannot be combined with "
+                 "--launcher-mode custom")
     if not args.path and not args.check_built \
             and not args.check_extracted:
         ap.error("give a package tree path, --check-built, or "
@@ -732,7 +1080,8 @@ def main() -> int:
     appid = display_version = None
     if args.path:
         root = args.path.rstrip("/\\")
-        appid, display_version = tree_check(root, args.no_launcher)
+        appid, display_version = tree_check(
+            root, args.no_launcher, args.launcher_mode)
     pin_checks(args)
     if args.check_output:
         if appid and display_version:
