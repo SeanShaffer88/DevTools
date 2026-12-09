@@ -126,3 +126,10 @@ from forum proposals:
   custom code only.
 - `%PAL:CurrentDrive%` — appears once in a manual example but is not
   defined; use `%PAL:Drive%`.
+- `%PAL:CommonFiles%` — not a PAL 2.2 envsub variable. `CommonFiles` is a
+  Platform install location for designated shared components, not a
+  launcher variable; follow the supported installer flow in
+  [`10-platform-integration.md`](10-platform-integration.md).
+- `$EXEDIR` — an NSIS variable, not a PAL `%PAL:...%` substitution. Use
+  it only in NSIS custom code when appropriate; launcher INI values must
+  use documented PAL variables when they need PAL path substitution.

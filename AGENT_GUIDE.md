@@ -10,6 +10,8 @@ This repository already has established domain folders and manifest references. 
 | --- | --- |
 | Auto-equipping an AI with MCP servers, Agent Skills, plugins, IDE extensions, and rules | [`ai-resources/AGENTS.md`](ai-resources/AGENTS.md), [`ai-resources/playbooks/auto-setup-for-project.md`](ai-resources/playbooks/auto-setup-for-project.md), [`ai-resources/scripts/setup_project.py`](ai-resources/scripts/setup_project.py), [`ai-resources/scripts/Install-AiProjectStack.ps1`](ai-resources/scripts/Install-AiProjectStack.ps1), or single-file [`ai-resources/ai-bundle.md`](ai-resources/ai-bundle.md) |
 | Windows host, packaging, PE/DLL, SDK, runtime, diagnostics | [`README.md`](README.md), [`toolkit.json`](toolkit.json), PowerShell entry points in the repository root |
+| PortableApps.com packages and PAF installers | [`portableapps/AGENTS.md`](portableapps/AGENTS.md), [`portableapps/README.md`](portableapps/README.md), then [`portableapps/manifest.json`](portableapps/manifest.json) |
+| Flutter and Dart apps | [`flutter/AGENTS.md`](flutter/AGENTS.md), [`flutter/README.md`](flutter/README.md), then [`flutter/manifest.json`](flutter/manifest.json) |
 | Godot project and game-art checks | [`ai_tools/README.md`](ai_tools/README.md), then [`godot/AGENTS.md`](godot/AGENTS.md) and [`godot/README.md`](godot/README.md) |
 | WoW addons and Lua | [`wow-addons/AGENTS.md`](wow-addons/AGENTS.md), [`wow-addons/README.md`](wow-addons/README.md), plus the TOC/XML/Lua checks and plan-first packager below |
 | Userscripts | [`development/guides/userscripts.md`](development/guides/userscripts.md), [`development/templates/userscripts/`](development/templates/userscripts/), [`development/samples/userscript/`](development/samples/userscript/), and `userscript-metadata-checker` |
@@ -95,6 +97,49 @@ PowerShell helpers have established per-tool exit conventions and often set `$LA
 | Search for likely secrets and private paths | `pwsh -NoProfile -File .\Find-PrivateData.ps1 -Path .\src -Json` | Bounded heuristic scan; report uses invocation-local file ordinals and omits source text/paths. It does not sanitize arbitrary reports. |
 | Verify an explicit offline cache catalog | `pwsh -NoProfile -File .\resources\Test-CacheCatalog.ps1 -CatalogPath .\resources\cache\catalog.json -Json` | Hash/provenance check only; no network access and no cache deletion. |
 | Find a live lock owner, determine effective ACL access, or prune arbitrary host caches | **No generic tool is available.** | Do not retry destructive actions or delete broad `build/`, `target/`, `dist/`, temp, or cache paths. Scope any future cleanup to an explicit project-owned allowlist and reviewed quarantine. |
+
+### PortableApps packages and PAF installers
+
+Start with [`portableapps/AGENTS.md`](portableapps/AGENTS.md) and
+[`portableapps/README.md`](portableapps/README.md), then follow the
+domain manifest. Use
+[`docs/02`](portableapps/docs/02-installer-and-installer-ini.md) for
+installer resources and install-time downloads,
+[`docs/04`](portableapps/docs/04-launcher-ini-reference.md) for
+documented PAL INI keys, [`docs/05`](portableapps/docs/05-launcher-advanced-custom-code.md)
+for custom NSIS code, [`docs/06`](portableapps/docs/06-environment-variables.md)
+for PAL environment substitution, and
+[`docs/23`](portableapps/docs/23-advanced-extension-points-and-install-time-resources.md)
+for extension-point selection. Downloaded installer payloads need the
+documented HTTPS and SHA-256 checks. The shared preflight is:
+
+```powershell
+py -3 .\portableapps\tools\check-package.py .\ExamplePortable
+py -3 .\portableapps\tools\check-package.py .\ExamplePortable --release
+```
+
+This is static validation, not proof that PAL generated, the PAF installer
+built, or the package ran correctly. `--launcher-mode custom` checks only
+metadata and layout; it does not certify a custom launcher. Use
+`--no-launcher` only for a launcher-less package. Keep package-root
+`<AppID>.ini` user preferences distinct from
+`App\AppInfo\Launcher\<AppID>.ini`, and do not invent PAL variables or
+keys from third-party launcher projects. Follow the Windows build and
+read-back checklist before claiming a release is verified.
+
+### Flutter and Dart apps
+
+Use [`flutter/AGENTS.md`](flutter/AGENTS.md) and
+[`flutter/README.md`](flutter/README.md) as the rules and map for the
+Flutter knowledge pack. Name the target platform and build mode first;
+re-check dated Flutter, Dart, and package versions against official
+sources before pinning. This repository provides guidance, templates,
+and helper tools—not a Flutter command in the `ai_tools` dispatcher.
+
+Run `dart format`, `flutter analyze`, `flutter test`, and a build for the
+stated target. A Windows desktop build runs on Windows and ships the
+whole x64 Release folder or a verified MSIX; a Play release uses an AAB.
+Label any target build or runtime check that could not run **Unverified**.
 
 ### Godot and game assets
 
