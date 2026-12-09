@@ -7,7 +7,7 @@ no project edits its copy. A fix here reaches every project at its
 next build.
 
 Usage:
-  python3 check-package.py [--release] path/to/AppNamePortable
+  python3 check-package.py [--release] [--no-launcher] path/to/AppNamePortable
   python3 check-package.py [--release] --check-output <file-or-dir> \\
       path/to/AppNamePortable
   python3 check-package.py --check-built path/to/App.paf.exe \\
@@ -55,11 +55,14 @@ Tree checks:
       DisplayVersion present.
     - [Control] Start names <AppID>.exe; Icons count matches the
       appicon PNG set (warning only — icons are binary and are often
-      added after the config).
+      added after the config). With --no-launcher, Start names the
+      payload exe directly (App\\<App>\\<exe>), and that file must
+      exist in the tree.
   Launcher INI
     - App\\AppInfo\\Launcher\\<AppID>.ini exists (a file named
       launcher.ini, or an INI whose name does not match the AppID,
-      is a failure).
+      is a failure). Skipped entirely with --no-launcher: a
+      launcher-less package has no Launcher directory.
     - Every section name is a documented PAL section (unknown INI
       sections/keys fail SILENTLY in the Launcher — that is why this
       check exists). Numbered families FileWriteN / ServiceN allowed.
@@ -439,9 +442,13 @@ def run_check_built(paf_path, banner_path, sevenzip):
 # Tree check
 # ------------------------------------------------------------------
 
-def tree_check(root):
+def tree_check(root, no_launcher=False):
     """Run the static tree checks. Returns (appid, display_version)
-    for the output-name check, either of which may be None."""
+    for the output-name check, either of which may be None.
+    With no_launcher, the package has no PAL launcher: [Control]
+    Start names the payload exe directly and there is no
+    App/AppInfo/Launcher directory, so the launcher checks are
+    skipped and Start is checked against the tree instead."""
     folder = os.path.basename(root)
     appid = None
     display_version = None
@@ -498,7 +505,20 @@ def tree_check(root):
             if not display_version:
                 report(FAIL, "[Version] DisplayVersion missing")
             start = get(info, "Control", "Start")
-            if appid and start != f"{appid}.exe":
+            if no_launcher:
+                if not start:
+                    report(FAIL, "[Control] Start missing (launcher-less "
+                                 "package: Start must name the payload exe)")
+                else:
+                    target = os.path.join(root, *start.split("\\"))
+                    if os.path.exists(target):
+                        report(OK, f"[Control] Start = {start} "
+                                   "(launcher-less: payload exe exists)")
+                    else:
+                        report(FAIL, f"[Control] Start {start!r} names no "
+                                     "file in the tree (launcher-less "
+                                     "package: Start must name the payload exe)")
+            elif appid and start != f"{appid}.exe":
                 report(FAIL, f"[Control] Start must be {appid}.exe (found: {start!r})")
             elif start:
                 report(OK, f"[Control] Start = {start}")
@@ -522,7 +542,10 @@ def tree_check(root):
 
     # ---------- Launcher INI ----------
     launcher_dir = os.path.join(root, "App", "AppInfo", "Launcher")
-    if appid:
+    if no_launcher:
+        report(OK, "launcher-less package: no PAL launcher "
+                   "(Start names the payload exe)")
+    elif appid:
         launcher_path = os.path.join(launcher_dir, appid + ".ini")
         if os.path.isdir(launcher_dir):
             inis = [f for f in os.listdir(launcher_dir) if f.endswith(".ini")]
@@ -660,6 +683,10 @@ def main() -> int:
                     help="package tree folder (AppNamePortable)")
     ap.add_argument("--release", action="store_true",
                     help="release mode: build-breaking gaps FAIL")
+    ap.add_argument("--no-launcher", action="store_true",
+                    help="launcher-less package: [Control] Start names "
+                         "the payload exe directly and there is no "
+                         "App/AppInfo/Launcher directory")
     ap.add_argument("--manifest",
                     help="path to tools-manifest.json (default: the "
                          "one next to this script)")
@@ -705,7 +732,7 @@ def main() -> int:
     appid = display_version = None
     if args.path:
         root = args.path.rstrip("/\\")
-        appid, display_version = tree_check(root)
+        appid, display_version = tree_check(root, args.no_launcher)
     pin_checks(args)
     if args.check_output:
         if appid and display_version:
