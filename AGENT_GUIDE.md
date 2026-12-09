@@ -10,6 +10,8 @@ This repository already has established domain folders and manifest references. 
 | --- | --- |
 | Auto-equipping an AI with MCP servers, Agent Skills, plugins, IDE extensions, and rules | [`ai-resources/AGENTS.md`](ai-resources/AGENTS.md), [`ai-resources/playbooks/auto-setup-for-project.md`](ai-resources/playbooks/auto-setup-for-project.md), [`ai-resources/scripts/setup_project.py`](ai-resources/scripts/setup_project.py), [`ai-resources/scripts/Install-AiProjectStack.ps1`](ai-resources/scripts/Install-AiProjectStack.ps1), or single-file [`ai-resources/ai-bundle.md`](ai-resources/ai-bundle.md) |
 | Windows host, packaging, PE/DLL, SDK, runtime, diagnostics | [`README.md`](README.md), [`toolkit.json`](toolkit.json), PowerShell entry points in the repository root |
+| Kotlin Android apps and games | [`kotlin/AGENTS.md`](kotlin/AGENTS.md), [`kotlin/README.md`](kotlin/README.md), then [`kotlin/manifest.json`](kotlin/manifest.json) |
+| WinDevKit Windows DLL kits and tooling | [`windevkit/AGENTS.md`](windevkit/AGENTS.md), [`windevkit/README.md`](windevkit/README.md), then [`windevkit/docs/CATALOG.md`](windevkit/docs/CATALOG.md) |
 | PortableApps.com packages and PAF installers | [`portableapps/AGENTS.md`](portableapps/AGENTS.md), [`portableapps/README.md`](portableapps/README.md), then [`portableapps/manifest.json`](portableapps/manifest.json) |
 | Flutter and Dart apps | [`flutter/AGENTS.md`](flutter/AGENTS.md), [`flutter/README.md`](flutter/README.md), then [`flutter/manifest.json`](flutter/manifest.json) |
 | Godot project and game-art checks | [`ai_tools/README.md`](ai_tools/README.md), then [`godot/AGENTS.md`](godot/AGENTS.md) and [`godot/README.md`](godot/README.md) |
@@ -126,6 +128,41 @@ metadata and layout; it does not certify a custom launcher. Use
 `App\AppInfo\Launcher\<AppID>.ini`, and do not invent PAL variables or
 keys from third-party launcher projects. Follow the Windows build and
 read-back checklist before claiming a release is verified.
+
+### Kotlin Android apps and games
+
+Start with [`kotlin/AGENTS.md`](kotlin/AGENTS.md),
+[`kotlin/README.md`](kotlin/README.md), and the domain manifest. State
+compileSdk, targetSdk, minSdk, and whether the target is an app or game;
+re-check dated versions against official Android, Kotlin, and artifact
+sources. For Play, build an AAB and use Play App Signing; never commit
+keystores or passwords. Game work follows the approved Godot or
+Kotlin/C++ routes, not Unity or Unreal.
+
+The project checker is static only:
+
+```powershell
+py -3 .\kotlin\tools\check-project.py --help
+py -3 .\kotlin\tools\check-project.py .\MyAndroidApp
+```
+
+It checks project structure and scans selected text files for key-shaped
+strings; it does not compile, test on a device, or guarantee secrets are
+absent. Run Gradle build/tests and the matching device checklist; label
+checks that could not run **Unverified**.
+
+### WinDevKit DLL kits and tooling
+
+Use [`windevkit/AGENTS.md`](windevkit/AGENTS.md),
+[`windevkit/README.md`](windevkit/README.md), and
+[`windevkit/docs/CATALOG.md`](windevkit/docs/CATALOG.md) to select a kit
+and verify its C ABI, examples, and release files. Run the full gate from
+`windevkit/` on Windows 11 x64; `-Quick` is partial and does not verify
+the Windows target. Native link/runtime checks still require CI. Keep
+every annotated gate step: each maps to a recorded failure.
+
+`tools/publish.py` writes to GitHub. Review the exact file list, use its
+dry run, and verify read-back; do not publish without explicit approval.
 
 ### Flutter and Dart apps
 

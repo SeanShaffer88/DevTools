@@ -1,7 +1,7 @@
 {
-  "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-12-04",
-  "purpose": "KotlinDev — Android App and Game Development in Kotlin Knowledge Base",
+  "repo": "kotlindev",
+  "generated": "2026-12-09",
+  "purpose": "KotlinDev \u2014 Android App and Game Development in Kotlin Knowledge Base",
   "startHere": [
     "AGENTS.md",
     "README.md"
@@ -69,17 +69,17 @@
     {
       "path": "AGENTS.md",
       "bytes": 6966,
-      "summary": "AGENTS.md — Instructions for AI agents writing Kotlin Android code"
+      "summary": "AGENTS.md \u2014 Instructions for AI agents writing Kotlin Android code"
     },
     {
       "path": "README.md",
       "bytes": 16521,
-      "summary": "KotlinDev — Android App and Game Development Knowledge Base (Kotlin)"
+      "summary": "KotlinDev \u2014 Android App and Game Development Knowledge Base (Kotlin)"
     },
     {
       "path": "SOURCES.md",
       "bytes": 9843,
-      "summary": "SOURCES.md — Curated source list, verified"
+      "summary": "SOURCES.md \u2014 Curated source list, verified"
     },
     {
       "path": "checklists/game-release-checklist.md",
@@ -224,7 +224,7 @@
     {
       "path": "docs/23-games-overview-choosing-a-route.md",
       "bytes": 7967,
-      "summary": "Games Overview — Choosing a Route"
+      "summary": "Games Overview \u2014 Choosing a Route"
     },
     {
       "path": "docs/24-games-2d-with-compose-canvas-and-custom-rendering.md",
@@ -234,17 +234,17 @@
     {
       "path": "docs/25-games-engines-libgdx-korge-godot.md",
       "bytes": 7401,
-      "summary": "Games Engines — libGDX, KorGE, and Godot"
+      "summary": "Games Engines \u2014 libGDX, KorGE, and Godot"
     },
     {
       "path": "docs/26-games-native-graphics-opengl-vulkan-agdk.md",
       "bytes": 6791,
-      "summary": "Games Native Graphics — OpenGL, Vulkan, and AGDK"
+      "summary": "Games Native Graphics \u2014 OpenGL, Vulkan, and AGDK"
     },
     {
       "path": "docs/27-games-services-play-games-and-play-games-on-pc.md",
       "bytes": 7741,
-      "summary": "Games Services — Play Games and Play Games on PC"
+      "summary": "Games Services \u2014 Play Games and Play Games on PC"
     },
     {
       "path": "docs/28-games-performance-input-audio-and-saves.md",
@@ -264,7 +264,7 @@
     {
       "path": "docs/31-migration-java-and-views-to-modern-kotlin.md",
       "bytes": 8101,
-      "summary": "Migration — Java and Views to Modern Kotlin"
+      "summary": "Migration \u2014 Java and Views to Modern Kotlin"
     },
     {
       "path": "docs/32-patterns-cookbook.md",
@@ -274,7 +274,7 @@
     {
       "path": "docs/33-ai-assisted-development.md",
       "bytes": 6708,
-      "summary": "AI-Assisted Development — How an AI Should Use This Repo"
+      "summary": "AI-Assisted Development \u2014 How an AI Should Use This Repo"
     },
     {
       "path": "examples/01-hello-compose/MainActivity.kt",
@@ -284,7 +284,7 @@
     {
       "path": "examples/01-hello-compose/README.md",
       "bytes": 918,
-      "summary": "01 — Hello Compose"
+      "summary": "01 \u2014 Hello Compose"
     },
     {
       "path": "examples/02-counter-mvvm-flow/CounterScreen.kt",
@@ -299,7 +299,7 @@
     {
       "path": "examples/02-counter-mvvm-flow/README.md",
       "bytes": 1181,
-      "summary": "02 — Counter with MVVM + StateFlow (unidirectional data flow)"
+      "summary": "02 \u2014 Counter with MVVM + StateFlow (unidirectional data flow)"
     },
     {
       "path": "examples/03-room-notes/Note.kt",
@@ -319,7 +319,7 @@
     {
       "path": "examples/03-room-notes/README.md",
       "bytes": 1925,
-      "summary": "03 — Room notes (entity, DAO, repository)"
+      "summary": "03 \u2014 Room notes (entity, DAO, repository)"
     },
     {
       "path": "examples/04-canvas-game-loop/GameScreen.kt",
@@ -329,7 +329,7 @@
     {
       "path": "examples/04-canvas-game-loop/README.md",
       "bytes": 1448,
-      "summary": "04 — Canvas game loop (Compose)"
+      "summary": "04 \u2014 Canvas game loop (Compose)"
     },
     {
       "path": "examples/README.md",
@@ -339,12 +339,12 @@
     {
       "path": "fixtures/README.md",
       "bytes": 3506,
-      "summary": "Fixtures — Sample Data, Mock API, and Database Seeds"
+      "summary": "Fixtures \u2014 Sample Data, Mock API, and Database Seeds"
     },
     {
       "path": "fixtures/mock-api/README.md",
       "bytes": 2134,
-      "summary": "Mock API — the Fixtures, Over HTTP"
+      "summary": "Mock API \u2014 the Fixtures, Over HTTP"
     },
     {
       "path": "fixtures/mock-api/mock-server.py",
@@ -359,7 +359,7 @@
     {
       "path": "fixtures/room/README.md",
       "bytes": 2795,
-      "summary": "Room Seed — Prepopulating a Database from `seed.sql`"
+      "summary": "Room Seed \u2014 Prepopulating a Database from `seed.sql`"
     },
     {
       "path": "fixtures/room/seed.sql",
@@ -399,42 +399,42 @@
     {
       "path": "reference/adb-and-tooling-commands.md",
       "bytes": 6808,
-      "summary": "Reference — adb and Tooling Commands"
+      "summary": "Reference \u2014 adb and Tooling Commands"
     },
     {
       "path": "reference/api-levels.md",
       "bytes": 3045,
-      "summary": "Reference — Android API Levels"
+      "summary": "Reference \u2014 Android API Levels"
     },
     {
       "path": "reference/game-route-comparison.md",
       "bytes": 3889,
-      "summary": "Reference — Game Route Comparison"
+      "summary": "Reference \u2014 Game Route Comparison"
     },
     {
       "path": "reference/gradle-and-versions-cheatsheet.md",
       "bytes": 9632,
-      "summary": "Reference — Gradle and Versions Cheatsheet"
+      "summary": "Reference \u2014 Gradle and Versions Cheatsheet"
     },
     {
       "path": "reference/library-directory.md",
       "bytes": 8619,
-      "summary": "Reference — Library Directory"
+      "summary": "Reference \u2014 Library Directory"
     },
     {
       "path": "reference/permissions-table.md",
       "bytes": 5301,
-      "summary": "Reference — Permissions Table"
+      "summary": "Reference \u2014 Permissions Table"
     },
     {
       "path": "reference/play-requirements-and-deadlines.md",
       "bytes": 4786,
-      "summary": "Reference — Play Requirements and Deadlines"
+      "summary": "Reference \u2014 Play Requirements and Deadlines"
     },
     {
       "path": "scripts/README.md",
       "bytes": 4983,
-      "summary": "Scripts — adb, emulator, and release helpers"
+      "summary": "Scripts \u2014 adb, emulator, and release helpers"
     },
     {
       "path": "scripts/adb-app-ops.ps1",
@@ -524,7 +524,7 @@
     {
       "path": "templates/baseline-profiles/README.md",
       "bytes": 1982,
-      "summary": "Baseline Profiles — Example File"
+      "summary": "Baseline Profiles \u2014 Example File"
     },
     {
       "path": "templates/baseline-profiles/baseline-prof.txt",
@@ -539,7 +539,7 @@
     {
       "path": "templates/code-quality/README.md",
       "bytes": 2885,
-      "summary": "Code Quality Templates — detekt + .editorconfig (+ ktlint)"
+      "summary": "Code Quality Templates \u2014 detekt + .editorconfig (+ ktlint)"
     },
     {
       "path": "templates/code-quality/detekt.yml",
@@ -589,7 +589,7 @@
     {
       "path": "templates/fastlane/README.md",
       "bytes": 2449,
-      "summary": "Fastlane Templates — Play Publishing with `supply`"
+      "summary": "Fastlane Templates \u2014 Play Publishing with `supply`"
     },
     {
       "path": "templates/fastlane/metadata/en-US/full_description.txt",
@@ -644,7 +644,7 @@
     {
       "path": "templates/snippets/README.md",
       "bytes": 1828,
-      "summary": "VS Code Snippets — Compose / Kotlin Android"
+      "summary": "VS Code Snippets \u2014 Compose / Kotlin Android"
     },
     {
       "path": "templates/snippets/compose.code-snippets",
@@ -653,7 +653,7 @@
     },
     {
       "path": "tools/README.md",
-      "bytes": 1449,
+      "bytes": 1498,
       "summary": "Tools"
     },
     {
@@ -668,13 +668,13 @@
     },
     {
       "path": "tools/check-project.py",
-      "bytes": 5801,
+      "bytes": 6122,
       "summary": ""
     },
     {
       "path": "tools/ide.md",
       "bytes": 3123,
-      "summary": "Android Studio — recommended settings and setup"
+      "summary": "Android Studio \u2014 recommended settings and setup"
     },
     {
       "path": "tools/localization-csv.py",

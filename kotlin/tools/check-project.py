@@ -16,6 +16,7 @@ Prints one PASS / WARN / FAIL line per check and a summary line.
 Exit code 0 when there are no FAILs, 1 otherwise.
 """
 
+import argparse
 import os
 import re
 import sys
@@ -51,8 +52,18 @@ def read(path):
         return ""
 
 
-def main() -> int:
-    root = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(
+        description="Statically validate an Android project folder."
+    )
+    parser.add_argument(
+        "project_root",
+        nargs="?",
+        default=".",
+        help="Android project root to inspect (default: current directory)",
+    )
+    args = parser.parse_args(argv)
+    root = os.path.abspath(args.project_root)
     fails = warns = 0
 
     def report(level, msg):

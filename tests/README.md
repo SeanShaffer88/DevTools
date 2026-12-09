@@ -4,7 +4,7 @@ Root-level GitHub Actions workflows are the active CI for this merged repository
 
 ## Active checks
 
-- `checks.yml` parses PowerShell scripts, runs AI utility, PortableApps package-tool, and WinDevKit tests, audits/tests the development library and acquisition tools, checks resource coverage, and validates knowledge-library links/manifests.
+- `checks.yml` parses PowerShell scripts, runs AI utility, Kotlin project-checker, PortableApps package-tool, and WinDevKit tests, audits/tests the development library and acquisition tools, checks resource coverage, and validates knowledge-library links/manifests.
 - `repository-validation.yml` runs AI, repository-manifest/link, workflow-tool, Prompt Architect, dependency-free AV-Scrub-Index generated-file, ForAI, AI-resource, and WinDevKit checks on Windows and Ubuntu with Python 3.11 and 3.15, plus Windows PowerShell suites and minimum-version checks. A dedicated Ubuntu job installs AV's optional development requirements and runs the vendor schema validator and unit tests.
 - `resource-consumers.yml` exercises source bundles, localization, original assets, Node consumers, a native C++ consumer, and a restricted Docker fixture.
 - WinDevKit kits CI runs format, clippy, tests, release builds, and existing per-kit interop/E2E checks for all 36 Rust kits when kit or shared-crate files change. Existing EmbedKit/OCRKit CI fetches are pinned and SHA-256 verified.
@@ -50,3 +50,6 @@ Checks use synthetic fixtures and mock tools where possible. The AI utility suit
 `%PAL%` tokens, schema/key rejection, installer sections and hashes,
 path-containment checks, and both scaffolders. The PowerShell 7 scaffold
 test skips where `pwsh` is unavailable.
+
+`tests/test_kotlin_check_project.py` covers the Android project
+checker's help output and missing-project error behavior.
