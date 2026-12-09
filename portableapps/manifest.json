@@ -99,7 +99,7 @@
     },
     {
       "path": "docs/06-environment-variables.md",
-      "bytes": 7131,
+      "bytes": 7613,
       "summary": "06 \u2014 PAL Environment Variable Substitution (envsub)"
     },
     {
@@ -199,7 +199,7 @@
     },
     {
       "path": "docs/24-paf-failure-root-cause-and-shared-tooling.md",
-      "bytes": 11854,
+      "bytes": 12284,
       "summary": "24 \u2014 PAF Failure Root Cause and the Shared Tooling"
     },
     {
@@ -374,7 +374,7 @@
     },
     {
       "path": "tools/build-paf.ps1",
-      "bytes": 10011,
+      "bytes": 10278,
       "summary": ""
     },
     {

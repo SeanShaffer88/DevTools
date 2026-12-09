@@ -1826,6 +1826,13 @@ from forum proposals:
   custom code only.
 - `%PAL:CurrentDrive%` — appears once in a manual example but is not
   defined; use `%PAL:Drive%`.
+- `%PAL:CommonFiles%` — not a PAL 2.2 envsub variable. `CommonFiles` is a
+  Platform install location for designated shared components, not a
+  launcher variable; follow the supported installer flow in
+  [`10-platform-integration.md`](10-platform-integration.md).
+- `$EXEDIR` — an NSIS variable, not a PAL `%PAL:...%` substitution. Use
+  it only in NSIS custom code when appropriate; launcher INI values must
+  use documented PAL variables when they need PAL path substitution.
 
 
 ---
@@ -5205,6 +5212,13 @@ build (`--no-launcher` to the preflight). The preflight then checks
 preflight requires `Start=<AppID>.exe` and the Launcher directory:
 that is the launcher convention, not the Format. Snipit, the first
 launcher-less adopter, caught the gap in its PR proof build
+on 2026-12-08 — and caught a second half of it the same night:
+the output-name check runs in `--release` mode, so it re-runs the
+tree check, and the flag must reach that call too. A launcher-less
+flag that reaches only the preflight passes step 2 and fails step 6
+with the same two lines. The read-back check (`--check-built`)
+needs no flag: it checks the compiled banner and the built
+installer.ini only, never the tree shape.
 (2026-12-08).
 
 Per-project adoption is a separate step per project. This doc and
