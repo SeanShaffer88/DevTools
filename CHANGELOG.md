@@ -1,7 +1,12 @@
 # Changelog
 
 All notable changes to this repo. The current version is in [`VERSION`](VERSION) and
-in `toolkit.json` (`version`); both read **0.7.2**.
+in `toolkit.json` (`version`); both read **0.7.3**.
+
+## [0.7.3] - 2026-12-08
+
+- Expanded PortableApps guidance for advanced extension points, install-time downloads, community catalogs, and package/license verification.
+- Strengthened package validation and scaffolders; added regression coverage for PAL schemas, safe paths, installer downloads, and non-overwriting behavior.
 
 ## [0.7.2] - 2026-12-07
 
