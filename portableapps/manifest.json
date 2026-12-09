@@ -1,7 +1,7 @@
 {
   "repo": "portableapps",
   "generated": "2026-12-09",
-  "purpose": "PafDev \u2014 PortableApps.com Development Knowledge Base",
+  "purpose": "PafDev — PortableApps.com Development Knowledge Base",
   "startHere": [
     "AGENTS.md",
     "README.md"
@@ -44,18 +44,19 @@
     "checklists/pre-release-checklist.md",
     "templates/README.md",
     "examples/README.md",
-    "tools/README.md"
+    "tools/README.md",
+    "docs/25-purgeon-developer-notes.md"
   ],
   "files": [
     {
       "path": "AGENTS.md",
       "bytes": 7967,
-      "summary": "AGENTS.md \u2014 Instructions for AI agents building PortableApps.com packages"
+      "summary": "AGENTS.md — Instructions for AI agents building PortableApps.com packages"
     },
     {
       "path": "README.md",
       "bytes": 12012,
-      "summary": "PafDev \u2014 PortableApps.com Development Knowledge Base"
+      "summary": "PafDev — PortableApps.com Development Knowledge Base"
     },
     {
       "path": "SOURCES.md",
@@ -75,162 +76,162 @@
     {
       "path": "docs/01-format-spec.md",
       "bytes": 13197,
-      "summary": "01 \u2014 PortableApps.com Format 3.9 Specification"
+      "summary": "01 — PortableApps.com Format 3.9 Specification"
     },
     {
       "path": "docs/02-installer-and-installer-ini.md",
       "bytes": 16462,
-      "summary": "02 \u2014 PortableApps.com Installer and installer.ini"
+      "summary": "02 — PortableApps.com Installer and installer.ini"
     },
     {
       "path": "docs/03-launcher-overview.md",
       "bytes": 6080,
-      "summary": "03 \u2014 PortableApps.com Launcher (PAL) Overview"
+      "summary": "03 — PortableApps.com Launcher (PAL) Overview"
     },
     {
       "path": "docs/04-launcher-ini-reference.md",
       "bytes": 20896,
-      "summary": "04 \u2014 Launcher INI Complete Reference (PAL 2.2)"
+      "summary": "04 — Launcher INI Complete Reference (PAL 2.2)"
     },
     {
       "path": "docs/05-launcher-advanced-custom-code.md",
       "bytes": 9244,
-      "summary": "05 \u2014 Launcher Advanced Topics: Segments and Custom Code"
+      "summary": "05 — Launcher Advanced Topics: Segments and Custom Code"
     },
     {
       "path": "docs/06-environment-variables.md",
       "bytes": 7613,
-      "summary": "06 \u2014 PAL Environment Variable Substitution (envsub)"
+      "summary": "06 — PAL Environment Variable Substitution (envsub)"
     },
     {
       "path": "docs/07-end-to-end-workflow.md",
       "bytes": 8424,
-      "summary": "07 \u2014 End-to-End Workflow: From Local App to .paf.exe"
+      "summary": "07 — End-to-End Workflow: From Local App to .paf.exe"
     },
     {
       "path": "docs/08-testing-debugging-troubleshooting.md",
       "bytes": 10914,
-      "summary": "08 \u2014 Testing, Debugging, and Troubleshooting"
+      "summary": "08 — Testing, Debugging, and Troubleshooting"
     },
     {
       "path": "docs/09-licensing-permissions-submission.md",
       "bytes": 6490,
-      "summary": "09 \u2014 Licensing, Permissions, and Submitting to PortableApps.com"
+      "summary": "09 — Licensing, Permissions, and Submitting to PortableApps.com"
     },
     {
       "path": "docs/10-platform-integration.md",
       "bytes": 4324,
-      "summary": "10 \u2014 PortableApps.com Platform Integration"
+      "summary": "10 — PortableApps.com Platform Integration"
     },
     {
       "path": "docs/11-tools-and-versions.md",
       "bytes": 5926,
-      "summary": "11 \u2014 Official Tools and Versions"
+      "summary": "11 — Official Tools and Versions"
     },
     {
       "path": "docs/12-glossary-and-faq.md",
       "bytes": 6902,
-      "summary": "12 \u2014 Glossary and FAQ"
+      "summary": "12 — Glossary and FAQ"
     },
     {
       "path": "docs/13-ecosystem-and-source-repositories.md",
       "bytes": 8941,
-      "summary": "13 \u2014 Ecosystem, Source Repositories, and Community Resources"
+      "summary": "13 — Ecosystem, Source Repositories, and Community Resources"
     },
     {
       "path": "docs/14-beginner-packaging-guide.md",
       "bytes": 4839,
-      "summary": "14 \u2014 The Beginner Packaging Guide (Distilled, with Modern Corrections)"
+      "summary": "14 — The Beginner Packaging Guide (Distilled, with Modern Corrections)"
     },
     {
       "path": "docs/15-users-contexts-and-environments.md",
       "bytes": 10591,
-      "summary": "15 \u2014 Who Uses These Packages, Where, and What That Obliges You to Do"
+      "summary": "15 — Who Uses These Packages, Where, and What That Obliges You to Do"
     },
     {
       "path": "docs/16-updating-a-package.md",
       "bytes": 3421,
-      "summary": "16 \u2014 Updating an Existing Package (the Maintainer's Workflow)"
+      "summary": "16 — Updating an Existing Package (the Maintainer's Workflow)"
     },
     {
       "path": "docs/17-failure-mode-reference.md",
       "bytes": 19833,
-      "summary": "17 \u2014 Failure-Mode Reference"
+      "summary": "17 — Failure-Mode Reference"
     },
     {
       "path": "docs/18-security-privacy-and-abuse.md",
       "bytes": 14281,
-      "summary": "18 \u2014 Security, Privacy, and Abuse"
+      "summary": "18 — Security, Privacy, and Abuse"
     },
     {
       "path": "docs/19-accessibility.md",
       "bytes": 5954,
-      "summary": "19 \u2014 Accessibility"
+      "summary": "19 — Accessibility"
     },
     {
       "path": "docs/20-common-recipes.md",
       "bytes": 5449,
-      "summary": "20 \u2014 Common Recipes"
+      "summary": "20 — Common Recipes"
     },
     {
       "path": "docs/21-lessons-from-real-projects.md",
       "bytes": 10909,
-      "summary": "21 \u2014 Lessons From Real Projects"
+      "summary": "21 — Lessons From Real Projects"
     },
     {
       "path": "docs/22-appwrap-portable-launcher-lessons.md",
       "bytes": 12728,
-      "summary": "22 \u2014 AppWrap v1.3.0: Custom Launcher and Real PAF Lessons"
+      "summary": "22 — AppWrap v1.3.0: Custom Launcher and Real PAF Lessons"
     },
     {
       "path": "docs/23-advanced-extension-points-and-install-time-resources.md",
       "bytes": 13622,
-      "summary": "23 \u2014 Advanced Extension Points, Sidecars, and Install-Time Resources"
+      "summary": "23 — Advanced Extension Points, Sidecars, and Install-Time Resources"
     },
     {
       "path": "docs/23-external-lessons-and-resource-directory.md",
       "bytes": 23160,
-      "summary": "23 \u2014 External Lessons and Resource Directory"
+      "summary": "23 — External Lessons and Resource Directory"
     },
     {
       "path": "docs/24-community-ecosystems-and-discovery-catalogs.md",
       "bytes": 19070,
-      "summary": "24 \u2014 Community Packaging Ecosystems and Portable-App Catalogs"
+      "summary": "24 — Community Packaging Ecosystems and Portable-App Catalogs"
     },
     {
       "path": "docs/24-paf-failure-root-cause-and-shared-tooling.md",
       "bytes": 12284,
-      "summary": "24 \u2014 PAF Failure Root Cause and the Shared Tooling"
+      "summary": "24 — PAF Failure Root Cause and the Shared Tooling"
     },
     {
       "path": "examples/01-natively-portable-app.md",
       "bytes": 1500,
-      "summary": "Example 1 \u2014 Natively portable app"
+      "summary": "Example 1 — Natively portable app"
     },
     {
       "path": "examples/02-registry-settings-app.md",
       "bytes": 1793,
-      "summary": "Example 2 \u2014 Registry-settings app"
+      "summary": "Example 2 — Registry-settings app"
     },
     {
       "path": "examples/03-appdata-filesmove-app.md",
       "bytes": 3053,
-      "summary": "Example 3 \u2014 %APPDATA% app with stored absolute paths"
+      "summary": "Example 3 — %APPDATA% app with stored absolute paths"
     },
     {
       "path": "examples/04-java-app.md",
       "bytes": 2272,
-      "summary": "Example 4 \u2014 Java application"
+      "summary": "Example 4 — Java application"
     },
     {
       "path": "examples/05-qt-app.md",
       "bytes": 1886,
-      "summary": "Example 5 \u2014 Qt application"
+      "summary": "Example 5 — Qt application"
     },
     {
       "path": "examples/06-online-installer-app.md",
       "bytes": 2834,
-      "summary": "Example 6 \u2014 Online installer (freeware, no redistribution)"
+      "summary": "Example 6 — Online installer (freeware, no redistribution)"
     },
     {
       "path": "examples/README.md",
@@ -275,22 +276,22 @@
     {
       "path": "reference/environment-variables.md",
       "bytes": 2138,
-      "summary": "Reference \u2014 Environment Variables"
+      "summary": "Reference — Environment Variables"
     },
     {
       "path": "reference/installer-keys.md",
       "bytes": 1550,
-      "summary": "Reference \u2014 installer.ini Quick Sections"
+      "summary": "Reference — installer.ini Quick Sections"
     },
     {
       "path": "reference/launcher-keys.md",
       "bytes": 3362,
-      "summary": "Reference \u2014 Launcher INI Quick Keys"
+      "summary": "Reference — Launcher INI Quick Keys"
     },
     {
       "path": "reference/package-layout.md",
       "bytes": 2140,
-      "summary": "Reference \u2014 Package Layout"
+      "summary": "Reference — Package Layout"
     },
     {
       "path": "templates/MinimalAppPortable/App/AppInfo/Launcher/AppNamePortable.ini",
@@ -406,6 +407,11 @@
       "path": "tools/tools-manifest.json",
       "bytes": 1398,
       "summary": ""
+    },
+    {
+      "path": "docs/25-purgeon-developer-notes.md",
+      "bytes": 15065,
+      "summary": "25 — Purgeon Developer Notes: Problems, Solutions, Traps, and Fixes"
     }
   ]
 }
