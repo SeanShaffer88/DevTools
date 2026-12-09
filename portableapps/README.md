@@ -97,6 +97,7 @@ needs a server, an account, or this repository's website.
 | [22-appwrap-portable-launcher-lessons.md](docs/22-appwrap-portable-launcher-lessons.md) | AppWrap v1.3.0 field notes: readable VERSIONINFO, `\\?\` path assertions, native process-tree fixtures, portable environment/session cleanup, MCP stdio, pinned PAF tooling, compiled-banner proof, and release preflight |
 | [23-advanced-extension-points-and-install-time-resources.md](docs/23-advanced-extension-points-and-install-time-resources.md) | Distinguishes app-specific sidecars such as `Custom.css` from PAL/PAF features; maps documented extension points and shows a two-payload install-time download recipe |
 | [24-community-ecosystems-and-discovery-catalogs.md](docs/24-community-ecosystems-and-discovery-catalogs.md) | Vetted official sources, alternative Windows packagers, third-party repos, app catalogs, and stale/out-of-scope links |
+| [23-external-lessons-and-resource-directory.md](docs/23-external-lessons-and-resource-directory.md) | Lessons from the wider portable-apps world — stale tool pins, dead manual keys, user-INI overrides, registry-restore and settings-persistence tests, Portable Freeware pre-checks, the Portapps wrapper model, the winPenPack portability test — plus the full external resource directory |
 
 ### Templates (`templates/`)
 

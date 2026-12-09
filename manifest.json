@@ -15,7 +15,7 @@
       "mergedFrom": "SeanShaffer88/PafDev",
       "manifest": "portableapps/manifest.json",
       "bundle": "portableapps/ai-bundle.md",
-      "files": 68
+      "files": 69
     },
     {
       "id": "wow-addons",
@@ -136,7 +136,7 @@
     {
       "path": "portableapps/README.md",
       "domain": "portableapps",
-      "bytes": 12257,
+      "bytes": 12650,
       "summary": "PafDev — PortableApps.com Development Knowledge Base"
     },
     {
@@ -148,7 +148,7 @@
     {
       "path": "portableapps/ai-bundle.md",
       "domain": "portableapps",
-      "bytes": 301720,
+      "bytes": 325353,
       "summary": ""
     },
     {
@@ -302,6 +302,12 @@
       "summary": "23 — Advanced Extension Points, Sidecars, and Install-Time Resources"
     },
     {
+      "path": "portableapps/docs/23-external-lessons-and-resource-directory.md",
+      "domain": "portableapps",
+      "bytes": 23160,
+      "summary": "23 — External Lessons and Resource Directory"
+    },
+    {
       "path": "portableapps/docs/24-community-ecosystems-and-discovery-catalogs.md",
       "domain": "portableapps",
       "bytes": 19070,
@@ -394,7 +400,7 @@
     {
       "path": "portableapps/manifest.json",
       "domain": "portableapps",
-      "bytes": 10887,
+      "bytes": 11117,
       "summary": ""
     },
     {

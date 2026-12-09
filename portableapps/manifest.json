@@ -33,6 +33,7 @@
     "docs/21-lessons-from-real-projects.md",
     "docs/22-appwrap-portable-launcher-lessons.md",
     "docs/23-advanced-extension-points-and-install-time-resources.md",
+    "docs/23-external-lessons-and-resource-directory.md",
     "docs/24-community-ecosystems-and-discovery-catalogs.md",
     "reference/environment-variables.md",
     "reference/installer-keys.md",
@@ -52,7 +53,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 12257,
+      "bytes": 12650,
       "summary": "PafDev \u2014 PortableApps.com Development Knowledge Base"
     },
     {
@@ -184,6 +185,11 @@
       "path": "docs/23-advanced-extension-points-and-install-time-resources.md",
       "bytes": 13622,
       "summary": "23 \u2014 Advanced Extension Points, Sidecars, and Install-Time Resources"
+    },
+    {
+      "path": "docs/23-external-lessons-and-resource-directory.md",
+      "bytes": 23160,
+      "summary": "23 \u2014 External Lessons and Resource Directory"
     },
     {
       "path": "docs/24-community-ecosystems-and-discovery-catalogs.md",
