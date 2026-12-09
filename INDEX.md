@@ -68,7 +68,7 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | Update an existing PortableApps package | [portableapps/docs/16-updating-a-package.md](portableapps/docs/16-updating-a-package.md) |
 | PortableApps failure / troubleshooting | [portableapps/docs/17-failure-mode-reference.md](portableapps/docs/17-failure-mode-reference.md) |
 | PortableApps real-project lessons / custom launcher exception | [portableapps/docs/22-appwrap-portable-launcher-lessons.md](portableapps/docs/22-appwrap-portable-launcher-lessons.md) |
-| PortableApps + Tauri project field notes (Purgeon) | [portableapps/docs/25-purgeon-developer-notes.md](portableapps/docs/25-purgeon-developer-notes.md) |
+| ArenaDesktop developer notes (PAF, portable mode, release route, tests, app traps) | [portableapps/docs/26-arenadesktop-developer-notes.md](portableapps/docs/26-arenadesktop-developer-notes.md) |
 | PortableApps advanced extension points, `Custom.css`, and install-time resource downloads | [portableapps/docs/23-advanced-extension-points-and-install-time-resources.md](portableapps/docs/23-advanced-extension-points-and-install-time-resources.md) |
 | PortableApps community packagers, source repos, and app catalogs | [portableapps/docs/24-community-ecosystems-and-discovery-catalogs.md](portableapps/docs/24-community-ecosystems-and-discovery-catalogs.md) |
 | PortableApps current tools and offline acquisition limits | [portableapps/docs/11-tools-and-versions.md](portableapps/docs/11-tools-and-versions.md) |
