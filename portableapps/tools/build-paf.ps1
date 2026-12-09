@@ -12,7 +12,14 @@
 #       [-LauncherGeneratorDir <extracted Launcher folder>] `
 #       [-Banner <banner.bmp>] [-Icon <app.ico>] `
 #       [-SevenZip <path to 7z.exe>] [-Python <python command>] `
-#       [-BuildTimeoutSec 600] [-AllowStockBanner]
+#       [-BuildTimeoutSec 600] [-AllowStockBanner] [-NoLauncher]
+#
+# -NoLauncher is for a launcher-less package: the app cleans up
+# after itself and [Control] Start names the payload exe directly.
+# The preflight then checks Start against the tree and skips the
+# Launcher directory check, instead of requiring Start=<AppID>.exe
+# and App\AppInfo\Launcher. Without it the launcher convention is
+# the rule, not the Format.
 #
 # Steps, in order:
 #   1. Read the pinned tool versions from tools-manifest.json (next
@@ -63,7 +70,8 @@ param(
     [string] $SevenZip = "7z.exe",
     [string] $Python = "python",
     [int] $BuildTimeoutSec = 600,
-    [switch] $AllowStockBanner
+    [switch] $AllowStockBanner,
+    [switch] $NoLauncher
 )
 
 $ErrorActionPreference = "Stop"
@@ -109,7 +117,10 @@ if (($toolParts -join ".") -ne $pinnedInstaller) {
 Write-Host "Installer pin OK: PortableApps.com Installer $pinnedInstaller"
 
 # --- Step 2: shared preflight, release mode -----------------------
-& $Python $preflight --release --installer-version $pinnedInstaller $PackageDir
+$preflightArgs = @("--release", "--installer-version", $pinnedInstaller)
+if ($NoLauncher) { $preflightArgs += "--no-launcher" }
+$preflightArgs += $PackageDir
+& $Python $preflight @preflightArgs
 if ($LASTEXITCODE -ne 0) { Fail "Preflight failed in release mode. The build does not start." }
 Write-Host "Preflight OK (release mode)"
 
