@@ -1,7 +1,7 @@
 # 02 — PortableApps.com Installer and installer.ini
 
 The PortableApps.com Installer is the only permitted builder for
-`.paf.exe` packages. Current version: **3.9.18 (2026-07-20)**. Every
+`.paf.exe` packages. Current version: **3.9.26 (2026-12-03)**. Every
 release of an app in PortableApps.com Format must use the current
 Installer; if a new Installer ships during a long test cycle, the older
 one may be kept only if it is less than 30 days old on release day.
@@ -110,7 +110,7 @@ resulting file name ends in `_online.paf.exe`.
 | `DownloadKnockURL` | URL that must be fetched **before** `DownloadURL` (e.g. a page that sets a cookie/token) |
 | `DownloadName` | Display name shown while downloading. Must be a valid DOS name — no `: " \` etc. |
 | `DownloadFilename` | Local working file name; normally the same file name as in `DownloadURL` |
-| `DownloadSHA256` | SHA-256 hash of the downloaded file; the installer verifies it. **Highly recommended** — an unverified download is a supply-chain hole. (MD5 support was removed in Format 3.8.) |
+| `DownloadSHA256` | SHA-256 hash of the downloaded file; the installer verifies it. The official reference calls this highly recommended; this repository's release policy requires it for every online download. (MD5 support was removed in Format 3.8.) |
 | `DownloadTo` | Copy the downloaded file into the package as-is at this relative path (e.g. `App\AppName`). Do not combine with extraction keys |
 | `DownloadInnoExtractTo` | Extract a downloaded **Inno Setup** installer into this relative path (e.g. `App\AppName`) |
 | `DownloadInnoExtractFrom` | With the above: sub-directory inside the Inno package to take, e.g. `{app}` |
@@ -118,7 +118,7 @@ resulting file name ends in `_online.paf.exe`.
 | `AdvancedExtract1To` / `AdvancedExtract1Filter` | Extract from a ZIP or many installer EXEs with 7-Zip semantics. `…To` = relative destination (typically `App\AppName`); supports `<ROOT>` for the package root. `…Filter` = 7-Zip-style filter: `*` all files in root, `**` all files recursively, `*.txt`, `Src\*.cpp`, etc. Up to **10** numbered entries (`AdvancedExtract1…` … `AdvancedExtract10…`) |
 | `DoubleExtractFilename` | For an archive inside the downloaded archive: the inner archive's file name (e.g. download `setup.exe` contains `data.zip`) |
 | `DoubleExtract1To` / `DoubleExtract1Filter` | Same as AdvancedExtract, applied to the inner archive. Up to 10 entries. `…To` supports `<ROOT>` |
-| `Download2URL` … `Download2DoubleExtract1Filter` | A complete second set of the above keys prefixed `Download2` (including `Download2AdvancedExtract…` and `Download2DoubleExtract…`) for a second downloadable file |
+| `Download2URL` … `Download2DoubleExtract1Filter` | A complete second set of the above keys prefixed `Download2` (including `Download2AdvancedExtract…` and `Download2DoubleExtract…`) for a second downloadable file or resource. See [the advanced multi-resource recipe](23-advanced-extension-points-and-install-time-resources.md) |
 | `CustomCodeUses7zip` | `true` if installer custom code calls `7z.exe` itself. 7-Zip is auto-included when any Advanced/DoubleExtract key is used |
 | `UseLightweight7Zip` | `true` to use the smaller `7za.exe` (7-Zip Extras) instead of `7z.exe`+`7z.dll`; saves a few hundred KB in minimal online installers. Default `false` |
 

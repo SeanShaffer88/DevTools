@@ -61,7 +61,9 @@ previously installed — leftover traces corrupt the results.
 Fill in `App\AppInfo\appinfo.ini` from `docs/01-format-spec.md`:
 
 - `[Format] Version=3.9`
-- `AppID` = folder name; `Category` from the fixed list of 10;
+- `AppID` matches the folder for official-style packages; third-party
+  packages use the publisher/username suffix defined in `01`. `Category`
+  comes from the fixed list of 10;
   `Description` ≤ 512 chars; no double quotes anywhere.
 - `[License]` booleans that are *true for this app*.
 - `PackageVersion` = app version padded to 4 parts, 4th part = packaging

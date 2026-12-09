@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "purpose": "Offline AI development workflows, canonical domain libraries, and the local developer toolkit",
   "startHere": [
     "INDEX.md",
@@ -11,11 +11,11 @@
       "id": "portableapps",
       "folder": "portableapps/",
       "title": "PortableApps.com packaging",
-      "covers": "PortableApps.com format, Launcher + Installer INI, packaging workflow, updating, failure modes, submission",
+      "covers": "PortableApps.com format, Launcher + Installer INI, packaging workflow, extension points, install-time downloads, community sources, updating, failure modes, submission",
       "mergedFrom": "SeanShaffer88/PafDev",
       "manifest": "portableapps/manifest.json",
       "bundle": "portableapps/ai-bundle.md",
-      "files": 66
+      "files": 68
     },
     {
       "id": "wow-addons",
@@ -130,25 +130,25 @@
     {
       "path": "portableapps/AGENTS.md",
       "domain": "portableapps",
-      "bytes": 7342,
+      "bytes": 7967,
       "summary": "AGENTS.md — Instructions for AI agents building PortableApps.com packages"
     },
     {
       "path": "portableapps/README.md",
       "domain": "portableapps",
-      "bytes": 10575,
+      "bytes": 12257,
       "summary": "PafDev — PortableApps.com Development Knowledge Base"
     },
     {
       "path": "portableapps/SOURCES.md",
       "domain": "portableapps",
-      "bytes": 4300,
+      "bytes": 9596,
       "summary": "Sources"
     },
     {
       "path": "portableapps/ai-bundle.md",
       "domain": "portableapps",
-      "bytes": 232139,
+      "bytes": 301720,
       "summary": ""
     },
     {
@@ -172,7 +172,7 @@
     {
       "path": "portableapps/docs/02-installer-and-installer-ini.md",
       "domain": "portableapps",
-      "bytes": 15784,
+      "bytes": 15950,
       "summary": "02 — PortableApps.com Installer and installer.ini"
     },
     {
@@ -202,7 +202,7 @@
     {
       "path": "portableapps/docs/07-end-to-end-workflow.md",
       "domain": "portableapps",
-      "bytes": 8309,
+      "bytes": 8424,
       "summary": "07 — End-to-End Workflow: From Local App to .paf.exe"
     },
     {
@@ -226,19 +226,19 @@
     {
       "path": "portableapps/docs/11-tools-and-versions.md",
       "domain": "portableapps",
-      "bytes": 5505,
+      "bytes": 5721,
       "summary": "11 — Official Tools and Versions"
     },
     {
       "path": "portableapps/docs/12-glossary-and-faq.md",
       "domain": "portableapps",
-      "bytes": 5772,
+      "bytes": 6902,
       "summary": "12 — Glossary and FAQ"
     },
     {
       "path": "portableapps/docs/13-ecosystem-and-source-repositories.md",
       "domain": "portableapps",
-      "bytes": 6691,
+      "bytes": 8941,
       "summary": "13 — Ecosystem, Source Repositories, and Community Resources"
     },
     {
@@ -262,7 +262,7 @@
     {
       "path": "portableapps/docs/17-failure-mode-reference.md",
       "domain": "portableapps",
-      "bytes": 19293,
+      "bytes": 19833,
       "summary": "17 — Failure-Mode Reference"
     },
     {
@@ -282,6 +282,30 @@
       "domain": "portableapps",
       "bytes": 5449,
       "summary": "20 — Common Recipes"
+    },
+    {
+      "path": "portableapps/docs/21-lessons-from-real-projects.md",
+      "domain": "portableapps",
+      "bytes": 10909,
+      "summary": "21 — Lessons From Real Projects"
+    },
+    {
+      "path": "portableapps/docs/22-appwrap-portable-launcher-lessons.md",
+      "domain": "portableapps",
+      "bytes": 12728,
+      "summary": "22 — AppWrap v1.3.0: Custom Launcher and Real PAF Lessons"
+    },
+    {
+      "path": "portableapps/docs/23-advanced-extension-points-and-install-time-resources.md",
+      "domain": "portableapps",
+      "bytes": 13622,
+      "summary": "23 — Advanced Extension Points, Sidecars, and Install-Time Resources"
+    },
+    {
+      "path": "portableapps/docs/24-community-ecosystems-and-discovery-catalogs.md",
+      "domain": "portableapps",
+      "bytes": 19070,
+      "summary": "24 — Community Packaging Ecosystems and Portable-App Catalogs"
     },
     {
       "path": "portableapps/examples/01-natively-portable-app.md",
@@ -370,7 +394,7 @@
     {
       "path": "portableapps/manifest.json",
       "domain": "portableapps",
-      "bytes": 9940,
+      "bytes": 10887,
       "summary": ""
     },
     {
@@ -484,7 +508,7 @@
     {
       "path": "portableapps/tools/README.md",
       "domain": "portableapps",
-      "bytes": 1821,
+      "bytes": 2055,
       "summary": "Tools"
     },
     {
@@ -496,19 +520,19 @@
     {
       "path": "portableapps/tools/check-package.py",
       "domain": "portableapps",
-      "bytes": 11817,
+      "bytes": 20133,
       "summary": ""
     },
     {
       "path": "portableapps/tools/new-package.ps1",
       "domain": "portableapps",
-      "bytes": 2378,
+      "bytes": 3490,
       "summary": ""
     },
     {
       "path": "portableapps/tools/new-package.sh",
       "domain": "portableapps",
-      "bytes": 2338,
+      "bytes": 2761,
       "summary": ""
     },
     {
@@ -520,7 +544,7 @@
     {
       "path": "portableapps/tools/paf-data.json",
       "domain": "portableapps",
-      "bytes": 2335,
+      "bytes": 12162,
       "summary": ""
     },
     {
@@ -1786,7 +1810,7 @@
     {
       "path": "INDEX.md",
       "domain": "root",
-      "bytes": 22925,
+      "bytes": 23728,
       "summary": "Master map: domain table + task routing for the whole library"
     },
     {
@@ -8098,7 +8122,7 @@
     {
       "path": "development/acquisitions/recipes/portableapps.md",
       "domain": "development",
-      "bytes": 2468,
+      "bytes": 2735,
       "summary": "Offline platform sample, saved development resource or provenance"
     },
     {
@@ -8212,7 +8236,7 @@
     {
       "path": "development/guides/portableapps.md",
       "domain": "development",
-      "bytes": 2090,
+      "bytes": 2889,
       "summary": "Offline platform sample, saved development resource or provenance"
     },
     {
