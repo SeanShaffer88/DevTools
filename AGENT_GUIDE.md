@@ -107,6 +107,22 @@ py -3 -m ai_tools atlas-bleed-checker --help
 py -3 -m ai_tools spriteframes-sync-validator --help
 ```
 
+Before changing project code or export settings, read
+[`godot/AGENTS.md`](godot/AGENTS.md), identify the exact engine version and
+Android target, and verify version-sensitive guidance against official docs for
+that version. This knowledge base focuses on Android; do not treat its dated Play
+requirements as timeless. The local rules default to GDScript and use the v2
+Android plugin flow. For Google Play, distinguish the prebuilt-template APK from
+the Gradle-built AAB, and recheck the current API and page-size requirements
+before release. The local snapshot states target API 36 and requires Godot 4.5+
+for 16 KB page support; verify the current official requirements before shipping.
+
+Per the local guide, Godot 4.1+ `export_presets.cfg` should be committed because
+it stores no credentials; ignore only `.godot/` and `*.translation`, and never
+commit a release keystore or passwords. These games are intentionally free: do
+not add ads, paid unlocks, or data sales. Headless CI is not proof of testing
+unless it records that at least one test ran.
+
 Use `scene-diff` for text scene/resource deltas, `signal-flow-spy` and `input-map-auditor` for static checks, `scene-prefab-sweeper` for reference/orphan analysis, `godot-uid-cache-auditor` for report-only import-cache candidates, and `headless-determinism-auditor`/`node-leak-snapshotter` for explicit engine probes. For a detected Godot project orphan, this is a plan-only quarantine followed by an explicitly reviewed apply (use the exact relative candidate path from the first report):
 
 ```powershell
@@ -119,6 +135,16 @@ py -3 -m ai_tools scene-prefab-sweeper "$GodotProject" --engine godot --quaranti
 This moves selected orphan candidates to a new external quarantine after copy/hash verification; it is not a cache cleaner and never deletes. Commands that run Godot project code require `--allow-project-code`; this is an acknowledgement, not a sandbox. Follow each tool's guide for output-directory and quarantine rules.
 
 ### WoW addons and Lua
+
+Before writing addon code, read [`wow-addons/AGENTS.md`](wow-addons/AGENTS.md)
+and name the exact client flavor and interface number. Verify every API, event,
+and widget against that flavor's Warcraft Wiki, matching `wow-ui-source` branch,
+or in-client `/api` docs; unknown calls stay **Unverified**. Use the supported
+Lua 5.1 subset. Read restriction tags and secure-template rules before combat or
+action-button work; taint is a correctness failure. Declare SavedVariables in
+the `.toc`, keep globals inside the addon's namespace, and use `BackdropTemplate`
+before calling `SetBackdrop`. Prefer maintained libraries and their documented
+packaging flow over copied library code.
 
 ```powershell
 $Addon = 'C:\Projects\ExampleAddon'
@@ -137,6 +163,12 @@ py -3 -m ai_tools wow-addon-packager "$Addon" --interface $InterfaceVersion --in
 The packager is plan-only by default, validates the selected TOC/XML graph, packages only the TOC load graph plus exact `--include` paths, and refuses existing outputs or destinations inside the source tree. It does not execute Lua, fetch `.pkgmeta` externals, discover dynamic assets, or upload the ZIP; review its `files[]` report before `--apply`. Use exact addon-relative paths instead of globs.
 
 Use `addon-api-compat-checker` only as an advisory catalog. The older `wow-addons/tools/check-addon.py` is text-only and less bounded; prefer the JSON AI linter and PowerShell checks for agent workflows. `Test-WowLua.ps1` requires a matching explicit client profile and compatible Lua interpreter; executing a harness requires its trust switch. `New-WowDiagnosticsAddon.ps1` is a narrow scaffold that writes only to a new destination outside `Interface/AddOns`, after checking an explicit client profile. Static checks do not establish in-client taint behavior or API availability. No tool here launches the WoW client.
+
+Run [`wow-addons/checklists/addon-checklist.md`](wow-addons/checklists/addon-checklist.md)
+before calling an addon complete. Report which tests ran in the target client or
+wowless; label anything not loaded by the target client **Unverified**. New
+addons also need `README.md`, `FEATURES.md`, `DESCRIPTION.md`, `CHANGELOG.md`,
+and a license.
 
 For release publishing, follow [`wow-addons/docs/09-packaging-and-distribution.md`](wow-addons/docs/09-packaging-and-distribution.md) and its checklist. The documented BigWigs `release.sh` can execute build/external steps and upload to distribution sites; do not run it or publish without explicit authorization. The local packager is deliberately non-publishing and requires explicit paths for assets not statically referenced.
 
