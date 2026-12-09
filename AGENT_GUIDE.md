@@ -12,7 +12,8 @@ This repository already has established domain folders and manifest references. 
 | Windows host, packaging, PE/DLL, SDK, runtime, diagnostics | [`README.md`](README.md), [`toolkit.json`](toolkit.json), PowerShell entry points in the repository root |
 | Godot project and game-art checks | [`ai_tools/README.md`](ai_tools/README.md), then [`godot/AGENTS.md`](godot/AGENTS.md) and [`godot/README.md`](godot/README.md) |
 | WoW addons and Lua | [`wow-addons/AGENTS.md`](wow-addons/AGENTS.md), [`wow-addons/README.md`](wow-addons/README.md), plus the TOC/XML/Lua checks and plan-first packager below |
-| Userscripts | [`development/templates/userscripts/`](development/templates/userscripts/), [`development/samples/userscript/`](development/samples/userscript/), and `userscript-metadata-checker` |
+| Userscripts | [`development/guides/userscripts.md`](development/guides/userscripts.md), [`development/templates/userscripts/`](development/templates/userscripts/), [`development/samples/userscript/`](development/samples/userscript/), and `userscript-metadata-checker` |
+| Userstyles | [`development/guides/userstyles.md`](development/guides/userstyles.md) and [`development/templates/userstyles/example.user.css`](development/templates/userstyles/example.user.css) |
 | Shared reports, privacy checks, regression evidence, and repo checks | [`schemas/agent-tool-result-v1.schema.json`](schemas/agent-tool-result-v1.schema.json), [`ai_tools/agent_reports.py`](ai_tools/agent_reports.py), [`workflow_tools/README.md`](workflow_tools/README.md), and [`tests/README.md`](tests/README.md) |
 
 The current utility set already covers much of the requested toolbox: Godot scene/resource/signal/headless/art checks; WoW TOC/XML/Lua static checks and plan-first local ZIP packaging; PE inspection; artifact hashing/comparison; and private-data scanning. [`ai_tools/README.md`](ai_tools/README.md) and the root [`README.md`](README.md) are the complete command inventories. `Get-PolicyDiagnostics.ps1` classifies caller-supplied access/sharing/policy failure evidence and records limited target metadata, but does not find a live lock owner or determine effective ACL access. No generic host-wide cache deletion tool exists: cache catalogs verify explicit local entries without removing them, and `GodotUidCacheAuditor` is report-only. `ScenePrefabSweeper` can move selected project orphans to a new external quarantine after review, but those candidates are not caches. Keep these boundaries explicit rather than substituting broad destructive cleanup.
@@ -177,7 +178,106 @@ For release publishing, follow [`wow-addons/docs/09-packaging-and-distribution.m
 py -3 -m ai_tools userscript-metadata-checker .\development\samples\userscript --json
 ```
 
-The userscript checker validates the metadata header and emits line-numbered advisory checks for broad grants, remote requirements, unsafe HTML sinks, dynamic code, and related patterns. It never executes JavaScript or fetches dependencies.
+Read the [Userscripts guide](development/guides/userscripts.md) and inspect the
+[example](development/templates/userscripts/example.user.js) before authoring.
+A userscript runs through a selected browser manager on matching pages; a Node
+syntax check does not establish browser or manager compatibility.
+Record the tested browser and manager versions, exact hosts and paths, frame
+behavior, run timing, user trigger, and any data changed. Prefer `@grant none`;
+if manager APIs are needed, declare only the exact grants and verify them against
+that manager/version. Keep `@match` and `@connect` narrow. `@require` code runs
+with script privileges: pin and review it or keep a reviewed local copy.
+The supplied example matches only `https://example.com/*`, excludes frames,
+runs at document idle, and adds a user-triggered local status control; it makes
+no requests, stores no data, and submits no forms. Do not widen its scope without
+reviewing the new trust boundary.
+
+Separate metadata, page-specific adaptation, pure transformations, and user
+controls. Make setup idempotent and give owned controls unique IDs; use stable
+selectors with a safe missing-element path. Handle SPA navigation deliberately.
+For dynamic pages, observe only the needed subtree and disconnect the observer;
+do not poll forever. Remove only owned listeners, observers, and controls. If a
+selector or API is absent, fail closed with a clear explanation instead of
+repeated retries. Treat page DOM and remote responses as untrusted. Prefer
+`textContent`; avoid `eval`,
+`new Function`, `document.write`, unsafe HTML sinks, and exposing privileged APIs
+to page context. Do not inspect authentication tokens. Storage, clipboard,
+downloads, and network requests need narrow purpose, bounded data, visible user
+behavior, response validation, bounded timeouts/retries, and cleanup. Use
+semantic controls with accessible names, keyboard operation, visible focus, and
+status feedback. Do not log page content by default. Measure large-page behavior
+with representative fixtures and a bounded observation budget.
+
+`userscript-metadata-checker` accepts one `.user.js` file or a directory of
+`.user.js` files. It is bounded to at most 20,000 files and 8 MiB per file. The
+metadata block must start at the first non-empty line within the first 20 lines
+and close within 200 lines of its opener. It requires one non-empty `@name` and
+`@version`, plus at least one `@match` and `@grant` (`@grant none` is valid).
+Repeated `@match` and `@grant` entries are supported. It reports line-numbered
+heuristic findings for
+broad matches/connect grants, HTTP or remote `@require`, `eval`, `new Function`,
+`document.write`, `innerHTML`/`outerHTML`, string timers, `unsafeWindow`, and
+related hazards.
+Exit codes are `0` for clean or advisory-only results, `1` for invalid input or
+I/O errors, and `2` for metadata errors. It is not a JavaScript parser: it does
+not execute code, fetch `@require`, or prove manager, browser, or CSP behavior.
+Treat warnings as review prompts, not exploit confirmation.
+
+Check syntax with an installed runtime, then test an inert fixture and the actual
+manager in an authorized browser profile. Cover non-matching pages, frames,
+repeated setup, SPA navigation, missing anchors, disabled behavior, and removal.
+Do not submit forms, purchase, send messages, or change account state as a smoke
+test. Record which checks were static, fixture-based, and live. For distribution,
+retain inspectable source, version, license, narrow metadata, update policy,
+fixtures, and a rollback version. Dependency hashes identify bytes; they do not
+establish trust. The repository supplies scripts and fixtures, not a manager
+installer, and does not install or enable scripts. Provide an obvious manager
+disable/removal path, and ensure script shutdown removes only resources it owns.
+
+### Userstyles
+
+Userstyles are CSS presentation overrides, not script behavior; use the Userscripts
+section when page behavior must change.
+Read the [Userstyles guide](development/guides/userstyles.md) and start from its
+[scoped CSS example](development/templates/userstyles/example.user.css). Keep URL
+matches narrow. Choose plain CSS or the selected manager's UserCSS format; manager
+metadata and URL-scope syntax are not understood by ordinary CSS loading, so check
+the chosen manager's documentation and version. Record browser/manager versions,
+exact page scope, target elements, intended reading changes, theme and print
+behavior, uninstall expectations, and known conflicts.
+The supplied UserCSS example scopes itself to an `example.com` URL prefix,
+changes reading width and focus visibility, and loads no remote assets. Its
+`@-moz-document` scope is manager-specific; do not assume another manager or
+ordinary browser CSS loading interprets it the same way.
+
+Prefer the smallest scoped selectors and variables before any necessary
+`!important`; explain intentional overrides. Avoid global resets, fixed heights,
+and overflow clipping. Preserve semantic structure, host warnings, attribution,
+error, security, and consent controls. Keep keyboard focus visible and colors
+readable in light/dark themes and forced colors. Default to no motion; do not
+impair reading or rely on animation; if motion is added, honor reduced-motion
+preferences. Make layouts work with narrow screens, long words, enlarged text,
+and zoom; never make content unreachable to solve a visual problem. If a
+representative page shows a performance problem, review selector cost rather than
+claiming performance from static inspection.
+
+CSS can make network requests through `@import`, `url()`, fonts, and images.
+These requests can expose page visits to third parties. Avoid them unless needed;
+if used, inventory and review each origin and license. Keep examples
+self-contained and never embed private URLs or tokens. First inspect syntax and
+URL scope, then test in an inert fixture and on an authorized target page through
+the actual manager.
+Check enabled/disabled toggles, partial DOM changes, keyboard navigation, print,
+200% and 400% zoom, and that uninstall restores the original page. Static parsing
+does not prove site compatibility. Keep a previous version for rollback; use a
+scoped no-op rather than a broad fallback when a selector breaks.
+
+For distribution, record version, license, exact URL matches, manager/browser
+coverage, known conflicts, reviewed asset rights, and screenshots with private
+data removed. State which checks were static versus manager/site runtime. The
+repository does not install or enable styles. Windows design references can
+inform color and focus choices, but do not replace testing against the target
+page.
 
 ### Shared privacy and regression evidence
 

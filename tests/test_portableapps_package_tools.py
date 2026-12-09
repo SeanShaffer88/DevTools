@@ -186,6 +186,34 @@ class PortableAppsCheckerTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("must be a safe relative path", result.stdout)
 
+    def test_download_requires_https_and_a_hex_sha256(self):
+        with tempfile.TemporaryDirectory() as temp:
+            package = make_package(Path(temp))
+            installer = package / "App" / "AppInfo" / "installer.ini"
+            installer.write_text(
+                "[DownloadFiles]\n"
+                "DownloadURL=http://example.org/demo.zip\n"
+                "DownloadSHA256=not-a-hash\n",
+                encoding="utf-8",
+            )
+            result = self.check(package)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("DownloadURL must be an HTTPS URL", result.stdout)
+        self.assertIn("DownloadSHA256 must be a 64-character SHA-256", result.stdout)
+
+    def test_download_destination_rejects_windows_alternate_streams(self):
+        with tempfile.TemporaryDirectory() as temp:
+            package = make_package(Path(temp))
+            installer = package / "App" / "AppInfo" / "installer.ini"
+            installer.write_text(
+                "[DownloadFiles]\n"
+                "DownloadTo=App\\Demo:payload.exe\n",
+                encoding="utf-8",
+            )
+            result = self.check(package)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("DownloadTo must be a safe relative path", result.stdout)
+
     def test_custom_launcher_accepts_publisher_suffix_without_claiming_pal_validation(self):
         with tempfile.TemporaryDirectory() as temp:
             package = make_package(
@@ -197,6 +225,25 @@ class PortableAppsCheckerTests(unittest.TestCase):
             result = self.check(package, "--launcher-mode", "custom")
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertIn("PAL INI and launcher runtime behavior are not validated", result.stdout)
+
+    def test_custom_launcher_start_cannot_escape_package(self):
+        with tempfile.TemporaryDirectory() as temp:
+            package = make_package(
+                Path(temp),
+                appid="DemoPortable-example.org",
+                with_launcher=False,
+            )
+            appinfo = package / "App" / "AppInfo" / "appinfo.ini"
+            appinfo.write_text(
+                appinfo.read_text(encoding="utf-8").replace(
+                    "Start=DemoPortable.exe\n",
+                    "Start=..\\outside.exe\n",
+                ),
+                encoding="utf-8",
+            )
+            result = self.check(package, "--launcher-mode", "custom")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("[Control] Start must be a safe relative path", result.stdout)
 
     def test_duplicate_ini_keys_are_rejected(self):
         with tempfile.TemporaryDirectory() as temp:
