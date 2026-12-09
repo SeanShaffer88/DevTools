@@ -12,7 +12,14 @@
 #       [-LauncherGeneratorDir <extracted Launcher folder>] `
 #       [-Banner <banner.bmp>] [-Icon <app.ico>] `
 #       [-SevenZip <path to 7z.exe>] [-Python <python command>] `
-#       [-BuildTimeoutSec 600] [-AllowStockBanner]
+#       [-BuildTimeoutSec 600] [-AllowStockBanner] [-NoLauncher]
+#
+# -NoLauncher is for a launcher-less package: the app cleans up
+# after itself and [Control] Start names the payload exe directly.
+# The preflight then checks Start against the tree and skips the
+# Launcher directory check, instead of requiring Start=<AppID>.exe
+# and App\AppInfo\Launcher. Without it the launcher convention is
+# the rule, not the Format.
 #
 # Steps, in order:
 #   1. Read the pinned tool versions from tools-manifest.json (next
@@ -39,7 +46,9 @@
 #   6. Normalize the output name with the preflight's output check:
 #      a language suffix (for example _English) is renamed to the
 #      documented <AppID>_<DisplayVersion>.paf.exe (docs/24,
-#      failure class 10).
+#      failure class 10). The output check runs in --release mode,
+#      so it re-runs the tree check: -NoLauncher must reach it too,
+#      or a launcher-less package fails here after passing step 2.
 #   7. Run the read-back check on the built file
 #      (check-package.py --check-built): extraction, compiled
 #      banner hash, PE icon, Data preservation. The package is
@@ -63,7 +72,8 @@ param(
     [string] $SevenZip = "7z.exe",
     [string] $Python = "python",
     [int] $BuildTimeoutSec = 600,
-    [switch] $AllowStockBanner
+    [switch] $AllowStockBanner,
+    [switch] $NoLauncher
 )
 
 $ErrorActionPreference = "Stop"
@@ -109,7 +119,10 @@ if (($toolParts -join ".") -ne $pinnedInstaller) {
 Write-Host "Installer pin OK: PortableApps.com Installer $pinnedInstaller"
 
 # --- Step 2: shared preflight, release mode -----------------------
-& $Python $preflight --release --installer-version $pinnedInstaller $PackageDir
+$preflightArgs = @("--release", "--installer-version", $pinnedInstaller)
+if ($NoLauncher) { $preflightArgs += "--no-launcher" }
+$preflightArgs += $PackageDir
+& $Python $preflight @preflightArgs
 if ($LASTEXITCODE -ne 0) { Fail "Preflight failed in release mode. The build does not start." }
 Write-Host "Preflight OK (release mode)"
 
@@ -178,7 +191,9 @@ finally {
 # --- Step 6: normalize and verify the output name ------------------
 $outDir = Split-Path $PackageDir -Parent
 $canonical = Join-Path $outDir "${appId}_${displayVersion}.paf.exe"
-& $Python $preflight --release --check-output $outDir --rename-output $PackageDir
+$outputArgs = @("--release", "--check-output", $outDir, "--rename-output", $PackageDir)
+if ($NoLauncher) { $outputArgs += "--no-launcher" }
+& $Python $preflight @outputArgs
 if ($LASTEXITCODE -ne 0) { Fail "Output-name check failed." }
 if (-not (Test-Path $canonical)) { Fail "Built output not found: $canonical" }
 Write-Host "Output: $canonical"
