@@ -32,9 +32,8 @@
     "docs/20-common-recipes.md",
     "docs/21-lessons-from-real-projects.md",
     "docs/22-appwrap-portable-launcher-lessons.md",
-    "docs/23-advanced-extension-points-and-install-time-resources.md",
     "docs/23-external-lessons-and-resource-directory.md",
-    "docs/24-community-ecosystems-and-discovery-catalogs.md",
+    "docs/24-paf-failure-root-cause-and-shared-tooling.md",
     "reference/environment-variables.md",
     "reference/installer-keys.md",
     "reference/launcher-keys.md",
@@ -48,17 +47,17 @@
   "files": [
     {
       "path": "AGENTS.md",
-      "bytes": 7967,
+      "bytes": 7342,
       "summary": "AGENTS.md \u2014 Instructions for AI agents building PortableApps.com packages"
     },
     {
       "path": "README.md",
-      "bytes": 12650,
+      "bytes": 12012,
       "summary": "PafDev \u2014 PortableApps.com Development Knowledge Base"
     },
     {
       "path": "SOURCES.md",
-      "bytes": 9596,
+      "bytes": 4300,
       "summary": "Sources"
     },
     {
@@ -78,7 +77,7 @@
     },
     {
       "path": "docs/02-installer-and-installer-ini.md",
-      "bytes": 15950,
+      "bytes": 16462,
       "summary": "02 \u2014 PortableApps.com Installer and installer.ini"
     },
     {
@@ -103,7 +102,7 @@
     },
     {
       "path": "docs/07-end-to-end-workflow.md",
-      "bytes": 8424,
+      "bytes": 8309,
       "summary": "07 \u2014 End-to-End Workflow: From Local App to .paf.exe"
     },
     {
@@ -123,17 +122,17 @@
     },
     {
       "path": "docs/11-tools-and-versions.md",
-      "bytes": 5721,
+      "bytes": 5926,
       "summary": "11 \u2014 Official Tools and Versions"
     },
     {
       "path": "docs/12-glossary-and-faq.md",
-      "bytes": 6902,
+      "bytes": 5772,
       "summary": "12 \u2014 Glossary and FAQ"
     },
     {
       "path": "docs/13-ecosystem-and-source-repositories.md",
-      "bytes": 8941,
+      "bytes": 6691,
       "summary": "13 \u2014 Ecosystem, Source Repositories, and Community Resources"
     },
     {
@@ -153,7 +152,7 @@
     },
     {
       "path": "docs/17-failure-mode-reference.md",
-      "bytes": 19833,
+      "bytes": 19293,
       "summary": "17 \u2014 Failure-Mode Reference"
     },
     {
@@ -178,13 +177,8 @@
     },
     {
       "path": "docs/22-appwrap-portable-launcher-lessons.md",
-      "bytes": 12728,
+      "bytes": 12343,
       "summary": "22 \u2014 AppWrap v1.3.0: Custom Launcher and Real PAF Lessons"
-    },
-    {
-      "path": "docs/23-advanced-extension-points-and-install-time-resources.md",
-      "bytes": 13622,
-      "summary": "23 \u2014 Advanced Extension Points, Sidecars, and Install-Time Resources"
     },
     {
       "path": "docs/23-external-lessons-and-resource-directory.md",
@@ -192,9 +186,9 @@
       "summary": "23 \u2014 External Lessons and Resource Directory"
     },
     {
-      "path": "docs/24-community-ecosystems-and-discovery-catalogs.md",
-      "bytes": 19070,
-      "summary": "24 \u2014 Community Packaging Ecosystems and Portable-App Catalogs"
+      "path": "docs/24-paf-failure-root-cause-and-shared-tooling.md",
+      "bytes": 11255,
+      "summary": "24 \u2014 PAF Failure Root Cause and the Shared Tooling"
     },
     {
       "path": "examples/01-natively-portable-app.md",
@@ -358,7 +352,7 @@
     },
     {
       "path": "tools/README.md",
-      "bytes": 2055,
+      "bytes": 3304,
       "summary": "Tools"
     },
     {
@@ -367,18 +361,23 @@
       "summary": ""
     },
     {
+      "path": "tools/build-paf.ps1",
+      "bytes": 9498,
+      "summary": ""
+    },
+    {
       "path": "tools/check-package.py",
-      "bytes": 20133,
+      "bytes": 31100,
       "summary": ""
     },
     {
       "path": "tools/new-package.ps1",
-      "bytes": 3490,
+      "bytes": 2378,
       "summary": ""
     },
     {
       "path": "tools/new-package.sh",
-      "bytes": 2761,
+      "bytes": 2338,
       "summary": ""
     },
     {
@@ -388,7 +387,12 @@
     },
     {
       "path": "tools/paf-data.json",
-      "bytes": 12162,
+      "bytes": 2655,
+      "summary": ""
+    },
+    {
+      "path": "tools/tools-manifest.json",
+      "bytes": 1398,
       "summary": ""
     }
   ]

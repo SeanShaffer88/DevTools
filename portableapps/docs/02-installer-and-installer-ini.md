@@ -1,7 +1,9 @@
 # 02 — PortableApps.com Installer and installer.ini
 
 The PortableApps.com Installer is the only permitted builder for
-`.paf.exe` packages. Current version: **3.9.26 (2026-12-03)**. Every
+`.paf.exe` packages. The pinned version of record is in
+[`tools/tools-manifest.json`](../tools/tools-manifest.json)
+(3.9.26, checked 2026-12-08). Every
 release of an app in PortableApps.com Format must use the current
 Installer; if a new Installer ships during a long test cycle, the older
 one may be kept only if it is less than 30 days old on release day.
@@ -28,6 +30,17 @@ multilingual with all languages, and the installer source is not included.
    `..._online.paf.exe`).
 4. Test the produced `.paf.exe` by installing it to a **fresh** directory
    and running the installed copy — not the build tree.
+
+**Output-name rule:** for a single-language build the wizard appends
+the language name to the output file — a build with
+`DisplayVersion=0.1.0` and `Language=English` produces
+`<AppID>_0.1.0_English.paf.exe`, not `<AppID>_0.1.0.paf.exe`. A build
+script that asserts the plain name fails on a good build (this broke
+the Calcvert v0.1.0 release run; docs/24, failure class 10). Rename
+the output to the documented `<AppID>_<DisplayVersion>.paf.exe`
+before anything downstream looks for it. The shared preflight's
+`--check-output` mode detects the suffix form, and `--rename-output`
+renames it.
 
 The installer itself must not be modified. Customisation is only via
 `installer.ini` and the custom-code file described below.
@@ -110,7 +123,7 @@ resulting file name ends in `_online.paf.exe`.
 | `DownloadKnockURL` | URL that must be fetched **before** `DownloadURL` (e.g. a page that sets a cookie/token) |
 | `DownloadName` | Display name shown while downloading. Must be a valid DOS name — no `: " \` etc. |
 | `DownloadFilename` | Local working file name; normally the same file name as in `DownloadURL` |
-| `DownloadSHA256` | SHA-256 hash of the downloaded file; the installer verifies it. The official reference calls this highly recommended; this repository's release policy requires it for every online download. (MD5 support was removed in Format 3.8.) |
+| `DownloadSHA256` | SHA-256 hash of the downloaded file; the installer verifies it. **Highly recommended** — an unverified download is a supply-chain hole. (MD5 support was removed in Format 3.8.) |
 | `DownloadTo` | Copy the downloaded file into the package as-is at this relative path (e.g. `App\AppName`). Do not combine with extraction keys |
 | `DownloadInnoExtractTo` | Extract a downloaded **Inno Setup** installer into this relative path (e.g. `App\AppName`) |
 | `DownloadInnoExtractFrom` | With the above: sub-directory inside the Inno package to take, e.g. `{app}` |
@@ -118,7 +131,7 @@ resulting file name ends in `_online.paf.exe`.
 | `AdvancedExtract1To` / `AdvancedExtract1Filter` | Extract from a ZIP or many installer EXEs with 7-Zip semantics. `…To` = relative destination (typically `App\AppName`); supports `<ROOT>` for the package root. `…Filter` = 7-Zip-style filter: `*` all files in root, `**` all files recursively, `*.txt`, `Src\*.cpp`, etc. Up to **10** numbered entries (`AdvancedExtract1…` … `AdvancedExtract10…`) |
 | `DoubleExtractFilename` | For an archive inside the downloaded archive: the inner archive's file name (e.g. download `setup.exe` contains `data.zip`) |
 | `DoubleExtract1To` / `DoubleExtract1Filter` | Same as AdvancedExtract, applied to the inner archive. Up to 10 entries. `…To` supports `<ROOT>` |
-| `Download2URL` … `Download2DoubleExtract1Filter` | A complete second set of the above keys prefixed `Download2` (including `Download2AdvancedExtract…` and `Download2DoubleExtract…`) for a second downloadable file or resource. See [the advanced multi-resource recipe](23-advanced-extension-points-and-install-time-resources.md) |
+| `Download2URL` … `Download2DoubleExtract1Filter` | A complete second set of the above keys prefixed `Download2` (including `Download2AdvancedExtract…` and `Download2DoubleExtract…`) for a second downloadable file |
 | `CustomCodeUses7zip` | `true` if installer custom code calls `7z.exe` itself. 7-Zip is auto-included when any Advanced/DoubleExtract key is used |
 | `UseLightweight7Zip` | `true` to use the smaller `7za.exe` (7-Zip Extras) instead of `7z.exe`+`7z.dll`; saves a few hundred KB in minimal online installers. Default `false` |
 

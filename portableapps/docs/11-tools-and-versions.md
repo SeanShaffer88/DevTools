@@ -1,13 +1,13 @@
 # 11 — Official Tools and Versions
 
-All official versions below were checked against
-https://portableapps.com/development on 2026-12-08.
+All tools are from https://portableapps.com/development (checked
+2026-11-21).
 
 | Tool | Current version | Role |
 |---|---|---|
 | PortableApps.com Format | 3.9 (2026-03-02) | The specification (`docs/01-format-spec.md`) |
 | PortableApps.com Launcher | 2.2.9 (2024-05-25) | Generator that compiles `<AppID>.exe` from the launcher INI (`docs/03`–`06`) |
-| PortableApps.com Installer | 3.9.26 (2026-12-03) | Wizard that compiles the `.paf.exe` (`docs/02-installer-and-installer-ini.md`) |
+| PortableApps.com Installer | 3.9.26 | Wizard that compiles the `.paf.exe` (`docs/02-installer-and-installer-ini.md`). **The pin of record is [`tools/tools-manifest.json`](../tools/tools-manifest.json)** — it holds the version + package SHA-256 every project builds with, and the shared preflight checks a project's pin against it. Projects pin 3.9.26 with a recorded package hash (docs/21, docs/22); the development-page read on 2026-12-08 listed 3.9.18, so check the page before each release and update the manifest in one place when the pin moves |
 | PortableApps.com Application Template | 3.9.2 (2026-07-11) | Commented reference `appinfo.ini` / `installer.ini` / launcher INI + a default launcher — the official starting skeleton. The templates in this repo mirror its structure |
 | PortableApps.com AppCompactor | — | Historically compressed app binaries (UPX-style). **No longer used for official releases** (noted in Format 3.6, 2022). Do not add an `appcompactor.ini` to new packages |
 | PortableApps.com Platform | (rolling) | Menu + App Store end users run; see `docs/10-platform-integration.md` |
@@ -100,11 +100,4 @@ See `docs/05-launcher-advanced-custom-code.md` and
 
 ## Offline Tool Capture
 
-The local acquisition record is a **partial, source-qualified backend pack**,
-not the stock GUI toolchain. Its captured Installer is 3.9.24 (download and
-hash identity are preserved in the acquisition inventory) and is stale for a
-current release now that 3.9.26 is available. It omits the compiled GUI
-generators and portable wrappers. Do not build a current release with that
-capture. Read ../../development/acquisitions/recipes/portableapps.md and
-inventory.json for exact artifact identity, source/terms evidence, and
-verification limits. Existing installed tools were not modified.
+Official publisher pages were fetched directly on 2026-11-21; Installer 3.9.24, Launcher 2.2.9 and NSIS Portable 3.13 publisher SHA-256 values matched downloaded archives. Read ../../development/acquisitions/recipes/portableapps.md and inventory.json for immutable identity, matching compiler source, component terms and passive verification limits. Existing installed tools were not modified.
