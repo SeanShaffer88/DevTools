@@ -12,6 +12,8 @@ This repository already has established domain folders and manifest references. 
 | Windows host, packaging, PE/DLL, SDK, runtime, diagnostics | [`README.md`](README.md), [`toolkit.json`](toolkit.json), PowerShell entry points in the repository root |
 | Kotlin Android apps and games | [`kotlin/AGENTS.md`](kotlin/AGENTS.md), [`kotlin/README.md`](kotlin/README.md), then [`kotlin/manifest.json`](kotlin/manifest.json) |
 | WinDevKit Windows DLL kits and tooling | [`windevkit/AGENTS.md`](windevkit/AGENTS.md), [`windevkit/README.md`](windevkit/README.md), then [`windevkit/docs/CATALOG.md`](windevkit/docs/CATALOG.md) |
+| Windows desktop project rules and release gates | [`knowledge/AGENTS.md`](knowledge/AGENTS.md), [`knowledge/README.md`](knowledge/README.md), and [`knowledge/SOURCES.md`](knowledge/SOURCES.md) |
+| Prompt design, linting, and offline evaluation | [`prompt-architect/README.md`](prompt-architect/README.md), [`prompt-architect/fundamentals/how-llms-read-prompts.md`](prompt-architect/fundamentals/how-llms-read-prompts.md), and [`prompt-architect/guides/cheat-sheet.md`](prompt-architect/guides/cheat-sheet.md) |
 | PortableApps.com packages and PAF installers | [`portableapps/AGENTS.md`](portableapps/AGENTS.md), [`portableapps/README.md`](portableapps/README.md), then [`portableapps/manifest.json`](portableapps/manifest.json) |
 | Flutter and Dart apps | [`flutter/AGENTS.md`](flutter/AGENTS.md), [`flutter/README.md`](flutter/README.md), then [`flutter/manifest.json`](flutter/manifest.json) |
 | Godot project and game-art checks | [`ai_tools/README.md`](ai_tools/README.md), then [`godot/AGENTS.md`](godot/AGENTS.md) and [`godot/README.md`](godot/README.md) |
@@ -163,6 +165,39 @@ every annotated gate step: each maps to a recorded failure.
 
 `tools/publish.py` writes to GitHub. Review the exact file list, use its
 dry run, and verify read-back; do not publish without explicit approval.
+
+### Windows desktop project rules (`knowledge/`)
+
+Start with [`knowledge/AGENTS.md`](knowledge/AGENTS.md),
+[`knowledge/README.md`](knowledge/README.md), and
+[`knowledge/SOURCES.md`](knowledge/SOURCES.md). This system applies to
+Windows desktop projects; choose a tier and sanctioned stack before
+using its rules, and consult the named source texts when a decision is
+costly or irreversible. The pack places the task owner's current
+instruction first. After changing its content, regenerate the manifest
+and bundle:
+
+```powershell
+py -3 .\knowledge\tools\build-ai-bundle.py .\knowledge
+```
+
+### Prompt engineering and offline evaluation
+
+Prompt Architect has no separate `AGENTS.md`; its README is canonical.
+Start with the five-minute path there, then read the relevant foundation,
+pattern, or blueprint. From `prompt-architect/`, run the local module
+directly; no editable install is needed:
+
+```powershell
+python -m prompt_architect lint .
+python -m prompt_architect compose specs/log-normalize.json --variant v3 --check
+python -m prompt_architect eval benchmarks/suites/log-normalize.json --run benchmarks/runs/2026-11-08.log-normalize.v3.json
+```
+
+`lint` checks the prompt library; `eval` grades saved runs offline and
+does not call a model. Before recording or committing a run, review its
+contents for private data and credentials. Define the eval cases and
+ship bar before tuning; do not treat one favorable example as evidence.
 
 ### Flutter and Dart apps
 
