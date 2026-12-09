@@ -166,6 +166,101 @@ is marked **Unverified**.
     Source: https://www.winpenpack.com/en/page.php?26
     (read 2026-12-08).
 
+### The added sources (SEAN, 2026-12-08, second list)
+
+21. **Plan for the dirty exit, not only the clean exit.**
+    pac-man, a PortableApps Compiler fork of PAL, keeps a
+    journal. It records each change it makes to Windows
+    before it makes the change. It undoes the changes when
+    the app closes. If the app crashes, the power fails,
+    or the user pulls the USB drive, the next launch undoes
+    the last session first. Stock PAL backup and restore
+    assumes a clean exit. Test the crash case: kill the
+    app mid-run, then check the host and the next launch.
+    Source: `daemondevin/DiscordPortable` README, built
+    with pac-man (read 2026-12-08).
+22. **A forked compiler changes the build contract.**
+    pac-man renames the config files
+    (`CompilerWrapper.ini`, `CompilerInstaller.ini`) and
+    uses its own `%PAC:*` variables. Its packages state
+    the rule in plain words: "To recompile this PAF you
+    must use my PortableApps Compiler." A package built
+    for a fork does not rebuild with the stock tools.
+    Record the exact compiler and version in the package
+    notes. Do not mix fork keys into a stock PAL package.
+    Source: https://github.com/daemondevin/pac-man and
+    https://github.com/daemondevin/GitHubDesktopPortable
+    (read 2026-12-08).
+23. **Fork features can cross format lines.** pac-man
+    adds services, scheduled tasks, firewall rules, and
+    registry redirection to the launcher. PAF rules bar
+    services in PAL 2.2 and bar routing around that limit
+    in custom code (`../AGENTS.md`). A feature that exists
+    is not a feature you may ship. Check each fork feature
+    against docs 01 and 18 before you use it.
+    Source: pac-man README and wiki (read 2026-12-08).
+24. **Even a compiler author ships metadata typos.**
+    pac-man's own `appinfo.ini` once carried
+    `AppID=PortableAppsComiler` and `[Format] Version=3.5`.
+    A later commit fixed both. Lint `appinfo.ini` on every
+    build: AppID spelling, Format version, four-part
+    `PackageVersion` (doc 01, `../AGENTS.md` rule 3).
+    Source: pac-man commit history (read 2026-12-08).
+25. **A menu launcher is not a portablizer.** ASuite is an
+    open-source portable launcher in the menu sense: it
+    lists and starts apps from the tray. It does not
+    redirect an app's writes. SyMenu, LiberKey, PStart,
+    and the PortableApps Platform play the same role.
+    Keep the two jobs apart in your head and in your docs:
+    menus start apps; portablizers (PAL, X-Launcher, yaP)
+    move settings. An app in a portable menu can still
+    write all over the host.
+    Source: https://github.com/salvadorbs/Asuite
+    (read 2026-12-08).
+26. **A clone that skips submodules does not build.**
+    ASuite keeps its libraries in Git submodules. Its
+    build needs a recursive clone, a package install
+    script, and pinned tools (Free Pascal 3.2.2, Lazarus
+    3.6). Its repo carries `BUILD.md` and
+    `CONTRIBUTING.md`, and work runs on a `develop`
+    branch; only releases reach `master`. When you take
+    a dependency on any repo, read its build file first
+    and record the extra steps. A green build on the
+    author's machine proves nothing about a plain clone.
+    Source: https://github.com/salvadorbs/Asuite and its
+    build docs (read 2026-12-08).
+27. **A project home can die; the repo survives.** The
+    Portable Freeware entry for ASuite notes that the
+    ASuite website is offline and points to the GitHub
+    repo for the current release. Mirror the documents
+    you depend on. This library exists for that reason.
+    Source: Portable Freeware launcher list
+    (read 2026-12-08).
+28. **A list-based portablizer is only as good as its
+    list.** yaP is a ready-built DIY launcher. Its INI
+    lists the folders, files, and registry keys to move
+    in before launch and move back after exit
+    (`[GENERAL]`, `[BEFORE]`, `[AFTER]`). It moves only
+    what the list names. A store the list misses stays on
+    the host. PAL has the same shape: the trace inventory
+    (doc 07) decides the quality of the package, not the
+    launcher. yaP configs also name the yaP version they
+    target; a config for one version may fail on another.
+    Source: http://rolandtoth.hu/yaP/ and the Portable
+    Freeware forum configs (read 2026-12-08).
+29. **Side-by-side versions delete a whole failure
+    class.** Zero Install unpacks each version of a
+    program into its own folder. Versions never overwrite
+    each other, and installs are side-effect free. A feed
+    also names a digest of the exact file tree; a changed
+    tree fails the digest check. PAF upgrades replace
+    `App\` in place instead — that is why the `Data\`
+    split and the hash checks carry so much weight here
+    (docs 01, 21, 22). Zero Install is a distribution
+    system, not a PAF tool; take the design lessons only.
+    Source: 0install man page and project notes
+    (read 2026-12-08).
+
 ### Trust and staleness
 
 18. **Check activity before you trust an example.** An
@@ -201,15 +296,20 @@ manual installer chapter, the Portapps contribute page and
 core repo summaries, winPenPack pages and its SourceForge
 interview, Portable Freeware entries (OBS Studio, Google
 Chrome Portable, Free Download Manager, Universal
-Extractor 2), the GitPortable issue, and two PortableApps
-forum threads.
+Extractor 2), the GitPortable issue, two PortableApps
+forum threads, the pac-man repo, wiki, and commit history,
+the DiscordPortable and GitHubDesktopPortable READMEs,
+the ASuite repo and its build docs, yaP's site and forum
+configs, and the Zero Install man page and project notes.
 
 Not checked live in this pass: `mrahs/portable-apps`,
 ThumbApps, the 3D1T0R Development Toolkit fork,
-PoRTAPPzMOd, the Portable Flatpak experiment, and the
-catalogs other than Portable Freeware. Their state in
-Part B is as SEAN supplied it. Treat those entries as
-**Unverified**.
+PoRTAPPzMOd, the Portable Flatpak experiment, the
+catalogs other than Portable Freeware, the Portable
+Application Launcher (Python/Tkinter) repo, and the sites
+in "More sites and projects" other than yaP and Zero
+Install. Their state in Part B is as SEAN supplied it.
+Treat those entries as **Unverified**.
 
 Windows runtime behaviour of every package named here is
 **Unverified** from this machine, as always (doc 08).
@@ -257,6 +357,30 @@ before relying on them.
 - [GitHub topic: portable-app](https://github.com/topics/portable-app) — community repositories tagged as portable apps.
 - [GitHub topic: portable-software](https://github.com/topics/portable-software) — broader collection of portable-software projects.
 - [Wikipedia's portable software list](https://en.wikipedia.org/wiki/List_of_portable_software) — broad, community-maintained index; entries may be outdated or unevenly sourced.
+
+### More GitHub repositories
+
+- [PortableApps.com Launcher](https://github.com/PortableApps/Launcher) — official launcher source; helps package apps in PortableApps.com Format.
+- [pac-man](https://github.com/daemondevin/pac-man) — a newer PortableApps compiler and management project. Its README documents packaging and launcher behavior.
+- [ASuite](https://github.com/salvadorbs/Asuite) — open-source portable Windows launcher, with build and contribution instructions.
+- [GitHub Desktop Portable](https://github.com/daemondevin/GitHubDesktopPortable) — a PAF-format package; a real-world packaging example.
+- Portable Application Launcher — a small Python/Tkinter launcher project; a basic launcher example. (Repo link not verified in this pass.)
+- [Portapps repositories](https://github.com/portapps) — portable Windows app projects and packaging recipes. Check individual repositories for maintenance status.
+- [PortableApps GitHub organization](https://github.com/PortableApps) — browse the org's repositories for official tools and package sources.
+
+### More sites and projects
+
+- LiberKey — portable-app suite, launcher, catalog, and community resources. (Site link not verified in this pass.)
+- SyMenu — portable launcher with an app catalog and tools for adding programs. (Site link not verified in this pass.)
+- NirLauncher — launcher and catalog for NirSoft's portable Windows utilities. (Site link not verified in this pass.)
+- Sysinternals Suite — Microsoft's utility collection; an example of a portable suite, not a packaging-development site. (Site link not verified in this pass.)
+- [Zero Install](http://0install.net/) — software distribution and installation system with documentation and source code.
+- Lupo PenSuite — portable software suite and launcher; historical material and projects such as ASuite. (Site link not verified in this pass.)
+- Portable Start Menu — portable application launcher. (Site link not verified in this pass.)
+- [yaP — yet another Portablizer](http://rolandtoth.hu/yaP/) — a DIY-style portablization tool; verify downloads and documentation are still available before relying on it.
+- PStart — older portable launcher; a historical reference more than an actively developed tool. (Site link not verified in this pass.)
+- WinInizio PenSuite — another portable suite/launcher project; check current availability and activity. (Site link not verified in this pass.)
+- Geek.Menu — a PortableApps.com Platform fork; an older project, treat as archival. (Site link not verified in this pass.)
 
 For actual packaging work, the best starting points are
 PortableApps' development materials, Portapps' build
