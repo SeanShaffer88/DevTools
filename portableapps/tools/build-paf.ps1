@@ -46,7 +46,9 @@
 #   6. Normalize the output name with the preflight's output check:
 #      a language suffix (for example _English) is renamed to the
 #      documented <AppID>_<DisplayVersion>.paf.exe (docs/24,
-#      failure class 10).
+#      failure class 10). The output check runs in --release mode,
+#      so it re-runs the tree check: -NoLauncher must reach it too,
+#      or a launcher-less package fails here after passing step 2.
 #   7. Run the read-back check on the built file
 #      (check-package.py --check-built): extraction, compiled
 #      banner hash, PE icon, Data preservation. The package is
@@ -189,7 +191,9 @@ finally {
 # --- Step 6: normalize and verify the output name ------------------
 $outDir = Split-Path $PackageDir -Parent
 $canonical = Join-Path $outDir "${appId}_${displayVersion}.paf.exe"
-& $Python $preflight --release --check-output $outDir --rename-output $PackageDir
+$outputArgs = @("--release", "--check-output", $outDir, "--rename-output", $PackageDir)
+if ($NoLauncher) { $outputArgs += "--no-launcher" }
+& $Python $preflight @outputArgs
 if ($LASTEXITCODE -ne 0) { Fail "Output-name check failed." }
 if (-not (Test-Path $canonical)) { Fail "Built output not found: $canonical" }
 Write-Host "Output: $canonical"
