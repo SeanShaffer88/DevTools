@@ -8260,8 +8260,8 @@
     },
     {
       "path": "recipes/portableapps.md",
-      "sizeBytes": 2468,
-      "sha256": "188805184cc0a40e859bafb44579e8f4fc798086d31c6cf460eab1641b3df9b2"
+      "sizeBytes": 2735,
+      "sha256": "822cdf60335f292f7783fb0d89361b211580b02c4db9205b1e6d7424ffe8c2e2"
     },
     {
       "path": "recipes/python-wheels.md",
@@ -8295,8 +8295,8 @@
     },
     {
       "path": "recipes/webview2.md",
-      "sizeBytes": 784,
-      "sha256": "22a9511f1db1fe5f4b372f87482a4f8b71573851c04a34d0c539fcc1443123c4"
+      "sizeBytes": 831,
+      "sha256": "faa3765808c06cca24e5a3d317670429ab5029c781442aae5266f4221f72c1d6"
     },
     {
       "path": "recipes/windows-sdk.md",
