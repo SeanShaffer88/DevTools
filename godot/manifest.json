@@ -1,6 +1,6 @@
 {
   "repo": "SeanShaffer88/DevTools",
-  "generated": "2026-12-04",
+  "generated": "2026-12-10",
   "purpose": "Godot Android development — knowledge base",
   "startHere": [
     "AGENTS.md",
@@ -460,7 +460,7 @@
     },
     {
       "path": "docs/08-testing-and-ci.md",
-      "bytes": 2067,
+      "bytes": 3853,
       "summary": "08 — Testing and CI"
     },
     {

@@ -100,6 +100,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 | [potato-mode](tooling/potato-mode.md) | Resource caps and reliable cross-platform reports. |
 | [PublishPilot](tooling/publishpilot.md) | Text publishing preflight and read-back verification. |
 | [Repo reconciliation and GitHub Desktop](tooling/repo-reconciliation-and-github-desktop.md) | Safe synchronization of a multi-repo Windows workspace. |
+| [Reusable file and asset workflows](tooling/reusable-file-workflows.md) | Contextual extraction, copy-only diagnostics, and versioned hardware-tier preparation. |
 | [Snapshotted CLI suite](tooling/snapshotted-cli-suite.md) | Existing local-AI entry points across projects. |
 | [TextSwell](tooling/textswell.md) | Deterministic large-file fixtures with explicit disk safety. |
 | [TickGauge (BuildBench)](tooling/tickgauge-buildbench.md) | Process benchmarks and trustworthy baseline records. |

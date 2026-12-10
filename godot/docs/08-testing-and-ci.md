@@ -42,3 +42,31 @@ Two traps, both confirmed on Godot 4.7.2:
 - Treat the images' exact bundled SDK components as unverified
   (published lists look dated); if a build fails on a component,
   pin your own SDK install step rather than trusting the image's.
+
+
+## Measure sustained Android performance
+
+Start with a fixed route or replay on a representative physical phone. Record the
+engine, APK/export identity, renderer, display rate, and thermal starting state.
+Compare frame-time distribution and heat across repeated runs, not just average
+FPS or a single emulator test. For timing evidence, start with
+[Android system tracing](https://developer.android.com/topic/performance/tracing).
+If the same route gets slower as the phone warms, fix the expensive workload
+first, then consider reducing rendering work or capping frames.
+
+- [Android Dynamic Performance Framework](https://developer.android.com/games/optimize/adpf)
+  and its [Thermal API](https://developer.android.com/games/optimize/adpf/thermal)
+  are the public API references. Check the actual OS/device capabilities and
+  keep a usable default when a thermal signal is unavailable. Keep reductions
+  reversible, allow a cooling interval, and do not change physics, touch,
+  timers, or other gameplay cadence.
+- [godot-device-power](https://github.com/KevinTCoughlin/godot-device-power)
+  is a source/reference candidate for a frame cap and thermal response; its
+  [MIT license](https://github.com/KevinTCoughlin/godot-device-power/blob/main/LICENSE)
+  and upstream Godot 4.7.2/Android notes were checked for this pass. Verify the
+  exact tag, Gradle/plugin or alternative backend, export, and an A/B trace on
+  the intended device before adopting it. It was not installed or measured here.
+- [Hardcoder](https://github.com/Tencent/Hardcoder#readme) is a historical
+  design reference only. It needs a manufacturer service and manufacturer
+  authorization for the app; do not plan on its requests working on ordinary
+  Android devices or copy performance claims from other apps.

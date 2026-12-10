@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "33a0d28fad53dc433e92e38780386f1ff7258505774f1e45fb830105f2cd4eb4",
+  "catalogSha256": "5d9c3c37bdcbc28f70c5c1f88c630950bf98d70e48572c5d6b8b9086adc4108e",
   "files": [
+    {
+      "id": "reusable-file-and-asset-workflows",
+      "path": "development/project-notes/tooling/reusable-file-workflows.md",
+      "sizeBytes": 4240,
+      "sha256": "943f1e0d95d9d66fb56fc161c44b899cd206803aaf6cb1085128fc6f81c01411",
+      "identityEncoding": "raw-bytes"
+    },
     {
       "id": "windows-windows-md",
       "path": "development/guides/windows.md",
@@ -320,8 +327,8 @@
     {
       "id": "canonical-godot-docs-08-testing-and-ci-md",
       "path": "godot/docs/08-testing-and-ci.md",
-      "sizeBytes": 2067,
-      "sha256": "0b15b7aa98a8858df1305eb784cb94291a1036cf5d507aa0e6aca8ef45699e4b",
+      "sizeBytes": 3853,
+      "sha256": "dfbefc8999fbaf01250ae22a5900188b48c03855900714fafb4034395acdca47",
       "identityEncoding": "utf8-lf"
     },
     {
