@@ -7,7 +7,7 @@ They do not translate text or establish linguistic quality.
 
 | Task | Local entry point |
 | --- | --- |
-| Software UI | Workflow UI branch; existing [JSON checker](../tools/localization.py) |
+| Software UI | Choose a [platform workflow and release checks](workflow.md#software-ui); use the [JSON checker](../tools/localization.py) for simple message dictionaries |
 | Android strings | Existing [Android CSV converter](../../kotlin/tools/localization-csv.py), with documented limits |
 | Documents and Markdown | Workflow document branch and stable [segments](templates/segments.csv) |
 | Subtitles | Workflow subtitle branch and [SRT example](templates/captions.srt) |

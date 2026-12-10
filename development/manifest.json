@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogSha256": "5d9c3c37bdcbc28f70c5c1f88c630950bf98d70e48572c5d6b8b9086adc4108e",
+  "catalogSha256": "b8c548ef7abdd73b50007963d64378080e77608117644b6bdbcaa2af12607d7a",
   "files": [
     {
       "id": "reusable-file-and-asset-workflows",
@@ -1020,22 +1020,22 @@
     {
       "id": "translation-readme-md",
       "path": "development/translation/README.md",
-      "sizeBytes": 2683,
-      "sha256": "79b32271254e8d4ee73882850b467a6aaac9e7f8db55381909f3513cdba2142a",
+      "sizeBytes": 2768,
+      "sha256": "2076d3c9a6fb9e29c662ddb4bf3ff997c5801806bfbdfdf7fb8528d995d365e0",
       "identityEncoding": "raw-bytes"
     },
     {
       "id": "translation-workflow-md",
       "path": "development/translation/workflow.md",
-      "sizeBytes": 3529,
-      "sha256": "e1d6882a11b7cf841426ca0878e0a0337917ad66a6e405397f520fa6e728ecf4",
+      "sizeBytes": 6494,
+      "sha256": "eb1d6c49929c9a49459acc768bed1ffb9dc82abef8d9243e1853889070ce0507",
       "identityEncoding": "raw-bytes"
     },
     {
       "id": "translation-formats-and-tools-md",
       "path": "development/translation/formats-and-tools.md",
-      "sizeBytes": 3639,
-      "sha256": "6d219d7a36a9ad8c0135c68368cf073a2d3a769447560d7370c3f08cbb24dd28",
+      "sizeBytes": 3899,
+      "sha256": "7e02265b78dd79c65bdd726a019ddb718a905186a61479ae2033590f90fe17e0",
       "identityEncoding": "raw-bytes"
     },
     {
