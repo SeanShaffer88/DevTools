@@ -5,8 +5,17 @@ inspecting, building and checking Windows / WoW / Android projects, two optional
 Python tool suites, and a twelve-domain development knowledge library. No install,
 no telemetry, no automatic downloads.
 
+**On this page:** [Start here](#start-here) · [Guide](#help-and-reference) · [Changelog](CHANGELOG.md)
+
+## Start here
+
 > **For AI agents:** start with [`llms.txt`](llms.txt) for the compact
 > machine-readable map, or [`INDEX.md`](INDEX.md) for the full router.
+
+## Help and reference
+
+<details>
+<summary>Usage and troubleshooting</summary>
 
 ## Which file do I read first?
 
@@ -172,3 +181,5 @@ history: [`CHANGELOG.md`](CHANGELOG.md).
 This repo is under the MIT License — see [`LICENSE`](LICENSE). Bundled Lua 5.1.5
 keeps its own upstream MIT license and COPYRIGHT notice under `tools/lua-5.1.5/`.
 Current version: **0.7.3**, recorded in [`VERSION`](VERSION) and in `toolkit.json`.
+
+</details>
