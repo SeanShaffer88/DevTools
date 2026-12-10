@@ -36,6 +36,34 @@
   ],
   "entries": [
     {
+      "id": "reusable-file-and-asset-workflows",
+      "title": "Reusable file and asset workflows",
+      "domains": [
+        "windows",
+        "android-games",
+        "pc-games"
+      ],
+      "kind": "guide",
+      "path": "development/project-notes/tooling/reusable-file-workflows.md",
+      "summary": "Contextual extraction from read-only containers, copy-only file diagnostics, and asset qualification by hardware tier.",
+      "tags": [
+        "files",
+        "read-only",
+        "extraction",
+        "format-diagnostics",
+        "asset-budgets"
+      ],
+      "status": "original",
+      "verification": "Public format references and local links checked; patterns are not implemented or qualified at runtime.",
+      "origin": "Original DevTools content, 2026-12-10",
+      "license": "MIT; development/LICENSE",
+      "officialSources": [
+        "https://learn.microsoft.com/en-us/office/open-xml/presentation/structure-of-a-presentationml-document",
+        "https://ffmpeg.org/ffprobe.html",
+        "https://www.rfc-editor.org/rfc/rfc9649.html"
+      ]
+    },
+    {
       "id": "windows-windows-md",
       "title": "Windows software: windows.md",
       "domains": [
