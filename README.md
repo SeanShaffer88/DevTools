@@ -24,6 +24,7 @@ no telemetry, no automatic downloads.
 | The shared PowerShell module's functions and security notes | [`lib/DevToolsCommon.md`](lib/DevToolsCommon.md) |
 | A domain's file map and reading order | That domain's `manifest.json`, then its `AGENTS.md`; `ai-bundle.md` is the whole domain in one file |
 | Versioned resources and recipes | [`resources/index.json`](resources/index.json), or search with `Get-DevReference.ps1 -Resources` |
+| Developer notes from real projects: fixes, traps, and checks to repeat | [`development/project-notes/README.md`](development/project-notes/README.md) |
 | What changed, and when | [`CHANGELOG.md`](CHANGELOG.md) |
 
 ## What this repo is NOT

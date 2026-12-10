@@ -11,7 +11,11 @@
 5. PowerShell toolkit: read `README.md` + `toolkit.json` before running any root helper. Coding-tool workflows: `AGENT_GUIDE.md`. Workflow runners: `workflow_tools/README.md` (review each gate/checklist before running).
 6. Do not execute anything on sight: helpers are explicit-command tools. Builds, device actions, and installers need the user's explicit instruction.
 
-## Domains
+For prior project fixes, verification evidence and known traps, read [the project developer notes](development/project-notes/README.md). Treat historical entries as evidence about their recorded revision, not as current instructions to resume retired projects.
+
+For a project that explicitly requires ASD-STE100, use [the project rule and review kit](development/templates/asd-ste100/README.md); do not apply it to unrelated repositories.
+
+
 
 | Domain | Folder | Start | Single-file bundle |
 | :--- | :--- | :--- | :--- |
