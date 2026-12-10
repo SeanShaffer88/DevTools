@@ -112,6 +112,7 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | TesselGUI Carmine design system | [knowledge/docs/07-design-tesselgui.md](knowledge/docs/07-design-tesselgui.md) |
 | TesselGUI Carmine token values | [knowledge/reference/tesselgui-carmine-tokens.md](knowledge/reference/tesselgui-carmine-tokens.md) |
 | Release shape and verification (Windows) | [knowledge/docs/09-release-and-verification.md](knowledge/docs/09-release-and-verification.md) |
+| MuseDesktop project lessons | [knowledge/project-lessons/musedesktop.md](knowledge/project-lessons/musedesktop.md) |
 | QUALITY.md quality gate | [knowledge/docs/04-quality-gates.md](knowledge/docs/04-quality-gates.md) |
 | Engineering contract (V4.0 distilled) | [knowledge/docs/03-engineering-contract.md](knowledge/docs/03-engineering-contract.md) |
 | Flutter state management | [flutter/guides/04-state-management.md](flutter/guides/04-state-management.md) |
