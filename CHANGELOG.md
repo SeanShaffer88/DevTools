@@ -59,6 +59,7 @@ in `toolkit.json` (`version`); both read **0.7.3**.
 
 ## [Unreleased]
 
+- Added localization steps and test checks to help you find missing translations and text that does not fit before release.
 - Added 111 GitHub references to the Godot guide so developers can find tools for making assets, building levels, and testing Android games without starting from scratch. The list includes Rune for standalone interfaces, Scrapling for permitted web research, and Construct for editable 3D props and scenes.
 - Added `ai_tools/manifest.json`: a machine-readable index of all 36 `ai_tools`
   dispatcher commands (command, module, guide, purpose) plus the shared report

@@ -21,9 +21,13 @@ occurrence counts. Review repeated substitutions manually.
 ## Optional preparation checklist
 
 1. Choose an approved local CAT, machine translation or OCR tool for the task.
+   For human translation, [Poedit](https://poedit.com/) edits gettext catalogs and
+   [OmegaT](https://omegat.org/) reuses translation memories. Use
    [Translate Toolkit](https://docs.translatehouse.org/projects/translate-toolkit/en/latest/)
-   and [Argos Translate](https://argos-translate.readthedocs.io/en/latest/) are upstream
-   pointers only; no supported language pair or installed version is asserted here.
+   for supported conversions or
+   [Argos Translate](https://argos-translate.readthedocs.io/en/latest/) for optional
+   machine drafts. These tools are not bundled or tested here. Verify the selected
+   edition, language pair and format; keep cloud features off for private material.
 2. Separately verify the selected release, origin, version, archive hash and license.
    Review every model and language-pair package's origin, hash, license and storage
    needs. A program license does not establish model redistribution permission.

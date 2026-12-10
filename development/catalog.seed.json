@@ -3822,29 +3822,42 @@
     },
     {
       "id": "translation-workflow-md",
-      "title": "Offline translation: workflow.md",
+      "title": "Offline translation and app localization workflow",
       "domains": [
         "windows",
         "android-apps",
         "websites",
-        "pc-games"
+        "pc-games",
+        "android-games",
+        "wow-addons"
       ],
       "kind": "guide",
       "path": "development/translation/workflow.md",
-      "summary": "Original offline translation workflow, minimal interchange example or bounded prescribed-CSV structural QA; human linguistic review and target rendering remain separate.",
+      "summary": "Choose existing resource formats, review translations, and check fallback, plurals, text fit and right-to-left layout in the release package for Windows, Android, Godot, web or WoW addons.",
       "tags": [
         "translation",
         "localization",
         "glossary",
         "subtitles",
         "documents",
-        "offline"
+        "offline",
+        "pseudolocalization",
+        "plural",
+        "fallback"
       ],
       "status": "original",
       "verification": "Original fixtures and structural checks only; no linguistic quality, CAT import, OCR, subtitle playback, document layout or RTL rendering certification.",
       "origin": "Original DevTools content, 2026-12-04",
       "license": "MIT; development/translation/LICENSE",
-      "officialSources": []
+      "officialSources": [
+        "https://learn.microsoft.com/en-us/dotnet/core/extensions/localization",
+        "https://developer.android.com/guide/topics/resources/localization",
+        "https://developer.android.com/guide/topics/resources/pseudolocales",
+        "https://docs.godotengine.org/en/stable/tutorials/i18n/localization_using_gettext.html",
+        "https://docs.godotengine.org/en/stable/tutorials/i18n/pseudolocalization.html",
+        "https://www.w3.org/International/articles/language-tags/",
+        "https://cldr.unicode.org/index/cldr-spec/plural-rules"
+      ]
     },
     {
       "id": "translation-formats-and-tools-md",

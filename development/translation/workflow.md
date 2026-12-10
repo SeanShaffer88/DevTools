@@ -23,13 +23,37 @@
 
 ## Software UI
 
-Use the existing JSON checker for nested strings and simple `{name}` placeholders.
-Use the existing Android converter for its supported strings/CSV round trip; it
-has arrays/plurals and markup-loss limits. Do not treat interchange examples as a
-replacement converter. Test long labels, truncation, keyboard flow, font fallback,
-Unicode combining characters, plurals and RTL direction in the actual target UI.
-Simple placeholder sets do not validate ICU/CLDR or substitution order/count rules.
-Have the target-language reviewer inspect real rendering and interactions.
+Keep translations in the resource format the project already uses. Choose a route:
+
+| Project | Start here |
+| --- | --- |
+| Windows desktop | For .NET, use the project's [resource files](https://learn.microsoft.com/en-us/dotnet/core/extensions/localization) and test that its [locale resource assemblies](https://learn.microsoft.com/en-us/dotnet/core/dependency-loading/loading-resources) load from the shipped package. For native or Rust apps, keep the existing resource tables and test the same fallback behavior. |
+| Android (Kotlin/Compose) | Use [Android string resources](https://developer.android.com/guide/topics/resources/string-resource) with a complete default `res/values/strings.xml`. Keep arrays, plurals and styled text in native XML unless the chosen exchange tool proves it can preserve them. Use [Android pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales) in a test build: `en-XA` lengthens text and `ar-XB` tests right-to-left layout. |
+| Godot (desktop or Android) | Keep the project's [CSV](https://docs.godotengine.org/en/stable/tutorials/i18n/localization_using_spreadsheets.html) or [gettext PO](https://docs.godotengine.org/en/stable/tutorials/i18n/localization_using_gettext.html) catalog. Use `tr()` and `tr_n()` where appropriate. CSV contexts and plurals require Godot 4.6 or later. Run [pseudolocalization](https://docs.godotengine.org/en/stable/tutorials/i18n/pseudolocalization.html) and check that the exported game includes the target catalogs and fonts. |
+| Web UI | Reuse the [local web example](../examples/accessible-web/README.md) for simple message dictionaries and use the platform's [Intl API](https://tc39.es/ecma402/) for dates, numbers and plurals. Set the correct document language and text direction. |
+| WoW addon | Follow the [addon localization guide](../../wow-addons/docs/14-localization.md). Check the default locale loads first from the `.toc` and test in the exact client you support. Preserve the order and types of unnumbered `%s`/`%d` arguments; they are not named placeholders. |
+
+### Release checks
+
+1. **Before translation:** Keep message IDs, settings keys and machine-readable
+   output stable. Send whole sentences with context instead of joining translated
+   fragments. Document supported locale tags and fallback; use
+   [BCP 47 language tags](https://www.w3.org/International/articles/language-tags/)
+   where the platform expects them, and map them to runtime identifiers rather
+   than changing existing resource paths or saved settings.
+2. **Before merging translations:** Check for missing or obsolete keys and
+   mismatched placeholder names, positions, types or counts with the project
+   formatter. Use the runtime's [locale-specific plural rules](https://cldr.unicode.org/index/cldr-spec/plural-rules)
+   where applicable, including plural forms English does not use. The DevTools
+   JSON checker supports nested strings and simple `{name}` placeholders only;
+   its report does not prove message formatting or grammar.
+3. **Before shipping:** Test the actual installed/portable build, export or
+   addon ZIP with one long-text locale, an unsupported locale (confirm fallback)
+   and a real right-to-left locale if supported. Check text clipping, missing
+   letters, keyboard/focus order, mixed-direction filenames and localized
+   numbers/dates. Run a pseudolocale first to spot layout failures; it cannot
+   replace a fluent review of real strings in context. Record the build, locales
+   and checks that actually passed.
 
 ## Documents and Markdown
 
