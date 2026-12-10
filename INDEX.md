@@ -68,6 +68,8 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | Update an existing PortableApps package | [portableapps/docs/16-updating-a-package.md](portableapps/docs/16-updating-a-package.md) |
 | PortableApps failure / troubleshooting | [portableapps/docs/17-failure-mode-reference.md](portableapps/docs/17-failure-mode-reference.md) |
 | PortableApps real-project lessons / custom launcher exception | [portableapps/docs/22-appwrap-portable-launcher-lessons.md](portableapps/docs/22-appwrap-portable-launcher-lessons.md) |
+| Set the ASD-STE100 rule for one project | [ASD-STE100 project kit](development/templates/asd-ste100/README.md) |
+ known bugs, fixes, verification, and caveats | [development/project-notes/README.md](development/project-notes/README.md) |
 | Calcvert real-project lessons | [knowledge/project-lessons/calcvert.md](knowledge/project-lessons/calcvert.md) |
 | ArenaDesktop developer notes (PAF, portable mode, release route, tests, app traps) | [portableapps/docs/26-arenadesktop-developer-notes.md](portableapps/docs/26-arenadesktop-developer-notes.md) |
 | PortableApps advanced extension points, `Custom.css`, and install-time resource downloads | [portableapps/docs/23-advanced-extension-points-and-install-time-resources.md](portableapps/docs/23-advanced-extension-points-and-install-time-resources.md) |
