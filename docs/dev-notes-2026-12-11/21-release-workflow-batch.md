@@ -2,8 +2,7 @@
 
 Date: 2026-12-11.
 Four jobs ran in one side chat: Tiny11Builder, TickGauge, PasteAtCursor, Feelprint.
-Three jobs are done and verified.
-One job is still in progress.
+Four jobs are done and verified.
 
 ## The main trap — the early release page blocks the publish step
 
@@ -72,24 +71,42 @@ One job is still in progress.
 - No `.7z`. No `.msi`.
 - Confirm the asset list by read-back before you call it verified.
 
-## Tiny11Builder — add .exe installer and .zip portable — IN PROGRESS
+## Tiny11Builder — add .exe installer and .zip portable — DONE, VERIFIED
 
 - The job started at 12:41 CST.
-- The goal: the release workflow gains one `.exe` installer and one `.zip` portable.
-- The plan: live repo check, workflow build, PR, merge, tag, and a verified release with both files.
-- The job stalled.
-- Progress pings flagged no activity for about 25 minutes.
-- No completion record exists yet.
-- Do not record this job as done.
-- On resume, check the live repo state first.
 - The v0.3.0 release was source-only.
-- This job supersedes that shape for future releases when it lands.
+- This job supersedes that shape for future releases.
+- A system execution-risk notice blocked work in the local clone.
+- SEAN approved the clone work in plain words, and the work went on.
+- The repo had no release workflow.
+- A new `release.yml` runs on tag `v*`, on `windows-2025`, x64 only.
+- A per-user Inno Setup script was added at `packaging/Tiny11Builder.iss`.
+- The publish step uses `softprops/action-gh-release`, so it creates or uploads.
+- The early release page trap did not hit this repo.
+- The release build failed twice on the installer step.
+- First cause: the `[Run]` entry used `Name:`.
+- Inno Setup needs `Filename:` in `[Run]`.
+- The ISCC error text blamed the uninstall mode instead.
+- Fix: one word, PR #6.
+- Second cause: the workflow passed a relative source path.
+- Inno Setup resolves a relative `[Files]` source against the `packaging\` folder.
+- Fix: build the full path in the workflow step, PR #7.
+- PR CI does not compile the `.iss` file.
+- The tag release build was the only compile proof.
+- The tag moved twice: `d90b507` to `746284d`, then to `b30ff14`.
+- Each move: delete the release, delete the tag, make the tag on the fixed head.
+- Tag v0.3.1 is live.
+- Release: https://github.com/SeanShaffer88/Tiny11Builder/releases/tag/v0.3.1
+- Files: `Tiny11Builder-Setup-0.3.1.exe`, `Tiny11Builder-Portable-0.3.1.zip`, `SHA256SUMS.txt`.
+- Release run 48868819737 ended in success.
+- Full note: `development/project-notes/windows/tiny11builder.md`.
+- Windows installer run stays Unverified.
 
 ## Shared lessons from the batch
 
 - Every workflow file in this batch landed through the browser upload page.
 - The connector cannot write workflow files.
-- Feelprint workflow commit `56174b5`. PasteAtCursor workflow commit `97f3b55`.
+- Feelprint workflow commit `56174b5`. PasteAtCursor workflow commit `97f3b55`. Tiny11Builder workflow commit `2d7a3ee`.
 - Verify the release asset list by read-back, every time.
 - A green build does not prove the release.
 - The publish step is its own failure point.
