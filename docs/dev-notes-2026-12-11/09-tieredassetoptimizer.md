@@ -1,5 +1,7 @@
 # TieredAssetOptimizer — developer notes
 
+> **Review:** Treat flagged output above a tier limit as not qualified. See [the verification checks](REVIEW.md).
+
 Date: 2026-12-11.
 Repo: SeanShaffer88/TieredAssetOptimizer, private.
 State: complete project pushed to main at `cf97a70`, read back verified.

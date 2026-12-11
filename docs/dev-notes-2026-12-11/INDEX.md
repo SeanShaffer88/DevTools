@@ -4,6 +4,8 @@ These notes record what the work taught.
 Each file names the problems, the fixes, the traps, and the rule for next time.
 Read the file for your project before you start work on it.
 
+See the [independent check](REVIEW.md) before relying on a prototype with real files or treating a push as a validated release.
+
 ## Files
 
 - [01-reposiev.md](01-reposiev.md) — RepoSiev, read-only Git repo attention report.

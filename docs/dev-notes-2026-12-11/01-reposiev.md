@@ -1,5 +1,7 @@
 # RepoSiev — developer notes
 
+> **Review:** Require a real Windows test run with no unexpected skips before calling the report verified. See [the verification checks](REVIEW.md).
+
 Date: 2026-12-11.
 Repo: SeanShaffer88/RepoSiev, private.
 State: complete project pushed to main at `9d1207c`, read back verified.
