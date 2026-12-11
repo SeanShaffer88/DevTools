@@ -41,6 +41,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 | [Snipit](windows/snipit.md) | Screenshot capture, native UI, hotkey restoration, and OCR. |
 | [StartGuard](windows/startguard.md) | Startup changes, recovery journal, and honest failure reporting. |
 | [TermiNote](windows/terminote.md) | Notes storage, theme preview, and reconciling the correct checkout. |
+| [Tiny11Builder](windows/tiny11builder.md) | Release workflow build, Inno Setup traps, and tag moves. |
 | [TrayClick](windows/trayclick.md) | A migration fixture, not proof of arbitrary installer parity. |
 | [VeloEdit](windows/veloedit.md) | Large files, streaming edits, and Windows installer identity. |
 | [VideoToFrames](windows/videotoframes.md) | Frame extraction, numbering, and crash-safe output folders. |
