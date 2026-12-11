@@ -1,5 +1,7 @@
 # CoilKart — developer notes
 
+> **Review:** Keep headless and device results separate, and check for local work before syncing. See [the verification checks](REVIEW.md).
+
 Date: 2026-12-11.
 Repo: SeanShaffer88/CoilKart, private.
 State: complete first playable pushed to main at `381c318`, read back verified.

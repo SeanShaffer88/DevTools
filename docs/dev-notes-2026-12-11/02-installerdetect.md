@@ -1,5 +1,7 @@
 # InstallerDetect — developer notes
 
+> **Review:** Treat an extension or shared file signature as a clue, not proof of an installer type. See [the verification checks](REVIEW.md).
+
 Date: 2026-12-11.
 Repo: SeanShaffer88/InstallerDetect, private.
 State: complete project pushed to main at `248ef86`, read back verified.

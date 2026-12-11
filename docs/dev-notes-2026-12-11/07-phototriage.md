@@ -1,5 +1,7 @@
 # PhotoTriage — developer notes
 
+> **Review:** Check that report paths cannot replace original files before scanning real photos. See [the verification checks](REVIEW.md).
+
 Date: 2026-12-11.
 Repo: SeanShaffer88/PhotoTriage, private.
 State: complete project pushed to main at `e4d683a`, read back verified.

@@ -1,5 +1,7 @@
 # PurgeonDiskGrowth — developer notes
 
+> **Review:** Verify junction boundaries and unchanged snapshots on fixtures before scanning a real drive. See [the verification checks](REVIEW.md).
+
 Date: 2026-12-11.
 Repo: SeanShaffer88/PurgeonDiskGrowth, private.
 State: complete project pushed to main at `db53c89`, read back verified.

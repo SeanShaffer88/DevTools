@@ -1,5 +1,7 @@
 # Dustwing — developer notes
 
+> **Review:** Make sure saving does not replace an unreadable or newer save. See [the verification checks](REVIEW.md).
+
 Date: 2026-12-11.
 Repo: SeanShaffer88/Dustwing.
 State: 0.3.0-prototype pushed to main at `ba7a239`, read back verified.
