@@ -22,3 +22,19 @@ These are reference and design patterns, not implemented features. The public so
 - Start with the existing [target budget checklist](../../../resources/quality/v1/target-budgets.md) and [Godot authoring and import references](../../../godot/reference/github-godot-tools.md). Keep source assets unchanged. Make each tier a versioned profile with explicit texture, audio, and model choices. Use installed tools when they meet the need; do not force a runtime dependency for an authoring step.
 - Build into separate output folders. Record source and output hashes, tool and profile versions, per-asset decisions, and skipped or failed items. A size estimate or successful converter exit does not qualify the actual exported artifact.
 - Use one original fixture for each asset type. Verify expected transparency, audio looping, and model bounds, skin and animation where relevant. Export the intended preset and inspect its actual members, then measure memory, render quality, and frame time on a representative device. Never change gameplay timing by selecting an art tier.
+
+## Choose a media runtime before you bundle it
+
+Start with the job, not the dependency. The local [MediaKit](../../../windevkit/kits/MediaKit/) reads container headers without decoding. Use it for supported metadata, not for frame timestamps or subtitle extraction.
+
+| Project | Media runtime choice | What was checked |
+| --- | --- | --- |
+| Snipit | Keep its pinned LGPL shared FFmpeg build for export. | All eight preset commands produced readable Windows outputs on a short H.264/AAC clip. The H.264 preset uses the Windows encoder. The Snipit package does not include FFprobe. |
+| VideoToFrames and Feelprint | Keep a matched FFmpeg/FFprobe pair beside the app. Preserve explicit overrides. | Both Windows builds passed 47 VideoToFrames checks, including variable-rate video, GIF order, batch jobs, and resume. Feelprint matched nine decoded frame hashes and all presentation timestamps on an uneven-rate MP4. Compare with fresh data folders: its cache key is the source clip hash. |
+| CtxDrop | Keep the full build for existing media actions. | Shrink to Size uses two-pass libx264. The shared candidate does not have libx264. Windows H.264 output alone does not prove size and quality parity. |
+| ytTrayDL | Keep its full, app-managed tools and external override. | A frame-only pair does not cover hardware and conversion presets or the optional FFplay player. |
+| aitools and DevTools | Keep a full build for the MP4 asset preset. Use an explicit encoder for optional stem processing. | The aitools preset calls libx264. A metadata-only tool does not need the full runtime. |
+
+The shared candidate is the Windows x64 FFmpeg archive in [Snipit's pin](https://github.com/SeanShaffer88/Snipit/blob/e0a71db5a030875a24a789955c76a9d1e92960e4/tools/ffmpeg.json). Archive SHA-256: bb63313643f91add6ab97f546c216b07378476f4953f983c9e1c8875f4ff9558. The executable reports LGPL version 3 or later; the archive includes the version 3 license. Record the [exact build recipe](https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/d05871a37b5fc80e00714c708edec35c7b9ebfb0), source, enabled dependencies, and notices. Check the [FFmpeg distribution guidance](https://ffmpeg.org/legal.html) and applicable codec obligations before publishing. A checksum does not establish redistribution rights.
+
+Keep both executables and the shared libraries together. Verify the installed or relocated package on clean Windows without relying on the system PATH. Compare output, not just exit codes. If the shared runtime changes, do not reuse checkpoints from the previous runtime.
