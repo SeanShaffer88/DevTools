@@ -213,10 +213,20 @@ facts instead of a picture.
   `<Version>`. The changelog and README carry the version as text.
   The preflight greps for the old version string outside history
   text before anything is tagged.
-- The Release workflow is dispatched by hand with the version and
-  no leading `v`. Never pre-create the tag or the release. The
-  workflow copies the matching changelog section into the release
-  notes, so the section must exist and be dated first.
+- The Release workflow has two triggers: push a `v*.*.*` tag, or
+  `workflow_dispatch` with a version. Re-read
+  `.github/workflows/release.yml` before each release. For tag
+  pushes, require green main release-prep CI/tests, then create one
+  lightweight `vX.Y.Z` tag on that commit; the push starts
+  packaging and publishing. For manual dispatch, pass the version
+  without `v` and let the workflow create the tag and release.
+  Do not mix paths. Keep the matching dated changelog section ready.
+- Verified on `v0.21.0`: prep CI/culture tests passed on
+  `c7650ae`; the tag-triggered Release run passed and published
+  the installer, `.paf.exe`, and `.mcpb`. Verify the tag SHA,
+  successful run, release page, and all assets. Listing assets is
+  not binary integrity verification; download and match GitHub asset
+  digests before claiming that.
 - CtxDrop's release shape is Setup.exe + `.paf.exe` + `.mcpb`.
   There is no SHA256SUMS.txt for this project; the GitHub asset
   digests are the sums of record.
