@@ -1,6 +1,6 @@
 #requires -Version 7.0
 [CmdletBinding()]
-param([string]$WorkRoot='C:\Users\Sean Shaffer\Documents\Codex\2026-11-03\a\work\devtools-runtime-wave', [string]$EvidenceDirectory)
+param([string]$WorkRoot=(Join-Path $env:TEMP 'DevTools-platform-tests'), [string]$EvidenceDirectory)
 $ErrorActionPreference='Stop'
 $evidencePath=& (Join-Path $PSScriptRoot 'Resolve-SuiteEvidencePath.ps1') 'validation-platform-resources.json' $EvidenceDirectory ($PSBoundParameters.ContainsKey('EvidenceDirectory'))
 $tool=Split-Path $PSScriptRoot -Parent;$fixture=Join-Path $WorkRoot ('platform-'+[Guid]::NewGuid().ToString('N'));$null=[IO.Directory]::CreateDirectory($fixture);$checks=[Collections.Generic.List[object]]::new();$executions=[Collections.Generic.List[object]]::new();$unperformed=@('Real Android device execution','WoW in-game/API/taint validation','Signed APK positive verification fixture');$exitCode=1;$failure=$null

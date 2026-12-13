@@ -62,7 +62,7 @@ Follow them first, not after a failure.
 
 - Local git has no push credential on this VM.
 - Pushes go through the connector or the browser.
-- A fresh clone uses the identity Sean Shaffer and SeanShaffer88@proton.me.
+- A fresh clone needs the intended Git identity configured before committing.
 
 ## Scheduled jobs
 

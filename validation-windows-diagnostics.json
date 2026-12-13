@@ -5,7 +5,7 @@
     "No online advisory feed query or restore ran.",
     "Only a dedicated owned child process was dumped; binary minidump is not redacted."
   ],
-  "fixturePath": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-runtime-wave\\windows-diagnostics-a5d1cea199e942b5be2211c68509f8ff",
+  "fixturePath": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-runtime-wave\\windows-diagnostics-a5d1cea199e942b5be2211c68509f8ff",
   "checks": [
     {
       "name": "AST Get-DependencyAudit.ps1",
@@ -225,7 +225,7 @@
     }
   ],
   "schemaVersion": 1,
-  "command": "pwsh -NoProfile -File 'C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tests\\Test-WindowsDiagnostics.ps1'",
+  "command": "pwsh -NoProfile -File '<user-profile>\\Documents\\DevTools\\tests\\Test-WindowsDiagnostics.ps1'",
   "exitCode": 0,
   "failure": null,
   "routing": "Actual work used local fallback after current Ruflo worker file reads were blocked by policy."

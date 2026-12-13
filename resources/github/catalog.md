@@ -2,7 +2,7 @@
 
 This is a rebuilt minimal catalog, created on 2026-11-28 from the currently present local checkout. It does not restore the previous library. The previously recorded 100 repository captures and 19 pinned source snapshots are unavailable in the inspected local repository and backup locations; their hashes, licenses and verification cannot be re-established here.
 
-Repositories are stored under `C:/Users/Sean Shaffer/Repo`. No source repositories were downloaded or reference code executed for this repair.
+Repositories are stored under `<user-profile>/Repo`. No source repositories were downloaded or reference code executed for this repair.
 
 | Locally present repository | Remote | Inspected base commit | Scope |
 | --- | --- | --- | --- |

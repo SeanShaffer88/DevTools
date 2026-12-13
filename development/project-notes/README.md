@@ -9,6 +9,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 - Read the relevant project note and its canonical source before changing anything. Verify the current branch, exact package or client, and whether a finding was source-only, tested in CI, or tested on the actual device.
 - Existing DevTools notes stay in place: this catalog points to them and records later or cross-project follow-up. Canonical release-specific developer notes stay in their own repos. Add the relevant note to the merged release branch before tagging; keep a separate user-facing changelog in plain English.
 - Add only evidence others can safely use. Do not commit personal data, raw logs, local absolute paths, screenshots, save files, device IDs, secrets, unpublished binaries, or media that cannot be shared.
+- Review evidence from any assistant before copying it. Keep project-specific handoffs in the private ProjectHandbook; link to public verification only when the link itself is safe to share.
 - Record the symptom, cause if known, fix, a focused verification step, and what remains unverified. Use the [entry template](template.md) for new work.
 
 ## Windows software
