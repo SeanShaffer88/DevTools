@@ -50,3 +50,21 @@
 - The release-mode preflight gates on tree pieces (`help.html`, `appicon.ico`, 16/32 px PNGs). A missing piece can hang the unattended wizard instead of failing fast. Run `check-package.py --release` on the tree first; it passes cross-platform.
 - A sibling's wrapper shape is the proven route, but the shared build still owns the build. Copy the wrapper pattern, never the shared script.
 - The CalcDex reference clone tripped an execution-risk check on this VM. The same facts were recovered through the connector search and public raw file reads. Prefer those routes for sibling recon.
+
+## v0.2.2 — PAF read-back banner failure (2026-12-13)
+
+### Problem
+
+The v0.2.1 Release run failed at the portable step. The PAF built and extracted. The preflight passed. The launcher was generated. The read-back check then failed: `--banner file not found: <temp staging>\PartDropPortable\Other\Source\PortableApps.comInstaller.bmp`, and the shared build stopped with "Read-back check failed. The package is not verified." No 0.2.1 release shipped.
+
+### Root cause
+
+The installer wizard deletes tree-side bitmaps before it compiles. This is docs/21 trap 1 and docs/24 class 1 in this repo. The PartDrop wrapper passed no `-Banner`, so the shared build used its default: the banner inside the staged package tree. The wizard deleted that file during the build. At read-back time the source banner path was gone, so the check failed on a good package. The banner file itself was sound (real BMP, 164x314, 24-bit). ListPad never hit this because its flow builds the tree with CrimsonInstall and drives the installer directly; it does not use the shared build's read-back with an in-tree banner path.
+
+### Fix
+
+The wrapper keeps the banner copy outside the package tree. `packaging/build-paf.ps1` copies `Other\Source\PortableApps.comInstaller.bmp` from the staged tree to the staging folder (a sibling of the tree), and passes that copy to the shared build with `-Banner`. The in-tree copy stays for the preflight. The out-of-tree copy survives the wizard, so the read-back hash comparison runs as designed. The read-back check was not weakened. The shared tools were not forked or edited. Shipped as PartDrop v0.2.2 (PR #5).
+
+### Trap for the next project
+
+Any wrapper that lets the shared build default its banner to the in-tree path will fail the same way at release time. Pass `-Banner` with a path outside the package tree from the first version. A PR proof build of the real .paf.exe would have caught this before the release run (docs/24 class 11); PartDrop's CI still has no PAF proof build, so the release run remains the first full Windows run of the wrapper.
