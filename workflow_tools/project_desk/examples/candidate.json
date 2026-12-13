@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "project": "Example app",
+  "candidate_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "artifacts": [
+    {
+      "role": "other",
+      "path": "artifact.txt",
+      "sha256": "5d4cd74412686f96d2c25dbdad1951749f98457c4df18fe32cb670865ef5d4f7"
+    }
+  ]
+}

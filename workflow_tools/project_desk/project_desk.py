@@ -1,0 +1,23 @@
+"""Run the DevTools Project Desk commands without installing packages."""
+
+import argparse
+
+import collect_github
+import project_resume
+import release_desk
+import windows_proof
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="command", required=True)
+    collect_github.register(commands)
+    release_desk.register(commands)
+    windows_proof.register(commands)
+    project_resume.register(commands)
+    args = parser.parse_args(argv)
+    return args.handler(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
