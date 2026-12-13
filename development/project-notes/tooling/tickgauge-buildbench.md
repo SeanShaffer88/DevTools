@@ -27,3 +27,12 @@ Process benchmarks and trustworthy baseline records.
 - **Fix that worked twice:** in the browser, delete the release only. Keep the tag. Re-run the failed jobs on the same run. The workflow then creates the release and attaches the files. Proof: TickGauge run 48852051961 attempt 2; Feelprint run 48852587946 attempt 2; PasteAtCursor run 48853748090 attempt 2.
 - **Durable fix:** make the publish step create-or-upload. Use `gh release upload <tag> <files> --clobber` when the release exists. Or push the tag with git and let the workflow own release creation. Do not make the release in the UI.
 - **Connector limits:** the GitHub connector cannot write `.github/workflows/*` (403, no workflows permission). Workflow files land through the browser upload page only, one folder per batch. The connector has no release-asset upload tool and no tag-create tool. Tags go through the browser route.
+
+## Roadmap validation — 2026-12-13
+
+- **Scope and evidence:** 20 unchanged and 20 deliberately slowed runs on one Linux x64 container, using the same fixture, command, and profile. Each run emitted 120 frame samples and held a fixed 24 MiB allocation.
+- **Symptom:** at the 5% default, 18 of 19 unchanged-run comparisons failed, while all 20 controlled 20% slowdowns were detected.
+- **Cause:** average frame time and peak memory were stable in this synthetic run, but tail metrics were not: frame p95 CV was 7.88%, p99 24.21%, max 29.58%, and spike count 183.71%. This does not establish real-game or Windows behavior.
+- **Fix/current decision:** keep the default threshold unchanged until a representative Windows 11 x64 workload is measured; the Linux fixture is not enough to pick a product threshold.
+- **Regression check:** 60 Rust tests pass, including a test that the shared console report explains missing sampled metrics and incompatible commands. The CLI and desktop both call the shared renderers, but the live GUI was not run.
+- **Trap/follow-up:** keep command and profile identical when comparing controlled variants; a different command is correctly reported as incompatible. Windows 11 GUI parity, update/install, uninstall, and portable-move checks remain open.
