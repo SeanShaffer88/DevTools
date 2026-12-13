@@ -63,6 +63,23 @@ class ResumeTests(unittest.TestCase):
         self.assertNotIn(str(self.repo), result.stdout)
         self.assertEqual(resume.snapshot(str(self.repo), commits=0)["recent_commits"], [])
 
+    def test_safe_global_line_endings_keep_committed_crlf_clean(self):
+        config_home = self.workspace / "synthetic-home"
+        config_home.mkdir()
+        (config_home / ".gitconfig").write_text("[core]\n\tautocrlf = true\n", encoding="utf-8")
+        with patch.dict(os.environ, {"HOME": str(config_home), "USERPROFILE": str(config_home),
+                                    "XDG_CONFIG_HOME": str(config_home)}):
+            self.assertEqual(self.git("config", "--get", "core.autocrlf").stdout.strip(), b"true")
+            (self.repo / "document.txt").write_bytes(b"line with CRLF\r\n")
+            self.git("add", "--", "document.txt")
+            self.git("commit", "-qm", "Commit CRLF fixture")
+            self.assertTrue(resume.snapshot(str(self.repo), commits=0)["changes"]["clean"])
+
+    def test_repo_filter_is_not_run(self):
+        self.git("config", "filter.example.clean", "never-run-this-fixture")
+        with self.assertRaisesRegex(resume.ResumeError, "external Git filter"):
+            resume.snapshot(str(self.repo), commits=0)
+
     def test_renamed_file_and_untracked_folder_without_index_writes(self):
         self.git("mv", "document.txt", "renamed with spaces.txt")
         (self.repo / "renamed with spaces.txt").write_text("new text\n", encoding="utf-8")

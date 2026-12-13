@@ -144,6 +144,19 @@ def _file_identity(st):
     return st.st_dev, st.st_ino, st.st_mode, st.st_size, st.st_mtime_ns, st.st_ctime_ns
 
 
+def _same_file_across_stat_sources(path_stat, handle_stat, *, windows: bool) -> bool:
+    if not windows:
+        return _file_identity(path_stat) == _file_identity(handle_stat)
+    # Windows reports executable mode bits from the path extension and can
+    # report a different change time for the open handle. Compare attributes
+    # which identify the same file across both providers; separately compare
+    # complete snapshots from each provider to detect changes during the read.
+    def key(st):
+        return (st.st_dev, st.st_ino, stat.S_IFMT(st.st_mode), st.st_size, st.st_mtime_ns)
+
+    return bool(path_stat.st_ino and handle_stat.st_ino) and key(path_stat) == key(handle_stat)
+
+
 def _open_artifact(stack: ExitStack, root: Path, parts: tuple[str, ...], path: Path):
     # On POSIX, anchor each component to the open parent and refuse links at
     # every hop. O_NONBLOCK prevents a raced FIFO from blocking this read.
@@ -172,7 +185,7 @@ def verify_artifact(root: Path, item: dict) -> dict:
         with ExitStack() as stack:
             stream = _open_artifact(stack, root, parts, path)
             opened = os.fstat(stream.fileno())
-            if _file_identity(opened) != _file_identity(before):
+            if not _same_file_across_stat_sources(before, opened, windows=os.name == "nt"):
                 raise OSError("Artifact changed before it was opened.")
             size = 0
             while chunk := stream.read(1024 * 1024):
@@ -182,7 +195,8 @@ def verify_artifact(root: Path, item: dict) -> dict:
                 digest.update(chunk)
             _, after = _tree(root, parts)
             if size != before.st_size or not (
-                _file_identity(os.fstat(stream.fileno())) == _file_identity(after) == _file_identity(before)
+                _file_identity(os.fstat(stream.fileno())) == _file_identity(opened)
+                and _file_identity(after) == _file_identity(before)
             ):
                 raise OSError("Artifact changed while it was read.")
     except FileNotFoundError:

@@ -94,24 +94,36 @@ def _trusted_git(repo: Path) -> Path:
     raise ResumeError("Git was not found on PATH outside the selected checkout.")
 
 
-def _git_environment() -> dict[str, str]:
+def _git_environment(*, read_newline_config: bool = False) -> dict[str, str]:
     # Ignore repo/index overrides, command tracing, and all user-injected Git env
     # configuration. No credentials are needed for local Git metadata.
     env = {key: value for key, value in os.environ.items() if not key.upper().startswith("GIT_")}
     env.update(
         GIT_OPTIONAL_LOCKS="0",
         GIT_TERMINAL_PROMPT="0",
-        GIT_CONFIG_NOSYSTEM="1",
-        GIT_CONFIG_GLOBAL=os.devnull,
         GIT_NO_REPLACE_OBJECTS="1",
         GIT_NO_LAZY_FETCH="1",
         GIT_ALLOW_PROTOCOL="",
         GIT_PROTOCOL_FROM_USER="0",
     )
+    if not read_newline_config:
+        env.update(GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL=os.devnull)
     return env
 
 
+_NEWLINE_CHOICES = {
+    "core.autocrlf": {"true": "true", "false": "false", "input": "input",
+                      "yes": "true", "no": "false", "on": "true", "off": "false",
+                      "1": "true", "0": "false"},
+    "core.eol": {"lf": "lf", "crlf": "crlf", "native": "native"},
+}
+_FILTER_KEYS = ["config", "--includes", "--name-only", "--get-regexp", r"^filter\..*\.(clean|process)$"]
+
+
 def _git(executable: Path, repo: Path, arguments: list[str], limit: int) -> bytes:
+    newline_query = (len(arguments) == 4 and arguments[:3] == ["config", "--no-includes", "--get"]
+                     and arguments[-1] in _NEWLINE_CHOICES)
+    config_query = newline_query or arguments == _FILTER_KEYS
     command = [
         os.fspath(executable), "--no-pager", "-C", os.fspath(repo),
         "-c", "core.fsmonitor=false",
@@ -127,7 +139,7 @@ def _git(executable: Path, repo: Path, arguments: list[str], limit: int) -> byte
         child = subprocess.Popen(
             command,
             cwd=executable.parent,
-            env=_git_environment(),
+            env=_git_environment(read_newline_config=newline_query),
             stdin=subprocess.DEVNULL,
             stdout=subprocess.PIPE,
             stderr=subprocess.DEVNULL,
@@ -164,7 +176,7 @@ def _git(executable: Path, repo: Path, arguments: list[str], limit: int) -> byte
             code = child.wait(timeout=max(0.0, deadline - time.monotonic()))
         except subprocess.TimeoutExpired:
             raise ResumeError("Git did not answer within the time limit.") from None
-        if code:
+        if code and not (config_query and code == 1):
             raise ResumeError("Git could not read the selected checkout.")
         return bytes(data)
     finally:
@@ -177,6 +189,19 @@ def _git(executable: Path, repo: Path, arguments: list[str], limit: int) -> byte
             reader.join(0.1)
         if not reader.is_alive():
             pipe.close()
+
+
+def _newline_flags(executable: Path, repo: Path) -> list[str]:
+    flags = []
+    for key, choices in _NEWLINE_CHOICES.items():
+        result = _git(executable, repo, ["config", "--no-includes", "--get", key], 128)
+        try:
+            value = result.decode("ascii").strip().lower()
+        except UnicodeDecodeError:
+            continue
+        if value in choices:
+            flags.extend(("-c", key + "=" + choices[value]))
+    return flags
 
 
 def _parse_status(data: bytes) -> dict:
@@ -285,8 +310,10 @@ def snapshot(repo: str, handoff: str | None = None, commits: int = 4) -> dict:
     prefix = _git(git, path, ["rev-parse", "--show-prefix"], 4096)
     if prefix.strip():
         raise ResumeError("Select the checkout root, not a folder inside it.")
+    if _git(git, path, _FILTER_KEYS, 16 * 1024).strip():
+        raise ResumeError("The selected checkout configures an external Git filter. Project Resume did not run it.")
     summary = _parse_status(_git(git, path, [
-        "status", "--porcelain=v2", "-z", "--branch",
+        *_newline_flags(git, path), "status", "--porcelain=v2", "-z", "--branch",
         "--untracked-files=normal", "--ignore-submodules=dirty",
     ], _STATUS_LIMIT))
     summary["recent_commits"] = []
@@ -300,6 +327,7 @@ def snapshot(repo: str, handoff: str | None = None, commits: int = 4) -> dict:
         "No remote check was made. Ahead and behind counts use cached refs.",
         "Untracked folders may count as one entry. Submodule working files were not checked.",
         "Handoff text, when supplied, is not verification evidence.",
+        "Newline settings are limited to Git's built-in options; custom global filters and config includes are not used for status.",
     ]
     return summary
 

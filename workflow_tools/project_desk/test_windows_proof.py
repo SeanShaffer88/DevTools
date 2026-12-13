@@ -61,6 +61,18 @@ class WindowsProofTests(unittest.TestCase):
             ],
         }
 
+    def test_windows_path_and_handle_use_stable_identity(self):
+        from types import SimpleNamespace
+        common = dict(st_dev=5, st_ino=6, st_size=40, st_mtime_ns=7)
+        path = SimpleNamespace(**common, st_mode=0o100777, st_ctime_ns=8)
+        handle = SimpleNamespace(**common, st_mode=0o100666, st_ctime_ns=9)
+        self.assertTrue(proof._same_file_across_stat_sources(path, handle, windows=True))
+        self.assertFalse(proof._same_file_across_stat_sources(path, handle, windows=False))
+        handle.st_ino += 1
+        self.assertFalse(proof._same_file_across_stat_sources(path, handle, windows=True))
+        path.st_ino = handle.st_ino = 0
+        self.assertFalse(proof._same_file_across_stat_sources(path, handle, windows=True))
+
     def test_actual_cli_writes_only_manual_checklist(self):
         checklist = self.root / "checklist.json"
         run = self._invoke("--checklist-out", checklist)
