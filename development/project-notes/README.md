@@ -98,6 +98,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 | [FieldVerify](tooling/fieldverify.md) | Recording manual and machine-specific verification. |
 | [Game Boy Advance patch validation](tooling/game-boy-advance-patch-validation.md) | User-owned ROM checks, mechanics verification, and patch handoffs. |
 | [GateRunner](tooling/gaterunner.md) | Trusted, explicit local quality gates. |
+| [HeapTrail validation](tooling/heaptrail-validation.md) | Shared desktop and CLI fixtures, Windows cancellation, and evidence for heap limits. |
 | [LensText](tooling/lenstext.md) | Native OCR ABI, model packaging, and executable coverage. |
 | [Paradox](tooling/paradox.md) | Record/replay boundaries and private trace contents. |
 | [PortableApps cross-project release notes](tooling/portableapps-cross-project-release-notes.md) | Shared compiler and installer verification for downstream projects. |
