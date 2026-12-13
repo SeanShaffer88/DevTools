@@ -8,3 +8,13 @@ Optional local tools, worktree selection, and portable paths.
 
 - v0.15.4 prevents an empty custom-tool path from being copied to the clipboard, and gives Copy and Clear distinct accessible names; v0.15.3 separates optional local tools from common queue work. Regress empty, custom and automatically resolved paths, including spaces/Unicode and keyboard focus.
 - A previous branch synchronization needed the exact CLI checkout and correct upstream. Keep unrelated user changes and test a known permitted source or local fixture; don't include personal paths in screenshots or assert live provider support from README alone.
+
+## 0.16.0 / 0.16.1 — calm redesign and safety labels (2026-12-13)
+
+- Problem: dark text on a deeper red primary fill fails body contrast. Solution: cream text on a dark soft-red fill. The pair passes with a wide margin.
+- Problem: global egui button padding and interact size changes break paged Settings layout tests. The Settings plan uses fixed row heights. Solution: keep the global values. Put calm spacing in local scopes only.
+- Problem: a group card and a well frame in the main panel overflow the minimum window. Solution: use a compact card. Add the exact extra height to the editor reserve value. Test the minimum size in the same change.
+- Trap: Windows-target clippy cannot run on the Linux VM. The ring build script needs the MSVC `lib.exe` tool. Use Windows CI for that gate.
+- Trap: connector `push_files` fails for large local files in command arguments. Use the `github push-files` CLI with a NUL paths file.
+- Safety: the CrimsonInstall uninstaller removes the whole install folder. The app now warns in Settings when the download folder is inside it, and the default folder fallback uses the temp folder, never a path next to the program.
+- Trust model lives in the repo at `docs/SECURITY.md`: ffmpeg SHA-256 only, yt-dlp pinned OpenPGP.
