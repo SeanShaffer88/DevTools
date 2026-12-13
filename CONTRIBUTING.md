@@ -8,6 +8,14 @@ For resources record exact upstream revision, license, attribution, redistributi
 scope, hashes and limitations. Do not commit secrets or private project evidence.
 Saved source is not permission to execute it; templates are not runtime proof.
 
+This repository is public. Before opening or merging a PR, review new text,
+fixtures, and generated evidence for personal paths, account identifiers,
+private links, and unreleased project details. Keep versions, hashes, test
+results, and limitations; use synthetic input and portable paths. Record
+project-specific handoffs in the private ProjectHandbook. Raw logs, screenshots,
+and credentials do not belong in Git. Keep shared packaging scripts and their
+pinned interfaces public unless consumers have an approved replacement.
+
 Run the applicable actual checks, including:
 
 ```text

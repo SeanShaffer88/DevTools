@@ -734,7 +734,7 @@ Whichever storefront you use, the mechanics are the same:
 For GitHub tools and add-ons, see the [Godot tools catalog](../reference/github-godot-tools.md). Use it when the built-in engine and local asset library do not cover the job.
 
 For Sean's local game projects, start with the canonical shared index at
-`C:/Users/Sean Shaffer/Repo/GodotAssets/ASSET-REFERENCES.md`. It records selected
+`<user-profile>/Repo/GodotAssets/ASSET-REFERENCES.md`. It records selected
 local archive inspections, provenance gaps and external discovery sources. Keep
 the asset inventory there rather than copying it into each game or this guide.
 That machine-local library is not bundled with DevTools; a missing local path
@@ -1201,7 +1201,7 @@ Observed in Backyard Test Lab on December 3, 2026: Windows x64, Godot `4.7.2.sta
 - Compare raw completed-run elapsed seconds before formatting. Reject unfinished or slower runs, and keep distinct records for all eight course/chassis/tire combinations. Rounded display values can hide a real improvement.
 - Keep the last normal window rectangle separate from maximized/minimized state. Fit it to current usable display rectangles when restoring; include removed displays, negative coordinates and smaller displays in pure geometry fixtures. A native window test complements those fixtures but does not qualify mixed-DPI or physical multi-monitor behavior.
 
-Local provenance: `C:/Users/Sean Shaffer/Repo/BackyardTestLab/profile.gd`, `window_geometry.gd`, `main.gd` and `tests/profile_tests.gd`. The profile harness executed **25 named checks**, all true, with engine and runner exit 0 in `DevTools/runs/20261203T165212364Z-64c7cfff48e74e6e9c29106c69f0e350/`. The rendered scene/retry/ghost run exited 0 in `DevTools/runs/20261203T165344742Z-d20434090b244de1b40af688234809c8/`; its two PNG artifacts were hashed by the runner. The native window run exited 0 in `DevTools/runs/20261203T165350851Z-529e946d1cf24a9aae909e2ff9f41f1b/`. Each directory retains `result.json`, `stdout.log` and `stderr.log`; these are local evidence pointers, not bundled artifacts. No project implementation or player data is copied here. These runs establish the recorded host checks only; human playtesting, mixed-DPI behavior, accessibility and crash/power-loss durability remain unqualified.
+Local provenance: `<user-profile>/Repo/BackyardTestLab/profile.gd`, `window_geometry.gd`, `main.gd` and `tests/profile_tests.gd`. The profile harness executed **25 named checks**, all true, with engine and runner exit 0 in `DevTools/runs/20261203T165212364Z-64c7cfff48e74e6e9c29106c69f0e350/`. The rendered scene/retry/ghost run exited 0 in `DevTools/runs/20261203T165344742Z-d20434090b244de1b40af688234809c8/`; its two PNG artifacts were hashed by the runner. The native window run exited 0 in `DevTools/runs/20261203T165350851Z-529e946d1cf24a9aae909e2ff9f41f1b/`. Each directory retains `result.json`, `stdout.log` and `stderr.log`; these are local evidence pointers, not bundled artifacts. No project implementation or player data is copied here. These runs establish the recorded host checks only; human playtesting, mixed-DPI behavior, accessibility and crash/power-loss durability remain unqualified.
 
 ## Optional Controls, Neutral Resume And Cold Asset Imports
 

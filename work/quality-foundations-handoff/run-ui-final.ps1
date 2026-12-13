@@ -1,7 +1,7 @@
 #requires -Version 7.0
 [CmdletBinding()]param()
 $ErrorActionPreference='Stop'
-$root='C:\Users\Sean Shaffer\Documents\DevTools'
+$root=(Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..\..')).Path
 . (Join-Path $root 'lib/QualityCommon.ps1')
 $fixture=Join-Path $root 'tests/fixtures/quality'
 $work=Join-Path $root ('scratchwork/quality-foundations-handoff/run-'+[guid]::NewGuid().ToString('N'))

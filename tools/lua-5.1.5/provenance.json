@@ -18,19 +18,19 @@
     "normal configured CRT"
   ],
   "version": "Lua 5.1.5  Copyright (C) 1994-2012 Lua.org, PUC-Rio",
-  "destination": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tools\\lua-5.1.5\\verified-build",
+  "destination": "<user-profile>\\Documents\\DevTools\\tools\\lua-5.1.5\\verified-build",
   "artifacts": [
     {
-      "path": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tools\\lua-5.1.5\\verified-build\\lua.exe",
+      "path": "<user-profile>\\Documents\\DevTools\\tools\\lua-5.1.5\\verified-build\\lua.exe",
       "sha256": "CD01A1F87BD7A94407CA9670DB0B3303CDA55BE7FB1676B065498004CA522D6D"
     },
     {
-      "path": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tools\\lua-5.1.5\\verified-build\\luac.exe",
+      "path": "<user-profile>\\Documents\\DevTools\\tools\\lua-5.1.5\\verified-build\\luac.exe",
       "sha256": "942B723BA397D32231742CE814A31E5B7DCD1810340EE119A1B5CCC59F64C9FD"
     }
   ],
   "license": "MIT; exact upstream COPYRIGHT retained",
-  "canonicalBin": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tools\\lua-5.1.5\\bin",
+  "canonicalBin": "<user-profile>\\Documents\\DevTools\\tools\\lua-5.1.5\\bin",
   "compilerVersion": "19.44.35229.0",
   "windowsSdkVersion": "10.0.26100.0",
   "explicitIncludeDirectories": [
@@ -45,6 +45,6 @@
   "originalAttempt": {
     "reason": "vcvars environment omitted UCRT include/lib; corrected explicit SDK flags",
     "exitCode": 2,
-    "logs": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tools\\lua-5.1.5\\bin\\build.stdout.log"
+    "logs": "<user-profile>\\Documents\\DevTools\\tools\\lua-5.1.5\\bin\\build.stdout.log"
   }
 }

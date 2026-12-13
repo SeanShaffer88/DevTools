@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "observedUtc": "2026-11-03T23:20:03.6433830Z",
-  "command": "pwsh -NoProfile -File 'C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tests\\Test-BinaryAddon.ps1'",
+  "command": "pwsh -NoProfile -File '<user-profile>\\Documents\\DevTools\\tests\\Test-BinaryAddon.ps1'",
   "exitCode": 0,
-  "fixturePath": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\binary-addon-6c5e8f75b25346729185f37284a71f68",
+  "fixturePath": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\binary-addon-6c5e8f75b25346729185f37284a71f68",
   "checks": [
     {
       "name": "AST Get-DllInfo.ps1",

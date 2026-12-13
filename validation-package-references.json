@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "observedUtc": "2026-11-03T23:20:09.7365364Z",
-  "command": "pwsh -NoProfile -File 'C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tests\\Test-PackageReferences.ps1'",
+  "command": "pwsh -NoProfile -File '<user-profile>\\Documents\\DevTools\\tests\\Test-PackageReferences.ps1'",
   "exitCode": 0,
-  "fixturePath": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\package-reference-d52d65ae031d440d8edabae091f2759f",
+  "fixturePath": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\package-reference-d52d65ae031d440d8edabae091f2759f",
   "checks": [
     {
       "name": "AST Test-Package.ps1",

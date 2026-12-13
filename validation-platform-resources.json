@@ -2,7 +2,7 @@
   "executions": [
     {
       "exitCode": 0,
-      "provenancePath": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tools\\lua-5.1.5\\provenance.json",
+      "provenancePath": "<user-profile>\\Documents\\DevTools\\tools\\lua-5.1.5\\provenance.json",
       "command": "User-approved official Lua5.1.5 source build with explicit installed SDK flags"
     },
     {
@@ -10,7 +10,7 @@
       "exitCode": 0
     },
     {
-      "artifact": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-8ca5906288fe480692a4a173f8d79fc4\\AndroidApp With Spaces\\build\\736f6edb52f947e9b3e11481c0e85181\\SampleAndroidApp-unsigned.apk",
+      "artifact": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-8ca5906288fe480692a4a173f8d79fc4\\AndroidApp With Spaces\\build\\736f6edb52f947e9b3e11481c0e85181\\SampleAndroidApp-unsigned.apk",
       "exitCode": 2,
       "findings": [
         {
@@ -36,7 +36,7 @@
           "timedOut": false,
           "id": "alignment",
           "exitCode": 0,
-          "output": "Verifying alignment of C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-8ca5906288fe480692a4a173f8d79fc4\\AndroidApp With Spaces\\build\\736f6edb52f947e9b3e11481c0e85181\\SampleAndroidApp-unsigned.apk (4)...\r\n      49 AndroidManifest.xml (OK - compressed)\r\n     812 resources.arsc (OK)\r\n     893 classes.dex (OK - compressed)\r\nVerification successful\r\n",
+          "output": "Verifying alignment of <user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-8ca5906288fe480692a4a173f8d79fc4\\AndroidApp With Spaces\\build\\736f6edb52f947e9b3e11481c0e85181\\SampleAndroidApp-unsigned.apk (4)...\r\n      49 AndroidManifest.xml (OK - compressed)\r\n     812 resources.arsc (OK)\r\n     893 classes.dex (OK - compressed)\r\nVerification successful\r\n",
           "status": "Pass",
           "stderr": ""
         },
@@ -63,7 +63,7 @@
     "WoW in-game/API/taint validation",
     "Signed APK positive verification fixture"
   ],
-  "fixturePath": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-runtime-wave\\platform-3e7608a6e2b1415fb410d1b87f25fb56",
+  "fixturePath": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-runtime-wave\\platform-3e7608a6e2b1415fb410d1b87f25fb56",
   "checks": [
     {
       "name": "AST Manage-WowClientProfile.ps1",

@@ -193,35 +193,35 @@
     {
       "executable": "C:\\Program Files\\dotnet\\dotnet.exe",
       "exitCode": 0,
-      "stdout": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\0.stdout.log",
-      "stderr": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\0.stderr.log"
+      "stdout": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\0.stdout.log",
+      "stderr": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\0.stderr.log"
     },
     {
       "executable": "C:\\WINDOWS\\system32\\cmd.exe",
       "exitCode": 0,
-      "stdout": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\1.stdout.log",
-      "stderr": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\1.stderr.log"
+      "stdout": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\1.stdout.log",
+      "stderr": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\1.stderr.log"
     },
     {
-      "executable": "C:\\Users\\Sean Shaffer\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+      "executable": "<user-profile>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
       "exitCode": 0,
-      "stdout": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\2.stdout.log",
-      "stderr": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\2.stderr.log"
+      "stdout": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\2.stdout.log",
+      "stderr": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\2.stderr.log"
     },
     {
-      "executable": "C:\\Users\\Sean Shaffer\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+      "executable": "<user-profile>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
       "exitCode": 0,
-      "stdout": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\3.stdout.log",
-      "stderr": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\3.stderr.log"
+      "stdout": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\3.stdout.log",
+      "stderr": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\3.stderr.log"
     },
     {
       "executable": "C:\\Program Files\\dotnet\\dotnet.exe",
       "exitCode": 0,
-      "stdout": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\4.stdout.log",
-      "stderr": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\4.stderr.log"
+      "stdout": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\4.stdout.log",
+      "stderr": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86\\4.stderr.log"
     }
   ],
-  "fixturePath": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86",
+  "fixturePath": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-expansion\\android-template-eaa329595bc24e359644f9a80655fb86",
   "error": null,
   "limitations": [
     "No real device or Android runtime test.",

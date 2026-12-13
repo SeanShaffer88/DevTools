@@ -1,7 +1,7 @@
 $ErrorActionPreference='Stop'
-$toolRoot='C:\Users\Sean Shaffer\Documents\DevTools'
-$request='C:\Users\Sean Shaffer\Documents\DevTools\work\quality-foundations-handoff\audit-fixes-request.json'
-$helper='C:\Users\Sean Shaffer\.codex\skills\ruflo-agency\scripts\run.py'
+$toolRoot=(Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..\..')).Path
+$request=(Join-Path $PSScriptRoot 'audit-fixes-request.json')
+$helper=(Join-Path $env:USERPROFILE '.codex\skills\ruflo-agency\scripts\run.py')
 $stamp=[Guid]::NewGuid().ToString('N')
 $stdout=Join-Path $PSScriptRoot ('launcher-'+$stamp+'.stdout.json')
 $stderr=Join-Path $PSScriptRoot ('launcher-'+$stamp+'.stderr.txt')
