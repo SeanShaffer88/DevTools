@@ -28,6 +28,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 | [Hyperspace](windows/hyperspace.md) | Windows screensaver artifact handoff and package identity. |
 | [IsoFoundry](windows/isofoundry.md) | Image parser bounds, USB safety, and release labels. |
 | [LinkSteady](windows/linksteady.md) | Network stability without hidden machine changes. |
+| [ListPad](windows/listpad.md) | WPF empty-state guards, command guards, and the PAF-only release shape. |
 | [Meridian](windows/meridian.md) | Product and delivery handoff for an existing desktop project. |
 | [Missing Piece](windows/missing-piece.md) | Evidence integrity, revisions, and portable Windows packaging. |
 | [MuseDesktop](windows/musedesktop.md) | Local-AI entry points, safe approvals, and settings migration. |
