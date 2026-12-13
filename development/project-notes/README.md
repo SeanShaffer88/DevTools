@@ -58,6 +58,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 | [FrostVein](games/frostvein.md) | Portrait Android water-collection game; design and starter review only. |
 | [Godot-AssetCheck](games/godot-assetcheck.md) | Godot import evidence, bounded preflight and CI. |
 | [GodotAssets reference library](games/godotassets-reference-library.md) | Local asset organization and tutorial discovery. |
+| [Godot export first-launch checks](games/godot-export-first-launch.md) | Clean-profile menu entry, exported resource values, and package versus device evidence. |
 | [Inverse-growth downhill boulder](games/inverse-growth-downhill-boulder.md) | Android prototype planning for a boulder that must fit the finish gate. |
 | [LunarFront](games/lunarfront.md) | Android runtime verification patterns captured through DevTools. |
 | [Oathbridge](games/oathbridge.md) | Party-defense Android RPG and Godot touch/save checks. |
