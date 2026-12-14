@@ -71,6 +71,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 | [ShapeTheCurrents](games/shapethecurrents.md) | Git delivery evidence, runtime status not established. |
 | [SimAntics](games/simantics.md) | Evidence-based ant-colony simulation on Android. |
 | [Splatterline](games/splatterline.md) | Comparable Godot runtime baselines for the auto-battler. |
+| [TieredAssetOptimizer](games/tieredassetoptimizer.md) | Godot tier checks, headless gate, and an honest detail-loss metric. |
 | [VelveTires](games/velvetires.md) | Quiet browser/portable cruise and sustained runtime checks. |
 
 ## World of Warcraft addons
