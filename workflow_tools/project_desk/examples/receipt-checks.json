@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "checks": [
+    {
+      "id": "clean-start",
+      "artifact": "artifact.txt",
+      "kind": "manual",
+      "scenario": "Open the staged demo and check its first screen."
+    },
+    {
+      "id": "restart-cleanup",
+      "artifact": "artifact.txt",
+      "kind": "manual",
+      "scenario": "Restart the test machine and confirm the uninstall file is gone."
+    },
+    {
+      "id": "keyboard",
+      "artifact": "artifact.txt",
+      "kind": "manual",
+      "scenario": "Check the full keyboard path on the test machine."
+    }
+  ]
+}

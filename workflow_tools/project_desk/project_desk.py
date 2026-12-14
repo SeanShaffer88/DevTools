@@ -5,6 +5,7 @@ import argparse
 import collect_github
 import project_resume
 import release_desk
+import release_receipt
 import windows_proof
 
 
@@ -14,6 +15,7 @@ def main(argv=None):
     collect_github.register(commands)
     release_desk.register(commands)
     windows_proof.register(commands)
+    release_receipt.register(commands)
     project_resume.register(commands)
     args = parser.parse_args(argv)
     return args.handler(args)

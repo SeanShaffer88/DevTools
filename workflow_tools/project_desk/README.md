@@ -7,6 +7,7 @@ Check a release, prepare a Windows test list, or get a short summary of a Git ch
 - Collect GitHub check results only when you request them. Keep the exact commits and workflow attempts with the results.
 - Review results offline. Keep missing Windows tests separate from passed CI checks.
 - Check the SHA-256 of local release files and make a manual FieldVerify checklist.
+- Use the Release Receipt pilot to match reported Windows results to a build and specific checks.
 - Read the branch, commit, and change counts of one checkout without a fetch or file change.
 
 ## Demo
@@ -42,6 +43,17 @@ python "$desk\project_desk.py" proof "$desk\examples\candidate.json" --expected-
 
 The sample release report exits with code 1 because the Windows test is not recorded. The sample artifact is a text file, not an installer.
 
+Run the Release Receipt example:
+
+```powershell
+python "$desk\project_desk.py" receipt "$desk\examples\candidate.json" `
+    --expected-sha ('a' * 40) --artifact-dir "$desk\examples" `
+    --checks "$desk\examples\receipt-checks.json" `
+    --observations "$desk\examples\receipt-observations.json"
+```
+
+The example reports one passed, one failed, and one missing result. See the [Release Receipt guide](RELEASE-RECEIPT.md) to record your own results.
+
 </details>
 
 <details>
@@ -61,6 +73,7 @@ The sample release report exits with code 1 because the Windows test is not reco
 | `github-snapshot PLAN` | Reads GitHub with GET requests. Prints a JSON snapshot. Use `--gh-auth` only when you want to use your existing GitHub CLI login. It does not ask for or store credentials. |
 | `release SNAPSHOT` | Reads a local snapshot. Use `--format json` for structured output. |
 | `proof CANDIDATE --expected-sha SHA --artifact-dir DIR` | Reads the manifest and files. Optional `--checklist-out PATH` creates a new manual checklist for [FieldVerify](../fieldverify/README.md). It cannot overwrite a file. Optional `--field-results PATH` reads the results for that checklist. |
+| `receipt CANDIDATE --checks CHECKS --expected-sha SHA --artifact-dir DIR` | Reads scenario definitions and optional `--observations`. Use `--format json` to see each scenario identifier and package hash. |
 | `resume --repo DIR` | Reads the selected Git checkout. Use `--commits 0` to omit commit history. |
 
 For a current plan with real pins:
