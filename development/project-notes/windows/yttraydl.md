@@ -18,3 +18,10 @@ Optional local tools, worktree selection, and portable paths.
 - Trap: connector `push_files` fails for large local files in command arguments. Use the `github push-files` CLI with a NUL paths file.
 - Safety: the CrimsonInstall uninstaller removes the whole install folder. The app now warns in Settings when the download folder is inside it, and the default folder fallback uses the temp folder, never a path next to the program.
 - Trust model lives in the repo at `docs/SECURITY.md`: ffmpeg SHA-256 only, yt-dlp pinned OpenPGP.
+
+## 0.16.2 — PAF portable and release publish fix (2026-12-13)
+
+- PAF adoption: the release workflow now builds a real PortableApps `.paf.exe` package with the shared DevTools PAF tools. The `.paf.exe` replaces the portable zip. Release shape: Setup.exe, `.paf.exe`, real-media-evidence JSON, `SHA256SUMS.txt`. No zip ships.
+- Publish fix: the release workflow now uploads the assets itself and verifies the hashes after upload. The old flow could leave a published release with no assets.
+- Trap: an empty prior release blocks the upgrade test. The previous-stable upgrade job needs a prior release with real assets to install. A release with no assets gives the job no base build.
+- Verified: the v0.16.2 release page lists all four assets in uploaded state. No portable zip is present.
