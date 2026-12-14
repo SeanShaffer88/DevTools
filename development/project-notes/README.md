@@ -94,6 +94,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 | [aitools](tooling/aitools.md) | Reusable development tools and safe app/asset test defaults. |
 | [CalcDex](tooling/calcdex.md) | Repository reconciliation and filesystem fixtures. |
 | [crossdep-audit](tooling/crossdep-audit.md) | Dependency scan coverage and cache truthfulness. |
+| [Cross-platform telemetry](tooling/cross-platform-telemetry.md) | OS-specific CPU counters, interrupted sessions, and evidence limits. |
 | [DevTools](tooling/devtools.md) | Toolkit packaging checks, setup preservation, and evidence boundaries. |
 | [FieldVerify](tooling/fieldverify.md) | Recording manual and machine-specific verification. |
 | [Game Boy Advance patch validation](tooling/game-boy-advance-patch-validation.md) | User-owned ROM checks, mechanics verification, and patch handoffs. |
