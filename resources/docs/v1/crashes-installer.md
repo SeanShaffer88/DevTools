@@ -34,3 +34,25 @@ that every file in it belongs to the installer.
 [AppWrap's reversible migration draft](https://github.com/SeanShaffer88/AppWrap/pull/117)
 is a worked example. Its Windows 11 current-user proof does not qualify
 another app, release, or installation scope.
+
+## Uninstaller files after removal
+
+1. Use a normal user in the disposable Windows guest. Select **Uninstall**
+   in Windows Settings. Check quiet removal in a separate test.
+2. After the uninstaller exits, check that the app entry and process are
+   gone. Check the program folder for each file the installer owns. If
+   **Uninstall.exe** stays, record its hash and whether a restart is pending.
+   Do not delete the file to make the test pass.
+3. Compare the settings and test-file hashes with the values you recorded
+   before removal. Keep files the installer did not create.
+4. If the app changes a Windows setting, test removal after an interruption.
+   Verify the setting returns to its prior value, including an absent value.
+   Record a restart check separately. It does not prove removal without a
+   restart.
+
+A working Windows Settings entry is not proof that removal is complete.
+Microsoft limits the delayed deletion option of
+[MoveFileExW](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-movefileexw)
+to administrator or LocalSystem contexts. Do not request elevation only to
+hide this failure. This check came from a Windows 11 x64 per-user Installer
+qualification. It does not qualify another package.
