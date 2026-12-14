@@ -28,3 +28,13 @@ Installer compiler, installer lifecycle, and PortableApps design.
 - **Upgrade testing:** a predecessor built against the dynamic runtime needs it installed. Snapshot the clean VM first, run upgrades with the runtime, then restore and run the clean-machine check. Upgrades with the static build are still untested.
 - **Uninstall in test scripts:** run the registered `UninstallString` image. The installed app executable has no package overlay and fails with `invalid AppWrap overlay magic`.
 - **Scripts on stock Windows:** only Windows PowerShell 5.1 is present. No `ProcessStartInfo.ArgumentList`, `Kill($true)` or `utf8NoBOM`.
+
+## Replay an installer progress sequence
+
+**Problem.** In a Windows 11 rehearsal, the Setup bar showed 100% during integration. It also labeled a byte count as a count of entries.
+
+**Check.** Replay a small, synthetic sequence for extraction, file writes, integration, and the final result. Advance from backend work only. Ignore late or malformed updates. Use the correct units. Reserve 100% for a confirmed successful result. On failure, do not display a completion state. Animation must not drive the state.
+
+**Evidence.** [AppWrap draft #114](https://github.com/SeanShaffer88/AppWrap/pull/114) replays this order in the view and tests the reduced-motion rule. Run `node --test scripts/test-installer-actions.mjs scripts/test-ribbon-progress.mjs` in that checkout. The replay and a browser renderer check passed. This is not native install or uninstall proof. Keep a separate native test for the exact package.
+
+For other projects, add one replay where a real event or terminal result was misread. Keep sample data synthetic. Add it to the existing project test command before adding a new runner.
