@@ -28,11 +28,34 @@ Process benchmarks and trustworthy baseline records.
 - **Durable fix:** make the publish step create-or-upload. Use `gh release upload <tag> <files> --clobber` when the release exists. Or push the tag with git and let the workflow own release creation. Do not make the release in the UI.
 - **Connector limits:** the GitHub connector cannot write `.github/workflows/*` (403, no workflows permission). Workflow files land through the browser upload page only, one folder per batch. The connector has no release-asset upload tool and no tag-create tool. Tags go through the browser route.
 
-## Roadmap validation — 2026-12-13
+## Calibrate benchmark thresholds before changing defaults
 
-- **Scope and evidence:** 20 unchanged and 20 deliberately slowed runs on one Linux x64 container, using the same fixture, command, and profile. Each run emitted 120 frame samples and held a fixed 24 MiB allocation.
-- **Symptom:** at the 5% default, 18 of 19 unchanged-run comparisons failed, while all 20 controlled 20% slowdowns were detected.
-- **Cause:** average frame time and peak memory were stable in this synthetic run, but tail metrics were not: frame p95 CV was 7.88%, p99 24.21%, max 29.58%, and spike count 183.71%. This does not establish real-game or Windows behavior.
-- **Fix/current decision:** keep the default threshold unchanged until a representative Windows 11 x64 workload is measured; the Linux fixture is not enough to pick a product threshold.
-- **Regression check:** 60 Rust tests pass, including a test that the shared console report explains missing sampled metrics and incompatible commands. The CLI and desktop both call the shared renderers, but the live GUI was not run.
-- **Trap/follow-up:** keep command and profile identical when comparing controlled variants; a different command is correctly reported as incompatible. Windows 11 GUI parity, update/install, uninstall, and portable-move checks remain open.
+Use an unchanged run as a control. Repeat the same fixture, executable command,
+and profile on one representative target. Then add a known slowdown inside the
+fixture without changing its command or profile. Count false regression flags
+for the control and detections for the slowed runs separately. Record the sample
+count and run-to-run variation for each metric. An average and a tail percentile
+can need different tolerances. Do not pick a product threshold from one
+synthetic fixture.
+
+In [TickGauge PR #6](https://github.com/SeanShaffer88/TickGauge/pull/6), the
+[recorded Linux x64 trial](https://github.com/SeanShaffer88/TickGauge/blob/5a57d6e4a11a4aa4a6dafe8145bb0a1e2a4e956b/docs/DEVELOPER_NOTES.md#roadmap-evidence--2026-12-13)
+used 20 unchanged runs and 20 runs with a controlled 20% slowdown. At the 5%
+threshold, **18 of 19** unchanged comparisons flagged a regression, and **20 of
+20** slowdown comparisons did too. The frame-time average varied less than
+the tail metrics. This is evidence of noise sensitivity, not a Windows or game
+performance result. The release threshold did not change.
+
+When samples are missing or the commands are not comparable, assert that the
+report is inconclusive and explains why. Shared renderers and passing
+[hosted CI](https://github.com/SeanShaffer88/TickGauge/actions/runs/49182239662)
+do not prove desktop and CLI parity on Windows 11. Compare the same saved
+records through the installed desktop and CLI entry points. Check upgrade,
+uninstall, retained data, and a portable move separately.
+
+| DevTools helper | Use and limit |
+| --- | --- |
+| [Windows performance](../../../Invoke-WindowsPerformance.ps1) | Capture an owned workload or compare supplied metrics with a budget. An ETL inventory does not analyze the trace or supply missing metrics. |
+| [Package inspection](../../../Test-Package.ps1) | Inspect package contents, hashes, and an expected architecture. It does not run the installed app. |
+| [Installer test lab](../../../New-InstallerTestLab.ps1) | Generate a lab for installer checks. A generated lab does not show that Windows ran those checks. |
+| [Data migration](../../../Test-DataMigration.ps1) | Use copied test data to check migration expectations. Run only a trusted plan; a fixture pass does not cover live data. |

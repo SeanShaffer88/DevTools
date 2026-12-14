@@ -108,7 +108,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 | [Reusable file and asset workflows](tooling/reusable-file-workflows.md) | Contextual extraction, copy-only diagnostics, and versioned hardware-tier preparation. |
 | [Snapshotted CLI suite](tooling/snapshotted-cli-suite.md) | Existing local-AI entry points across projects. |
 | [TextSwell](tooling/textswell.md) | Deterministic large-file fixtures with explicit disk safety. |
-| [TickGauge (BuildBench)](tooling/tickgauge-buildbench.md) | Process benchmarks and trustworthy baseline records. |
+| [TickGauge (BuildBench)](tooling/tickgauge-buildbench.md) | Trustworthy baseline records and calibration with unchanged runs. |
 
 ## Historical and retired work
 
