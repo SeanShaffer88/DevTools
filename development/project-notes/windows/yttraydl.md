@@ -25,3 +25,7 @@ Optional local tools, worktree selection, and portable paths.
 - Publish fix: the release workflow now uploads the assets itself and verifies the hashes after upload. The old flow could leave a published release with no assets.
 - Trap: an empty prior release blocks the upgrade test. The previous-stable upgrade job needs a prior release with real assets to install. A release with no assets gives the job no base build.
 - Verified: the v0.16.2 release page lists all four assets in uploaded state. No portable zip is present.
+## 0.16.3 — Download Now button (2026-12-13)
+- Download Now reuses the Queue admission path (enqueue_manual_batch + pump). It adds no new download rule. The GUI only adds one intent flag.
+- Trap: the main panel sits within ~1 px of its minimum-window budget. One extra button row overflows it. Fix: compact local spacing in the panel only (5 px vertical gaps, smaller well/card margins, slimmer status line, 32 px nav). Do not change global theme spacing; Settings layout tests depend on it.
+- Trap: the gradient primary button paints its own text and sets no AccessKit label. Widget tests must click its rect, not its label.
