@@ -62,3 +62,18 @@ This project copied the PartDrop pattern: a thin per-project wrapper that fetche
 ### Prove a freeze spec on the wrong OS first
 
 A PyInstaller spec that builds and runs on Linux proves the entry point and the spec shape. It does not prove the Windows build. The tag workflow still needs its own smoke step that runs the frozen exe on Windows (`--help`, `init`, `validate`, `cost`, `export`, `editor`) before any packaging step.
+
+## End-anchored regexes and Windows checkouts
+
+Date: 2026-12-13. The project record lives in ProjectHandbook: `projects/WidgetWorkbench.md`, in the v1.2.0 CI failure section there. This section covers reusable method only.
+
+Problem: a check reads a text file as one raw string and matches a pattern that ends with `$`. The file in the repo is correct and uses LF endings. A Windows runner checks the file out with CRLF endings. Each line then ends with a carriage return before the newline. The `$` anchor sits after the return, so the pattern never matches. The check reports bad data. The data is fine. The check is wrong.
+
+Method:
+
+1. Verify the stored file before you blame the data. Read the blob back and check its bytes and line endings. A correct blob plus a failing check points at the check or at the checkout, not at the file.
+2. Allow an optional carriage return before any end anchor on raw file text: write `\r?$`, not `$`. This applies to any regex on text a Windows checkout may have converted.
+3. Pin line endings in `.gitattributes`: `* text=auto eol=lf`, and mark binary formats (`*.ico`, `*.bmp`, `*.exe`) as `binary`. This stops the conversion at the source. Do both steps. Each one alone leaves a gap.
+4. Add a regression test. Turn the file text into CRLF in the test and check that the pattern still matches. Check that the old pattern fails on the same text, so the trap stays documented. Read the workflow or script text in a test and check that the pattern in use allows the return.
+
+Note the safe cases, so you do not churn working code: a pattern with no end anchor is safe. A check over split lines is safe, because split lines carry no line endings. Raw-string reads plus multiline patterns are the trap surface.
