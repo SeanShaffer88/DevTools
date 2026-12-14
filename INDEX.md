@@ -58,6 +58,7 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | --- | --- |
 | Find assets for any game engine | Canonical local index: `<user-profile>/Repo/GodotAssets/ASSET-REFERENCES.md`; shared game-project references, not a bundled or universally licensed asset pack. |
 | Find external references for 3D checks, agent handoffs, repository reports, shell review, or Rust refactors | [GitHub resource catalog](resources/github/catalog.md#external-development-references) |
+| Find promising small GitHub repos for SEAN's stack (50 picks, Dec 2026: Windows desktop, packaging, dev tools, WoW addons, Godot) | [Promising repos index](resources/github/promising-repos.md) |
 | Run a configured local quality gate | [workflow_tools/gaterunner/README.md](workflow_tools/gaterunner/README.md) |
 | Bundle machine-specific verification evidence | [workflow_tools/fieldverify/README.md](workflow_tools/fieldverify/README.md) |
 | Package a Windows app as PortableApps.com Portable | [portableapps/docs/07-end-to-end-workflow.md](portableapps/docs/07-end-to-end-workflow.md) |
@@ -196,3 +197,4 @@ or accessibility qualification; the coverage map and each resource retain gaps.
 Start with the [offline translation pack](development/translation/README.md) for
 software UI, documents/Markdown and subtitles. Original templates and bounded CSV
 QA support review; tools and models remain optional, separately prepared resources.
+
