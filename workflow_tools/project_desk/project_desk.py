@@ -3,6 +3,7 @@
 import argparse
 
 import collect_github
+import ctxdrop_recipe
 import project_resume
 import release_desk
 import windows_proof
@@ -12,6 +13,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     collect_github.register(commands)
+    ctxdrop_recipe.register(commands)
     release_desk.register(commands)
     windows_proof.register(commands)
     project_resume.register(commands)
