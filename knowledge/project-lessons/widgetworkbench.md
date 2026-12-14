@@ -77,3 +77,17 @@ Method:
 4. Add a regression test. Turn the file text into CRLF in the test and check that the pattern still matches. Check that the old pattern fails on the same text, so the trap stays documented. Read the workflow or script text in a test and check that the pattern in use allows the return.
 
 Note the safe cases, so you do not churn working code: a pattern with no end anchor is safe. A check over split lines is safe, because split lines carry no line endings. Raw-string reads plus multiline patterns are the trap surface.
+
+## NSIS StrFunc uninstaller variants
+
+Date: 2026-12-13. The project record lives in ProjectHandbook: `projects/WidgetWorkbench.md`, in the v1.2.0 NSIS failure section there. This section covers reusable method only.
+
+Problem: NSIS StrFunc builds two forms of each function. The plain form, declared as `${StrRep}`, works only in installer code. Code in Section "Uninstall", and in any `un.` function, must call the uninstaller form, `${un.StrRep}`. A plain-form call in the uninstall section fails the build: `Call must be used with function names starting with "un." in the uninstall section.` An installer that edits PATH in both directions hits this trap by default, because the PATH strip on uninstall is the natural place to reuse the install-side replace call.
+
+Method:
+
+1. Declare both forms at the top of the script: `${StrRep}` for installer code and `${UnStrRep}` for uninstaller code. Declare the pair for each StrFunc function the script uses in both places, such as StrRep or StrStr.
+2. In Section "Uninstall" and in `un.` functions, call only the `un.` form: `${un.StrRep}`.
+3. Leave install-section calls in the plain form. Do not change them.
+4. Check before you build. List every StrFunc call in the script. Mark the section each call sits in. Each call in the uninstall section must carry the `un.` prefix, and its `Un` declaration must exist.
+5. Add a regression test. The test reads the script as text, extracts the uninstall section, and checks three facts: the `Un` declaration exists, the section uses the `un.` form, and no StrFunc macro in the section lacks the `un.` prefix. The test runs on any system. It needs no makensis.
