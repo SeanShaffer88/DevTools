@@ -275,3 +275,11 @@ existing portable app:
 - The installer appends the app folder name to a `/DESTINATION=`-style
   target: the user picks the **parent** (e.g. `X:\PortableApps`), the
   package installs to `X:\PortableApps\AppNamePortable`.
+- A hidden standalone wizard can wait for input even with **/SILENT=true**.
+  Installer 3.9.26 uses that option in the running Platform path. In an
+  offline standalone test, show the wizard in the disposable guest. A
+  hidden wizard timeout does not prove the install failed.
+- After a folder move, start the app from the relocated launcher. Wait
+  for the main window, then close it normally. Verify the launcher exits
+  and Data stays unchanged. A process with no ready main window is not
+  proof that the app refused to close.
