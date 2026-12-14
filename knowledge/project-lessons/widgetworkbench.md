@@ -82,12 +82,19 @@ Note the safe cases, so you do not churn working code: a pattern with no end anc
 
 Date: 2026-12-13. The project record lives in ProjectHandbook: `projects/WidgetWorkbench.md`, in the v1.2.0 NSIS failure section there. This section covers reusable method only.
 
-Problem: NSIS StrFunc builds two forms of each function. The plain form, declared as `${StrRep}`, works only in installer code. Code in Section "Uninstall", and in any `un.` function, must call the uninstaller form, `${un.StrRep}`. A plain-form call in the uninstall section fails the build: `Call must be used with function names starting with "un." in the uninstall section.` An installer that edits PATH in both directions hits this trap by default, because the PATH strip on uninstall is the natural place to reuse the install-side replace call.
+Problem: NSIS StrFunc builds two forms of each function. The plain form, declared as `${StrRep}`, works only in installer code. Code in Section "Uninstall", and in uninstall functions, must call the uninstaller form. That form puts "Un" inside the brackets, with the same spelling as the declaration: `${UnStrRep}`. The StrFunc documentation example shows Section Uninstall calling `${UnStrStr}` after a `${UnStrStr}` declaration.
+
+Two wrong forms, two build errors:
+
+- A plain-form call in the uninstall section fails the build: `Call must be used with function names starting with "un." in the uninstall section.`
+- `${un.StrRep}` is not a command. It fails the build with: `Invalid command: "${un.StrRep}"`. Do not use a dot form. No StrFunc command has one.
+
+An installer that edits PATH in both directions hits this trap by default, because the PATH strip on uninstall is the natural place to reuse the install-side replace call. Correction record: ProjectHandbook, `projects/WidgetWorkbench.md`, section "v1.2.0 NSIS failure, second attempt".
 
 Method:
 
 1. Declare both forms at the top of the script: `${StrRep}` for installer code and `${UnStrRep}` for uninstaller code. Declare the pair for each StrFunc function the script uses in both places, such as StrRep or StrStr.
-2. In Section "Uninstall" and in `un.` functions, call only the `un.` form: `${un.StrRep}`.
+2. In Section "Uninstall" and in uninstall functions, call only the `Un` form: `${UnStrRep}`. Use the exact declaration spelling.
 3. Leave install-section calls in the plain form. Do not change them.
-4. Check before you build. List every StrFunc call in the script. Mark the section each call sits in. Each call in the uninstall section must carry the `un.` prefix, and its `Un` declaration must exist.
-5. Add a regression test. The test reads the script as text, extracts the uninstall section, and checks three facts: the `Un` declaration exists, the section uses the `un.` form, and no StrFunc macro in the section lacks the `un.` prefix. The test runs on any system. It needs no makensis.
+4. Check before you build. List every StrFunc call in the script. Mark the section each call sits in. Each call in the uninstall section must use the `Un` form, and its `Un` declaration must exist.
+5. Add a regression test. The test reads the script as text, extracts the uninstall section, and checks three facts: the `Un` declaration exists outside the sections, the section uses the `Un` form, and the section holds neither the bare plain form nor the invalid dot form. Match the bare form with a boundary, because the correct form contains the plain name as a substring. The test runs on any system. It needs no makensis.
