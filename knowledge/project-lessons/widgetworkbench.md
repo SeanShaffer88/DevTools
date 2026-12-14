@@ -40,3 +40,25 @@ A loader that calls `.get` on a field must check the field type first.
 A bad shape raised an uncaught `AttributeError` and showed a traceback.
 Raise a `ValueError` with a clear message instead. Name the widget or its position in the message.
 The command line can then print one clean error line.
+
+## v1.2.0 - Windows packaging lessons
+
+Date: 2026-12-13. The project record lives in ProjectHandbook: `projects/WidgetWorkbench.md`, in the v1.2.0 section there. This section covers reusable method only.
+
+### Make binary brand assets with a standard-library generator
+
+Problem: the GitHub connector push route takes UTF-8 text only. Icon, PNG, and BMP files cannot ride it. A browser upload for each binary adds cards and drift risk.
+
+Method: write one small generator that draws the icon and the banner from code and writes every format (ICO, PNG, BMP). Use the Python standard library only (`struct`, `zlib`): PNG is a zlib stream with CRC chunks, BMP is a plain header plus rows, ICO can hold BMP entries. Run the generator as an early CI step. Commit the generator, not the outputs. One drawing feeds the app icon, the installer icon, and the package icons, so the match rule holds by construction.
+
+### Run the shared PAF preflight on the source tree before CI
+
+The shared `check-package.py` in release mode runs on any system. It caught an undocumented launcher key (`ProgramExecutable64`) on this project before the first Windows build. A payload warning is normal at this stage: the payload exe is staged at build time.
+
+### Reuse the last proven project's packaging pattern
+
+This project copied the PartDrop pattern: a thin per-project wrapper that fetches the shared DevTools PAF tools at a pinned commit with size and hash checks, an NSIS script with per-user install, and a tag workflow that guards version agreement across the project file, the changelog, and `appinfo.ini`. Copying a proven pattern cost less than one new design and kept the traps already paid for.
+
+### Prove a freeze spec on the wrong OS first
+
+A PyInstaller spec that builds and runs on Linux proves the entry point and the spec shape. It does not prove the Windows build. The tag workflow still needs its own smoke step that runs the frozen exe on Windows (`--help`, `init`, `validate`, `cost`, `export`, `editor`) before any packaging step.
