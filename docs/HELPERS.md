@@ -20,6 +20,8 @@ Use the [aitools BLAKE3 memory harness](https://github.com/SeanShaffer88/aitools
 
 Use the [aitools Windows copy benchmark](https://github.com/SeanShaffer88/aitools/blob/main/docs/WINDOWS-COPY-BENCH.md) to compare synthetic copy runs against Robocopy and verify the output. Time the verification separately. This test does not measure cold-cache or network performance.
 
+Use the [aitools Windows sequential copy pilot](https://github.com/SeanShaffer88/aitools/blob/main/docs/WINDOWS-SEQUENTIAL-COPY.md) to measure synthetic buffered and unbuffered copies with the same flush and hash checks. The pilot also checks cancellation and refusal to overwrite. It does not measure real app or cold-cache performance.
+
 | Helper | Purpose | Writes |
 | --- | --- | --- |
 | `Get-DevEnvironment.ps1` | Inventory command paths, safe version probes, Visual Studio installations, and Android SDK directories | None |
