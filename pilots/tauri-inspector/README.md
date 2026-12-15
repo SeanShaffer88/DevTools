@@ -13,6 +13,12 @@ From this directory, in PowerShell 7:
 ./native-smoke.ps1
 ```
 
+If the MSVC or Windows SDK check blocks `verify.ps1 -Task frontend`, run
+`node --test tests/frontend.test.mjs` from this directory. This uses the
+existing frontend tests with a simulated DOM and Tauri bridge. It does not
+test the native build, WebView2, or keyboard behavior. Keep the MSVC and SDK
+checks for the native tasks.
+
 The default smoke runs two separate native launches and writes a summary linking both runs. Inspection uses a local Git fixture and checks folder confirmation, restored keyboard focus, rendered Git evidence and Escape dismissal. Cancellation uses a private delayed fixture and verifies the helper and descendants exit before app teardown. Run the default workflow with PowerShell 7.4 or later to configure the cancellation fixture per launch. The default workflow also uses installed Git and the Windows C# compiler. The Startup scenario supports PowerShell 7.0. Pass a single scenario with `-Scenario Startup`, `-Scenario Inspection` or `-Scenario Cancellation` when diagnosing failures.
 
 The smoke locates an exposed owned caption point within a bounded work-area scan and records foreground and occlusion diagnostics. Inspect and Cancel use one verified UI Automation InvokePattern dispatch. Tab navigation and picker Escape remain actual keyboard input.
