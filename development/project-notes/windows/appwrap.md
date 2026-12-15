@@ -38,3 +38,13 @@ Installer compiler, installer lifecycle, and PortableApps design.
 **Evidence.** [AppWrap draft #114](https://github.com/SeanShaffer88/AppWrap/pull/114) replays this order in the view and tests the reduced-motion rule. Run `node --test scripts/test-installer-actions.mjs scripts/test-ribbon-progress.mjs` in that checkout. The replay and a browser renderer check passed. This is not native install or uninstall proof. Keep a separate native test for the exact package.
 
 For other projects, add one replay where a real event or terminal result was misread. Keep sample data synthetic. Add it to the existing project test command before adding a new runner.
+
+## Verify the file after an MSI upgrade
+
+An MSI exit code of 0 does not prove that Windows replaced an executable. In a Windows 11 x64 rehearsal, two different executables had the same FileVersion. The new MSI had a higher package version, but Windows kept the old executable. The upgrade replaced it when the test used an executable with a lower FileVersion.
+
+1. Use a signed-off test fixture with the same install scope and component identities as the candidate. Record the installed file’s FileVersion and SHA-256 before the upgrade.
+2. Run the exact candidate in a disposable Windows VM. Keep the verbose MSI log. After setup exits, check the installed file’s version and SHA-256 against the candidate. If the hash did not change, check the log for a file replacement decision.
+3. Use the lower FileVersion case to qualify a normal forward upgrade. Keep equal-version replacement, rollback, and migration from an EXE as separate checks. Do not force replacement to make the normal upgrade test pass.
+
+[Staged build used for the Windows rehearsal](https://github.com/SeanShaffer88/AppWrap/actions/runs/49338505472). This result is for the tested per-user MSI. It does not establish how every MSI handles equal-version files.
