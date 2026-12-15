@@ -18,6 +18,8 @@ Use the [aitools Change-to-Check Planner](https://github.com/SeanShaffer88/aitoo
 
 Use the [aitools Windows copy benchmark](https://github.com/SeanShaffer88/aitools/blob/main/docs/WINDOWS-COPY-BENCH.md) to compare synthetic copy runs against Robocopy and verify the output. Time the verification separately. This test does not measure cold-cache or network performance.
 
+Use the [aitools BLAKE3 memory harness](https://github.com/SeanShaffer88/aitools/blob/main/harnesses/profiling/blake3-memory/README.md) to compare single-thread and two-thread hashing on the same synthetic bytes. This verifies digest parity and measures hashing only, not transfer speed.
+
 | Helper | Purpose | Writes |
 | --- | --- | --- |
 | `Get-DevEnvironment.ps1` | Inventory command paths, safe version probes, Visual Studio installations, and Android SDK directories | None |
