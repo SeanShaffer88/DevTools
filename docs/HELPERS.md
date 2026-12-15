@@ -12,6 +12,8 @@ $tools = if ($env:DEVTOOLS) { $env:DEVTOOLS } else { (Resolve-Path .).Path }
 # (or Split-Path $PSScriptRoot -Parent when they sit in a subfolder such as tests/).
 ```
 
+For a disposable Windows VM or Android emulator, use the [aitools Test Bench Preflight](https://github.com/SeanShaffer88/aitools/blob/main/docs/TEST-BENCH-PREFLIGHT.md) before a long run. It checks local headroom and recent target observations. It does not acquire a lock, check the desktop itself, or replace native tests.
+
 | Helper | Purpose | Writes |
 | --- | --- | --- |
 | `Get-DevEnvironment.ps1` | Inventory command paths, safe version probes, Visual Studio installations, and Android SDK directories | None |
