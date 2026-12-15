@@ -22,6 +22,8 @@ Use the [aitools Windows copy benchmark](https://github.com/SeanShaffer88/aitool
 
 Use the [aitools Windows sequential copy pilot](https://github.com/SeanShaffer88/aitools/blob/main/docs/WINDOWS-SEQUENTIAL-COPY.md) to measure synthetic buffered and unbuffered copies with the same flush and hash checks. The pilot also checks cancellation and refusal to overwrite. It does not measure real app or cold-cache performance.
 
+Use the [aitools transfer recovery fixture](https://github.com/SeanShaffer88/aitools/blob/main/harnesses/testing/transfer-recovery/README.md) to check file hashes after resolving two conflicts in separate retries. The fixture does not run a copier or verify its status labels.
+
 | Helper | Purpose | Writes |
 | --- | --- | --- |
 | `Get-DevEnvironment.ps1` | Inventory command paths, safe version probes, Visual Studio installations, and Android SDK directories | None |
