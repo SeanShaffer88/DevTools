@@ -24,6 +24,8 @@ Use the [aitools Windows sequential copy pilot](https://github.com/SeanShaffer88
 
 Use the [aitools transfer recovery fixture](https://github.com/SeanShaffer88/aitools/blob/main/harnesses/testing/transfer-recovery/README.md) to check file hashes after resolving two conflicts in separate retries. The fixture does not run a copier or verify its status labels.
 
+Use the [aitools Move safety fixture](https://github.com/SeanShaffer88/aitools/blob/main/harnesses/testing/transfer-recovery/README.md#move-safety-fixture) to check two-target copies and source retention. It does not run a copier or prove durability.
+
 | Helper | Purpose | Writes |
 | --- | --- | --- |
 | `Get-DevEnvironment.ps1` | Inventory command paths, safe version probes, Visual Studio installations, and Android SDK directories | None |
