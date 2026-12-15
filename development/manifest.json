@@ -362,8 +362,8 @@
     {
       "id": "canonical-resources-docs-v1-build-cache-fixtures-md",
       "path": "resources/docs/v1/build-cache-fixtures.md",
-      "sizeBytes": 1191,
-      "sha256": "bd6362eb82be6bf08595e8864a4da0c020175d58b6ee6640670161b8e51dd080",
+      "sizeBytes": 2731,
+      "sha256": "1c70097c024fac37e7212ff1024958a432db608061ede7c9da3b80a6e525708a",
       "identityEncoding": "utf8-lf"
     },
     {
@@ -782,8 +782,8 @@
     {
       "id": "resource-pack-development-resources-templates-testing-test-plan-md",
       "path": "development/resources/templates/testing/test-plan.md",
-      "sizeBytes": 857,
-      "sha256": "5aca839a6f12924201c75f07bdd02a9753d78fa801e82ea349adad2ce0892e1d",
+      "sizeBytes": 1101,
+      "sha256": "e2479d20b7702033535e0bec78b271321f99e41363125970d3fce7f8de72f23d",
       "identityEncoding": "raw-bytes"
     },
     {
