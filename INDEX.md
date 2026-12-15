@@ -61,6 +61,7 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | Find promising small GitHub repos for SEAN's stack (50 picks, Dec 2026: Windows desktop, packaging, dev tools, WoW addons, Godot) | [Promising repos index](resources/github/promising-repos.md) |
 | Find 50 more promising small GitHub repos (Dec 2026: Godot 4.7, Docker, VS Code, Unity, Sandboxie/VirtualBox, Ollama, fast search) | [Promising repos index, part 2](resources/github/promising-repos-2.md) |
 | Check synthetic Windows UI dispatch and late preview results | [FreezeLab in aitools](https://github.com/SeanShaffer88/aitools/blob/main/docs/WINDOWS-DEV.md#freezelab-synthetic-ui-freeze-check). Fixture only; use a live app test for release evidence. |
+| Check synthetic Windows settings retention and file sharing | [App-data fixture in aitools](https://github.com/SeanShaffer88/aitools/blob/main/docs/WINDOWS-DEV.md#synthetic-app-data-fixture). Fixture only; use a live app or installer test for release evidence. |
 | Run a configured local quality gate | [workflow_tools/gaterunner/README.md](workflow_tools/gaterunner/README.md) |
 | Bundle machine-specific verification evidence | [workflow_tools/fieldverify/README.md](workflow_tools/fieldverify/README.md) |
 | Package a Windows app as PortableApps.com Portable | [portableapps/docs/07-end-to-end-workflow.md](portableapps/docs/07-end-to-end-workflow.md) |
