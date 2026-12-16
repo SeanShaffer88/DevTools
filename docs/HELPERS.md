@@ -241,3 +241,5 @@ Use the aitools [separate workers](https://github.com/SeanShaffer88/aitools/blob
 Use [the aitools PortableProof and sandbox fixtures](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-PORTABLE-PROOF.md) to record portable app changes and check that a disposable Linux build job cannot write to its test mount. These are separate checks; neither replaces a Windows installer test.
 
 Use [the aitools candidate syntax check](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-CANDIDATE-CHECK.md) to prepare one reviewed Python change for the sandbox. Keep networking off and do not mount DevTools. A syntax check does not run the code or replace project tests.
+
+Use the [aitools queue restart guide](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-QUEUE.md#restart-a-reviewed-read-only-queue) to review a new run after a read-only queue stops. Keep the old lease and its receipts. The synthetic test does not prove recovery after power loss.
