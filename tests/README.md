@@ -53,3 +53,7 @@ test skips where `pwsh` is unavailable.
 
 `tests/test_kotlin_check_project.py` covers the Android project
 checker's help output and missing-project error behavior.
+
+Test-WindowsDiagnostics skips the intentional native crash by default. Use
+-IncludeIntentionalCrash only on a disposable or hosted test bench. Windows
+can display a system error even when the failing child is isolated.
