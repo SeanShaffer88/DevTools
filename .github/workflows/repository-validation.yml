@@ -181,4 +181,4 @@ jobs:
         run: ./tests/Test-RuntimeSdkDependencies.ps1 -WorkRoot "$env:DEVTOOLS_CI_WORK" -EvidenceDirectory "$env:DEVTOOLS_CI_EVIDENCE"
       - name: Windows diagnostics tests
         shell: pwsh
-        run: ./tests/Test-WindowsDiagnostics.ps1 -WorkRoot "$env:DEVTOOLS_CI_WORK" -EvidenceDirectory "$env:DEVTOOLS_CI_EVIDENCE"
+        run: ./tests/Test-WindowsDiagnostics.ps1 -IncludeIntentionalCrash -WorkRoot "$env:DEVTOOLS_CI_WORK" -EvidenceDirectory "$env:DEVTOOLS_CI_EVIDENCE"
