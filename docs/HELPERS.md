@@ -239,3 +239,5 @@ Use [aitools Git task work areas](https://github.com/SeanShaffer88/aitools/blob/
 Use the aitools [separate workers](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-WORKERS.md), [local draft review](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-DRAFT-REVIEW.md), and [changed-file check planner](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-CHECK-PLAN.md) for bounded local work. These tools do not replace required project tests.
 
 Use [the aitools PortableProof and sandbox fixtures](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-PORTABLE-PROOF.md) to record portable app changes and check that a disposable Linux build job cannot write to its test mount. These are separate checks; neither replaces a Windows installer test.
+
+Use [the aitools candidate syntax check](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-CANDIDATE-CHECK.md) to prepare one reviewed Python change for the sandbox. Keep networking off and do not mount DevTools. A syntax check does not run the code or replace project tests.
