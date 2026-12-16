@@ -14,6 +14,8 @@ $tools = if ($env:DEVTOOLS) { $env:DEVTOOLS } else { (Resolve-Path .).Path }
 
 For a disposable Windows VM or Android emulator, use the [aitools Test Bench Preflight](https://github.com/SeanShaffer88/aitools/blob/main/docs/TEST-BENCH-PREFLIGHT.md) before a long run. It checks local headroom and recent target observations. It does not acquire a lock, check the desktop itself, or replace native tests.
 
+Use the [aitools Local Toolbox CLI](https://github.com/SeanShaffer88/aitools/blob/main/docs/LOCAL-TOOLBOX.md) to find installed tool paths, check resource headroom, and preview a GateRunner gate. Review the gate and its checkout before you run it. The inventory does not test the tools or replace a release check.
+
 Use [aitools Local Helper Handoff](https://github.com/SeanShaffer88/aitools/blob/main/docs/LOCAL-HELPER-HANDOFF.md) to route a reviewed offline evidence request to one approved checker. It plans by default. It cannot start agents, a VM, or a release.
 
 Use the [aitools Change-to-Check Planner](https://github.com/SeanShaffer88/aitools/blob/main/docs/CHANGE-TO-CHECK.md) to suggest checks from a Git diff and a reviewed recipe. It reports unmatched paths and retains checks marked always required. It does not run checks or waive project requirements.
