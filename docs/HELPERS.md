@@ -233,3 +233,5 @@ releases, see the [PowerShell support lifecycle](https://learn.microsoft.com/pow
 Use [aitools ctxslice, ctxroute and ctxstats](https://github.com/SeanShaffer88/aitools/blob/main/docs/CTXSLICE.md) for bounded local code and diagnostic packets. The router plans only and never sends a packet or applies a change.
 
 Use [aitools Toolbox run controls](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-RUN-CONTROLS.md) to check proposed changes without editing source, preview a release, and keep local audit records. A plan does not start a build or publish.
+
+Use [aitools Git task work areas](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-GIT-TASK.md) to preview and create a separate local Git work area. The tool prepares local review notes without a push or pull request.
