@@ -235,3 +235,5 @@ Use [aitools ctxslice, ctxroute and ctxstats](https://github.com/SeanShaffer88/a
 Use [aitools Toolbox run controls](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-RUN-CONTROLS.md) to check proposed changes without editing source, preview a release, and keep local audit records. A plan does not start a build or publish.
 
 Use [aitools Git task work areas](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-GIT-TASK.md) to preview and create a separate local Git work area. The tool prepares local review notes without a push or pull request.
+
+Use the aitools [separate workers](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-WORKERS.md), [local draft review](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-DRAFT-REVIEW.md), and [changed-file check planner](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-CHECK-PLAN.md) for bounded local work. These tools do not replace required project tests.
