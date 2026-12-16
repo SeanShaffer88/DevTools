@@ -18,3 +18,24 @@ Render the product controls at the minimum and common logical sizes. Put a long,
 Use [UiProbeKit](../../../windevkit/kits/UiProbeKit/README.md) on a real window owned by the test process. Record the launch conditions, the measured window DPI, and any difference between what is visible and what the Windows provider exposes. A rendered rectangle or generated name is not proof of Narrator speech. A mixed-DPI test needs two measured monitor scales, not image zoom.
 
 Reuse the [aitools transfer recovery fixture](https://github.com/SeanShaffer88/aitools/tree/main/harnesses/testing/transfer-recovery) for independent file hashes. It can detect unintended data changes, but cannot verify button names, focus, spoken feedback, or display behavior.
+
+### Reacquire the intended window during native UI checks
+
+Do not assume the first visible top-level handle for a process is its
+interactive window. Toolkits can create more than one window during
+startup. A legitimate window with an empty UI Automation tree can be
+the wrong target. Poll for a unique matching process and expected
+title or other stable identity. Reacquire it before a new tree snapshot
+and check ownership again before an action. Do not repeat an action
+after an ambiguous result. Use a timeout outside the provider call.
+
+When the first probe cannot distinguish a client problem from a
+provider problem, test both a known working Win32 or WinForms control
+and a minimal app with the same framework as the candidate. Compare
+with a separate native Microsoft UI Automation client using MTA and
+Raw View. Verify that an action changes synthetic state. In one
+Windows 11 x64 test, the first handle exposed one node; a later handle
+from the same process exposed nine nodes and allowed the button to be
+invoked. The existing UiProbeKit then passed after the test located the
+titled window on each read. This does not establish speech, keyboard
+focus order, mixed DPI, or compatibility for other apps.
