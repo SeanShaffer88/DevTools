@@ -39,3 +39,9 @@ from the same process exposed nine nodes and allowed the button to be
 invoked. The existing UiProbeKit then passed after the test located the
 titled window on each read. This does not establish speech, keyboard
 focus order, mixed DPI, or compatibility for other apps.
+
+For an audio-only clip from a synthetic desktop test, reuse the [aitools
+offline Windows speech readback harness](https://github.com/SeanShaffer88/aitools/tree/7587fb603335a5ede6303e0afaee914dc11ab452/harnesses/windows/speech-readback).
+Establish the real screen reader and selected control in the same bench.
+Compare the recognized text to the expected phrase. Preserve misheard
+words and incomplete recordings as limits, not passes.
