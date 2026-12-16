@@ -237,3 +237,5 @@ Use [aitools Toolbox run controls](https://github.com/SeanShaffer88/aitools/blob
 Use [aitools Git task work areas](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-GIT-TASK.md) to preview and create a separate local Git work area. The tool prepares local review notes without a push or pull request.
 
 Use the aitools [separate workers](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-WORKERS.md), [local draft review](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-DRAFT-REVIEW.md), and [changed-file check planner](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-CHECK-PLAN.md) for bounded local work. These tools do not replace required project tests.
+
+Use [the aitools PortableProof and sandbox fixtures](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-PORTABLE-PROOF.md) to record portable app changes and check that a disposable Linux build job cannot write to its test mount. These are separate checks; neither replaces a Windows installer test.
