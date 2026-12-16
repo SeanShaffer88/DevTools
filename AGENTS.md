@@ -14,3 +14,13 @@ Read `README.md` and `toolkit.json` before using or extending the PowerShell hel
 - Android lifecycle: `Invoke-AndroidLifecycle.ps1` requires explicit serial/package/tasks. Adapters require explicit trust; rotation requires an app adapter. Never change global device settings. Fake-ADB tests do not establish real-device behavior.
 - WoW diagnostics: `New-WowDiagnosticsAddon.ps1` generates into a new destination using an explicit client profile. Generation does not install/run the addon; real-client taint and performance require separate checks.
 - Quality resources: `Get-DevReference.ps1 -Resources` searches original UI baselines, device/asset budgets, API/save/IPC schemas and media attribution notes in `resources/quality/v1`. `resources/Test-MediaAttribution.ps1` checks supplied hashes and declared attribution; license strings do not prove legal rights.
+
+<!-- toolbox-contract:begin -->
+## Toolbox handoff
+
+Use the [shared Toolbox guide](https://github.com/SeanShaffer88/aitools/blob/main/docs/LOCAL-TOOLBOX.md) before planning a build, test, package check, or release check. Use the project's own instructions and pinned tool versions first.
+
+- On a configured Windows workbench, run the local Toolbox status check and use the relevant Headroom preflight before a large job. For GateRunner, preview the project gate, review its commands and checkout, then run the reviewed gate. Without the workbench, use the same repository-native commands and report which Toolbox checks were not run.
+- Delegate only named, reviewed checks. Pass the checkout and revision, the files or fixture, the expected result, and the evidence to return. Use Toolbox handoff for supported offline evidence checks. Do not give another worker release, publish, credential, or cleanup authority through a handoff.
+- Reuse PublishPilot for release-file verification, PortableProfiles for portable launcher checks, and the project's documented tools for native tests. A helper result is evidence for that check only; it cannot waive any required project or release gate.
+<!-- toolbox-contract:end -->
