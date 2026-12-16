@@ -57,3 +57,8 @@ For a transfer journal fixture, use the [aitools synthetic receipt replay](https
 Assert every prefix before the observed outcome stays incomplete. Separate
 an intent, API acknowledgement, and an independent observation. A trace
 does not authorize source removal or establish power-loss safety.
+
+Use the [Windows NTFS rename probe](https://github.com/SeanShaffer88/aitools/blob/1f80fa1125641110065de97317949db134546bb3/harnesses/testing/transfer-recovery/README.md#native-ntfs-rename-probe)
+to test a no-replace rename on synthetic files. It checks the collision
+and independently checks the file ID, digest, write time, origin marker,
+and unrelated sentinel. A passing probe is not a product release check.
