@@ -52,3 +52,8 @@ to verify actual Windows DPI and each usable work area. The full monitor
 rectangle includes the taskbar. Give the app a short settling interval,
 then compare the old and new bounds. A fit at one work-area size does
 not establish a fit at the same scale on a smaller display.
+
+For a transfer journal fixture, use the [aitools synthetic receipt replay](https://github.com/SeanShaffer88/aitools/blob/b254bc4635ea9f464cd2c400484b4a2c5d08ca7c/harnesses/testing/transfer-recovery/README.md#synthetic-move-receipt-replay).
+Assert every prefix before the observed outcome stays incomplete. Separate
+an intent, API acknowledgement, and an independent observation. A trace
+does not authorize source removal or establish power-loss safety.
