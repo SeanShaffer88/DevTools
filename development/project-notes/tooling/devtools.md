@@ -45,3 +45,10 @@ offline Windows speech readback harness](https://github.com/SeanShaffer88/aitool
 Establish the real screen reader and selected control in the same bench.
 Compare the recognized text to the expected phrase. Preserve misheard
 words and incomplete recordings as limits, not passes.
+
+Before moving an app between monitors, use the [aitools display
+inventory](https://github.com/SeanShaffer88/aitools/tree/3cc35f9ace50ef28efd3e4e2ddb805953e047a69/harnesses/windows/display-inventory)
+to verify actual Windows DPI and each usable work area. The full monitor
+rectangle includes the taskbar. Give the app a short settling interval,
+then compare the old and new bounds. A fit at one work-area size does
+not establish a fit at the same scale on a smaller display.
