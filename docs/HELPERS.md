@@ -229,3 +229,5 @@ One row per exception. Everything not listed here needs only the baseline.
 The same data lives in machine-readable form in `toolkit.json` under
 `requires.powerShellByHelper`. For the bundled .NET versions and currently supported
 releases, see the [PowerShell support lifecycle](https://learn.microsoft.com/powershell/scripting/install/powershell-support-lifecycle).
+
+Use [aitools ctxslice, ctxroute and ctxstats](https://github.com/SeanShaffer88/aitools/blob/main/docs/CTXSLICE.md) for bounded local code and diagnostic packets. The router plans only and never sends a packet or applies a change.
