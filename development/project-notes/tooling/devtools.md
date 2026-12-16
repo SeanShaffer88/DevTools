@@ -58,6 +58,20 @@ Assert every prefix before the observed outcome stays incomplete. Separate
 an intent, API acknowledgement, and an independent observation. A trace
 does not authorize source removal or establish power-loss safety.
 
+For a VM power-cut test, make the fixture’s own boot marker durable before
+arming the child. In one Windows NTFS trial, an ordinary write left a file
+with the expected length but all zero bytes after the cut. The observer
+started, but could not parse the marker. This was a test prerequisite
+failure, not evidence that the transfer recovered or lost data.
+
+Use an exclusive create, write-through and an explicit disk flush for a
+small marker, then read it back before arming. Record the armed boot token
+in a separate host witness, require a different boot after the cut, and
+check the marker contents rather than the file length. A corrected
+Windows VM trial reached the native file checks on first logon. A passed
+fixture qualifies only the checkpoint and configuration under test, not
+a physical power loss or a different release binary.
+
 Use the [Windows NTFS rename probe](https://github.com/SeanShaffer88/aitools/blob/1f80fa1125641110065de97317949db134546bb3/harnesses/testing/transfer-recovery/README.md#native-ntfs-rename-probe)
 to test a no-replace rename on synthetic files. It checks the collision
 and independently checks the file ID, digest, write time, origin marker,
