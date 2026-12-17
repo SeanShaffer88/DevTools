@@ -1,10 +1,66 @@
 # Changelog
 
 All notable changes to this repo. The current version is in [`VERSION`](VERSION) and
-in `toolkit.json` (`version`); both read **0.4.0**.
+in `toolkit.json` (`version`); both read **0.7.3**.
+
+## [0.7.3] - 2026-12-08
+
+- Expanded PortableApps guidance for advanced extension points, install-time downloads, community catalogs, and package/license verification.
+- Strengthened package validation and scaffolders; added regression coverage for PAL schemas, safe paths, installer downloads, and non-overwriting behavior.
+
+## [0.7.2] - 2026-12-07
+
+- Added Vex's vector-art skill to the Godot profile; its `--godot` export produces Godot SpriteFrames.
+- Added Shader Skills and Sprite Stack Animation as scoped references, not default Godot recommendations.
+- Expanded the catalog to 378 resources and 122 installables.
+
+## [0.7.1] - 2026-12-07
+
+- Added safe first-party skills/rules copy-install: dry-run by default, only selected or profile-matched local files, existing destination files are never overwritten, and existing project `AGENTS.md` is never modified.
+- Added a standalone `copy_local_resources.py` helper and an independent PowerShell `-ApplyLocalResources` switch that copies without running third-party installers or writing MCP config.
+- Skills copy under `.agents/skills/<skill-id>/`; rule templates stage under `.agents/rules/DevTools/` for review and manual adoption.
+
+## [0.7.0] - 2026-12-07
+
+- Added the first-party, offline `ai-resources/local-mcps/devtools_mcp_server.py` MCP server with tools to list domains, search DevTools knowledge/resources, plan project setup, and read bundled skills/rules.
+- Added six reusable local `SKILL.md` resources for Windows x64 desktop, Godot, Kotlin/C++ games, WoW addons, PortableApps packaging, and authorized Windows x64 security/reversing.
+- Added six drop-in `AGENTS.md` rule templates for Godot, WoW addons, Rust/C++ x64, Python backend, database/DevOps, and Windows x64.
+- Registered the MCP, skills, and rules in the 375-resource directory, 120 installables, and relevant stack profiles; added a PortableApps profile and generated bundle paths.
+- Added MCP protocol/catalog tests and fixed VS Code MCP config planning to use the resolved local DevTools server path.
+
+## [0.6.1] - 2026-12-07
+
+- Fixed `ai-resources/scripts/Install-AiProjectStack.ps1` so `-WriteMcpJson` strictly honors dry-run mode (never creates folders or writes files unless `-Apply` is also passed).
+- Fixed VS Code `.vscode\mcp.json` schema handling in `Install-AiProjectStack.ps1` and `setup_project.py --emit-mcp-json --client vscode`: uses top-level `"servers"` instead of `"mcpServers"`, and `Install-AiProjectStack.ps1` now preserves all existing top-level keys (such as `"inputs"` and `"$schema"`) plus existing server entries when merging.
+
+## [0.6.0] - 2026-12-07
+
+- Full AI-ingestion and documentation sync across the repository:
+  - Generated single-file `ai-resources/ai-bundle.md` combining the Windows 11 x64 auto-setup commands, all 12 stack profiles, all 107 actionable installables, and the full 362-resource directory for one-shot AI ingestion.
+  - Updated root `AGENTS.md`, `AGENT_GUIDE.md`, `README.md`, `INDEX.md`, `llms.txt`, and root `manifest.json` so any AI pointed at `SeanShaffer88/DevTools` immediately discovers `ai-resources/` auto-setup (`setup_project.py`, `Install-AiProjectStack.ps1`, `installables.json`, `profiles.json`, `ai-bundle.md`).
+  - Updated `ai-resources/playbooks/start-here-for-ai.md` and `ai-resources/CONTRIBUTING.md` to reflect the expanded catalog, Windows 11 x64 target (no ARM64), and Godot + Kotlin/C++ game-dev focus.
+
+## [0.5.2] - 2026-12-07
+
+- Removed Unity and Unreal Engine MCP entries from `ai-resources/` so game development resources focus on Godot and Kotlin/C++.
+
+## [0.5.1] - 2026-12-07
+
+- Added `ai-resources/scripts/Install-AiProjectStack.ps1`: Windows 11 x64 PowerShell 7 one-shot installer that calls `setup_project.py`, previews matched MCP servers, Agent Skills, Claude Code plugins, and VS Code extensions in dry-run mode by default, and installs them + merges `.mcp.json` / `.cursor\mcp.json` / `.vscode\mcp.json` when invoked with `-Apply` / `-WriteMcpJson`.
+
+## [0.5.0] - 2026-12-07
+
+- Massively expanded `ai-resources/` into an actionable AI Resource & Project Auto-Setup Hub for Windows 11 x64 (364 curated resources across 16 categories, up from 179 in 12):
+  - Expanded `categories/mcp-servers.md` from 23 to 116 MCP servers covering code intelligence (Context7, Serena, Repomix, DeepWiki, Tree-sitter), databases (PostgreSQL, SQLite, Supabase, Neon, Prisma, MongoDB, Redis, DuckDB, Qdrant, DBHub), cloud/DevOps (Azure, AWS, Cloudflare, Docker MCP Gateway, Kubernetes, Terraform, Vercel, Sentry, Grafana), browser/UI/design/game engines (Playwright, Chrome DevTools, shadcn/ui, Figma, Storybook, Godot, Blender, Unity, Unreal, Mobile ADB), collaboration, and Windows 11 x64 / security / reversing tools.
+  - Added four new categories: `categories/agent-skills.md` (28 Agent Skills / `SKILL.md` packs & marketplaces), `categories/plugins-and-extensions.md` (32 Claude Code plugins, LSP packs, hooks, and VS Code/Cursor/Neovim extensions), `categories/rules-and-instructions.md` (14 AI rules, `AGENTS.md`, Rulesync, Ruler, Spec Kit, OpenSpec, BMAD, Task Master), and `categories/ai-dev-utilities.md` (18 MCP managers, gateways, context packers, and AI CLIs).
+  - Added machine-readable `ai-resources/installables.json` (107 directly installable items with Windows 11 x64 commands, `.mcp.json` blocks, and env var names) and `ai-resources/profiles.json` (12 project-stack bundles).
+  - Added zero-dependency `ai-resources/scripts/setup_project.py` to detect any project's stack read-only and emit recommended MCPs, skills, plugins, extensions, rules, and ready-to-save `.mcp.json`.
+  - Added `ai-resources/playbooks/auto-setup-for-project.md`, extended `ai-resources/scripts/validate.py`, and added unit tests in `tests/test_ai_resources_setup.py`.
 
 ## [Unreleased]
 
+- Added localization steps and test checks to help you find missing translations and text that does not fit before release.
+- Added 111 GitHub references to the Godot guide so developers can find tools for making assets, building levels, and testing Android games without starting from scratch. The list includes Rune for standalone interfaces, Scrapling for permitted web research, and Construct for editable 3D props and scenes.
 - Added three read-only Godot static auditors to `ai_tools` (suite now 39
   commands), each with a guide, checked-in fixtures, and offline tests:
   `translation-csv-auditor` (Godot CSV translation structure, printf/`{name}`

@@ -1,7 +1,13 @@
 {
-  "schemaVersion": 1,
-  "catalogSha256": "9684dd1eb7cb5e51c9e76a9a0cd25473a48e864d00f9fae5fcde9bbb55100a9c",
+  "catalogSha256": "ca13f71274200612659c8a9742526f47efc7ba4cddd82e79b8df910416e9e9bb",
   "files": [
+    {
+      "id": "reusable-file-and-asset-workflows",
+      "path": "development/project-notes/tooling/reusable-file-workflows.md",
+      "sizeBytes": 6801,
+      "sha256": "a2774de714a6a9fc6d20d6377d35bcdea408604ce355c5e1c512d366ffa5d738",
+      "identityEncoding": "raw-bytes"
+    },
     {
       "id": "windows-windows-md",
       "path": "development/guides/windows.md",
@@ -47,8 +53,8 @@
     {
       "id": "websites-websites-md",
       "path": "development/guides/websites.md",
-      "sizeBytes": 3166,
-      "sha256": "0e0cef05b7fe40cebdfef9087a120e75b4c88c699bc1ef0b5b003605d1d8de57",
+      "sizeBytes": 10102,
+      "sha256": "2711496721a058d1f3628bece7e2192c510801c7ceda1c68604e9d5c752c9d98",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -208,8 +214,8 @@
     {
       "id": "canonical-portableapps-docs-07-end-to-end-workflow-md",
       "path": "portableapps/docs/07-end-to-end-workflow.md",
-      "sizeBytes": 8309,
-      "sha256": "c910c39011e88bee9652f0ecb5d031289df29b5e586c07500517e35de96a3676",
+      "sizeBytes": 8424,
+      "sha256": "7c6a45be8c93f6b22de2f53bc20edc563680396d4426389c8caa5368808bcefb",
       "identityEncoding": "utf8-lf"
     },
     {
@@ -257,8 +263,8 @@
     {
       "id": "canonical-kotlin-docs-16-testing-strategy-md",
       "path": "kotlin/docs/16-testing-strategy.md",
-      "sizeBytes": 10136,
-      "sha256": "f19af18705959c58a78c49c00b45200e6b2f58a8203d078b9077666498954d72",
+      "sizeBytes": 14412,
+      "sha256": "04fe5f4b2ec8d5b73ddda2fb6779ebbc4dcf92d8ed8ae0164d0db068f08db0d2",
       "identityEncoding": "utf8-lf"
     },
     {
@@ -313,15 +319,15 @@
     {
       "id": "canonical-godot-docs-03-export-pipeline-md",
       "path": "godot/docs/03-export-pipeline.md",
-      "sizeBytes": 3684,
-      "sha256": "76f0ced0c5a65eb132e68768d7670883cd62380da2985fac364fd743a6a57ddd",
+      "sizeBytes": 5232,
+      "sha256": "2d53646328cb93acdf67d49244c82affef935a8cd89890d6635e84e38ef91a0e",
       "identityEncoding": "utf8-lf"
     },
     {
       "id": "canonical-godot-docs-08-testing-and-ci-md",
       "path": "godot/docs/08-testing-and-ci.md",
-      "sizeBytes": 2067,
-      "sha256": "0b15b7aa98a8858df1305eb784cb94291a1036cf5d507aa0e6aca8ef45699e4b",
+      "sizeBytes": 3853,
+      "sha256": "dfbefc8999fbaf01250ae22a5900188b48c03855900714fafb4034395acdca47",
       "identityEncoding": "utf8-lf"
     },
     {
@@ -355,15 +361,15 @@
     {
       "id": "canonical-resources-docs-v1-build-cache-fixtures-md",
       "path": "resources/docs/v1/build-cache-fixtures.md",
-      "sizeBytes": 1191,
-      "sha256": "bd6362eb82be6bf08595e8864a4da0c020175d58b6ee6640670161b8e51dd080",
+      "sizeBytes": 2731,
+      "sha256": "1c70097c024fac37e7212ff1024958a432db608061ede7c9da3b80a6e525708a",
       "identityEncoding": "utf8-lf"
     },
     {
       "id": "canonical-forai-ai-index-md",
       "path": "forai/AI_INDEX.md",
-      "sizeBytes": 4400,
-      "sha256": "eb7dff3aed12acac8f74817bafbba1f2c27a95e918f08ea875aabf43c4720118",
+      "sizeBytes": 7554,
+      "sha256": "605541b46bbd10001db1c29471895c4dbbdbb5300ec4b2e62edab5bd664a83cd",
       "identityEncoding": "utf8-lf"
     },
     {
@@ -495,8 +501,8 @@
     {
       "id": "sample-portableapps-guide",
       "path": "development/guides/portableapps.md",
-      "sizeBytes": 2090,
-      "sha256": "302d26e64fba781d72ffe267d9052902fa888e29cf52f1a7257d77c77f552936",
+      "sizeBytes": 2889,
+      "sha256": "e5bfe5461735ff0e22d30f93de91de429394606da1e3d113ea084537591d9cec",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -523,8 +529,8 @@
     {
       "id": "acquire-portableapps",
       "path": "development/acquisitions/recipes/portableapps.md",
-      "sizeBytes": 2468,
-      "sha256": "188805184cc0a40e859bafb44579e8f4fc798086d31c6cf460eab1641b3df9b2",
+      "sizeBytes": 2735,
+      "sha256": "822cdf60335f292f7783fb0d89361b211580b02c4db9205b1e6d7424ffe8c2e2",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -537,8 +543,8 @@
     {
       "id": "resource-pack-development-resources-coverage-json",
       "path": "development/resources/coverage.json",
-      "sizeBytes": 43381,
-      "sha256": "48e3c33077c2a4b7e2b484ccfd4b29db477e6d79b7ad73b6b642d26ef3a8ebf5",
+      "sizeBytes": 43845,
+      "sha256": "c719ca7db6ddbe486fa7fd6762bd4eec84a164ae7b514910725bb26f3e85b128",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -551,8 +557,8 @@
     {
       "id": "resource-pack-development-resources-readme-md",
       "path": "development/resources/README.md",
-      "sizeBytes": 1592,
-      "sha256": "f5695f3b44b23087c0feaaaaa2affc57bb1f4a495bd319e3fa1cd5d33474357f",
+      "sizeBytes": 1915,
+      "sha256": "cfa5e79401e478306d0bfd250bdddca252cc21e4e7eb5d74445e6a745781d8b2",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -775,15 +781,15 @@
     {
       "id": "resource-pack-development-resources-templates-testing-test-plan-md",
       "path": "development/resources/templates/testing/test-plan.md",
-      "sizeBytes": 857,
-      "sha256": "5aca839a6f12924201c75f07bdd02a9753d78fa801e82ea349adad2ce0892e1d",
+      "sizeBytes": 1101,
+      "sha256": "e2479d20b7702033535e0bec78b271321f99e41363125970d3fce7f8de72f23d",
       "identityEncoding": "raw-bytes"
     },
     {
       "id": "resource-pack-contributing-md",
       "path": "CONTRIBUTING.md",
-      "sizeBytes": 1149,
-      "sha256": "d259d923374e9bd8bbf75269fca6f4fcc19d68084ff7e915fbf52a6aabac4391",
+      "sizeBytes": 1679,
+      "sha256": "33236b3e2e49dae03e6160b19e875092d4db3e6e5fd8a40b2051787cd1eb4bf6",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -1006,29 +1012,85 @@
     {
       "id": "development-verification-status",
       "path": "development/VERIFICATION-STATUS.md",
-      "sizeBytes": 12832,
-      "sha256": "9ff2c7eade219ab11431de4eb9ddcae1d94fb54b16fa761b89312533acb722d4",
+      "sizeBytes": 14416,
+      "sha256": "e1573bcf4dcb6e812d7e832bdd265a165a0ed31f855fc5da92bb3c262769606f",
       "identityEncoding": "raw-bytes"
     },
     {
-      "id": "game-assets-guide",
-      "path": "godot/assets/README.md",
-      "sizeBytes": 5069,
-      "sha256": "c3d868b154cf82dc4e315752fbc6dcaa2562dcf69d83c5d3187aba282d540724",
+      "id": "translation-readme-md",
+      "path": "development/translation/README.md",
+      "sizeBytes": 2768,
+      "sha256": "2076d3c9a6fb9e29c662ddb4bf3ff997c5801806bfbdfdf7fb8528d995d365e0",
       "identityEncoding": "raw-bytes"
     },
     {
-      "id": "game-assets-sources",
-      "path": "godot/assets/ASSET_SOURCES.md",
-      "sizeBytes": 21831,
-      "sha256": "386147ed6f5d20f0ab27f8898c9d4b5f1305233bbe076792473e156ff9ee4ff5",
+      "id": "translation-workflow-md",
+      "path": "development/translation/workflow.md",
+      "sizeBytes": 6494,
+      "sha256": "eb1d6c49929c9a49459acc768bed1ffb9dc82abef8d9243e1853889070ce0507",
       "identityEncoding": "raw-bytes"
     },
     {
-      "id": "game-assets-manifest",
-      "path": "godot/assets/manifest.json",
-      "sizeBytes": 76425,
-      "sha256": "b5cdebcc9c1f1b9048a2140029666ed5e7d56c5c73a1bae000df9433c4ebc9b0",
+      "id": "translation-formats-and-tools-md",
+      "path": "development/translation/formats-and-tools.md",
+      "sizeBytes": 3899,
+      "sha256": "7e02265b78dd79c65bdd726a019ddb718a905186a61479ae2033590f90fe17e0",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-brief-md",
+      "path": "development/translation/templates/brief.md",
+      "sizeBytes": 690,
+      "sha256": "03f7fa09f8fceb7bf2cb0200b49962b4e62bba42d9152e1ca3d517f5e0dc6411",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-glossary-csv",
+      "path": "development/translation/templates/glossary.csv",
+      "sizeBytes": 110,
+      "sha256": "e17fe71593d17101423f644b7e05b5380c3951eabb266e8761932e822ba403dd",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-segments-csv",
+      "path": "development/translation/templates/segments.csv",
+      "sizeBytes": 253,
+      "sha256": "cc9893b86e8c7679ab74cdbf7c44b3aceb13f9b4d21e58ec6063dea8de982e32",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-memory-tmx",
+      "path": "development/translation/templates/memory.tmx",
+      "sizeBytes": 546,
+      "sha256": "03d50382198006539c3957463cc2a539b2b4d9d92c5456ee2791b43ebb0cb3a7",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-interchange-xlf",
+      "path": "development/translation/templates/interchange.xlf",
+      "sizeBytes": 439,
+      "sha256": "2f8a2258d2493982ddf84afc821841e92f4adf4fb5adb6cfb1e851c851122a37",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-messages-po",
+      "path": "development/translation/templates/messages.po",
+      "sizeBytes": 370,
+      "sha256": "33c1562f6a0372a3fa2d6e1786f2e8fcb9db7a1531da8fb610587372bb8b2994",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-captions-srt",
+      "path": "development/translation/templates/captions.srt",
+      "sizeBytes": 121,
+      "sha256": "d061e909d10e769a8d25f68c5df827d51bec5714122a5e61e2e8fb0587ab4dda",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "translation-translation-qa-py",
+      "path": "development/tools/translation_qa.py",
+      "sizeBytes": 4538,
+      "sha256": "99aa6091da9d32ab0bcad9036038ce89d717f9f661e2f6a215a2534bb7ab3e35",
       "identityEncoding": "raw-bytes"
     },
     {
@@ -2318,6 +2380,28 @@
       "sizeBytes": 209182,
       "sha256": "428cfe93520f2aed5e413a220b0db5bba5b17e2ebe5a64e4a8efa9eeeb67ec5f",
       "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "game-assets-guide",
+      "path": "godot/assets/README.md",
+      "sizeBytes": 5069,
+      "sha256": "c3d868b154cf82dc4e315752fbc6dcaa2562dcf69d83c5d3187aba282d540724",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "game-assets-sources",
+      "path": "godot/assets/ASSET_SOURCES.md",
+      "sizeBytes": 21831,
+      "sha256": "386147ed6f5d20f0ab27f8898c9d4b5f1305233bbe076792473e156ff9ee4ff5",
+      "identityEncoding": "raw-bytes"
+    },
+    {
+      "id": "game-assets-manifest",
+      "path": "godot/assets/manifest.json",
+      "sizeBytes": 76425,
+      "sha256": "b5cdebcc9c1f1b9048a2140029666ed5e7d56c5c73a1bae000df9433c4ebc9b0",
+      "identityEncoding": "raw-bytes"
     }
-  ]
+  ],
+  "schemaVersion": 1
 }
