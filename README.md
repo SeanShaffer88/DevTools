@@ -1,7 +1,7 @@
 # Local Developer Toolkit
 
 A local, offline-first developer toolkit: a root layer of PowerShell 7 helpers for
-inspecting, building and checking Windows / WoW / Android projects, two optional
+inspecting, building and checking Windows / WoW / Android projects, optional
 Python tool suites, and a twelve-domain development knowledge library. No install,
 no telemetry, no automatic downloads.
 
@@ -53,8 +53,8 @@ substitute check must prove the same behavior before it can close a requirement.
 - Not a credential store: no helper supplies, stores or asks for credentials.
 - Not a feature enabler: no helper changes global settings or enables features.
 - Not a sandbox: helpers run with your rights. See [`docs/THREAT-MODEL.md`](docs/THREAT-MODEL.md).
-- Not a cloud service: everything runs locally; the only network use is a dependency
-  audit you explicitly opt into.
+- Not a cloud service. Tools run locally. A dependency audit or GitHub evidence
+  check uses the network only when you request it.
 
 ## What runs what
 
@@ -64,6 +64,7 @@ substitute check must prove the same behavior before it can close a requirement.
 | AI-native utilities (36 tools) | Python 3.10+, standard library only | `ai_tools/` |
 | GateRunner | Python 3.11+, standard library only | `workflow_tools/gaterunner/` |
 | FieldVerify | Python 3.10+, standard library only | `workflow_tools/fieldverify/` |
+| Project Desk | Python 3.11+, standard library only | [`workflow_tools/project_desk/`](workflow_tools/project_desk/README.md) |
 | Bundled Lua 5.1.5 | Prebuilt local `lua.exe` / `luac.exe` (explicitly approved; upstream MIT license retained in `tools/lua-5.1.5/`) | `tools/lua-5.1.5/` |
 
 PowerShell version exceptions (7.1 / 7.3 minimums, and the two Windows PowerShell 5.1

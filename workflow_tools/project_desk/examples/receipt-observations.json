@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "observations": [
+    {
+      "check_id": "clean-start",
+      "kind": "manual",
+      "result": "pass",
+      "context_sha256": "ba51b6a693ad2834b67462446db5a8aaf715fdc65f069ad5e4780a2206477895",
+      "artifact_sha256": "5d4cd74412686f96d2c25dbdad1951749f98457c4df18fe32cb670865ef5d4f7",
+      "platform": "windows-11-x64",
+      "windows_build": 26200,
+      "evidence_ref": "example-start"
+    },
+    {
+      "check_id": "restart-cleanup",
+      "kind": "manual",
+      "result": "fail",
+      "context_sha256": "6cbbb8d928e9d628a9adfc5bc903f0543f654bb3d9b8507fd9e89d241f4f54f4",
+      "artifact_sha256": "5d4cd74412686f96d2c25dbdad1951749f98457c4df18fe32cb670865ef5d4f7",
+      "platform": "windows-11-x64",
+      "windows_build": 26200,
+      "evidence_ref": "example-restart"
+    }
+  ]
+}

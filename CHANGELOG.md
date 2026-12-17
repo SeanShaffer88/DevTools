@@ -59,6 +59,9 @@ in `toolkit.json` (`version`); both read **0.7.3**.
 
 ## [Unreleased]
 
+- Use Project Desk to check release evidence, prepare a Windows test checklist, and read a short summary of a Git checkout. It does not publish a release.
+- Run CtxDrop tests from Project Desk. The report identifies the exact commit. The full log stays on your computer. Windows 11 installer checks stay separate.
+
 - Added localization steps and test checks to help you find missing translations and text that does not fit before release.
 - Added 111 GitHub references to the Godot guide so developers can find tools for making assets, building levels, and testing Android games without starting from scratch. The list includes Rune for standalone interfaces, Scrapling for permitted web research, and Construct for editable 3D props and scenes.
 - Added `ai_tools/manifest.json`: a machine-readable index of all 36 `ai_tools`
