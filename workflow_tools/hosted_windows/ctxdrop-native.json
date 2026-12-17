@@ -1,0 +1,53 @@
+{
+  "project": "CtxDrop native Windows release proof",
+  "checks": [
+    {
+      "id": "candidate-hash",
+      "kind": "manual",
+      "title": "Verify the exact candidate in the guest",
+      "prompt": "Did you record the source commit and stage run, and match the Setup SHA-256 in the guest to the verified release receipt before running Setup?"
+    },
+    {
+      "id": "fresh-desktop",
+      "kind": "manual",
+      "title": "Verify Windows 11 x64 and an isolated desktop",
+      "prompt": "Did you record the Windows 11 build and x64 architecture and use a clean, isolated guest with no user files or writable host shares?"
+    },
+    {
+      "id": "clean-install",
+      "kind": "manual",
+      "title": "Check clean install and launch",
+      "prompt": "Did the official Setup install once in a clean profile, create the expected links, and launch the app and command-line tool?"
+    },
+    {
+      "id": "stable-upgrade",
+      "kind": "manual",
+      "title": "Check upgrade from the supported stable release",
+      "prompt": "Did the published stable Setup match its recorded hash, and did the upgrade keep one app registration, the changed setting, and the synthetic files?"
+    },
+    {
+      "id": "beta-upgrade",
+      "kind": "manual",
+      "title": "Check upgrade from the supported beta release",
+      "prompt": "Did the published beta Setup match its recorded hash, and did the upgrade keep one app registration, the changed setting, and the synthetic files?"
+    },
+    {
+      "id": "restore",
+      "kind": "manual",
+      "title": "Check Restore on the installed build",
+      "prompt": "Did the installed command-line tool restore the unchanged original and preserve a newer edit on the local Windows test drive?"
+    },
+    {
+      "id": "reinstall",
+      "kind": "manual",
+      "title": "Check reinstall",
+      "prompt": "Did the same Setup reinstall cleanly and keep the settings and both synthetic files?"
+    },
+    {
+      "id": "settings-uninstall",
+      "kind": "manual",
+      "title": "Check Windows Settings uninstall",
+      "prompt": "In Windows Settings, did Uninstall select No by default on the data-removal prompt, remove the app, links, and registration, and keep the exact settings bytes and both synthetic files?"
+    }
+  ]
+}
