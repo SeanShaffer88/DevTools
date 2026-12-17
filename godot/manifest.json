@@ -1,4 +1,37 @@
 {
+  "repo": "SeanShaffer88/DevTools",
+  "generated": "2026-12-10",
+  "purpose": "Godot Android development — knowledge base",
+  "startHere": [
+    "AGENTS.md",
+    "README.md"
+  ],
+  "readingOrder": [
+    "README.md",
+    "AGENTS.md",
+    "SOURCES.md",
+    "docs/.gitattributes",
+    "docs/01-engine-and-versions.md",
+    "docs/02-project-anatomy.md",
+    "docs/03-export-pipeline.md",
+    "docs/04-languages.md",
+    "docs/05-google-play.md",
+    "docs/06-plugins.md",
+    "docs/07-asset-store.md",
+    "docs/08-testing-and-ci.md",
+    "docs/09-permissions.md",
+    "docs/10-renderers.md",
+    "docs/physics-resources.md",
+    "docs/prototype-verification-lessons.md",
+    "reference/android-preset-options.md",
+    "reference/github-godot-tools.md",
+    "reference/version-matrix.md",
+    "checklists/first-export-checklist.md",
+    "checklists/play-release-checklist.md",
+    "templates/README.md",
+    "examples/README.md",
+    "tools/README.md"
+  ],
   "files": [
     {
       "path": "3d-to-2d/3d-to-2d-diff-regressions-packer/.gitignore",
@@ -421,8 +454,8 @@
       "summary": "06 — Android plugins"
     },
     {
-      "bytes": 8287,
       "path": "docs/07-asset-store.md",
+      "bytes": 7120,
       "summary": "07 — The Asset Store (and the Asset Library it replaced)"
     },
     {
@@ -1229,54 +1262,6 @@
       "path": "tools/build-ai-bundle.py",
       "bytes": 4415,
       "summary": ""
-    },
-    {
-      "path": "assets/README.md",
-      "bytes": 5069,
-      "summary": "Free Godot Game Assets"
-    },
-    {
-      "path": "assets/ASSET_SOURCES.md",
-      "bytes": 21831,
-      "summary": "Game Asset Sources and Licenses"
-    },
-    {
-      "path": "assets/manifest.json",
-      "bytes": 76425,
-      "summary": ""
     }
-  ],
-  "generated": "2026-12-10",
-  "purpose": "Godot Android development — knowledge base",
-  "readingOrder": [
-    "README.md",
-    "AGENTS.md",
-    "SOURCES.md",
-    "docs/.gitattributes",
-    "docs/01-engine-and-versions.md",
-    "docs/02-project-anatomy.md",
-    "docs/03-export-pipeline.md",
-    "docs/04-languages.md",
-    "docs/05-google-play.md",
-    "docs/06-plugins.md",
-    "docs/07-asset-store.md",
-    "docs/08-testing-and-ci.md",
-    "docs/09-permissions.md",
-    "docs/10-renderers.md",
-    "docs/physics-resources.md",
-    "docs/prototype-verification-lessons.md",
-    "reference/android-preset-options.md",
-    "reference/github-godot-tools.md",
-    "reference/version-matrix.md",
-    "checklists/first-export-checklist.md",
-    "checklists/play-release-checklist.md",
-    "templates/README.md",
-    "examples/README.md",
-    "tools/README.md"
-  ],
-  "repo": "SeanShaffer88/DevTools",
-  "startHere": [
-    "AGENTS.md",
-    "README.md"
   ]
 }

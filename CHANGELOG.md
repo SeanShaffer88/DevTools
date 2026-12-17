@@ -59,27 +59,11 @@ in `toolkit.json` (`version`); both read **0.7.3**.
 
 ## [Unreleased]
 
+- Use Project Desk to check release evidence, prepare a Windows test checklist, and read a short summary of a Git checkout. It does not publish a release.
+- Run CtxDrop tests from Project Desk. The report identifies the exact commit. The full log stays on your computer. Windows 11 installer checks stay separate.
+
 - Added localization steps and test checks to help you find missing translations and text that does not fit before release.
 - Added 111 GitHub references to the Godot guide so developers can find tools for making assets, building levels, and testing Android games without starting from scratch. The list includes Rune for standalone interfaces, Scrapling for permitted web research, and Construct for editable 3D props and scenes.
-- Added three read-only Godot static auditors to `ai_tools` (suite now 39
-  commands), each with a guide, checked-in fixtures, and offline tests:
-  `translation-csv-auditor` (Godot CSV translation structure, printf/`{name}`
-  placeholder drift, locale tags, duplicate keys, `.translation` registration,
-  and optional `tr()` usage cross-check), `collision-layer-auditor` (2D/3D
-  collision layer/mask matrix from scenes, instanced scenes, project layer
-  names, and literal script assignments; flags dead masks, unscanned/unnamed
-  layers, ray/shape-cast area/body opt-in mistakes, and Areas with monitoring
-  off while signals are connected), and `animation-track-auditor`
-  (AnimationPlayer track NodePath resolution including instances and `%Unique`
-  names, Godot 3→4 property renames, method tracks, duplicate tracks, autoplay,
-  and literal `play()`/`queue()` animation names). All three are original
-  implementations under the repo MIT license, standard library only, no network
-  or file writes; sources and the selection rationale are recorded in
-  `docs/GODOT-TOOL-RESEARCH-2026-12.md`. Updated the dispatcher registry,
-  `ai_tools/manifest.json`, `toolkit.json` `aiUtilities` (`fixtureCoverage` 39),
-  the `ai_tools` and root READMEs, and `AGENT_GUIDE.md`; added fixtures and tests
-  to `tests/test_ai_tools.py`. Verified on Python 3.11 (offline suite green);
-  Godot itself was not run (no engine binary in the working sandbox).
 - Added `ai_tools/manifest.json`: a machine-readable index of all 36 `ai_tools`
   dispatcher commands (command, module, guide, purpose) plus the shared report
   envelope and exit-code contract, generated from the `ai_tools/__main__.py`

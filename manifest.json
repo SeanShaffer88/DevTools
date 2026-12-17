@@ -1,4 +1,11 @@
 {
+  "repo": "SeanShaffer88/DevTools",
+  "generated": "2026-12-08",
+  "purpose": "Offline AI development workflows, canonical domain libraries, and the local developer toolkit",
+  "startHere": [
+    "INDEX.md",
+    "README.md"
+  ],
   "domains": [
     {
       "id": "portableapps",
@@ -1735,9 +1742,9 @@
       "summary": "06 — Android plugins"
     },
     {
-      "bytes": 8287,
-      "domain": "godot",
       "path": "godot/docs/07-asset-store.md",
+      "domain": "godot",
+      "bytes": 7120,
       "summary": "07 — The Asset Store (and the Asset Library it replaced)"
     },
     {
@@ -8193,7 +8200,7 @@
     {
       "path": "development/catalog.seed.json",
       "domain": "development",
-      "bytes": 168349,
+      "bytes": 163455,
       "summary": "Original offline development resource or validated fixture"
     },
     {
@@ -9795,31 +9802,6 @@
       "path": "ai-resources/manifest.json",
       "bytes": 7436,
       "summary": "AI resources domain manifest"
-    },
-    {
-      "path": "godot/assets/README.md",
-      "domain": "godot",
-      "bytes": 5069,
-      "summary": "Free Godot Game Assets"
-    },
-    {
-      "path": "godot/assets/ASSET_SOURCES.md",
-      "domain": "godot",
-      "bytes": 21831,
-      "summary": "Game Asset Sources and Licenses"
-    },
-    {
-      "path": "godot/assets/manifest.json",
-      "domain": "godot",
-      "bytes": 76425,
-      "summary": ""
     }
-  ],
-  "generated": "2026-12-08",
-  "purpose": "Offline AI development workflows, canonical domain libraries, and the local developer toolkit",
-  "repo": "SeanShaffer88/DevTools",
-  "startHere": [
-    "INDEX.md",
-    "README.md"
   ]
 }

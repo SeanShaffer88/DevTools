@@ -107,21 +107,3 @@ errors and eight captures in
 `runs/20261204T012033234Z-cbe82eb0ffe4405b9d43483c9e8ef02e/`.
 Those desktop observations do not establish native Android behavior or device
 performance; both remain unperformed.
-## Local Verified Asset Pack (DevTools)
-
-Unlike the link-only discovery references above, DevTools bundles a small curated
-pack of **verified local payloads** in [`godot/assets/`](../assets/README.md):
-226 free Godot game assets (3D models, skeletal animations, 2D sprites, tilesets,
-textures, VFX and audio) from the official Kenney Starter Kits (**CC0-1.0**) and
-`godotengine/godot-demo-projects` (**MIT**). Each file is pinned to an upstream
-commit and SHA-256, with its license and attribution recorded in
-[`ASSET_SOURCES.md`](../assets/ASSET_SOURCES.md) and a hash inventory in
-[`manifest.json`](../assets/manifest.json). Every pack keeps its upstream `LICENSE`.
-
-This pack is data only — no executable/project code, and nothing was imported or
-run in Godot. It does not replace the machine-local `GodotAssets` library above;
-it is a repo-bundled, redistribution-verified subset for prototyping. Candidates
-whose terms could not be verified for redistribution (Quaternius' QAL packs, brand
-logos, OFL fonts, third-party music) were excluded with reasons in the ledger.
-Verify offline with
-`python -m unittest discover -s development/tests -p test_game_assets.py -v`.

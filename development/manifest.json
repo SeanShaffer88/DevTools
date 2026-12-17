@@ -1,5 +1,6 @@
 {
-  "catalogSha256": "ca13f71274200612659c8a9742526f47efc7ba4cddd82e79b8df910416e9e9bb",
+  "schemaVersion": 1,
+  "catalogSha256": "b8c548ef7abdd73b50007963d64378080e77608117644b6bdbcaa2af12607d7a",
   "files": [
     {
       "id": "reusable-file-and-asset-workflows",
@@ -2380,28 +2381,6 @@
       "sizeBytes": 209182,
       "sha256": "428cfe93520f2aed5e413a220b0db5bba5b17e2ebe5a64e4a8efa9eeeb67ec5f",
       "identityEncoding": "raw-bytes"
-    },
-    {
-      "id": "game-assets-guide",
-      "path": "godot/assets/README.md",
-      "sizeBytes": 5069,
-      "sha256": "c3d868b154cf82dc4e315752fbc6dcaa2562dcf69d83c5d3187aba282d540724",
-      "identityEncoding": "raw-bytes"
-    },
-    {
-      "id": "game-assets-sources",
-      "path": "godot/assets/ASSET_SOURCES.md",
-      "sizeBytes": 21831,
-      "sha256": "386147ed6f5d20f0ab27f8898c9d4b5f1305233bbe076792473e156ff9ee4ff5",
-      "identityEncoding": "raw-bytes"
-    },
-    {
-      "id": "game-assets-manifest",
-      "path": "godot/assets/manifest.json",
-      "sizeBytes": 76425,
-      "sha256": "b5cdebcc9c1f1b9048a2140029666ed5e7d56c5c73a1bae000df9433c4ebc9b0",
-      "identityEncoding": "raw-bytes"
     }
-  ],
-  "schemaVersion": 1
+  ]
 }
