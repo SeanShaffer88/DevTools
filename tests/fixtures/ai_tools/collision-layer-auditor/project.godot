@@ -1,0 +1,11 @@
+config_version=5
+
+[application]
+
+config/name="CollisionLayerAuditor Fixture"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[layer_names]
+
+2d_physics/layer_1="Player"
+2d_physics/layer_2="Enemy"

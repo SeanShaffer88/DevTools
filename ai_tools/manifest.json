@@ -233,6 +233,24 @@
       "module": "ai_tools/wow_addon_packager.py",
       "guide": "ai_tools/tools/wow-addon-packager/README.md",
       "purpose": "Plan-first local WoW addon ZIP packaging from a validated TOC load graph; writes only with --apply"
+    },
+    {
+      "command": "translation-csv-auditor",
+      "module": "ai_tools/translation_csv_auditor.py",
+      "guide": "ai_tools/tools/translation-csv-auditor/README.md",
+      "purpose": "Godot CSV translation structure, placeholder-drift, and project-wiring audit"
+    },
+    {
+      "command": "collision-layer-auditor",
+      "module": "ai_tools/collision_layer_auditor.py",
+      "guide": "ai_tools/tools/collision-layer-auditor/README.md",
+      "purpose": "Static Godot 2D/3D collision layer/mask matrix and dead-wiring audit"
+    },
+    {
+      "command": "animation-track-auditor",
+      "module": "ai_tools/animation_track_auditor.py",
+      "guide": "ai_tools/tools/animation-track-auditor/README.md",
+      "purpose": "Static Godot AnimationPlayer track path, property, method, and animation-name audit"
     }
   ]
 }

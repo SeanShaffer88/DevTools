@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[node name="Main" type="Node2D"]
+
+[node name="Player" type="CharacterBody2D" parent="."]
+collision_layer = 1
+collision_mask = 3
+
+[node name="Enemy" type="CharacterBody2D" parent="."]
+collision_layer = 2
+collision_mask = 1
+
+[node name="Pickup" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 1
+monitoring = false
+
+[node name="Detector" type="RayCast2D" parent="."]
+collision_mask = 4
+
+[node name="Ghost" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 16
+
+[connection signal="body_entered" from="Pickup" to="." method="_on_pickup_body_entered"]

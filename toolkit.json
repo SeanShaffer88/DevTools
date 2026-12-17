@@ -1416,12 +1416,71 @@
           "Python >=3.10 stdlib"
         ],
         "resultSchemaVersion": 1
+      },
+      {
+        "command": "translation-csv-auditor",
+        "implementation": "ai_tools/translation_csv_auditor.py",
+        "guide": "ai_tools/tools/translation-csv-auditor/README.md",
+        "purpose": "Godot CSV translation structure, placeholder-drift, and project-wiring audit",
+        "parameters": [
+          "target",
+          "--delimiter",
+          "--source-locale",
+          "--require-complete",
+          "--check-usage",
+          "--max-files",
+          "--json",
+          "--text"
+        ],
+        "writes": [],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "collision-layer-auditor",
+        "implementation": "ai_tools/collision_layer_auditor.py",
+        "guide": "ai_tools/tools/collision-layer-auditor/README.md",
+        "purpose": "Static Godot 2D/3D collision layer/mask matrix and dead-wiring audit",
+        "parameters": [
+          "project",
+          "--scene",
+          "--scenes-only",
+          "--require-named-layers",
+          "--max-files",
+          "--json",
+          "--text"
+        ],
+        "writes": [],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
+      },
+      {
+        "command": "animation-track-auditor",
+        "implementation": "ai_tools/animation_track_auditor.py",
+        "guide": "ai_tools/tools/animation-track-auditor/README.md",
+        "purpose": "Static Godot AnimationPlayer track path, property, method, and animation-name audit",
+        "parameters": [
+          "project",
+          "--scene",
+          "--max-files",
+          "--json",
+          "--text"
+        ],
+        "writes": [],
+        "requirements": [
+          "Python >=3.10 stdlib"
+        ],
+        "resultSchemaVersion": 1
       }
     ],
     "validation": "tests/test_ai_tools.py",
     "validationCommand": "python -m unittest -v tests.test_ai_tools",
     "fixtureRoot": "tests/fixtures/ai_tools",
-    "fixtureCoverage": 36,
+    "fixtureCoverage": 39,
     "optionalExternalExecutables": [
       {
         "name": "Blender",

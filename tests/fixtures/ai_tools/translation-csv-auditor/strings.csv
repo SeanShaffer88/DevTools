@@ -1,0 +1,6 @@
+keys,en,fr,_notes
+GREET,"Hello, {name}!","Bonjour, {name}!",braces match
+SCORE,"Score: %d","Score: %s",printf drift
+EMPTY,"Hi","",untranslated
+DUP,"one","un",first
+DUP,"two","deux",duplicate key

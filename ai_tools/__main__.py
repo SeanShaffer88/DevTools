@@ -43,6 +43,9 @@ COMMANDS = {
     "toolchain-lock": "toolchain_lock",
     "userscript-metadata-checker": "userscript_metadata_checker",
     "wow-addon-packager": "wow_addon_packager",
+    "translation-csv-auditor": "translation_csv_auditor",
+    "collision-layer-auditor": "collision_layer_auditor",
+    "animation-track-auditor": "animation_track_auditor",
 }
 
 def main(argv=None):

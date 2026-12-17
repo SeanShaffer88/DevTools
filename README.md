@@ -61,7 +61,7 @@ substitute check must prove the same behavior before it can close a requirement.
 | Layer | Runtime | Where |
 | --- | --- | --- |
 | Core helpers | PowerShell 7 + built-in .NET — nothing else | Repo root `*.ps1`, `lib/` |
-| AI-native utilities (36 tools) | Python 3.10+, standard library only | `ai_tools/` |
+| AI-native utilities (39 tools) | Python 3.10+, standard library only | `ai_tools/` |
 | GateRunner | Python 3.11+, standard library only | `workflow_tools/gaterunner/` |
 | FieldVerify | Python 3.10+, standard library only | `workflow_tools/fieldverify/` |
 | Project Desk | Python 3.11+, standard library only | [`workflow_tools/project_desk/`](workflow_tools/project_desk/README.md) |
@@ -176,7 +176,7 @@ or the machine-readable [`manifest.json`](manifest.json).
 | Prompt-engineering library | [`prompt-architect/`](prompt-architect/) | `prompt-architect/README.md` |
 | ForAI resource library | [`forai/`](forai/) | `forai/AI_INDEX.md` |
 | WinDevKit shared development resources | [`windevkit/`](windevkit/) | `windevkit/docs/CATALOG.md` |
-| AI-native Python utilities (36 tools) | [`ai_tools/`](ai_tools/) | `ai_tools/README.md` |
+| AI-native Python utilities (39 tools) | [`ai_tools/`](ai_tools/) | `ai_tools/README.md` |
 | Workflow tools (GateRunner, FieldVerify) | [`workflow_tools/`](workflow_tools/) | `workflow_tools/README.md` |
 
 The PortableApps, WoW, Kotlin and Godot domains were merged in from their former
