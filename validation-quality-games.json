@@ -484,22 +484,22 @@
   ],
   "artifacts": [
     {
-      "path": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\Owned Fixture\\QualityFixture.exe",
+      "path": "<user-profile>\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\Owned Fixture\\QualityFixture.exe",
       "bytes": 162304,
       "sha256": "43C05816852B5431F52BA0CE50B3338D337731960EC38183113AA2AC597C8BDC"
     },
     {
-      "path": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\assets.json",
+      "path": "<user-profile>\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\assets.json",
       "bytes": 434,
       "sha256": "50FB7D4FD2728254CEE2717381642451F7FCA7D5451CD1F1E0C7C9F668F5C12E"
     },
     {
-      "path": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\diagnostics-harness.lua",
+      "path": "<user-profile>\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\diagnostics-harness.lua",
       "bytes": 2915,
       "sha256": "819D331D9DB425B9FF20504E414BA002D84BAD97622D3D9FE9CB37AB10ECD266"
     },
     {
-      "path": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\exact-argv.jsonl",
+      "path": "<user-profile>\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\exact-argv.jsonl",
       "bytes": 1564,
       "sha256": "F1354B399718CEA4617261917F5970445EC2703C9C0194DCEC4EADAD07BD359A"
     }
@@ -747,7 +747,7 @@
           "schemaVersion": 1,
           "startedUtc": "2026-11-03T23:15:15.3882729Z",
           "finishedUtc": "2026-11-03T23:15:15.9729371Z",
-          "projectPath": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\Owned Fixture",
+          "projectPath": "<user-profile>\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\Owned Fixture",
           "executable": "C:\\Program Files\\dotnet\\dotnet.exe",
           "argumentCount": 174,
           "processExitCode": 0,
@@ -756,13 +756,13 @@
           "error": null,
           "artifacts": [
             {
-              "path": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\Owned Fixture\\QualityFixture.dll",
+              "path": "<user-profile>\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07\\Owned Fixture\\QualityFixture.dll",
               "status": "Hashed",
               "sizeBytes": 15360,
               "sha256": "4E38B081B2A8AADAC4876D6340965D24A694006A4FF0217EBCAB1117381AB0F1"
             }
           ],
-          "runDirectory": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\runs\\20261103T231515386Z-a8553c3bbaa94daa9753947bb833f23e"
+          "runDirectory": "<user-profile>\\Documents\\DevTools\\runs\\20261103T231515386Z-a8553c3bbaa94daa9753947bb833f23e"
         }
       ],
       "command": "Installed dotnet Roslyn csc.dll /noconfig /nostdlib+ with explicit installed net10.0 reference assemblies, output QualityFixture.dll",
@@ -1468,6 +1468,6 @@
     "JSON1MiB/depth32; adapter1MiB stdout/stderr each; replay1-60sec/lifecycle1-30sec command",
     "No external dependencies/downloads; installed .NET fixture compiler and approved Lua5.1 only"
   ],
-  "fixturePath": "C:\\Users\\Sean Shaffer\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07",
+  "fixturePath": "<user-profile>\\Documents\\DevTools\\work\\quality-games\\run-d66fa5c8d6a34d3eb73ffbeb0053db07",
   "command": "pwsh -NoProfile -File tests/Test-QualityGames.ps1"
 }

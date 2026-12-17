@@ -31,23 +31,28 @@ esac
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SRC="$SCRIPT_DIR/../templates/MinimalAppPortable"
+case "$DEST" in
+    /*|[A-Za-z]:/*) ;;
+    *) DEST="./$DEST" ;;
+esac
 OUT="$DEST/${NAME}Portable"
 
-if [ -e "$OUT" ]; then
-    echo "Refusing to overwrite existing folder: $OUT" >&2
+# Create the parent first, then atomically claim the output directory. This
+# closes the check-then-copy race and never merges into an existing package.
+mkdir -p -- "$DEST"
+if ! mkdir -- "$OUT"; then
+    echo "Cannot create output folder (it exists or the parent is unwritable): $OUT" >&2
     exit 1
 fi
-
-mkdir -p "$OUT"
-cp -R "$SRC"/. "$OUT"/
+cp -R -- "$SRC"/. "$OUT"/
 
 # Renames: App subfolder, launcher INI, user-config example INI.
-[ -d "$OUT/App/AppName" ] && mv "$OUT/App/AppName" "$OUT/App/$NAME"
+[ -d "$OUT/App/AppName" ] && mv -- "$OUT/App/AppName" "$OUT/App/$NAME"
 [ -f "$OUT/App/AppInfo/Launcher/AppNamePortable.ini" ] && \
-    mv "$OUT/App/AppInfo/Launcher/AppNamePortable.ini" \
+    mv -- "$OUT/App/AppInfo/Launcher/AppNamePortable.ini" \
        "$OUT/App/AppInfo/Launcher/${NAME}Portable.ini"
 [ -f "$OUT/Other/Source/AppNamePortable.ini" ] && \
-    mv "$OUT/Other/Source/AppNamePortable.ini" \
+    mv -- "$OUT/Other/Source/AppNamePortable.ini" \
        "$OUT/Other/Source/${NAME}Portable.ini"
 
 # Substitute the name in text files. Longer token first.
@@ -61,6 +66,8 @@ done
 
 echo "Created $OUT"
 echo "Next: add binaries to App/$NAME/, add icons to App/AppInfo/ (docs/01 §3),"
-echo "fix appinfo.ini metadata, and set the launcher INI's registry and"
+echo "fix appinfo.ini metadata (including a publisher/username AppID suffix"
+echo "for third-party packages), and set the launcher INI's registry and"
 echo "%APPDATA% paths from your trace of the real app (docs/07)."
 echo "Validate any time with: python3 tools/check-package.py \"$OUT\""
+echo "If this run stops partway, inspect the new folder before retrying."

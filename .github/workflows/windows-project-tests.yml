@@ -1,0 +1,151 @@
+name: Hosted Windows project tests
+
+on:
+  workflow_dispatch:
+    inputs:
+      recipe:
+        description: Test recipe (currently ctxdrop)
+        type: string
+        default: ctxdrop
+      revision:
+        description: Full commit SHA from the recipe repository
+        type: string
+        required: true
+  workflow_call:
+    inputs:
+      recipe:
+        description: Test recipe (currently ctxdrop)
+        type: string
+        default: ctxdrop
+      revision:
+        description: Full commit SHA from the recipe repository
+        required: true
+        type: string
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/windows-project-tests.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  hosted-tests:
+    name: CtxDrop tests on hosted Windows x64
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - name: Select the recipe and exact revision
+        id: recipe
+        shell: pwsh
+        env:
+          EVIDENCE_DIR: ${{ runner.temp }}/hosted-windows-evidence
+          RECIPE_INPUT: ${{ inputs.recipe || 'ctxdrop' }}
+          REVISION_INPUT: ${{ inputs.revision }}
+        run: |
+          $recipe = $env:RECIPE_INPUT
+          $revision = $env:REVISION_INPUT
+          # Verify this workflow on pull requests against a known CtxDrop revision.
+          if ([string]::IsNullOrEmpty($revision) -and $env:GITHUB_EVENT_NAME -eq 'pull_request') {
+            $revision = '2e4c8499109bafc578a5749a2fca98aec993e179'
+          }
+          if ($recipe -cne 'ctxdrop' -or $revision -cnotmatch '^[a-f0-9]{40}$') {
+            throw 'Select ctxdrop and supply its full lowercase commit SHA.'
+          }
+          $os = Get-CimInstance Win32_OperatingSystem
+          $arch = [System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture.ToString()
+          if ($os.ProductType -eq 1 -or $arch -cne 'X64') {
+            throw 'This recipe requires a hosted Windows Server x64 runner.'
+          }
+          New-Item -ItemType Directory -Path $env:EVIDENCE_DIR -ErrorAction Stop | Out-Null
+          [ordered]@{
+            schemaVersion = 1
+            recipe = $recipe
+            sourceRepository = 'SeanShaffer88/CtxDrop'
+            requestedRevision = $revision
+            observedRevision = $null
+            runner = [ordered]@{
+              kind = 'github-hosted-windows-server'
+              os = $os.Caption
+              build = $os.BuildNumber
+              architecture = $arch
+              image = $env:ImageOS
+              imageVersion = $env:ImageVersion
+            }
+            runId = $env:GITHUB_RUN_ID
+            runAttempt = $env:GITHUB_RUN_ATTEMPT
+            result = 'not-run'
+            tests = $null
+            nativeWindows11Proof = 'not-tested'
+          } | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $env:EVIDENCE_DIR 'evidence.json') -Encoding utf8
+          "revision=$revision" >> $env:GITHUB_OUTPUT
+          "EVIDENCE_DIR=$env:EVIDENCE_DIR" >> $env:GITHUB_ENV
+
+      - name: Check out CtxDrop
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: SeanShaffer88/CtxDrop
+          ref: ${{ steps.recipe.outputs.revision }}
+          path: recipe-source
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4
+        with:
+          global-json-file: recipe-source/global.json
+
+      - name: Run tests and record evidence
+        shell: pwsh
+        working-directory: recipe-source
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $false
+          $evidencePath = Join-Path $env:EVIDENCE_DIR 'evidence.json'
+          $evidence = Get-Content -LiteralPath $evidencePath -Raw | ConvertFrom-Json -AsHashtable
+          $evidence.result = 'failed'
+          try {
+            $head = git rev-parse HEAD
+            if ($LASTEXITCODE -ne 0 -or $head -cne $evidence.requestedRevision) {
+              throw 'The checkout does not match the requested commit.'
+            }
+            $evidence.observedRevision = $head
+            dotnet test tests/CtxDrop.Tests/CtxDrop.Tests.csproj -c Release --verbosity minimal --logger 'trx;LogFileName=ctxdrop.trx' --results-directory $env:EVIDENCE_DIR
+            $exitCode = $LASTEXITCODE
+            $trxPath = Join-Path $env:EVIDENCE_DIR 'ctxdrop.trx'
+            if (Test-Path -LiteralPath $trxPath -PathType Leaf) {
+              $settings = [System.Xml.XmlReaderSettings]::new()
+              $settings.DtdProcessing = [System.Xml.DtdProcessing]::Prohibit
+              $settings.MaxCharactersInDocument = 16777216
+              $xml = [System.Xml.XmlDocument]::new()
+              $reader = [System.Xml.XmlReader]::Create($trxPath, $settings)
+              try { $xml.Load($reader) } finally { $reader.Dispose() }
+              $ns = [System.Xml.XmlNamespaceManager]::new($xml.NameTable)
+              $ns.AddNamespace('t', 'http://microsoft.com/schemas/VisualStudio/TeamTest/2010')
+              $counters = $xml.SelectSingleNode('/t:TestRun/t:ResultSummary/t:Counters', $ns)
+              if ($null -ne $counters) {
+                $evidence.tests = [ordered]@{
+                  total = [int] $counters.GetAttribute('total')
+                  executed = [int] $counters.GetAttribute('executed')
+                  passed = [int] $counters.GetAttribute('passed')
+                  failed = [int] $counters.GetAttribute('failed')
+                }
+              }
+            }
+            if ($exitCode -ne 0 -or $null -eq $evidence.tests -or $evidence.tests.executed -lt 1 -or
+                $evidence.tests.passed -lt 1 -or $evidence.tests.failed -ne 0) {
+              throw "Hosted tests failed or produced no passing test evidence (dotnet exit $exitCode)."
+            }
+            $evidence.result = 'passed'
+          } finally {
+            $evidence | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $evidencePath -Encoding utf8
+            "Hosted Windows Server x64 result: $($evidence.result). Windows 11 desktop proof: not tested." >> $env:GITHUB_STEP_SUMMARY
+          }
+
+      - name: Upload hosted test evidence
+        if: ${{ always() && steps.recipe.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ctxdrop-hosted-windows-${{ github.run_attempt }}
+          path: |
+            ${{ env.EVIDENCE_DIR }}/evidence.json
+            ${{ env.EVIDENCE_DIR }}/ctxdrop.trx
+          if-no-files-found: error
+          retention-days: 14

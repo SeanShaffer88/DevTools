@@ -1,0 +1,14 @@
+# Original singular UTF-8 gettext example; no plural/fuzzy support claimed.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fictional Trail 1\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Welcome, {name}."
+msgstr "Willkommen, {name}."
+
+msgid "Bring a lantern."
+msgstr "Bring eine Laterne mit."

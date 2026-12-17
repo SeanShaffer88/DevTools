@@ -1,6 +1,6 @@
 #requires -Version 7.0
 [CmdletBinding()]
-param([string]$WorkRoot='C:\Users\Sean Shaffer\Documents\Codex\2026-11-03\a\work\devtools-runtime-wave', [string]$EvidenceDirectory)
+param([string]$WorkRoot=(Join-Path $env:TEMP 'DevTools-runtime-tests'), [string]$EvidenceDirectory)
 $ErrorActionPreference='Stop'
 $evidencePath=& (Join-Path $PSScriptRoot 'Resolve-SuiteEvidencePath.ps1') 'validation-runtime-sdk-dependencies.json' $EvidenceDirectory ($PSBoundParameters.ContainsKey('EvidenceDirectory'))
 $toolRoot=Split-Path $PSScriptRoot -Parent

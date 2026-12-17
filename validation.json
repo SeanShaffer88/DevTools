@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "observedUtc": "2026-11-03T23:26:11.6012321Z",
-  "command": "pwsh -NoProfile -File C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tests\\Test-DevTools.ps1",
+  "command": "pwsh -NoProfile -File <user-profile>\\Documents\\DevTools\\tests\\Test-DevTools.ps1",
   "exitCode": 0,
   "powerShellVersion": "7.6.5",
-  "fixturePath": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-tests-29736eb338c247d2babc316c2c384540",
+  "fixturePath": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-tests-29736eb338c247d2babc316c2c384540",
   "checks": [
     {
       "name": "AST parse: Compare-DevBuild.ps1",

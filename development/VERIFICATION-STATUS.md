@@ -75,3 +75,29 @@ python -m unittest discover -s development/tests -p 'test_*.py'
 ```
 
 Refresh the manifest only after reviewing resource changes, then run these existing checks. Passing these checks verifies catalog identities, local references and original fixtures; it does not execute every indexed upstream tool. Preserve dated history and update this ledger only from matching actual evidence.
+
+## Translation resource increment — 2026-12-04
+
+Original translation workflow, brief, glossary and segments plus TMX 1.4b, XLIFF
+2.1, singular PO and SRT examples are included. XML tests check well-formedness
+and paired template consistency only. No standards-conformance claim is made.
+
+On Python 3.15.2, `python -m unittest discover -s development/tests -p
+test_translation_qa.py -v` ran 13 tests successfully with one host symlink skip.
+The existing localization suite ran nine tests successfully with one host symlink
+skip. Simulated reparse-ancestor rejection passed; real symlink creation was not
+permitted by this host. Resource coverage reported 27 categories, ten domains,
+126 local references, 37 pack files and 12 JSON files with its SQLite rollback
+and locale parity checks passing. `python tests/check_knowledge.py` checked 13
+manifests and 963 Markdown files with zero problems.
+
+CSV QA returns fixed reason codes and logical record numbers, without source,
+target, context or caller-supplied IDs. Draft status remains review-needed, and
+reviewed status is supplied metadata rather than proof of human linguistic review.
+No CAT import, engine/model execution, linguistic-quality review, OCR, subtitle
+playback, document layout or RTL target rendering was performed for this increment.
+
+After content review and explicit manifest refresh, the full development suite
+ran 97 tests successfully with four host symlink skips (exit 0). The initial
+full-suite run caught an uppercase new catalog ID; it was corrected to the
+required lowercase schema before the passing run.

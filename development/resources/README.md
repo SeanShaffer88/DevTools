@@ -26,3 +26,10 @@ Actual consumable [native/Lua source kits](../samples/native-dependencies/README
 pack. [Pinned upstream sources](../vendor/README.md) keep their own licenses,
 versions and dependency limits. Successful fixture checks are specific to the
 recorded target and do not turn partial SDKs into complete offline toolchains.
+
+## Translation workflow
+
+The [translation pack](../translation/README.md) adds original briefs, glossary,
+segments, TMX/XLIFF/PO/SRT examples and a bounded offline CSV QA tool. Use the
+workflow for context, source freeze and human review. Format examples do not
+validate standards conformance or prove linguistic quality.

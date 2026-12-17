@@ -12,6 +12,30 @@ $tools = if ($env:DEVTOOLS) { $env:DEVTOOLS } else { (Resolve-Path .).Path }
 # (or Split-Path $PSScriptRoot -Parent when they sit in a subfolder such as tests/).
 ```
 
+For a disposable Windows VM or Android emulator, use the [aitools Test Bench Preflight](https://github.com/SeanShaffer88/aitools/blob/main/docs/TEST-BENCH-PREFLIGHT.md) before a long run. It checks local headroom and recent target observations. It does not acquire a lock, check the desktop itself, or replace native tests.
+
+Use the [aitools local development starters](https://github.com/SeanShaffer88/aitools/blob/main/templates/local-dev-starters/README.md)
+to prepare browser tests, Godot unit tests, a mock API, and Blender asset checks before a project needs them.
+The starters use sample data. They do not replace the required tests for an app or game.
+
+Use the [aitools Local Toolbox CLI](https://github.com/SeanShaffer88/aitools/blob/main/docs/LOCAL-TOOLBOX.md) to find installed tool paths, check resource headroom, and preview a GateRunner gate. Review the gate and its checkout before you run it. The inventory does not test the tools or replace a release check.
+
+Use [aitools Local Helper Handoff](https://github.com/SeanShaffer88/aitools/blob/main/docs/LOCAL-HELPER-HANDOFF.md) to route a reviewed offline evidence request to one approved checker. It plans by default. It cannot start agents, a VM, or a release.
+
+Use the [aitools folder-export CLI contract tests](https://github.com/SeanShaffer88/aitools/blob/main/docs/FOLDER-EXPORT-CLI-TESTS.md) to check a trusted exporter with synthetic files. They do not verify the GUI or certify that a real report is safe to share.
+
+Use the [aitools Change-to-Check Planner](https://github.com/SeanShaffer88/aitools/blob/main/docs/CHANGE-TO-CHECK.md) to suggest checks from a Git diff and a reviewed recipe. It reports unmatched paths and retains checks marked always required. It does not run checks or waive project requirements.
+
+Use the [aitools BLAKE3 memory harness](https://github.com/SeanShaffer88/aitools/blob/main/harnesses/profiling/blake3-memory/README.md) to compare single-thread and two-thread hashing on the same synthetic bytes. This verifies digest parity and measures hashing only, not transfer speed.
+
+Use the [aitools Windows copy benchmark](https://github.com/SeanShaffer88/aitools/blob/main/docs/WINDOWS-COPY-BENCH.md) to compare synthetic copy runs against Robocopy and verify the output. Time the verification separately. This test does not measure cold-cache or network performance.
+
+Use the [aitools Windows sequential copy pilot](https://github.com/SeanShaffer88/aitools/blob/main/docs/WINDOWS-SEQUENTIAL-COPY.md) to measure synthetic buffered and unbuffered copies with the same flush and hash checks. The pilot also checks cancellation and refusal to overwrite. It does not measure real app or cold-cache performance.
+
+Use the [aitools transfer recovery fixture](https://github.com/SeanShaffer88/aitools/blob/main/harnesses/testing/transfer-recovery/README.md) to check file hashes after resolving two conflicts in separate retries. The fixture does not run a copier or verify its status labels.
+
+Use the [aitools Move safety fixture](https://github.com/SeanShaffer88/aitools/blob/main/harnesses/testing/transfer-recovery/README.md#move-safety-fixture) to check two-target copies and source retention. It does not run a copier or prove durability.
+
 | Helper | Purpose | Writes |
 | --- | --- | --- |
 | `Get-DevEnvironment.ps1` | Inventory command paths, safe version probes, Visual Studio installations, and Android SDK directories | None |
@@ -150,7 +174,7 @@ Add future helpers to `toolkit.json` with parameters, write scope, requirements 
 - Memory/data: `Invoke-NativeMemoryTest.ps1` runs explicit trusted build manifests using verified installed ASan. `Test-DataMigration.ps1` copies fixtures before trusted migrations. `Invoke-ParserFuzz.ps1` executes acknowledged trusted targets under bounded runs; child processes are not security sandboxes.
 - Managed/privacy: `Compare-ManagedApi.ps1` requires `-TrustMetadata` before bounded metadata decoding and never loads inspected assemblies; arbitrary untrusted DLL parsing is outside its contract. `Find-PrivateData.ps1` reports redacted candidates only within the selected bounded path; do not expand into home/authentication directories.
 - Performance: `Invoke-WindowsPerformance.ps1` uses an owned unique WPR instance or supplied metrics. Never stop another recording, elevate automatically, or treat absent ETL analysis as measured performance.
-- Games: `Test-GameAssets.ps1` checks bounded structural media/path budgets. `Invoke-GameplayReplay.ps1` requires an explicit trusted adapter and scenario; evidence is specific to that adapter.
+- Games: `Test-GameAssets.ps1` checks bounded structural media/path budgets. `Invoke-GameplayReplay.ps1` requires an explicit trusted adapter and scenario; evidence is specific to that adapter. The [aitools Godot interruption fixture](https://github.com/SeanShaffer88/aitools/blob/main/docs/ANDROID-INTERRUPTION-REPLAY.md) checks synthetic touch ownership, application pause and save/reopen. It does not verify Android lifecycle behavior.
 - Android lifecycle: `Invoke-AndroidLifecycle.ps1` requires explicit serial/package/tasks. Adapters require explicit trust; rotation requires an app adapter. Never change global device settings. Fake-ADB tests do not establish real-device behavior.
 - WoW diagnostics: `New-WowDiagnosticsAddon.ps1` generates into a new destination using an explicit client profile. Generation does not install/run the addon; real-client taint and performance require separate checks.
 - Quality resources: `Get-DevReference.ps1 -Resources` searches original UI baselines, device/asset budgets, API/save/IPC schemas and media attribution notes in `resources/quality/v1`. `resources/Test-MediaAttribution.ps1` checks supplied hashes and declared attribution; license strings do not prove legal rights.
@@ -211,3 +235,17 @@ One row per exception. Everything not listed here needs only the baseline.
 The same data lives in machine-readable form in `toolkit.json` under
 `requires.powerShellByHelper`. For the bundled .NET versions and currently supported
 releases, see the [PowerShell support lifecycle](https://learn.microsoft.com/powershell/scripting/install/powershell-support-lifecycle).
+
+Use [aitools ctxslice, ctxroute and ctxstats](https://github.com/SeanShaffer88/aitools/blob/main/docs/CTXSLICE.md) for bounded local code and diagnostic packets. The router plans only and never sends a packet or applies a change.
+
+Use [aitools Toolbox run controls](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-RUN-CONTROLS.md) to check proposed changes without editing source, preview a release, and keep local audit records. A plan does not start a build or publish.
+
+Use [aitools Git task work areas](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-GIT-TASK.md) to preview and create a separate local Git work area. The tool prepares local review notes without a push or pull request.
+
+Use the aitools [separate workers](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-WORKERS.md), [local draft review](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-DRAFT-REVIEW.md), and [changed-file check planner](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-CHECK-PLAN.md) for bounded local work. These tools do not replace required project tests.
+
+Use [the aitools PortableProof and sandbox fixtures](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-PORTABLE-PROOF.md) to record portable app changes and check that a disposable Linux build job cannot write to its test mount. These are separate checks; neither replaces a Windows installer test.
+
+Use [the aitools candidate syntax check](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-CANDIDATE-CHECK.md) to prepare one reviewed Python change for the sandbox. Keep networking off and do not mount DevTools. A syntax check does not run the code or replace project tests.
+
+Use the [aitools queue restart guide](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-QUEUE.md#restart-a-reviewed-read-only-queue) to review a new run after a read-only queue stops. Keep the old lease and its receipts. The synthetic test does not prove recovery after power loss.

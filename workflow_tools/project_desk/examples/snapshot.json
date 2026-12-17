@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "label": "Example app",
+      "repository": "example-owner/example-app",
+      "pr": 42,
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "required_workflows": [
+        {
+          "name": "CI",
+          "jobs": [
+            "Windows build"
+          ]
+        }
+      ],
+      "manual_gates": [
+        {
+          "name": "Test the staged Setup on Windows 11",
+          "state": "unverified"
+        }
+      ],
+      "next_step": "Test the staged Setup on a disposable Windows 11 system.",
+      "runs": [
+        {
+          "workflow": "CI",
+          "id": 100,
+          "attempt": 1,
+          "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "base": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "pr": 42,
+          "event": "pull_request",
+          "status": "completed",
+          "conclusion": "success",
+          "jobs": [
+            {
+              "name": "Windows build",
+              "attempt": 1,
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checked_at": "2026-01-01T00:00:00+00:00"
+}

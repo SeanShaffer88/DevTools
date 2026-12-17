@@ -1,0 +1,5 @@
+id,source,target,context,status
+welcome,"Welcome, {name}.","Willkommen, {name}.",Fictional trail guide greeting,draft
+lantern,"Bring a lantern.
+The trail is quiet.","Bring eine Laterne mit.
+Der Weg ist ruhig.","Two-line note, preserve line break",draft

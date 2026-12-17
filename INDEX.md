@@ -44,7 +44,7 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | Kotlin Android apps and games | [`kotlin/`](kotlin/) | Kotlin, Compose, architecture, Room, coroutines, testing, Play release, billing, games (Compose Canvas, libGDX, native graphics) | [kotlin/manifest.json](kotlin/manifest.json) | [kotlin/ai-bundle.md](kotlin/ai-bundle.md) |
 | ForAI resource library | [`forai/`](forai/) | The big curated library: dev resources, Windows development repositories, AI resources, catalogs and category files, with its own AI index and full-text file | [forai/AI_INDEX.md](forai/AI_INDEX.md) | [forai/llms-full.txt](forai/llms-full.txt) |
 | WinDevKit shared development resources | [`windevkit/`](windevkit/) | Windows dev kits and crates (image, OCR, PDF, thumbnails and more), bindings, templates, schemas, tools — built for the wider Windows dev community | [windevkit/docs/CATALOG.md](windevkit/docs/CATALOG.md) | [windevkit/README.md](windevkit/README.md) |
-| AI development resource index | [`ai-resources/`](ai-resources/) | Curated pointers: toolchains, MCP servers, agent frameworks, local inference, models/providers, RAG + vector, eval/observability, coding agents, ML libraries, learning references | [ai-resources/manifest.json](ai-resources/manifest.json) | [ai-resources/resources.json](ai-resources/resources.json) |
+| AI resources & project auto-setup hub | [`ai-resources/`](ai-resources/) | 378 curated AI resources + 122 installables + 13 Windows 11 x64 profiles + first-party offline MCP, six Agent Skills, six rule templates, and safe non-overwriting copy installer | [ai-resources/manifest.json](ai-resources/manifest.json) | [ai-resources/ai-bundle.md](ai-resources/ai-bundle.md) |
 | Godot for Android games and apps | [`godot/`](godot/) | Godot engine versions, project anatomy, Android export pipeline, Google Play, plugins, testing/CI, permissions | [godot/manifest.json](godot/manifest.json) | [godot/ai-bundle.md](godot/ai-bundle.md) |
 | Windows desktop development system | [`knowledge/`](knowledge/) | Rule layers (Elite Prompt, Engineering Contract V4.0, guardrails), tiers + sanctioned stacks, QUALITY.md gate, SeanPak packaging, TesselGUI design, release verification | [knowledge/manifest.json](knowledge/manifest.json) | [knowledge/ai-bundle.md](knowledge/ai-bundle.md) |
 | Flutter development pack | [`flutter/`](flutter/) | Toolchain, Dart, widgets/UI, state, navigation, networking, storage, testing, Windows desktop, Android release, flavors, performance, architecture | [flutter/manifest.json](flutter/manifest.json) | [flutter/ai-bundle.md](flutter/ai-bundle.md) |
@@ -56,7 +56,12 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 
 | Task / question | Go to |
 | --- | --- |
-| Find assets for any game engine | Canonical local index: `C:/Users/Sean Shaffer/Repo/GodotAssets/ASSET-REFERENCES.md`; shared game-project references, not a bundled or universally licensed asset pack. |
+| Find assets for any game engine | Canonical local index: `<user-profile>/Repo/GodotAssets/ASSET-REFERENCES.md`; shared game-project references, not a bundled or universally licensed asset pack. |
+| Find external references for 3D checks, agent handoffs, repository reports, shell review, or Rust refactors | [GitHub resource catalog](resources/github/catalog.md#external-development-references) |
+| Find promising small GitHub repos for SEAN's stack (50 picks, Dec 2026: Windows desktop, packaging, dev tools, WoW addons, Godot) | [Promising repos index](resources/github/promising-repos.md) |
+| Find 50 more promising small GitHub repos (Dec 2026: Godot 4.7, Docker, VS Code, Unity, Sandboxie/VirtualBox, Ollama, fast search) | [Promising repos index, part 2](resources/github/promising-repos-2.md) |
+| Check synthetic Windows UI dispatch and late preview results | [FreezeLab in aitools](https://github.com/SeanShaffer88/aitools/blob/main/docs/WINDOWS-DEV.md#freezelab-synthetic-ui-freeze-check). Fixture only; use a live app test for release evidence. |
+| Check synthetic Windows settings retention and file sharing | [App-data fixture in aitools](https://github.com/SeanShaffer88/aitools/blob/main/docs/WINDOWS-DEV.md#synthetic-app-data-fixture). Fixture only; use a live app or installer test for release evidence. |
 | Run a configured local quality gate | [workflow_tools/gaterunner/README.md](workflow_tools/gaterunner/README.md) |
 | Bundle machine-specific verification evidence | [workflow_tools/fieldverify/README.md](workflow_tools/fieldverify/README.md) |
 | Package a Windows app as PortableApps.com Portable | [portableapps/docs/07-end-to-end-workflow.md](portableapps/docs/07-end-to-end-workflow.md) |
@@ -67,6 +72,14 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | PortableApps package layout | [portableapps/reference/package-layout.md](portableapps/reference/package-layout.md) |
 | Update an existing PortableApps package | [portableapps/docs/16-updating-a-package.md](portableapps/docs/16-updating-a-package.md) |
 | PortableApps failure / troubleshooting | [portableapps/docs/17-failure-mode-reference.md](portableapps/docs/17-failure-mode-reference.md) |
+| PortableApps real-project lessons / custom launcher exception | [portableapps/docs/22-appwrap-portable-launcher-lessons.md](portableapps/docs/22-appwrap-portable-launcher-lessons.md) |
+| Set the ASD-STE100 rule for one project | [ASD-STE100 project kit](development/templates/asd-ste100/README.md) |
+ known bugs, fixes, verification, and caveats | [development/project-notes/README.md](development/project-notes/README.md) |
+| Calcvert real-project lessons | [knowledge/project-lessons/calcvert.md](knowledge/project-lessons/calcvert.md) |
+| ArenaDesktop developer notes (PAF, portable mode, release route, tests, app traps) | [portableapps/docs/26-arenadesktop-developer-notes.md](portableapps/docs/26-arenadesktop-developer-notes.md) |
+| PortableApps advanced extension points, `Custom.css`, and install-time resource downloads | [portableapps/docs/23-advanced-extension-points-and-install-time-resources.md](portableapps/docs/23-advanced-extension-points-and-install-time-resources.md) |
+| PortableApps community packagers, source repos, and app catalogs | [portableapps/docs/24-community-ecosystems-and-discovery-catalogs.md](portableapps/docs/24-community-ecosystems-and-discovery-catalogs.md) |
+| PortableApps current tools and offline acquisition limits | [portableapps/docs/11-tools-and-versions.md](portableapps/docs/11-tools-and-versions.md) |
 | Validate a PortableApps package | [portableapps/tools/check-package.py](portableapps/tools/check-package.py) |
 | Start a new PortableApps package | [portableapps/tools/new-package.sh](portableapps/tools/new-package.sh) |
 | WoW addon anatomy and .toc files | [wow-addons/docs/01-addon-anatomy.md](wow-addons/docs/01-addon-anatomy.md) |
@@ -107,6 +120,8 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | TesselGUI Carmine design system | [knowledge/docs/07-design-tesselgui.md](knowledge/docs/07-design-tesselgui.md) |
 | TesselGUI Carmine token values | [knowledge/reference/tesselgui-carmine-tokens.md](knowledge/reference/tesselgui-carmine-tokens.md) |
 | Release shape and verification (Windows) | [knowledge/docs/09-release-and-verification.md](knowledge/docs/09-release-and-verification.md) |
+| MuseDesktop project lessons | [knowledge/project-lessons/musedesktop.md](knowledge/project-lessons/musedesktop.md) |
+| CtxDrop real-project lessons (WinForms theming, watch folders, localization, release pipeline) | [knowledge/project-lessons/ctxdrop.md](knowledge/project-lessons/ctxdrop.md) |
 | QUALITY.md quality gate | [knowledge/docs/04-quality-gates.md](knowledge/docs/04-quality-gates.md) |
 | Engineering contract (V4.0 distilled) | [knowledge/docs/03-engineering-contract.md](knowledge/docs/03-engineering-contract.md) |
 | Flutter state management | [flutter/guides/04-state-management.md](flutter/guides/04-state-management.md) |
@@ -125,7 +140,15 @@ Original [platform samples](development/samples/README.md) provide a reproducibl
 | Godot addon: scene search | [godot/toolbox/addons/scene_search/README.md](godot/toolbox/addons/scene_search/README.md) |
 | Godot addon: time machine (session record/replay) | [godot/toolbox/addons/time_machine/README.md](godot/toolbox/addons/time_machine/README.md) |
 | Godot addon: visual regression | [godot/toolbox/addons/visual_regression/README.md](godot/toolbox/addons/visual_regression/README.md) |
-| AI resources: MCP servers and directories | [ai-resources/categories/mcp-servers.md](ai-resources/categories/mcp-servers.md) |
+| AI resources: auto-setup MCPs, skills, plugins, and rules for any project | [ai-resources/playbooks/auto-setup-for-project.md](ai-resources/playbooks/auto-setup-for-project.md) |
+| AI resources: actionable installables & stack profiles (JSON) | [ai-resources/installables.json](ai-resources/installables.json) |
+| AI resources: project stack auto-detector CLI | [ai-resources/scripts/setup_project.py](ai-resources/scripts/setup_project.py) |
+| AI resources: Windows 11 x64 one-shot PowerShell installer | [ai-resources/scripts/Install-AiProjectStack.ps1](ai-resources/scripts/Install-AiProjectStack.ps1) |
+| AI resources: MCP servers and directories (115) | [ai-resources/categories/mcp-servers.md](ai-resources/categories/mcp-servers.md) |
+| AI resources: Agent Skills (SKILL.md packs & marketplaces) | [ai-resources/categories/agent-skills.md](ai-resources/categories/agent-skills.md) |
+| AI resources: AI coding plugins & IDE extensions | [ai-resources/categories/plugins-and-extensions.md](ai-resources/categories/plugins-and-extensions.md) |
+| AI resources: AI rules, AGENTS.md & spec-driven workflows | [ai-resources/categories/rules-and-instructions.md](ai-resources/categories/rules-and-instructions.md) |
+| AI resources: MCP managers, gateways & AI dev CLIs | [ai-resources/categories/ai-dev-utilities.md](ai-resources/categories/ai-dev-utilities.md) |
 | AI resources: agent frameworks | [ai-resources/categories/agent-frameworks.md](ai-resources/categories/agent-frameworks.md) |
 | AI resources: local inference runners | [ai-resources/categories/local-inference.md](ai-resources/categories/local-inference.md) |
 | AI resources: coding agents | [ai-resources/categories/coding-agents.md](ai-resources/categories/coding-agents.md) |
@@ -171,3 +194,10 @@ the [accessible local web reference](development/examples/accessible-web/README.
 and a [real minimal OCI image](development/container-images/README.md) add runnable
 starting points. Source capture is not a complete SDK, package registry, security
 or accessibility qualification; the coverage map and each resource retain gaps.
+
+## Translation tasks
+
+Start with the [offline translation pack](development/translation/README.md) for
+software UI, documents/Markdown and subtitles. Original templates and bounded CSV
+QA support review; tools and models remain optional, separately prepared resources.
+

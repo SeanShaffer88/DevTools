@@ -66,6 +66,44 @@ Long-form catalogs with provenance and cautions: `catalogs/`.
 | `llms.txt` | compact navigation index |
 | `llms-full.txt` | every category page and catalog in one file |
 
+## General development tooling
+
+Open only the category files needed for the task:
+
+| Need | ForAI categories |
+|---|---|
+| Editors and IDE extensions | [Editor and terminal extensions](categories/editor-and-terminal-extensions.md) |
+| SDKs and language runtimes | [Desktop/mobile/device SDKs](categories/desktop-mobile-and-device-sdks.md), [Languages and runtimes](categories/languages-and-runtimes.md), [Platform SDKs and Windows](categories/platform-sdks-and-windows.md) |
+| Build, configuration, and secrets | [Builds, packages, and environments](categories/builds-packages-and-environments.md), [Feature flags, configuration, and secrets](categories/feature-flags-configuration-and-secrets.md) |
+| Version control and releases | [CI, version control, and releases](categories/ci-version-control-and-releases.md) |
+| Automation | [Language tooling and repository automation](categories/language-tooling-and-repository-automation.md), [Test automation and quality engineering](categories/test-automation-and-quality-engineering.md) |
+| Testing | [Test automation and quality engineering](categories/test-automation-and-quality-engineering.md), [Testing, verification, and performance](categories/testing-verification-and-performance.md) |
+| Debugging | [Observability, debugging, and operations](categories/observability-debugging-and-operations.md), [Windows diagnostics](categories/windows-diagnostics.md) |
+| Packaging and deployment | [Builds, packages, and environments](categories/builds-packages-and-environments.md), [Windows deployment](categories/windows-deployment.md) |
+| Documentation | [Accessibility, internationalization, and documentation](categories/accessibility-internationalization-and-documentation.md), [Software engineering foundations](categories/software-engineering-foundations-and-standards.md) |
+| Security | [Security, identity, and supply chain](categories/security-identity-and-supply-chain.md), [Security testing and defense](categories/security-testing-defense-and-supply-chain-assurance.md) |
+
+## Android, Godot, Kotlin, and C++
+
+For external pointers, start with
+[Android development](categories/android-apk-development-and-analysis.md),
+[game creation and automation](categories/game-creation-assets-and-automation.md),
+[desktop/mobile SDKs](categories/desktop-mobile-and-device-sdks.md),
+[languages and runtimes](categories/languages-and-runtimes.md), and the
+Windows categories for [native libraries](categories/windows-native-libraries.md),
+[build tools](categories/windows-build-tools.md), and
+[PDB/PE tooling](categories/windows-pdb-and-pe-tooling.md). These are
+discovery lists, not adoption audits; check current upstream compatibility,
+license, maintenance, and security before use.
+
+For the maintained DevTools knowledge and tool packs, see the
+[Kotlin Android pack](../kotlin/README.md), [Godot pack](../godot/README.md),
+[Windows developer toolkit](../README.md), and
+[WinDevKit C-ABI catalog](../windevkit/docs/CATALOG.md). WinDevKit's
+documented C interfaces are callable from C and C++; use each kit's own
+header, README, and verification gate rather than assuming language or
+runtime compatibility.
+
 ## Do not use
 
 `archive/legacy-template/` holds generated placeholder manifests and an

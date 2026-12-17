@@ -53,7 +53,7 @@ needs a server, an account, or this repository's website.
 
 ## Contents
 
-- [Prototype verification lessons](docs/prototype-verification-lessons.md) — observed Godot 4.7.2 wrapper fallback, Android texture prerequisites, actual framebuffer sizes, audio cleanup, and deterministic policy-test pitfalls; host-specific verification limits included.
+- [Prototype verification lessons](docs/prototype-verification-lessons.md) — observed Godot 4.7.2 wrapper fallback, Android texture prerequisites, framebuffer sizes, touch ownership, recovery transactions and isolated save-test safeguards; host-specific results and failures remain explicit.
 
 - [docs/01-engine-and-versions.md](docs/01-engine-and-versions.md) — Godot today: 4.7.2 current, support windows, the 3.x situation, versioning rules.
 - [docs/02-project-anatomy.md](docs/02-project-anatomy.md) — project.godot, scenes, addons/, .godot/, and the version-control rules.
@@ -62,7 +62,8 @@ needs a server, an account, or this repository's website.
 - [docs/05-google-play.md](docs/05-google-play.md) — the hard requirements in force: AAB, target API 36, 16 KB pages, Billing Library 8+.
 - [docs/06-plugins.md](docs/06-plugins.md) — the v2 Android plugin system, Play Billing, AdMob, Play Games Services, Firebase/analytics options, and Java interop without a plugin.
 - [docs/07-asset-store.md](docs/07-asset-store.md) — the Asset Store (and the deprecated Asset Library), how addons land in a project.
-- [Shared asset references](docs/07-asset-store.md#shared-asset-discovery-references) — canonical local GodotAssets index and three pinned discovery repositories, with per-source license and untested compatibility limits.
+- [Shared asset references](docs/07-asset-store.md#shared-asset-discovery-references) — canonical local GodotAssets index and pinned discovery repositories; [asset data versus runtime plugins](docs/07-asset-store.md#separate-asset-data-authoring-tools-and-runtime-plugins) records bounded Effekseer authoring/sample inspection and untested Android integration limits.
+- [GitHub tools for Godot development](reference/github-godot-tools.md) — 111 source-checked references for asset creation, maps, gameplay, and Android testing.
 - [docs/08-testing-and-ci.md](docs/08-testing-and-ci.md) — one-click deploy, GUT and GdUnit4 headless, the godot-ci route.
 - [docs/09-permissions.md](docs/09-permissions.md) — Android permissions in the export preset and at runtime.
 - [docs/10-renderers.md](docs/10-renderers.md) — Compatibility vs Mobile vs Forward+ on Android: features, cost, fallback.

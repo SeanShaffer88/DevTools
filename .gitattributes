@@ -4,3 +4,4 @@
 /.github/ISSUE_TEMPLATE/resource_request.md text eol=lf
 /.github/ISSUE_TEMPLATE/bug_report.md text eol=lf
 /.github/pull_request_template.md text eol=lf
+/ai-resources/resources.csv whitespace=cr-at-eol

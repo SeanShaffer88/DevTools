@@ -28,13 +28,20 @@ PortableApps.com Launcher). Follow these rules exactly.
      `2.4 Revision 1`). It never drives upgrade comparisons.
 4. **Naming:**
    - Package folder: `AppNamePortable` (no spaces).
-   - `AppID` equals the folder name for official-style packages.
+   - `AppID` equals the folder name for official-style packages. Third-party
+     packages use the folder name plus the required publisher-domain or
+     PortableApps.com username suffix from `docs/01`; keep the folder name
+     and launcher filename decisions explicit.
    - Launcher INI file: `App\AppInfo\Launcher\<AppID>.ini` — the file name
      matches the AppID, for example `AppNamePortable.ini`. (Older packages
      used a single `launcher.ini`; the per-app named file inside the
      `Launcher` folder is the current convention.)
-   - Generated launcher: `<AppID>.exe` in the package root, and
+   - PAL-generated launcher: `<AppID>.exe` in the package root, and
      `[Control] Start` in `appinfo.ini` must name exactly that file.
+     A non-PAL custom launcher is a separate, exceptional route: read
+     `docs/22-appwrap-portable-launcher-lessons.md`, keep its publisher-
+     specific behavior and Platform integration unverified until tested,
+     and do not copy its implementation as a generic template.
    - Installer output file: `<AppID>_<DisplayVersion>.paf.exe`, for example
      `AppNamePortable_1.2.paf.exe`. Online installers end in
      `_online.paf.exe`.
@@ -65,6 +72,8 @@ PortableApps.com Launcher). Follow these rules exactly.
     run and which could not be run (for example Windows-only runtime
     behaviour when working from a non-Windows machine) — label those
     **Unverified** rather than claiming success.
+    `tools/check-package.py --launcher-mode custom` checks only metadata
+    and package layout; it does not certify a custom launcher.
 
 ## Security rules (full treatment: `docs/18-security-privacy-and-abuse.md`)
 

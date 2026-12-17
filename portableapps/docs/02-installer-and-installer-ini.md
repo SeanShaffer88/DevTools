@@ -1,7 +1,9 @@
 # 02 — PortableApps.com Installer and installer.ini
 
 The PortableApps.com Installer is the only permitted builder for
-`.paf.exe` packages. Current version: **3.9.18 (2026-07-20)**. Every
+`.paf.exe` packages. The pinned version of record is in
+[`tools/tools-manifest.json`](../tools/tools-manifest.json)
+(3.9.26, checked 2026-12-08). Every
 release of an app in PortableApps.com Format must use the current
 Installer; if a new Installer ships during a long test cycle, the older
 one may be kept only if it is less than 30 days old on release day.
@@ -28,6 +30,17 @@ multilingual with all languages, and the installer source is not included.
    `..._online.paf.exe`).
 4. Test the produced `.paf.exe` by installing it to a **fresh** directory
    and running the installed copy — not the build tree.
+
+**Output-name rule:** for a single-language build the wizard appends
+the language name to the output file — a build with
+`DisplayVersion=0.1.0` and `Language=English` produces
+`<AppID>_0.1.0_English.paf.exe`, not `<AppID>_0.1.0.paf.exe`. A build
+script that asserts the plain name fails on a good build (this broke
+the Calcvert v0.1.0 release run; docs/24, failure class 10). Rename
+the output to the documented `<AppID>_<DisplayVersion>.paf.exe`
+before anything downstream looks for it. The shared preflight's
+`--check-output` mode detects the suffix form, and `--rename-output`
+renames it.
 
 The installer itself must not be modified. Customisation is only via
 `installer.ini` and the custom-code file described below.
@@ -262,3 +275,11 @@ existing portable app:
 - The installer appends the app folder name to a `/DESTINATION=`-style
   target: the user picks the **parent** (e.g. `X:\PortableApps`), the
   package installs to `X:\PortableApps\AppNamePortable`.
+- A hidden standalone wizard can wait for input even with **/SILENT=true**.
+  Installer 3.9.26 uses that option in the running Platform path. In an
+  offline standalone test, show the wizard in the disposable guest. A
+  hidden wizard timeout does not prove the install failed.
+- After a folder move, start the app from the relocated launcher. Wait
+  for the main window, then close it normally. Verify the launcher exits
+  and Data stays unchanged. A process with no ready main window is not
+  proof that the app refused to close.

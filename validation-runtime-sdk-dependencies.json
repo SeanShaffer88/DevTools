@@ -1,5 +1,5 @@
 {
-  "fixturePath": "C:\\Users\\Sean Shaffer\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-runtime-wave\\runtime-sdk-fb513ee206624c40ad00653699c4543a",
+  "fixturePath": "<user-profile>\\Documents\\Codex\\2026-11-03\\a\\work\\devtools-runtime-wave\\runtime-sdk-fb513ee206624c40ad00653699c4543a",
   "failure": null,
   "hostChecks": [
     {
@@ -170,42 +170,42 @@
         {
           "status": "pass",
           "expected": "File",
-          "path": "C:\\Users\\Sean Shaffer\\AppData\\Local\\Android\\Sdk\\platforms\\android-36\\android.jar",
+          "path": "<user-profile>\\AppData\\Local\\Android\\Sdk\\platforms\\android-36\\android.jar",
           "observed": true,
           "id": "android.platform"
         },
         {
           "status": "pass",
           "expected": "File",
-          "path": "C:\\Users\\Sean Shaffer\\AppData\\Local\\Android\\Sdk\\build-tools\\37.0.0\\aapt2.exe",
+          "path": "<user-profile>\\AppData\\Local\\Android\\Sdk\\build-tools\\37.0.0\\aapt2.exe",
           "observed": true,
           "id": "android.aapt2.exe"
         },
         {
           "status": "pass",
           "expected": "File",
-          "path": "C:\\Users\\Sean Shaffer\\AppData\\Local\\Android\\Sdk\\build-tools\\37.0.0\\zipalign.exe",
+          "path": "<user-profile>\\AppData\\Local\\Android\\Sdk\\build-tools\\37.0.0\\zipalign.exe",
           "observed": true,
           "id": "android.zipalign.exe"
         },
         {
           "status": "pass",
           "expected": "File",
-          "path": "C:\\Users\\Sean Shaffer\\AppData\\Local\\Android\\Sdk\\build-tools\\37.0.0\\lib\\d8.jar",
+          "path": "<user-profile>\\AppData\\Local\\Android\\Sdk\\build-tools\\37.0.0\\lib\\d8.jar",
           "observed": true,
           "id": "android.lib\\d8.jar"
         },
         {
           "status": "pass",
           "expected": "File",
-          "path": "C:\\Users\\Sean Shaffer\\AppData\\Local\\Android\\Sdk\\build-tools\\37.0.0\\lib\\apksigner.jar",
+          "path": "<user-profile>\\AppData\\Local\\Android\\Sdk\\build-tools\\37.0.0\\lib\\apksigner.jar",
           "observed": true,
           "id": "android.lib\\apksigner.jar"
         },
         {
           "status": "pass",
           "expected": "File",
-          "path": "C:\\Users\\Sean Shaffer\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe",
+          "path": "<user-profile>\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe",
           "observed": true,
           "id": "android.adb"
         },
@@ -295,7 +295,7 @@
     "API-set, nonzero delay imports, activation-context and dynamic loading not emulated."
   ],
   "observedUtc": "2026-11-03T23:26:34.2754800Z",
-  "command": "pwsh -NoProfile -File 'C:\\Users\\Sean Shaffer\\Documents\\DevTools\\tests\\Test-RuntimeSdkDependencies.ps1'",
+  "command": "pwsh -NoProfile -File '<user-profile>\\Documents\\DevTools\\tests\\Test-RuntimeSdkDependencies.ps1'",
   "exitCode": 0,
   "checks": [
     {

@@ -1,6 +1,10 @@
 # Offline development library
 
-The [original resource pack](resources/README.md) adds consumable environment,
+For previous-project fixes, test gaps, packaging traps and case studies, start with the [project developer notes](project-notes/README.md). Existing domain notes remain authoritative for their respective workflows.
+
+For a project that requires Simplified Technical English, copy the [ASD-STE100 project kit](templates/asd-ste100/README.md) into that project. The kit does not activate the rule in DevTools.
+
+(resources/README.md) adds consumable environment,
 container, testing/security, release, data, configuration, design, compatibility,
 localization/accessibility, governance and maintenance templates. Its
 [coverage map](resources/coverage.json) records 27 categories across ten domains,
@@ -131,3 +135,9 @@ see the [compatibility record](dcc-resources/compatibility.json).
 reused baseline evidence, pending toolchain receipts and remaining equipment,
 service, license and project-graph requirements. It is not an all-version or
 universal dependency guarantee.
+
+## Translation tasks
+
+Use the [offline translation pack](translation/README.md) for UI strings, documents,
+Markdown and subtitles: briefs, glossary, memory/interchange examples and bounded CSV
+QA. Structural checks remain separate from linguistic review and actual rendering.

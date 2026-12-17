@@ -91,6 +91,10 @@ needs a server, an account, or this repository's website.
 | [18-security-privacy-and-abuse.md](docs/18-security-privacy-and-abuse.md) | Threat model, security rules for packagers, privacy limits of the format (plaintext `Data`, OS-level traces), and abuse cases |
 | [19-accessibility.md](docs/19-accessibility.md) | Accessibility of a package: language chain, help.html discipline, icons, splash and elevation choices, packager checklist |
 | [20-common-recipes.md](docs/20-common-recipes.md) | The recurring app shapes as recipes: already-portable, registry settings, %APPDATA%, Java, Qt, online installer, stored absolute paths, admin, single-instance |
+| [21-lessons-from-real-projects.md](docs/21-lessons-from-real-projects.md) | What actually went wrong packaging real apps as .paf.exe: the wizard branding trap, generated launchers, Windows path semantics, upgrade wipes, %LOCALAPPDATA% leaks, and the release preflight they produced |
+| [22-appwrap-portable-launcher-lessons.md](docs/22-appwrap-portable-launcher-lessons.md) | AppWrap v1.3.0 field notes: readable VERSIONINFO, `\\?\` path assertions, native process-tree fixtures, portable environment/session cleanup, MCP stdio, pinned PAF tooling, compiled-banner proof, and release preflight |
+| [23-external-lessons-and-resource-directory.md](docs/23-external-lessons-and-resource-directory.md) | Lessons from the wider portable-apps world — stale tool pins, dead manual keys, user-INI overrides, registry-restore and settings-persistence tests, Portable Freeware pre-checks, the Portapps wrapper model, the winPenPack portability test — plus the full external resource directory |
+| [24-paf-failure-root-cause-and-shared-tooling.md](docs/24-paf-failure-root-cause-and-shared-tooling.md) | The root-cause study: eleven failure classes, why per-project build scripts made each fix land in one repo only, and the shared tooling that ends the cycle — `tools/check-package.py` (release mode, output-name and pin checks, read-back check), `tools/build-paf.ps1`, and `tools/tools-manifest.json` — plus how a project adopts them |
 
 ### Templates (`templates/`)
 

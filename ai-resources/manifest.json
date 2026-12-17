@@ -3,12 +3,14 @@
   "domain": "ai-resources",
   "mergedFrom": "SeanShaffer88/ai-knowledge-vault",
   "location": "ai-resources/",
-  "generated": "2026-11-18",
-  "purpose": "AI development resource index: toolchains, MCP servers, agent frameworks, local inference, models/providers, RAG, eval, coding agents, ML libraries, learning references. Entries are pointers to primary sources, not copies.",
+  "generated": "2026-12-07",
+  "purpose": "AI development resource & auto-setup index: MCP servers, agent skills (SKILL.md), IDE/CLI plugins and extensions, AI rules/specs, stack auto-setup profiles, toolchains, agent frameworks, local inference, models/providers, RAG, eval, coding agents, and ML libraries.",
   "startHere": [
     "AGENTS.md",
     "README.md",
-    "llms.txt"
+    "llms.txt",
+    "playbooks/auto-setup-for-project.md",
+    "ai-bundle.md"
   ],
   "files": [
     {
@@ -18,12 +20,12 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 2275,
+      "bytes": 2890,
       "summary": "Instructions for an AI consuming this vault"
     },
     {
       "path": "CONTRIBUTING.md",
-      "bytes": 880,
+      "bytes": 1361,
       "summary": "Contributing"
     },
     {
@@ -33,13 +35,28 @@
     },
     {
       "path": "README.md",
-      "bytes": 5425,
-      "summary": "AI Knowledge Vault"
+      "bytes": 8003,
+      "summary": "AI Knowledge Vault & Project Auto-Setup Hub"
+    },
+    {
+      "path": "ai-bundle.md",
+      "bytes": 114306,
+      "summary": "AI Resources & Project Auto-Setup — Single-File AI Bundle"
     },
     {
       "path": "categories/agent-frameworks.md",
       "bytes": 2934,
       "summary": "Agent frameworks and orchestration"
+    },
+    {
+      "path": "categories/agent-skills.md",
+      "bytes": 8545,
+      "summary": "Agent skills, SKILL.md packs, and marketplaces"
+    },
+    {
+      "path": "categories/ai-dev-utilities.md",
+      "bytes": 3736,
+      "summary": "MCP managers, gateways, context packers, and AI dev CLIs"
     },
     {
       "path": "categories/awesome-and-discovery.md",
@@ -68,7 +85,7 @@
     },
     {
       "path": "categories/mcp-servers.md",
-      "bytes": 4057,
+      "bytes": 21982,
       "summary": "MCP servers, SDKs, and directories"
     },
     {
@@ -82,6 +99,11 @@
       "summary": "Models, hubs, and API providers"
     },
     {
+      "path": "categories/plugins-and-extensions.md",
+      "bytes": 7097,
+      "summary": "AI coding plugins, marketplaces, and IDE extensions"
+    },
+    {
       "path": "categories/prompt-and-context.md",
       "bytes": 2108,
       "summary": "Prompt engineering and context engineering"
@@ -92,14 +114,99 @@
       "summary": "RAG, embeddings, vector databases, and search"
     },
     {
+      "path": "categories/rules-and-instructions.md",
+      "bytes": 4932,
+      "summary": "AI rules, AGENTS.md, CLAUDE.md, and spec-driven workflows"
+    },
+    {
       "path": "categories/toolchains.md",
       "bytes": 4158,
       "summary": "Toolchains by language and platform"
     },
     {
-      "path": "llms.txt",
-      "bytes": 1501,
+      "path": "installables.json",
+      "bytes": 90015,
       "summary": ""
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 3144,
+      "summary": ""
+    },
+    {
+      "path": "local-mcps/README.md",
+      "bytes": 1477,
+      "summary": "Local First-Party MCP Servers"
+    },
+    {
+      "path": "local-mcps/devtools_mcp_server.py",
+      "bytes": 14044,
+      "summary": ""
+    },
+    {
+      "path": "local-rules/AGENTS.database-devops.md",
+      "bytes": 695,
+      "summary": "Database and DevOps Rules"
+    },
+    {
+      "path": "local-rules/AGENTS.godot-gamedev.md",
+      "bytes": 778,
+      "summary": "Godot 4 Game Development Rules"
+    },
+    {
+      "path": "local-rules/AGENTS.python-backend.md",
+      "bytes": 719,
+      "summary": "Python Backend Rules"
+    },
+    {
+      "path": "local-rules/AGENTS.rust-cpp-x64.md",
+      "bytes": 757,
+      "summary": "Rust and C/C++ Windows x64 Rules"
+    },
+    {
+      "path": "local-rules/AGENTS.windows-x64.md",
+      "bytes": 765,
+      "summary": "Windows 11 x64 Rules"
+    },
+    {
+      "path": "local-rules/AGENTS.wow-addons-lua.md",
+      "bytes": 711,
+      "summary": "World of Warcraft Addon Rules"
+    },
+    {
+      "path": "local-skills/godot-gamedev/SKILL.md",
+      "bytes": 1321,
+      "summary": "Godot 4.x Game Development"
+    },
+    {
+      "path": "local-skills/kotlin-cpp-gamedev/SKILL.md",
+      "bytes": 1271,
+      "summary": "Kotlin + C++ Game Development"
+    },
+    {
+      "path": "local-skills/portableapps-packaging/SKILL.md",
+      "bytes": 1354,
+      "summary": "PortableApps.com x64 Packaging"
+    },
+    {
+      "path": "local-skills/windows-security-reversing/SKILL.md",
+      "bytes": 1414,
+      "summary": "Windows x64 Security & Binary Analysis"
+    },
+    {
+      "path": "local-skills/windows-x64-desktop/SKILL.md",
+      "bytes": 1385,
+      "summary": "Windows 11 x64 Desktop Engineering"
+    },
+    {
+      "path": "local-skills/wow-addon-lua/SKILL.md",
+      "bytes": 1277,
+      "summary": "World of Warcraft Addon Development (Lua 5.1.5)"
+    },
+    {
+      "path": "playbooks/auto-setup-for-project.md",
+      "bytes": 5673,
+      "summary": "Auto-Setup Playbook: Equipping an AI for Any Project"
     },
     {
       "path": "playbooks/selecting-a-stack.md",
@@ -108,7 +215,7 @@
     },
     {
       "path": "playbooks/start-here-for-ai.md",
-      "bytes": 1663,
+      "bytes": 2804,
       "summary": "Start here: how an AI should use this vault"
     },
     {
@@ -117,13 +224,28 @@
       "summary": "Verifying a resource before recommending it"
     },
     {
+      "path": "profiles.json",
+      "bytes": 15694,
+      "summary": ""
+    },
+    {
       "path": "resources.csv",
-      "bytes": 33684,
+      "bytes": 83957,
       "summary": ""
     },
     {
       "path": "resources.json",
-      "bytes": 52855,
+      "bytes": 124127,
+      "summary": ""
+    },
+    {
+      "path": "scripts/Install-AiProjectStack.ps1",
+      "bytes": 14563,
+      "summary": ""
+    },
+    {
+      "path": "scripts/copy_local_resources.py",
+      "bytes": 6228,
       "summary": ""
     },
     {
@@ -132,8 +254,13 @@
       "summary": ""
     },
     {
+      "path": "scripts/setup_project.py",
+      "bytes": 10820,
+      "summary": ""
+    },
+    {
       "path": "scripts/validate.py",
-      "bytes": 1293,
+      "bytes": 4217,
       "summary": ""
     },
     {
@@ -147,8 +274,18 @@
       "summary": ""
     },
     {
+      "path": "tools/catalog_installables.py",
+      "bytes": 45108,
+      "summary": ""
+    },
+    {
       "path": "tools/generate.py",
-      "bytes": 2552,
+      "bytes": 11430,
+      "summary": ""
+    },
+    {
+      "path": "tools/generate_installables.py",
+      "bytes": 75747,
       "summary": ""
     }
   ]

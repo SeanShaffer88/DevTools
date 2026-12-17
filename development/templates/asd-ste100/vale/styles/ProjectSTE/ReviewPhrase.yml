@@ -1,0 +1,6 @@
+extends: existence
+message: "Review '%s' against the project writing standard."
+level: error
+ignorecase: true
+tokens:
+  - 'aforementioned'

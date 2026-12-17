@@ -131,3 +131,26 @@ scrcpy -m 1024 --video-bit-rate 4M   # lighter stream for slow links
 
 Related: [`../docs/16-testing-strategy.md`](../docs/16-testing-strategy.md),
 [`../docs/19-build-signing-release-and-google-play.md`](../docs/19-build-signing-release-and-google-play.md).
+
+## Observed standalone Java/D8 compatibility case (2026-12-03)
+
+A local native-Java Android game prototype used Microsoft OpenJDK 21.0.13.1,
+`javac --release 8`, compile/target API 34, and minimum API 26. The installed
+build-tools 34.0.0 D8 failed on an anonymous inner class with an internal
+`NullPointerException`: `Cannot invoke "String.length()" because "<parameter1>" is null`.
+
+The targeted recovery used the already-installed build-tools 36.0.0, whose
+`com.android.tools.r8.D8 --version` reported `8.10.9-dev`. The application source,
+compile platform, target API, and minimum API stayed unchanged. The direct local
+chain was `javac --release 8`, JAR, D8 with `--lib android.jar --min-api 26`,
+`aapt package --debug-mode`, JAR insertion of `classes.dex`, `zipalign`, and
+debug `apksigner sign`. Each native exit code was checked. Fresh per-build staging
+prevented removed classes from leaking into subsequent APKs.
+
+Provenance: first-party Purr Grid prototype work, 2026-12-03. The final build,
+signature/alignment checks, 48 economy assertions and 29 gesture assertions passed;
+the scoped read-only Android emulator installed and ran the APK. This is one
+observed toolchain combination, not proof that every JDK 21/classfile/D8 34 failure
+has this cause or that build-tools 36 fixes every case. The underlying D8 defect
+was not isolated. Physical-device compatibility and store-release readiness were
+not established. No dependency installation was required for this recovery.

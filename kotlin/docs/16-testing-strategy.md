@@ -152,3 +152,68 @@ Use Gradle test sharding, use retry only to collect flakiness data, and keep tot
 - [ ] Main screens have screenshot tests in light, dark, and large font.
 - [ ] Cold start has a Macrobenchmark and a Baseline Profile.
 - [ ] CI saves reports and screenshots for every failure.
+
+## Local case study: additive game saves and offline parity (2026-12-03)
+
+Keep optional expansion state in a versioned, namespaced codec while the host
+continues owning its original typed save keys. An import of optional keys should
+not rewrite coins, timestamps, residents, upgrades, or other legacy fields. Test
+missing optional keys, malformed values, bounded strings and choices, unknown
+versions, and export/import round trips. Discover already-owned collection entries
+during migration without granting extra residents or resetting progress.
+
+For idle production, compare one offline advance with repeated foreground advances
+through the same simulation entry point. Cover every production-affecting style,
+legacy bonuses, arrivals, comfort and sales limits, and reconstruction from saved
+state. Repeated timestamps must credit nothing. For a fixed-rate, full-capacity
+fixture, compare the observed coin delta with the saved-clock delta in whole
+seconds multiplied by the normal rate; wall-clock waiting alone is weaker evidence.
+Keep rate-changing arrivals out of that simple multiplication case.
+
+Upgrade checks should first preserve a genuine old APK save, install the new APK
+without clearing data, and inspect the retained original keys before first launch.
+Then launch, verify migration, and verify claims and cosmetics after another
+process reload. Label injected late-game fixtures explicitly: they exercise high
+thresholds and cap behavior but do not establish naturally played progression or
+pacing. Keep selected emulator/device scope explicit throughout.
+
+Provenance: original local native-Java Android prototype work on 2026-12-03.
+The JVM checks passed 573 expansion assertions, 48 economy assertions, and 29
+gesture assertions. Removing the comfortable-cat guard caused an expansion
+assertion to fail, providing one bounded mutation check for a production rule.
+These results establish the tested cases only; they do not prove every malformed
+save, future codec version, Android lifecycle, or physical-device behavior safe.
+The upgrade/reload procedure above complements JVM checks rather than being
+implied by them.
+
+## Local case study: elapsed-time focus recovery (2026-12-03)
+
+For an optional local focus timer, keep timing state independent from the game
+simulation. Use elapsed time that includes device sleep, such as Android
+`SystemClock.elapsedRealtime()`, together with a known boot identity. Wall-clock
+changes should not change a focus session's credited duration. Cap countdown
+credit at its target; a count-up session may keep running until explicitly stopped.
+
+Persist the elapsed checkpoint, boot identity, session duration, cumulative total,
+and completion state. Resume a saved running session only when boot continuity
+and nondecreasing elapsed time are established. On a changed or unknown boot, or
+a backward elapsed timestamp, stop conservatively and keep the validated partial
+duration and total. Unknown boot identity can still support elapsed updates within
+one uninterrupted process, but does not establish continuity after restoration.
+
+Check backward time against the current object's live checkpoint at import entry,
+before resetting state or loading a persisted snapshot. A tested regression was:
+restore a saved checkpoint at elapsed 302000, re-import it at elapsed 301000, then
+update again at 302000. Comparing only against the older persisted checkpoint let
+the session roll back while retaining its larger total; the next update duplicated
+credit. Rejecting the regressed import before state replacement preserved both
+live durations and prevented that duplicate credit.
+
+Provenance: original local native-Java timer work on 2026-12-03. All 190 focus
+assertions passed, including countdown boundaries, repeated timestamps/imports,
+count-up stop, restart recovery, malformed state, and saturating totals. A copied
+mutation removing countdown capping failed an assertion. Emulator observations
+confirmed elapsed checkpoint accounting and retained partial duration after a cold
+app restart. Reboot handling used deterministic JVM fixtures; no live device reboot
+was performed. These tests do not establish attention, productivity, or medical
+benefits, and do not qualify every Android lifecycle or hardware configuration.

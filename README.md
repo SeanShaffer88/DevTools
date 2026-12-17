@@ -1,12 +1,28 @@
 # Local Developer Toolkit
 
 A local, offline-first developer toolkit: a root layer of PowerShell 7 helpers for
-inspecting, building and checking Windows / WoW / Android projects, two optional
+inspecting, building and checking Windows / WoW / Android projects, optional
 Python tool suites, and a twelve-domain development knowledge library. No install,
 no telemetry, no automatic downloads.
 
+**On this page:** [Start here](#start-here) · [Guide](#help-and-reference) · [Changelog](CHANGELOG.md)
+
+## Start here
+
 > **For AI agents:** start with [`llms.txt`](llms.txt) for the compact
 > machine-readable map, or [`INDEX.md`](INDEX.md) for the full router.
+
+At project kickoff or when you resume work, use [the helper guide](docs/HELPERS.md)
+to find a check for the next task. For standalone validation tools and synthetic
+examples, use the [aitools catalog](https://github.com/SeanShaffer88/aitools/blob/main/docs/AI-INDEX.md).
+Keep a link to the appropriate helper in the project instructions. In the
+handoff, record what ran, what it proved, and which checks remain open. A
+substitute check must prove the same behavior before it can close a requirement.
+
+## Help and reference
+
+<details>
+<summary>Usage and troubleshooting</summary>
 
 ## Which file do I read first?
 
@@ -14,6 +30,7 @@ no telemetry, no automatic downloads.
 | --- | --- |
 | The compact machine-readable map of the whole repo | [`llms.txt`](llms.txt) |
 | To route a task to the one best file or domain | [`INDEX.md`](INDEX.md) |
+| To auto-equip an AI with MCP servers, skills, plugins, and rules for a project | [`ai-resources/playbooks/auto-setup-for-project.md`](ai-resources/playbooks/auto-setup-for-project.md) (or single-file [`ai-resources/ai-bundle.md`](ai-resources/ai-bundle.md)) |
 | The machine-readable index of the root toolkit (helpers, parameters, evidence) | [`toolkit.json`](toolkit.json) |
 | Cross-domain routing for the Python tools | [`AGENT_GUIDE.md`](AGENT_GUIDE.md) |
 | The full per-helper reference manual | [`docs/HELPERS.md`](docs/HELPERS.md) |
@@ -23,6 +40,8 @@ no telemetry, no automatic downloads.
 | The shared PowerShell module's functions and security notes | [`lib/DevToolsCommon.md`](lib/DevToolsCommon.md) |
 | A domain's file map and reading order | That domain's `manifest.json`, then its `AGENTS.md`; `ai-bundle.md` is the whole domain in one file |
 | Versioned resources and recipes | [`resources/index.json`](resources/index.json), or search with `Get-DevReference.ps1 -Resources` |
+| Developer notes from real projects: fixes, traps, and checks to repeat | [`development/project-notes/README.md`](development/project-notes/README.md) |
+| To translate an app, game, document, or subtitle file | [Offline translation and localization guide](development/translation/README.md) |
 | What changed, and when | [`CHANGELOG.md`](CHANGELOG.md) |
 
 ## What this repo is NOT
@@ -34,8 +53,8 @@ no telemetry, no automatic downloads.
 - Not a credential store: no helper supplies, stores or asks for credentials.
 - Not a feature enabler: no helper changes global settings or enables features.
 - Not a sandbox: helpers run with your rights. See [`docs/THREAT-MODEL.md`](docs/THREAT-MODEL.md).
-- Not a cloud service: everything runs locally; the only network use is a dependency
-  audit you explicitly opt into.
+- Not a cloud service. Tools run locally. A dependency audit or GitHub evidence
+  check uses the network only when you request it.
 
 ## What runs what
 
@@ -45,6 +64,7 @@ no telemetry, no automatic downloads.
 | AI-native utilities (39 tools) | Python 3.10+, standard library only | `ai_tools/` |
 | GateRunner | Python 3.11+, standard library only | `workflow_tools/gaterunner/` |
 | FieldVerify | Python 3.10+, standard library only | `workflow_tools/fieldverify/` |
+| Project Desk | Python 3.11+, standard library only | [`workflow_tools/project_desk/`](workflow_tools/project_desk/README.md) |
 | Bundled Lua 5.1.5 | Prebuilt local `lua.exe` / `luac.exe` (explicitly approved; upstream MIT license retained in `tools/lua-5.1.5/`) | `tools/lua-5.1.5/` |
 
 PowerShell version exceptions (7.1 / 7.3 minimums, and the two Windows PowerShell 5.1
@@ -151,7 +171,7 @@ or the machine-readable [`manifest.json`](manifest.json).
 | World of Warcraft addon development | [`wow-addons/`](wow-addons/) | `wow-addons/manifest.json` |
 | Kotlin Android apps and games | [`kotlin/`](kotlin/) | `kotlin/manifest.json` |
 | Godot for Android games and apps | [`godot/`](godot/) | `godot/manifest.json` |
-| AI development resource index | [`ai-resources/`](ai-resources/) | `ai-resources/manifest.json` |
+| AI resources & project auto-setup hub (378 resources, 122 installables, 13 profiles, first-party offline MCP/skills/rules) | [`ai-resources/`](ai-resources/) | `ai-resources/manifest.json` |
 | AV/EDR scrub-tool index | [`av-scrub-index/`](av-scrub-index/) | `av-scrub-index/dist/index.json` |
 | Prompt-engineering library | [`prompt-architect/`](prompt-architect/) | `prompt-architect/README.md` |
 | ForAI resource library | [`forai/`](forai/) | `forai/AI_INDEX.md` |
@@ -169,4 +189,6 @@ history: [`CHANGELOG.md`](CHANGELOG.md).
 
 This repo is under the MIT License — see [`LICENSE`](LICENSE). Bundled Lua 5.1.5
 keeps its own upstream MIT license and COPYRIGHT notice under `tools/lua-5.1.5/`.
-Current version: **0.4.0**, recorded in [`VERSION`](VERSION) and in `toolkit.json`.
+Current version: **0.7.3**, recorded in [`VERSION`](VERSION) and in `toolkit.json`.
+
+</details>
