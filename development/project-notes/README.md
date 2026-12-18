@@ -36,6 +36,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 | [PasteAtCursor](windows/pasteatcursor.md) | Same- and cross-volume copy/cut behavior. |
 | [PortableUpdateWatcher](windows/portableupdatewatcher.md) | Portable app detection, updater recovery and WPF first run. |
 | [Purgeon](windows/purgeon.md) | Cleanup and recovery boundaries for installed applications. |
+| [RustUn](windows/rustun.md) | Safe Tauri uninstaller foundation, truthful scan state, and build-evidence limits. |
 | [ReadyBoot](windows/readyboot.md) | Secure Boot state inspection without unsupported assumptions. |
 | [Sapwood](windows/sapwood.md) | Read-only disk usage, honest storage measurements, and Windows permissions. |
 | [SaveFork](windows/savefork.md) | Non-destructive snapshots of local single-player saves. |
