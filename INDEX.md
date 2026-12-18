@@ -11,6 +11,7 @@ This file is the router: find the domain, then the file, in seconds.
 4. Use the task routing table for direct jumps to the single best file.
 5. For local coding-tool workflows, follow [`AGENT_GUIDE.md`](AGENT_GUIDE.md). The root `README.md` + `toolkit.json` describe the PowerShell toolkit scripts, a separate thing from the knowledge library; `ai_tools/` holds offline Python CLI checks.
 6. For local workflow automation, see [`workflow_tools/README.md`](workflow_tools/README.md); review each gate/checklist before running it.
+7. For packaged MCP runtime checks, see [MCP bundle verification](docs/MCP-BUNDLE-VERIFICATION.md).
 
 ## Offline Development Workflows
 
