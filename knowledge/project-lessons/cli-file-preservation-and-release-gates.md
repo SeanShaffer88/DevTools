@@ -23,3 +23,7 @@ Built dependency-free local wheels from the verified public 1.0.0 ZIPs. Wheel ru
 ## OcrBatch Toolbox intake
 
 Muse’s 1.0.0 close-out described mocked engine tests. The 1.0.0 runner could replace a source scan specified as the output or one of two transcripts with the same name. Toolbox instead uses the exact hosted candidate from [OcrBatch PR #1](https://github.com/SeanShaffer88/OcrBatch/pull/1), staged as 1.0.1. It refuses existing output and checks batch names before writing. Windows and Linux checks passed. The active launcher used the pinned installed Tesseract 5.4.0 and English language data. OCR of generated scans, batch outputs, unchanged source hashes, existing-output refusal, and duplicate refusal all passed. Quick Check passed with 37 pinned commands. [Reusable fixture](https://github.com/SeanShaffer88/aitools/pull/85). No public OcrBatch release or Tesseract installation changed.
+
+## OcrBatch 1.0.1 release
+
+[Version 1.0.1](https://github.com/SeanShaffer88/OcrBatch/releases/tag/v1.0.1) publishes the overwrite protection and batch-name check. The tag matches the tested source tree. [Tagged Windows and Linux tests](https://github.com/SeanShaffer88/OcrBatch/actions/runs/50323586791) and the [release build](https://github.com/SeanShaffer88/OcrBatch/actions/runs/50323586857) passed. The exact release wheel passed real English OCR on Windows with generated scans. The active Toolbox route passed the same single-scan, batch and overwrite checks. Public assets matched the staged hashes. The test did not cover other OCR languages.
