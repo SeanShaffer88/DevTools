@@ -53,3 +53,7 @@ An installed per-user MSI can have an Add/Remove Programs entry under the machin
 ## Native app size and startup evidence
 
 Compare raw executable sizes, not installer and ZIP sizes. For a native desktop app, record time from process launch to a populated list, then report both working set and private memory after a fixed idle delay. Use a disposable guest with known input and label one run as a sample. [Measurement fixture](https://github.com/SeanShaffer88/aitools/pull/85).
+
+## Synthetic Windows registry export round trip
+
+Do not assume a text export can be restored. Use the [synthetic registry round-trip fixture](https://github.com/SeanShaffer88/aitools/blob/814f99b/harnesses/testing/registry-export-roundtrip/README.md) to check a String, DWORD, and Binary value through the Windows importer. The fixture redirects only its known synthetic key to a unique current-user key and rejects extra sections. The local Windows test passed; it does not validate real uninstall entries, nested keys, permissions, or the 32-bit view. Keep the code in aitools.
