@@ -41,3 +41,7 @@ The original mock suite found real Docker on Windows because its fake was a Unix
 ## ModelShed read-only intake
 
 Windows Toolbox now exposes only ModelShed 1.0.0 info and list against local Ollama. The released ZIP SHA-256 is 8b45d098cdbe301b0a02b4625692b69486355453736bdecc48b8311882b4b162. The active route matched Ollama's version and all six model rows. Before-and-after model names, digests, and sizes matched. The route rejected other commands and refused an unexpected package file. Quick Check verified 39 tools and 24 child pins. The upstream mutation tests were not run on this host. No models were downloaded, run, imported, or removed. [Reusable read-only fixture](https://github.com/SeanShaffer88/aitools/pull/85).
+
+## DockLite fixture fix merged
+
+[DockLite PR #1](https://github.com/SeanShaffer88/DockLite/pull/1) merged as fffcbc0520531dc0d2bd37d82ccc0c56aef9243e. The merged tree matches the checked PR tree. The 23 tests passed again locally on Windows with an unreachable Docker endpoint. The earlier PR Windows and Linux CI passed before the reported billing block. Only tests and the CI matrix changed; the 1.0.0 release and the active Toolbox route stay unchanged.
