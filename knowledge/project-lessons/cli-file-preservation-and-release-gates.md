@@ -49,3 +49,7 @@ Windows Toolbox now exposes only ModelShed 1.0.0 info and list against local Oll
 ## Windows Installer lookup versus registry layout
 
 An installed per-user MSI can have an Add/Remove Programs entry under the machine hive even when its payload belongs to the current user. Resolve MSI product context and name with Windows Installer before offering removal. Verify cancellation, successful removal, and preservation of an unrelated file in a disposable guest. [Synthetic MSI test fixture](https://github.com/SeanShaffer88/aitools/pull/85).
+
+## Native app size and startup evidence
+
+Compare raw executable sizes, not installer and ZIP sizes. For a native desktop app, record time from process launch to a populated list, then report both working set and private memory after a fixed idle delay. Use a disposable guest with known input and label one run as a sample. [Measurement fixture](https://github.com/SeanShaffer88/aitools/pull/85).
