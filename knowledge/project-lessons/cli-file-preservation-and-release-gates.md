@@ -1,0 +1,7 @@
+# Protect source files in batch tools
+
+Four Python CLI tools exposed different ways output names could replace source data. A path spelling alone does not determine whether two paths refer to the same file. Check file identity where the filesystem provides it. Keep each image glob step's destinations separate from its inputs and from one another before writing. In-place refusal, valid output, and a failed encoder that leaves an old output in place are separate checks.
+
+For encoders, write a temporary file in the destination directory and replace the distinct destination only after success. Do not call a per-file replacement a transaction for the full batch. Run all verification with generated inputs, install the exact candidate wheel in a test environment, and invoke its actual command.
+
+For release notes, use the [aitools checker and its test cases](https://github.com/SeanShaffer88/aitools/pull/83). The four adoption examples are [PixBatch](https://github.com/SeanShaffer88/PixBatch/pull/1), [SvgForge](https://github.com/SeanShaffer88/SvgForge/pull/1), [WaveScrub](https://github.com/SeanShaffer88/WaveScrub/pull/1), and [ReportForge](https://github.com/SeanShaffer88/ReportForge/pull/1). Their release workflows verify the checker digest, package version and changelog, and build from the specific tag into a draft. [Private project proof](https://github.com/SeanShaffer88/ProjectHandbook/blob/closeout/four-cli-1-0-1/projects/cli-utilities-release-2026-12-18.md) records the Windows scope.
