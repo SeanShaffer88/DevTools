@@ -27,3 +27,7 @@ Muse’s 1.0.0 close-out described mocked engine tests. The 1.0.0 runner could r
 ## OcrBatch 1.0.1 release
 
 [Version 1.0.1](https://github.com/SeanShaffer88/OcrBatch/releases/tag/v1.0.1) publishes the overwrite protection and batch-name check. The tag matches the tested source tree. [Tagged Windows and Linux tests](https://github.com/SeanShaffer88/OcrBatch/actions/runs/50323586791) and the [release build](https://github.com/SeanShaffer88/OcrBatch/actions/runs/50323586857) passed. The exact release wheel passed real English OCR on Windows with generated scans. The active Toolbox route passed the same single-scan, batch and overwrite checks. Public assets matched the staged hashes. The test did not cover other OCR languages.
+
+## SvgForge Windows export
+
+Toolbox enables PNG and PDF exports with SvgForge 1.0.1, CairoSVG 2.9.1 and the locally scoped Cairo 1.18.6 runtime. PNG dimensions, color and transparency matched. Poppler rendered the PDF to the expected dimensions and colors. Core SVG generation and source overwrite refusal passed. After switching the launcher, Quick Check verified 37 tools and 24 child pins. Real English OcrBatch still passed. No system PATH or SvgForge release changed. The old launcher remains available for rollback. [Reusable fixture and limits](https://github.com/SeanShaffer88/aitools/pull/85).
