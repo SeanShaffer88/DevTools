@@ -31,3 +31,9 @@ Muse’s 1.0.0 close-out described mocked engine tests. The 1.0.0 runner could r
 ## SvgForge Windows export
 
 Toolbox enables PNG and PDF exports with SvgForge 1.0.1, CairoSVG 2.9.1 and the locally scoped Cairo 1.18.6 runtime. PNG dimensions, color and transparency matched. Poppler rendered the PDF to the expected dimensions and colors. Core SVG generation and source overwrite refusal passed. After switching the launcher, Quick Check verified 37 tools and 24 child pins. Real English OcrBatch still passed. No system PATH or SvgForge release changed. The old launcher remains available for rollback. [Reusable fixture and limits](https://github.com/SeanShaffer88/aitools/pull/85).
+
+## DockLite read-only intake
+
+The active Windows Toolbox exposes DockLite 1.0.0 for info, ps, ps --all, and images against the local Docker Desktop Linux engine. The Docker executable and release-source files are pinned. The inventory matched direct Docker queries, other commands were refused before dispatch, and Quick Check verified 38 tools and 24 child pins. [Reusable fixture and limits](https://github.com/SeanShaffer88/aitools/pull/85).
+
+The original mock suite found real Docker on Windows because its fake was a Unix shell file. Docker events showed the test created a temporary container and images; those resources were removed by verified identity. No existing containers were stopped or removed; the build cache was not pruned. The [test isolation draft](https://github.com/SeanShaffer88/DockLite/pull/1) replaces the fallback-prone fixture. All 23 corrected tests passed locally with an unreachable Docker endpoint. No new release was made.
