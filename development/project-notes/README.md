@@ -92,6 +92,7 @@ The collection covers identifiable build, implementation, packaging, validation,
 | Project or workflow | Start here for |
 | --- | --- |
 | [AgentTrail](tooling/agenttrail.md) | Local assistant activity capture and checkpoint rollback. |
+| [Android native build evidence](tooling/android-native-build-evidence.md) | Android build-runner diagnostics, Gradle memory limits, and permissive license checks. |
 | [aitools](tooling/aitools.md) | Reusable development tools and safe app/asset test defaults. |
 | [CalcDex](tooling/calcdex.md) | Repository reconciliation and filesystem fixtures. |
 | [crossdep-audit](tooling/crossdep-audit.md) | Dependency scan coverage and cache truthfulness. |
