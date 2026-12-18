@@ -10,3 +10,8 @@ For release notes, use the [aitools checker and its test cases](https://github.c
 
 All four 1.0.1 releases are live. Each tagged tree matched the checked PR tree. The exact draft wheels passed an installed CLI check on Windows. The public assets matched the draft sizes and SHA-256 digests. The ZIP comment matched the tag commit, and its bundled wheel and source distribution matched the separate assets. Each ZIP was copied and verified in MyApps. No older MyApps folders for these four projects existed.
 
+## Toolbox activation
+
+Activated the four 1.0.1 core CLI routes in Toolbox 0.14.1 on Windows 11 x64. Reused the exact release wheels and matched the tested dependency versions on the existing Python 3.14.11 x64. Installed from the isolated hash-locked wheel set without an index. No system Python, PATH, shortcut, or optional Cairo dependency changed.
+
+Quick Check passed with 34 pinned commands. Direct and active Toolbox output matched for generated image resize, SVG creation, audio normalization, and Markdown rendering. Source bytes stayed intact. A substituted stale pin was refused before output, and optional SVG raster export returned its dependency error without writing a file. Prior launcher and config remain available for rollback. The [reusable fixture harness](https://github.com/SeanShaffer88/aitools/pull/85) is in a draft PR.
