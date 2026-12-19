@@ -262,3 +262,9 @@ owned temporary container, read its logs, then removed the test resources.
 ModelShed listed an existing Ollama installation and completed a one-shot
 prompt with an installed model. The tests do not cover physical Android
 devices, unrelated containers, new-model downloads, or other host setups.
+
+### Utility release qualification examples
+
+See [the aitools utility release qualification examples](https://github.com/SeanShaffer88/aitools/blob/main/docs/LOCAL-TOOLBOX.md#utility-release-qualification-examples)
+for the verified smoke-test methods and their limits. Keep this evidence in
+aitools rather than duplicating it here.
