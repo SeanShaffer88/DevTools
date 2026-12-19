@@ -268,3 +268,24 @@ facts instead of a picture.
 - `.cbr`, `.img`, and `.udf` inputs are not accepted.
 - COVERAGE.md counts were corrected by hand for one release. The
   regeneration step must run on Windows and is still owed.
+
+## Packaged dry runs must start without saved state
+
+The CtxDrop 1.6.0 preview introduced the shared CLI/MCP plan, which
+validates an action without invoking it. The initial first-launch test
+through the bundled executable exposed an incidental config file write in
+application startup, even though the in-process plan tests passed. The
+fix uses a non-creating settings load for CLI planning and the MCP server.
+
+Start the exact packaged executable in a fresh portable workspace with
+synthetic files. Compare the input, existing output, configured directory,
+and app state before and after both plan entry points. Name any expected
+diagnostics explicitly: CtxDrop's existing MCP start/stop log is not a
+conversion output. Then run one real conversion with a name collision and
+check the output bytes and original hashes separately.
+
+The runnable [aitools MCP plan proof](https://github.com/SeanShaffer88/aitools/blob/6055610024dcb9c47c0d86ff2f3555b321c2cf15/docs/CTXDROP-MCP-PLAN-PROOF.md)
+verified this workflow on Windows 11 x64 with a hash-pinned CtxDrop preview
+bundle. It covers one TXT-to-HTML action; it cannot certify arbitrary
+converters, write permissions on other folders, or Windows installer
+lifecycle. There is no duplicate harness in DevTools.
