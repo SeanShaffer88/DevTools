@@ -249,3 +249,16 @@ Use [the aitools PortableProof and sandbox fixtures](https://github.com/SeanShaf
 Use [the aitools candidate syntax check](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-CANDIDATE-CHECK.md) to prepare one reviewed Python change for the sandbox. Keep networking off and do not mount DevTools. A syntax check does not run the code or replace project tests.
 
 Use the [aitools queue restart guide](https://github.com/SeanShaffer88/aitools/blob/main/docs/TOOLBOX-QUEUE.md#restart-a-reviewed-read-only-queue) to review a new run after a read-only queue stops. Keep the old lease and its receipts. The synthetic test does not prove recovery after power loss.
+
+### Desktop wrapper integration checks
+
+Use the [aitools desktop wrapper smoke guide](https://github.com/SeanShaffer88/aitools/blob/tools/desktop-wrapper-qualification/docs/DESKTOP-WRAPPER-SMOKE.md)
+for the reusable Android, Docker, and Ollama checks. It links to [the reviewed draft](https://github.com/SeanShaffer88/aitools/pull/89).
+Do not duplicate the harness here.
+
+Windows 11 evidence: DroidForge built, installed, launched and removed a
+synthetic Gradle app on an isolated emulator. DockLite built and ran an
+owned temporary container, read its logs, then removed the test resources.
+ModelShed listed an existing Ollama installation and completed a one-shot
+prompt with an installed model. The tests do not cover physical Android
+devices, unrelated containers, new-model downloads, or other host setups.
