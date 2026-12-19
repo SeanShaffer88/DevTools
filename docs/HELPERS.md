@@ -36,6 +36,8 @@ Use the [aitools transfer recovery fixture](https://github.com/SeanShaffer88/ait
 
 Use the [aitools Move safety fixture](https://github.com/SeanShaffer88/aitools/blob/main/harnesses/testing/transfer-recovery/README.md#move-safety-fixture) to check two-target copies and source retention. It does not run a copier or prove durability.
 
+Use the [aitools NTFS cross-volume fixture](https://github.com/SeanShaffer88/aitools/blob/5e4f17eb0861266744cd2a93860fac96abcccae2/docs/NTFS-CROSS-VOLUME-FIXTURE.md) to compare synthetic file bytes, a benign named stream, UTC write time, and identity across two fixed NTFS volumes. It does not run a move or delete any files.
+
 | Helper | Purpose | Writes |
 | --- | --- | --- |
 | `Get-DevEnvironment.ps1` | Inventory command paths, safe version probes, Visual Studio installations, and Android SDK directories | None |
