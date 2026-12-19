@@ -1,5 +1,7 @@
 # TrayPad 1.0.1 — close-out note (2026-12-19)
 
+> Superseded for startup: the exact v1.0.1 ZIP still crashes before opening. See [the 1.0.2 qualification in aitools](https://github.com/SeanShaffer88/aitools/blob/860728765361769a9f76f33d5378f356f564ddc7/docs/traypad-1.0.2-2026-12-19.md) for the tested 1.0.2 fix.
+
 Fix release. The 1.0.0 exe did not open on the user's PC, and it
 had no icon.
 
