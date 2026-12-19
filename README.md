@@ -15,6 +15,10 @@ no telemetry, no automatic downloads.
 At project kickoff or when you resume work, use [the helper guide](docs/HELPERS.md)
 to find a check for the next task. For standalone validation tools and synthetic
 examples, use the [aitools catalog](https://github.com/SeanShaffer88/aitools/blob/main/docs/AI-INDEX.md).
+For native Windows smoke tests without taking desktop focus, use the
+[aitools off-screen Win32 harness](https://github.com/SeanShaffer88/aitools/blob/6ceeb07420811d780cd1961bde634e673e547671/docs/WINDOWS-DEV.md#native-win32-smoke-tests-on-an-off-screen-desktop).
+Use synthetic inputs and isolate the test app's state separately.
+
 Keep a link to the appropriate helper in the project instructions. In the
 handoff, record what ran, what it proved, and which checks remain open. A
 substitute check must prove the same behavior before it can close a requirement.
